@@ -1,0 +1,10 @@
+[Unit]
+Description=Check GitHub for Trivia Quiz updates
+
+[Timer]
+OnBootSec=30s
+OnUnitInactiveSec=60s
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

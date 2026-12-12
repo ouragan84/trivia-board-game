@@ -26,3 +26,9 @@ npm start
 Run one Node.js process behind your website's reverse proxy. Rooms live in that process and disappear when it restarts. The bundled [question bank](data/README.md) stays on disk across deployments.
 
 The current playtest covers voiced answers, private self-checking, steals, and coin awards. The [game design](GAME_DESIGN.md) also tracks the shop, trophy finish, and board events.
+
+## Production deployment
+
+The production site at https://quiz.edgarbaudry.dev runs one Next.js process behind Nginx on the IONOS VPS. A push to `main` starts the **Publish quiz build** workflow. GitHub Actions packages the tested Linux build as a release for that commit. The VPS checks `main` about once a minute, verifies the archive checksum, and restarts the app with the new build. If the health check fails, the previous release is restored.
+
+Deployments can end games in progress because rooms live in memory. On the VPS, use `systemctl status trivia-quiz.service trivia-quiz-pull.timer` and `journalctl -u trivia-quiz-pull.service -n 50` to check the running app and release pull. The installed release revision is in `/opt/trivia-quiz/current/REVISION`. The service, timer, release script, and Nginx configuration are kept in `deploy/`.

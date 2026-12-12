@@ -1,0 +1,8 @@
+[Unit]
+Description=Pull the current Trivia Quiz release from GitHub
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/trivia-quiz-pull
