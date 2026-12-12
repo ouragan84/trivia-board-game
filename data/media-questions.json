@@ -1,0 +1,105 @@
+[
+  {
+    "id": "visual-flag-dragon",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country flies this flag?",
+    "answer": "Bhutan",
+    "acceptedAnswers": ["Kingdom of Bhutan"],
+    "explanation": "The white dragon is the Druk, or Thunder Dragon.",
+    "clueImage": {
+      "url": "/clues/flag-01.png",
+      "alt": "A white dragon on a flag divided diagonally into yellow and orange.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+    }
+  },
+  {
+    "id": "visual-flag-rays",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which Indian Ocean island country flies this flag?",
+    "answer": "Seychelles",
+    "acceptedAnswers": ["The Seychelles", "Republic of Seychelles"],
+    "explanation": "The five bands fan outward from the lower corner.",
+    "clueImage": {
+      "url": "/clues/flag-02.png",
+      "alt": "A flag with blue, yellow, red, white, and green bands fanning out from the lower left.",
+      "credit": "Vxb83, Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg"
+    }
+  },
+  {
+    "id": "otdb-b18d0bdb306ad04f",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted inside South Africa?",
+    "answer": "Lesotho",
+    "acceptedAnswers": ["Kingdom of Lesotho"],
+    "explanation": "Lesotho is an independent country entirely surrounded by South Africa.",
+    "clueImage": {
+      "url": "/clues/map-01.png",
+      "alt": "A map of southern Africa with a small inland country highlighted across the eastern half of South Africa.",
+      "credit": "Vardion, Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LocationLesotho.png"
+    }
+  },
+  {
+    "id": "visual-map-pacific",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which Pacific island country is marked here, west of Fiji and north of New Caledonia?",
+    "answer": "Vanuatu",
+    "acceptedAnswers": ["Republic of Vanuatu"],
+    "explanation": "Vanuatu is a chain of islands in the South Pacific.",
+    "clueImage": {
+      "url": "/clues/map-02.png",
+      "alt": "A map stretching from Australia into the western Pacific, with a small island chain marked northeast of Australia.",
+      "credit": "Vardion, Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LocationVanuatu.png"
+    }
+  },
+  {
+    "id": "visual-film-lunar-rocket",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name this 1902 Georges Méliès film from the frame.",
+    "answer": "A Trip to the Moon",
+    "acceptedAnswers": ["Le Voyage dans la Lune", "Voyage dans la Lune"],
+    "explanation": "Méliès turned a lunar expedition into one of early cinema’s most recognizable special-effects scenes.",
+    "clueImage": {
+      "url": "/clues/frame-01.jpg",
+      "alt": "A black-and-white silent-film frame with a projectile lodged in the eye of a moon with a human face.",
+      "credit": "Georges Méliès, Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Voyage_dans_la_lune_(1902)_still03.jpg"
+    }
+  },
+  {
+    "id": "audio-four-notes",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Which Beethoven symphony opens with this motif?",
+    "answer": "Symphony No. 5",
+    "acceptedAnswers": ["The Fifth", "Beethoven's Fifth", "Fifth Symphony", "Five"],
+    "explanation": "The opening is built around a short-short-short-long rhythm.",
+    "clueAudio": {
+      "url": "/clues/audio-01.wav",
+      "credit": "Ludwig van Beethoven · Game Night recording",
+      "sourceUrl": "https://www.esm.rochester.edu/beethoven/symphony-no-5/"
+    }
+  },
+  {
+    "id": "audio-french-round",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this traditional French tune.",
+    "answer": "Frère Jacques",
+    "acceptedAnswers": ["Brother John", "Are You Sleeping?", "Frere Jacques"],
+    "explanation": "The tune is often sung as a round, with each singer starting at a different time.",
+    "clueAudio": {
+      "url": "/clues/audio-02.wav",
+      "credit": "Traditional melody · Game Night recording",
+      "sourceUrl": "https://fr.wikisource.org/wiki/Fr%C3%A8re_Jacques"
+    }
+  }
+]

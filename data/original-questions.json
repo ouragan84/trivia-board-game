@@ -1,0 +1,1510 @@
+[
+  {
+    "id": "original-toy-story-1995",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What was the first movie released by Pixar in 1995?",
+    "answer": "Toy Story",
+    "explanation": "It was the first feature-length film made entirely with computer animation.",
+    "sourceUrl": "https://www.pixar.com/our-story"
+  },
+  {
+    "id": "original-campion-cannes",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Which Jane Campion film shared the top prize at Cannes in 1993?",
+    "answer": "The Piano",
+    "acceptedAnswers": [
+      "La Leçon de piano"
+    ],
+    "explanation": "It shared the Palme d’Or with Farewell My Concubine.",
+    "sourceUrl": "https://www.festival-cannes.com/en/2020/palme-d-or-the-1990s/"
+  },
+  {
+    "id": "original-game-boy-maker",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Which company launched the original Game Boy?",
+    "answer": "Nintendo",
+    "explanation": "The handheld debuted in Japan in 1989.",
+    "sourceUrl": "https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Game-Boy/Game-Boy-627031.html"
+  },
+  {
+    "id": "original-tetris-four-blocks",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In which falling-block puzzle game do you try to fill horizontal lines?",
+    "answer": "Tetris",
+    "explanation": "The falling pieces are called Tetriminos, and each piece contains four blocks.",
+    "sourceUrl": "https://tetris.com/about"
+  },
+  {
+    "id": "original-mont-saint-michel-country",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the island abbey of Mont-Saint-Michel?",
+    "answer": "France",
+    "explanation": "The abbey sits on a tidal island in Normandy.",
+    "sourceUrl": "https://whc.unesco.org/en/list/80/",
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/U.S._Air_Force_C-130J_Super_Hercules_flies_past_Mont_Saint-Michel_in_Normandy%2C_France%2C_June_3%2C_2017.jpg",
+      "alt": "A view of Mont-Saint-Michel and its tidal bay",
+      "credit": "U.S. Air Force · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_C-130J_Super_Hercules_flies_past_Mont_Saint-Michel_in_Normandy,_France,_June_3,_2017.jpg"
+    }
+  },
+  {
+    "id": "original-pacific-between-japan-california",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which ocean lies between Japan and California?",
+    "answer": "Pacific Ocean",
+    "acceptedAnswers": [
+      "Pacific",
+      "North Pacific"
+    ],
+    "explanation": "The Pacific is the world's largest ocean basin.",
+    "sourceUrl": "https://oceanservice.noaa.gov/facts/biggestocean.html"
+  },
+  {
+    "id": "original-eiffel-exposition-year",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "In what year was the World's Fair that the Eiffel Tower was built for?",
+    "answer": "1889",
+    "explanation": "The 1889 fair in Paris ran from May to November.",
+    "sourceUrl": "https://www.toureiffel.paris/en/the-monument/universal-exhibition"
+  },
+  {
+    "id": "original-apollo-moon",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which Apollo mission first landed people on the Moon?",
+    "answer": "Apollo 11",
+    "acceptedAnswers": [
+      "Apollo Eleven",
+      "Eleven",
+      "11"
+    ],
+    "explanation": "Neil Armstrong and Buzz Aldrin landed in the Sea of Tranquility in July 1969.",
+    "sourceUrl": "https://www.nasa.gov/mission/apollo-11/",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/960px-Aldrin_Apollo_11_original.jpg",
+      "alt": "Buzz Aldrin on the Moon during Apollo 11",
+      "credit": "NASA / Neil Armstrong · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg"
+    }
+  },
+  {
+    "id": "original-starry-night-artist",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who painted The Starry Night in 1889?",
+    "answer": "Vincent van Gogh",
+    "acceptedAnswers": [
+      "Van Gogh"
+    ],
+    "explanation": "Van Gogh painted it during his stay in Saint-Rémy-de-Provence.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/960px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "alt": "A blue night sky with bright swirls and stars over a village",
+      "credit": "Vincent van Gogh · Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+    }
+  },
+  {
+    "id": "original-mona-lisa-artist",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Who painted the Mona Lisa?",
+    "answer": "Leonardo da Vinci",
+    "acceptedAnswers": [
+      "Leonardo",
+      "Da Vinci"
+    ],
+    "explanation": "The painting hangs in the Salle des États at the Louvre.",
+    "sourceUrl": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+  },
+  {
+    "id": "spoken-film-1",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What kind of creature is Shrek?",
+    "answer": "Ogre",
+    "acceptedAnswers": [
+      "An ogre"
+    ]
+  },
+  {
+    "id": "spoken-film-2",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What color pill does Neo take to learn the truth in The Matrix?",
+    "answer": "Red",
+    "acceptedAnswers": [
+      "The red pill"
+    ]
+  },
+  {
+    "id": "spoken-film-3",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What is the name of Simba’s father in Disney’s The Lion King?",
+    "answer": "Mufasa"
+  },
+  {
+    "id": "spoken-film-4",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What US state is Dorothy from in The Wizard of Oz?",
+    "answer": "Kansas"
+  },
+  {
+    "id": "spoken-film-5",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who directed the 1997 film Titanic?",
+    "answer": "James Cameron",
+    "acceptedAnswers": [
+      "Cameron"
+    ]
+  },
+  {
+    "id": "spoken-film-6",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What is the name of Wallace’s dog in Wallace & Gromit?",
+    "answer": "Gromit"
+  },
+  {
+    "id": "spoken-film-7",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Which school of magic does Harry Potter attend?",
+    "answer": "Hogwarts",
+    "acceptedAnswers": [
+      "Hogwarts School of Witchcraft and Wizardry"
+    ]
+  },
+  {
+    "id": "spoken-film-8",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What make of car is the time machine in Back to the Future?",
+    "answer": "DeLorean",
+    "acceptedAnswers": [
+      "DMC DeLorean"
+    ]
+  },
+  {
+    "id": "spoken-film-9",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What is the name of the forgetful blue fish who helps Marlin in Finding Nemo?",
+    "answer": "Dory"
+  },
+  {
+    "id": "spoken-film-10",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "What is the name of the rat who wants to cook in Ratatouille?",
+    "answer": "Remy",
+    "acceptedAnswers": [
+      "Rémy"
+    ]
+  },
+  {
+    "id": "spoken-film-11",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Who plays Mary Poppins in the 1964 Disney film?",
+    "answer": "Julie Andrews"
+  },
+  {
+    "id": "spoken-film-12",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "What object does Cobb spin to test reality in Inception?",
+    "answer": "A spinning top",
+    "acceptedAnswers": [
+      "Top"
+    ]
+  },
+  {
+    "id": "spoken-film-13",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Who directed the original Psycho, released in 1960?",
+    "answer": "Alfred Hitchcock",
+    "acceptedAnswers": [
+      "Hitchcock"
+    ]
+  },
+  {
+    "id": "spoken-film-14",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In which country are the hills and mountains of The Sound of Music mainly set?",
+    "answer": "Austria"
+  },
+  {
+    "id": "spoken-film-15",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Which actress plays the Bride in Quentin Tarantino’s Kill Bill?",
+    "answer": "Uma Thurman",
+    "acceptedAnswers": [
+      "Thurman"
+    ]
+  },
+  {
+    "id": "spoken-film-16",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "What is the name of Princess Leia’s home planet, destroyed by the Death Star in the original Star Wars?",
+    "answer": "Alderaan"
+  },
+  {
+    "id": "spoken-film-17",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "What city does the young waitress explore in the French film Amélie?",
+    "answer": "Paris"
+  },
+  {
+    "id": "spoken-film-18",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "What word does the E in E.T. stand for in the title of the Spielberg film?",
+    "answer": "Extra",
+    "acceptedAnswers": [
+      "Extra-Terrestrial"
+    ]
+  },
+  {
+    "id": "spoken-film-19",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In the original Jurassic Park, what is Dr. Alan Grant’s field of study?",
+    "answer": "Paleontology",
+    "acceptedAnswers": [
+      "Palaeontology",
+      "Dinosaurs"
+    ]
+  },
+  {
+    "id": "spoken-film-20",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "What is the name of the commercial spaceship in the 1979 film Alien?",
+    "answer": "Nostromo",
+    "acceptedAnswers": [
+      "USCSS Nostromo"
+    ]
+  },
+  {
+    "id": "spoken-film-21",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "What is the name of the summer resort island in Jaws?",
+    "answer": "Amity Island",
+    "acceptedAnswers": [
+      "Amity"
+    ]
+  },
+  {
+    "id": "spoken-film-22",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Who directed the animated film Spirited Away?",
+    "answer": "Hayao Miyazaki",
+    "acceptedAnswers": [
+      "Miyazaki"
+    ]
+  },
+  {
+    "id": "spoken-film-23",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Which South Korean film became the first non-English-language winner of the Academy Award for Best Picture?",
+    "answer": "Parasite",
+    "sourceUrl": "https://www.oscars.org/oscars/ceremonies/2020"
+  },
+  {
+    "id": "spoken-film-24",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "At which US landmark does the climactic chase in North by Northwest take place?",
+    "answer": "Mount Rushmore",
+    "acceptedAnswers": [
+      "Mt. Rushmore"
+    ],
+    "sourceUrl": "https://silver.afi.com/movies/detail/0100005398/"
+  },
+  {
+    "id": "spoken-film-25",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Who plays the silent-film star George Valentin in The Artist?",
+    "answer": "Jean Dujardin",
+    "acceptedAnswers": [
+      "Dujardin"
+    ],
+    "sourceUrl": "https://www.oscars.org/oscars/ceremonies/2012"
+  },
+  {
+    "id": "spoken-games-1",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What is the name of Mario’s brother?",
+    "answer": "Luigi"
+  },
+  {
+    "id": "spoken-games-2",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What are the gold hoops Sonic collects called?",
+    "answer": "Rings",
+    "acceptedAnswers": [
+      "Gold rings"
+    ]
+  },
+  {
+    "id": "spoken-games-3",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What color is the original arcade character Pac-Man?",
+    "answer": "Yellow"
+  },
+  {
+    "id": "spoken-games-4",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What green Minecraft creature hisses before exploding?",
+    "answer": "Creeper",
+    "acceptedAnswers": [
+      "A creeper"
+    ]
+  },
+  {
+    "id": "spoken-games-5",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What is the hidden saboteur role called in Among Us?",
+    "answer": "Impostor",
+    "acceptedAnswers": [
+      "The impostor"
+    ]
+  },
+  {
+    "id": "spoken-games-6",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Which character does the player usually control in The Legend of Zelda games?",
+    "answer": "Link"
+  },
+  {
+    "id": "spoken-games-7",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Which pink Nintendo character inhales enemies and can copy their abilities?",
+    "answer": "Kirby"
+  },
+  {
+    "id": "spoken-games-8",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What kind of animal is Sonic?",
+    "answer": "Hedgehog",
+    "acceptedAnswers": [
+      "A hedgehog"
+    ]
+  },
+  {
+    "id": "spoken-games-9",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What is the main currency in Animal Crossing games?",
+    "answer": "Bells"
+  },
+  {
+    "id": "spoken-games-10",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "Which Nintendo console came with Wii Sports in many countries at launch in 2006?",
+    "answer": "Wii",
+    "acceptedAnswers": [
+      "Nintendo Wii"
+    ]
+  },
+  {
+    "id": "spoken-games-11",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "Which scientist gives you your first Pokémon in the original Pokémon Red and Blue?",
+    "answer": "Professor Oak",
+    "acceptedAnswers": [
+      "Oak"
+    ]
+  },
+  {
+    "id": "spoken-games-12",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What is the most familiar name of the Koopa king you confront in the original Super Mario Bros.?",
+    "answer": "Bowser",
+    "acceptedAnswers": [
+      "King Koopa"
+    ]
+  },
+  {
+    "id": "spoken-games-13",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What purple-black block is used for the frame of a standard Nether portal in Minecraft?",
+    "answer": "Obsidian"
+  },
+  {
+    "id": "spoken-games-14",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What is the shrinking danger surrounding the play area in Fortnite Battle Royale called?",
+    "answer": "The Storm",
+    "acceptedAnswers": [
+      "Storm"
+    ]
+  },
+  {
+    "id": "spoken-games-15",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "Which studio created the original version of The Sims?",
+    "answer": "Maxis"
+  },
+  {
+    "id": "spoken-games-16",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What is the floating green diamond over an active household member called in The Sims?",
+    "answer": "Plumbob",
+    "acceptedAnswers": [
+      "Plumb bob"
+    ]
+  },
+  {
+    "id": "spoken-games-17",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In Donkey Kong Country, which young Kong wears a red Nintendo cap?",
+    "answer": "Diddy Kong",
+    "acceptedAnswers": [
+      "Diddy"
+    ],
+    "sourceUrl": "https://www.nintendo.com/us/amiibo/detail/diddy-kong-amiibo-super-mario-series/"
+  },
+  {
+    "id": "spoken-games-18",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What is the surname of Cloud, the main playable character in the original Final Fantasy VII?",
+    "answer": "Strife",
+    "acceptedAnswers": [
+      "Cloud Strife"
+    ]
+  },
+  {
+    "id": "spoken-games-19",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "Which 2007 game has you solve puzzles in Aperture Science test chambers overseen by GLaDOS?",
+    "answer": "Portal"
+  },
+  {
+    "id": "spoken-games-20",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "What is the first zone called in the original Sonic the Hedgehog?",
+    "answer": "Green Hill Zone",
+    "acceptedAnswers": [
+      "Green Hill"
+    ]
+  },
+  {
+    "id": "spoken-games-21",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "Which developer released the original Doom in 1993?",
+    "answer": "id Software",
+    "acceptedAnswers": [
+      "id"
+    ]
+  },
+  {
+    "id": "spoken-games-22",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "Who designed the original version of Tetris?",
+    "answer": "Alexey Pajitnov",
+    "acceptedAnswers": [
+      "Alexei Pajitnov",
+      "Pajitnov"
+    ],
+    "sourceUrl": "https://tetris.com/about"
+  },
+  {
+    "id": "spoken-games-23",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "What is the full name of the bounty hunter who stars in the Metroid series?",
+    "answer": "Samus Aran",
+    "acceptedAnswers": [
+      "Samus"
+    ],
+    "sourceUrl": "https://www.nintendo.com/en-gb/Games/Game-Boy-Advance/Metroid-267035.html"
+  },
+  {
+    "id": "spoken-games-24",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "What number is Pikachu in the National Pokédex?",
+    "answer": "25",
+    "acceptedAnswers": [
+      "Twenty-five"
+    ],
+    "sourceUrl": "https://www.pokemon.com/us/pokedex/pikachu"
+  },
+  {
+    "id": "spoken-games-25",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "What is Master Chief’s Spartan number in Halo?",
+    "answer": "117",
+    "acceptedAnswers": [
+      "John-117",
+      "Spartan-117"
+    ]
+  },
+  {
+    "id": "spoken-geography-1",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What river flows past Notre-Dame in Paris?",
+    "answer": "Seine",
+    "acceptedAnswers": [
+      "The Seine"
+    ]
+  },
+  {
+    "id": "spoken-geography-2",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city has Venice Beach, Hollywood, and Griffith Observatory?",
+    "answer": "Los Angeles",
+    "acceptedAnswers": [
+      "LA"
+    ]
+  },
+  {
+    "id": "spoken-geography-3",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "In which US state is the Grand Canyon?",
+    "answer": "Arizona"
+  },
+  {
+    "id": "spoken-geography-4",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "In which country is Machu Picchu?",
+    "answer": "Peru"
+  },
+  {
+    "id": "spoken-geography-5",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the tallest mountain in Japan?",
+    "answer": "Mount Fuji",
+    "acceptedAnswers": [
+      "Fuji"
+    ]
+  },
+  {
+    "id": "spoken-geography-6",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the Taj Mahal?",
+    "answer": "India"
+  },
+  {
+    "id": "spoken-geography-7",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the name of the river that flows through London?",
+    "answer": "Thames",
+    "acceptedAnswers": [
+      "The Thames"
+    ]
+  },
+  {
+    "id": "spoken-geography-8",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which European city is home to the Rialto Bridge and the Grand Canal?",
+    "answer": "Venice",
+    "acceptedAnswers": [
+      "Venezia"
+    ]
+  },
+  {
+    "id": "spoken-geography-9",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which city is home to the Sagrada Família basilica?",
+    "answer": "Barcelona"
+  },
+  {
+    "id": "spoken-geography-10",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country contains the ancient city of Petra?",
+    "answer": "Jordan"
+  },
+  {
+    "id": "spoken-geography-11",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which large island country lies off the southeast coast of mainland Africa, across from Mozambique?",
+    "answer": "Madagascar"
+  },
+  {
+    "id": "spoken-geography-12",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What city is overlooked by the statue of Christ the Redeemer on Corcovado mountain?",
+    "answer": "Rio de Janeiro",
+    "acceptedAnswers": [
+      "Rio"
+    ]
+  },
+  {
+    "id": "spoken-geography-13",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What desert covers much of Botswana and stretches into Namibia and South Africa?",
+    "answer": "Kalahari Desert",
+    "acceptedAnswers": [
+      "Kalahari"
+    ]
+  },
+  {
+    "id": "spoken-geography-14",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What ocean lies east of Mozambique?",
+    "answer": "Indian Ocean",
+    "acceptedAnswers": [
+      "The Indian Ocean"
+    ]
+  },
+  {
+    "id": "spoken-geography-15",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which river flows through Vienna, Bratislava, and Budapest?",
+    "answer": "Danube",
+    "acceptedAnswers": [
+      "The Danube"
+    ]
+  },
+  {
+    "id": "spoken-geography-16",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country stretches down South America’s Pacific coast from the Atacama Desert toward Patagonia?",
+    "answer": "Chile"
+  },
+  {
+    "id": "spoken-geography-17",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the Great Lake whose entire shoreline lies in the United States.",
+    "answer": "Lake Michigan",
+    "acceptedAnswers": [
+      "Michigan"
+    ]
+  },
+  {
+    "id": "spoken-geography-18",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which two countries contain the Gobi Desert?",
+    "answer": "China and Mongolia",
+    "acceptedAnswers": [
+      "Mongolia and China"
+    ]
+  },
+  {
+    "id": "spoken-geography-19",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What body of water separates the coasts of Turkey and Ukraine?",
+    "answer": "Black Sea",
+    "acceptedAnswers": [
+      "The Black Sea"
+    ]
+  },
+  {
+    "id": "spoken-geography-20",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which strait separates Australia’s mainland from Tasmania?",
+    "answer": "Bass Strait"
+  },
+  {
+    "id": "spoken-geography-21",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "In which Spanish city is the Alhambra palace complex?",
+    "answer": "Granada"
+  },
+  {
+    "id": "spoken-geography-22",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "What narrow waterway separates southern Spain from northern Morocco?",
+    "answer": "Strait of Gibraltar",
+    "acceptedAnswers": [
+      "The Gibraltar Strait"
+    ]
+  },
+  {
+    "id": "spoken-geography-23",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which sea lies between the east coast of Italy and much of the western Balkans?",
+    "answer": "Adriatic Sea",
+    "acceptedAnswers": [
+      "Adriatic"
+    ]
+  },
+  {
+    "id": "spoken-geography-24",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Ulaanbaatar is the capital city of which country?",
+    "answer": "Mongolia"
+  },
+  {
+    "id": "spoken-geography-25",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "What city is the capital of the North African country of Tunisia?",
+    "answer": "Tunis"
+  },
+  {
+    "id": "spoken-history-1",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Who became South Africa’s first Black president in 1994?",
+    "answer": "Nelson Mandela",
+    "acceptedAnswers": [
+      "Mandela"
+    ]
+  },
+  {
+    "id": "spoken-history-2",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "What name is given to the brothers who made powered airplane flights near Kitty Hawk in 1903?",
+    "answer": "Wright brothers",
+    "acceptedAnswers": [
+      "Orville and Wilbur Wright",
+      "Wilbur and Orville Wright"
+    ]
+  },
+  {
+    "id": "spoken-history-3",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which ship made its doomed first voyage after leaving Southampton in 1912?",
+    "answer": "Titanic",
+    "acceptedAnswers": [
+      "RMS Titanic"
+    ]
+  },
+  {
+    "id": "spoken-history-4",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which ruler of ancient Egypt was allied with Julius Caesar and later Mark Antony?",
+    "answer": "Cleopatra VII",
+    "acceptedAnswers": [
+      "Cleopatra"
+    ]
+  },
+  {
+    "id": "spoken-history-5",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "What stronghold in Paris was stormed on July 14, 1789?",
+    "answer": "The Bastille",
+    "acceptedAnswers": [
+      "Bastille"
+    ]
+  },
+  {
+    "id": "spoken-history-6",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which ancient civilization built Machu Picchu?",
+    "answer": "Inca",
+    "acceptedAnswers": [
+      "The Incas",
+      "Incan Empire"
+    ]
+  },
+  {
+    "id": "spoken-history-7",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which queen reigned over the United Kingdom from 1837 to 1901?",
+    "answer": "Queen Victoria",
+    "acceptedAnswers": [
+      "Victoria"
+    ]
+  },
+  {
+    "id": "spoken-history-8",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "What ancient stone circle stands on Salisbury Plain in England?",
+    "answer": "Stonehenge"
+  },
+  {
+    "id": "spoken-history-9",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What stone found in 1799 helped scholars decipher Egyptian hieroglyphs?",
+    "answer": "Rosetta Stone",
+    "acceptedAnswers": [
+      "The Rosetta Stone"
+    ]
+  },
+  {
+    "id": "spoken-history-10",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Who led India’s Salt March in 1930?",
+    "answer": "Mahatma Gandhi",
+    "acceptedAnswers": [
+      "M. K. Gandhi",
+      "Gandhi"
+    ]
+  },
+  {
+    "id": "spoken-history-11",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Who defeated Harold Godwinson at the Battle of Hastings?",
+    "answer": "William the Conqueror",
+    "acceptedAnswers": [
+      "William of Normandy",
+      "William I"
+    ]
+  },
+  {
+    "id": "spoken-history-12",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which country was known internationally as Siam until its first name change in 1939?",
+    "answer": "Thailand"
+  },
+  {
+    "id": "spoken-history-13",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Who was the first woman to receive a Nobel Prize?",
+    "answer": "Marie Curie",
+    "acceptedAnswers": [
+      "Madame Curie"
+    ]
+  },
+  {
+    "id": "spoken-history-14",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which English queen was the daughter of Anne Boleyn and Henry VIII?",
+    "answer": "Elizabeth I",
+    "acceptedAnswers": [
+      "Elizabeth the First"
+    ]
+  },
+  {
+    "id": "spoken-history-15",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What major invention is Johannes Gutenberg famous for bringing to Europe in the 15th century?",
+    "answer": "Movable-type printing press",
+    "acceptedAnswers": [
+      "Printing press",
+      "Movable type"
+    ]
+  },
+  {
+    "id": "spoken-history-16",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which Roman city is famous for plaster casts of residents killed in the eruption of Vesuvius in AD 79?",
+    "answer": "Pompeii"
+  },
+  {
+    "id": "spoken-history-17",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What was the name of the civil rights activist arrested on a Montgomery bus in December 1955?",
+    "answer": "Rosa Parks"
+  },
+  {
+    "id": "spoken-history-18",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What disease caused the worldwide pandemic of 1918?",
+    "answer": "Influenza",
+    "acceptedAnswers": [
+      "Flu",
+      "Spanish flu"
+    ]
+  },
+  {
+    "id": "spoken-history-19",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What name is given to the medieval trade routes linking China with lands to its west?",
+    "answer": "Silk Road",
+    "acceptedAnswers": [
+      "Silk Routes",
+      "Silk Route"
+    ]
+  },
+  {
+    "id": "spoken-history-20",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which empire was ruled by Mansa Musa, who made a famous pilgrimage to Mecca?",
+    "answer": "Mali Empire",
+    "acceptedAnswers": [
+      "Mali"
+    ]
+  },
+  {
+    "id": "spoken-history-21",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which ruler of a newly unified China was buried near the Terracotta Army?",
+    "answer": "Qin Shi Huang",
+    "acceptedAnswers": [
+      "Qin Shihuang",
+      "First Emperor of Qin"
+    ]
+  },
+  {
+    "id": "spoken-history-22",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Who flew solo nonstop from New York to Paris in 1927 in the Spirit of St. Louis?",
+    "answer": "Charles Lindbergh",
+    "acceptedAnswers": [
+      "Lindbergh"
+    ]
+  },
+  {
+    "id": "spoken-history-23",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which American abolitionist repeatedly guided others to freedom on the Underground Railroad after escaping slavery herself?",
+    "answer": "Harriet Tubman",
+    "acceptedAnswers": [
+      "Tubman"
+    ]
+  },
+  {
+    "id": "spoken-history-24",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which Haitian revolutionary was arrested by the French and died in prison in 1803?",
+    "answer": "Toussaint Louverture",
+    "acceptedAnswers": [
+      "Toussaint L’Ouverture"
+    ]
+  },
+  {
+    "id": "spoken-history-25",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "In 1517, who wrote the Ninety-five Theses criticizing the sale of indulgences?",
+    "answer": "Martin Luther",
+    "acceptedAnswers": [
+      "Luther"
+    ]
+  },
+  {
+    "id": "spoken-science-1",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What gas do plants take in to make sugars through photosynthesis?",
+    "answer": "Carbon dioxide",
+    "acceptedAnswers": [
+      "CO2"
+    ]
+  },
+  {
+    "id": "spoken-science-2",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the largest living animal by mass?",
+    "answer": "Blue whale",
+    "acceptedAnswers": [
+      "The blue whale"
+    ]
+  },
+  {
+    "id": "spoken-science-3",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which organ pumps blood around your body?",
+    "answer": "Heart",
+    "acceptedAnswers": [
+      "The heart"
+    ]
+  },
+  {
+    "id": "spoken-science-4",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What chemical element are diamonds made of?",
+    "answer": "Carbon"
+  },
+  {
+    "id": "spoken-science-5",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What type of mammal can sustain powered flight?",
+    "answer": "Bat",
+    "acceptedAnswers": [
+      "Bats"
+    ]
+  },
+  {
+    "id": "spoken-science-6",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What word describes the change from a gas to a liquid?",
+    "answer": "Condensation"
+  },
+  {
+    "id": "spoken-science-7",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the name of the outermost solid layer of Earth?",
+    "answer": "Crust",
+    "acceptedAnswers": [
+      "Earth’s crust"
+    ]
+  },
+  {
+    "id": "spoken-science-8",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What sweet liquid do bees collect from flowers to make honey?",
+    "answer": "Nectar"
+  },
+  {
+    "id": "spoken-science-9",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What instrument measures atmospheric pressure?",
+    "answer": "Barometer",
+    "acceptedAnswers": [
+      "A barometer"
+    ]
+  },
+  {
+    "id": "spoken-science-10",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What is the colored part of the eye that controls the size of the pupil?",
+    "answer": "Iris",
+    "acceptedAnswers": [
+      "The iris"
+    ]
+  },
+  {
+    "id": "spoken-science-11",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What layer in Earth’s atmosphere absorbs much of the Sun’s ultraviolet radiation?",
+    "answer": "Ozone layer",
+    "acceptedAnswers": [
+      "The ozone layer"
+    ]
+  },
+  {
+    "id": "spoken-science-12",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What type of rock forms when molten rock cools and solidifies?",
+    "answer": "Igneous rock",
+    "acceptedAnswers": [
+      "Igneous"
+    ]
+  },
+  {
+    "id": "spoken-science-13",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What range of light lies just beyond red in the visible spectrum?",
+    "answer": "Infrared",
+    "acceptedAnswers": [
+      "Infrared light"
+    ]
+  },
+  {
+    "id": "spoken-science-14",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What is the name of the element with the symbol W?",
+    "answer": "Tungsten",
+    "acceptedAnswers": [
+      "Wolfram"
+    ]
+  },
+  {
+    "id": "spoken-science-15",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "How many bones are there in a typical adult human skeleton?",
+    "answer": "206",
+    "acceptedAnswers": [
+      "Two hundred and six"
+    ]
+  },
+  {
+    "id": "spoken-science-16",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What force keeps planets in orbit around the Sun?",
+    "answer": "Gravity",
+    "acceptedAnswers": [
+      "Gravitation"
+    ]
+  },
+  {
+    "id": "spoken-science-17",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What feature of Earth’s axis gives us seasons as the planet orbits the Sun?",
+    "answer": "The tilt of Earth’s axis",
+    "acceptedAnswers": [
+      "Earth’s axial tilt",
+      "Earth’s tilt"
+    ]
+  },
+  {
+    "id": "spoken-science-18",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What is the name for an animal that mainly eats plants?",
+    "answer": "Herbivore",
+    "acceptedAnswers": [
+      "A herbivore"
+    ]
+  },
+  {
+    "id": "spoken-science-19",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What is the name of the process by which plants lose water vapor through leaves?",
+    "answer": "Transpiration"
+  },
+  {
+    "id": "spoken-science-20",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What is the name of the scale that ranks the scratch hardness of minerals?",
+    "answer": "Mohs scale",
+    "acceptedAnswers": [
+      "Mohs hardness scale",
+      "Mohs"
+    ]
+  },
+  {
+    "id": "spoken-science-21",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What is the largest moon in the solar system?",
+    "answer": "Ganymede",
+    "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+  },
+  {
+    "id": "spoken-science-22",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "Which planet has the Cassini Division in its rings?",
+    "answer": "Saturn",
+    "sourceUrl": "https://science.nasa.gov/mission/cassini/science/rings/"
+  },
+  {
+    "id": "spoken-science-23",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What is the pH of neutral pure water at 25 degrees Celsius?",
+    "answer": "7",
+    "acceptedAnswers": [
+      "Seven"
+    ]
+  },
+  {
+    "id": "spoken-science-24",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What is the common name for auroras visible in the Southern Hemisphere?",
+    "answer": "Southern lights",
+    "acceptedAnswers": [
+      "Aurora australis"
+    ]
+  },
+  {
+    "id": "spoken-science-25",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which type of subatomic particle carries a negative electric charge?",
+    "answer": "Electron",
+    "acceptedAnswers": [
+      "Electrons"
+    ]
+  },
+  {
+    "id": "spoken-arts-1",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What Italian phrase describes pasta cooked until it is still firm when bitten?",
+    "answer": "Al dente"
+  },
+  {
+    "id": "spoken-arts-2",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Which band recorded the studio album Abbey Road?",
+    "answer": "The Beatles",
+    "acceptedAnswers": [
+      "Beatles"
+    ]
+  },
+  {
+    "id": "spoken-arts-3",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What is the name of the long, narrow loaf commonly associated with French bakeries?",
+    "answer": "Baguette",
+    "acceptedAnswers": [
+      "A baguette"
+    ]
+  },
+  {
+    "id": "spoken-arts-4",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What green herb is the main leafy ingredient in classic pesto Genovese?",
+    "answer": "Basil",
+    "acceptedAnswers": [
+      "Sweet basil"
+    ]
+  },
+  {
+    "id": "spoken-arts-5",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What style of music is trumpet player Miles Davis most associated with?",
+    "answer": "Jazz"
+  },
+  {
+    "id": "spoken-arts-6",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Which instrument does classical soloist Yo-Yo Ma play?",
+    "answer": "Cello",
+    "acceptedAnswers": [
+      "Violoncello"
+    ]
+  },
+  {
+    "id": "spoken-arts-7",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What is the name of the pig in E. B. White’s Charlotte’s Web?",
+    "answer": "Wilbur"
+  },
+  {
+    "id": "spoken-arts-8",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Which French dessert consists of a custard topped with a hard layer of caramelized sugar?",
+    "answer": "Crème brûlée",
+    "acceptedAnswers": [
+      "Creme brulee"
+    ]
+  },
+  {
+    "id": "spoken-arts-9",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Which composer wrote the ballet The Nutcracker?",
+    "answer": "Pyotr Ilyich Tchaikovsky",
+    "acceptedAnswers": [
+      "Tchaikovsky"
+    ]
+  },
+  {
+    "id": "spoken-arts-10",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who wrote the violin concertos known as The Four Seasons?",
+    "answer": "Antonio Vivaldi",
+    "acceptedAnswers": [
+      "Vivaldi"
+    ]
+  },
+  {
+    "id": "spoken-arts-11",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In which Beethoven symphony does the melody known as Ode to Joy appear?",
+    "answer": "Ninth Symphony",
+    "acceptedAnswers": [
+      "Symphony No. 9",
+      "Nine"
+    ]
+  },
+  {
+    "id": "spoken-arts-12",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Which Louisiana city is widely credited as the birthplace of jazz?",
+    "answer": "New Orleans"
+  },
+  {
+    "id": "spoken-arts-13",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What musical term means to grow gradually louder?",
+    "answer": "Crescendo"
+  },
+  {
+    "id": "spoken-arts-14",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What Spanish rice dish takes its name from the wide pan it is cooked in?",
+    "answer": "Paella"
+  },
+  {
+    "id": "spoken-arts-15",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What alphabet is used to write modern Russian?",
+    "answer": "Cyrillic",
+    "acceptedAnswers": [
+      "Cyrillic alphabet"
+    ]
+  },
+  {
+    "id": "spoken-arts-16",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Which Shakespeare tragedy opens with three witches making plans to meet again?",
+    "answer": "Macbeth"
+  },
+  {
+    "id": "spoken-arts-17",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who wrote The Little Prince?",
+    "answer": "Antoine de Saint-Exupéry",
+    "acceptedAnswers": [
+      "Saint-Exupéry"
+    ]
+  },
+  {
+    "id": "spoken-arts-18",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who wrote Les Misérables?",
+    "answer": "Victor Hugo",
+    "acceptedAnswers": [
+      "Hugo"
+    ]
+  },
+  {
+    "id": "spoken-arts-19",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What Japanese poetic form is often taught in English as three lines with five, seven, and five syllables?",
+    "answer": "Haiku"
+  },
+  {
+    "id": "spoken-arts-20",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Which singer wrote and first recorded Respect before Aretha Franklin made it a major hit?",
+    "answer": "Otis Redding",
+    "acceptedAnswers": [
+      "Redding"
+    ]
+  },
+  {
+    "id": "spoken-arts-21",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Who painted Girl with a Pearl Earring?",
+    "answer": "Johannes Vermeer",
+    "acceptedAnswers": [
+      "Vermeer"
+    ]
+  },
+  {
+    "id": "spoken-arts-22",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Which ballet term means a complete turn of the body on one foot?",
+    "answer": "Pirouette"
+  },
+  {
+    "id": "spoken-arts-23",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Which keyboard instrument was common in the Baroque era and plucks its strings when you press a key?",
+    "answer": "Harpsichord",
+    "acceptedAnswers": [
+      "Spinet"
+    ],
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/501787"
+  },
+  {
+    "id": "spoken-arts-24",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "What nut is the base of both marzipan and traditional frangipane?",
+    "answer": "Almond",
+    "acceptedAnswers": [
+      "Almonds"
+    ]
+  },
+  {
+    "id": "spoken-arts-25",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "What is the name of the French cooking technique of sealing food in a bag and cooking it in a precisely heated water bath?",
+    "answer": "Sous vide"
+  }
+]

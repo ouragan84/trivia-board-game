@@ -1,0 +1,65 @@
+:root {
+  color-scheme: dark;
+  font: 14px/1.45 "Segoe UI", system-ui, sans-serif;
+  color: #ecf1f5;
+  background: #0c1016;
+  --muted: #a1adbd;
+  --accent: #87ddd3;
+  --edge: #2a3644;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1720px; margin: auto; padding: 0 clamp(14px, 3vw, 44px); }
+header, footer { display: flex; align-items: center; gap: 9px; }
+header { justify-content: space-between; padding: 20px 0 16px; }
+h1 { margin: 0; font-size: clamp(23px, 4vw, 33px); font-weight: 650; letter-spacing: -.055em; }
+h1 span { color: var(--accent); }
+button { background: #1b2531; border: 1px solid #344454; border-radius: 6px; color: inherit; padding: 5px 10px; font: inherit; cursor: pointer; }
+button:hover { border-color: var(--accent); }
+button:disabled { opacity: .4; cursor: default; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(285px, 330px); gap: 14px; }
+#viewport { position: relative; overflow: hidden; isolation: isolate; min-height: 600px; border: 1px solid var(--edge); border-radius: 12px; background: radial-gradient(ellipse at 48% 45%, #172638, #0a111a 63%, #070a10); }
+#viewport canvas { display: block; position: absolute; inset: 0; z-index: -1; cursor: grab; touch-action: none; }
+#viewport canvas:active { cursor: grabbing; }
+.view-meta, .view-help { position: absolute; left: 18px; color: var(--muted); pointer-events: none; }
+.view-meta { display: grid; gap: 3px; top: 17px; }
+.view-meta strong { color: #edf4f8; font-size: 15px; }
+.view-help { bottom: 16px; right: 12px; font-size: 12px; }
+.view-help span { color: var(--accent); padding: 0 2px; }
+aside { border: 1px solid var(--edge); border-radius: 12px; background: #121a24; }
+.panel { padding: 15px 17px; }
+.panel + .panel { border-top: 1px solid var(--edge); }
+.panel-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+h2 { font-size: 15px; font-weight: 650; margin: 0; }
+.toggle { display: flex; align-items: center; gap: 5px; color: var(--muted); }
+input { accent-color: var(--accent); font: inherit; }
+.control { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2px 8px; margin-top: 7px; }
+.control label, .stop-controls label { color: #c7d0dd; }
+output { color: var(--accent); font-size: 12px; font-variant-numeric: tabular-nums; }
+input[type="range"] { grid-column: 1 / -1; width: 100%; margin: 0; height: 17px; cursor: pointer; }
+.hint, footer { color: var(--muted); font-size: 12px; }
+.hint { margin: 8px 0 0; }
+.quiet { color: var(--muted); padding: 2px 8px; font-size: 12px; }
+#gradient-editor { padding: 0 9px; }
+#gradient-ramp { display: block; width: 100%; height: 26px; border: 1px solid #697583; border-radius: 4px; padding: 0; cursor: crosshair; }
+#gradient-stops { position: relative; height: 25px; }
+.gradient-stop { position: absolute; transform: translateX(-50%); top: 3px; width: 19px; height: 19px; padding: 0; border: 2px solid #8a95a2; border-radius: 4px; touch-action: none; cursor: ew-resize; }
+.gradient-stop::before { content: ""; position: absolute; left: 5px; top: -6px; width: 0; height: 0; border: 3px solid transparent; border-top: 0; border-bottom-color: #8a95a2; }
+.gradient-stop[aria-pressed="true"] { border-color: #f9ffff; z-index: 1; }
+.gradient-stop[aria-pressed="true"]::before { border-bottom-color: #f9ffff; }
+.ramp-labels, .stop-controls, .stop-actions { display: flex; justify-content: space-between; gap: 8px; }
+.ramp-labels { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.stop-controls { margin: 9px 0; }
+.stop-controls label { display: flex; gap: 6px; align-items: center; font-size: 12px; }
+input[type="color"] { width: 34px; height: 26px; padding: 2px; cursor: pointer; }
+input[type="number"], input[type="color"] { background: #0d141d; color: #ecf1f5; border: 1px solid #344454; border-radius: 4px; }
+input[type="number"] { width: 58px; padding: 3px; }
+.stop-actions { justify-content: start; }
+.stop-actions button { font-size: 12px; }
+footer { flex-wrap: wrap; padding: 12px 0 18px; }
+a { color: var(--accent); }
+@media (max-width: 710px) {
+  .workspace { grid-template-columns: 1fr; }
+  #viewport { min-height: max(335px, 58svh); }
+}

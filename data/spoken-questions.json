@@ -1,0 +1,2825 @@
+[
+  {
+    "id": "otdb-47da331ac1cbfdcb",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What breed is Marley, the dog in the film Marley & Me?",
+    "answer": "Labrador Retriever",
+    "acceptedAnswers": [
+      "Labrador",
+      "Lab"
+    ]
+  },
+  {
+    "id": "otdb-7bc9bb34db8d7d8a",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Who played Sgt. Gordon Elias in 'Platoon' (1986)?",
+    "answer": "Willem Dafoe"
+  },
+  {
+    "id": "otdb-ad1b3d7e0b49070e",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "What is the name of James Dean's character in the 1955 movie \"Rebel Without a Cause\"?",
+    "answer": "Jim Stark"
+  },
+  {
+    "id": "otdb-380bd42c206fe7c9",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Velma Kelly and Roxie Hart are the protagonists of which Oscar winning movie?",
+    "answer": "Chicago"
+  },
+  {
+    "id": "otdb-b01127d2cc72f9e3",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In the Coen brothers’ Fargo, in which US state does police chief Marge Gunderson work?",
+    "answer": "Minnesota",
+    "acceptedAnswers": [
+      "Minnesota"
+    ]
+  },
+  {
+    "id": "otdb-03fafca5963c3023",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "What 1992 comedy stars Mike Myers and Dana Carvey as the hosts of a cable-access show?",
+    "answer": "Wayne's World",
+    "acceptedAnswers": [
+      "Waynes World"
+    ]
+  },
+  {
+    "id": "otdb-c201e83fd37f9c2b",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who plays Jack Burton in Big Trouble in Little China?",
+    "answer": "Kurt Russell"
+  },
+  {
+    "id": "otdb-6d703add09547ecd",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "What is the name of the boy who befriends the robot in The Iron Giant?",
+    "answer": "Hogarth Hughes",
+    "acceptedAnswers": [
+      "Hogarth"
+    ]
+  },
+  {
+    "id": "otdb-e6c762ff8a9d5a60",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In which film does Humphrey Bogart say the famous line, \"Here's looking at you, kid\"?",
+    "answer": "Casablanca"
+  },
+  {
+    "id": "otdb-06f6846b5c0efc37",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What 2016 movie pits Henry Cavill’s Superman against Ben Affleck’s Batman?",
+    "answer": "Batman v Superman: Dawn of Justice",
+    "acceptedAnswers": [
+      "Batman v Superman",
+      "Dawn of Justice"
+    ]
+  },
+  {
+    "id": "otdb-cba31164234dcc9d",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Which Batman villain is Mark Hamill known for having voiced?",
+    "answer": "The Joker"
+  },
+  {
+    "id": "otdb-db980733002814ad",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who is the main protagonist in, the 1985 film, Back to the Future?",
+    "answer": "Marty McFly"
+  },
+  {
+    "id": "otdb-c3b9e9cf3bc2f3d2",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who plays protagonist Ethan Hunt in the \"Mission: Impossible\" film-series?",
+    "answer": "Tom Cruise"
+  },
+  {
+    "id": "otdb-16f64ac5758a3cae",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "In Tron: Legacy, Kevin Flynn wrote a program to create the perfect system. What was the program's name?",
+    "answer": "Clu"
+  },
+  {
+    "id": "otdb-7fdc1fbd47ef66f0",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Who sang the title song for the James Bond film Goldfinger?",
+    "answer": "Shirley Bassey",
+    "acceptedAnswers": [
+      "Dame Shirley Bassey",
+      "Bassey"
+    ]
+  },
+  {
+    "id": "otdb-706976a76de9497e",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Who voiced the character Draco in the 1996 movie 'DragonHeart'?",
+    "answer": "Sean Connery"
+  },
+  {
+    "id": "otdb-78ea522eeb2c4bfb",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "What was the last Marx Brothers film to feature Zeppo?",
+    "answer": "Duck Soup"
+  },
+  {
+    "id": "otdb-2c20872097e3485e",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Which retired American football quarterback played himself in 'Ace Ventura: Pet Detective' and 'Little Nicky'?",
+    "answer": "Dan Marino"
+  },
+  {
+    "id": "otdb-3d0a3d06f6e74bb8",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who played the female lead in the 1933 film \"King Kong\"?",
+    "answer": "Fay Wray"
+  },
+  {
+    "id": "otdb-4ae790fc6a16aeec",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In the movie Gremlins, after what time of day should you not feed Mogwai?",
+    "answer": "Midnight"
+  },
+  {
+    "id": "otdb-d049883bfd705a8e",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Johnny says, ‘Nobody puts Baby in a corner’ in which film?",
+    "answer": "Dirty Dancing"
+  },
+  {
+    "id": "otdb-62fd303a28ea4425",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who voices Po in the original English-language Kung Fu Panda films?",
+    "answer": "Jack Black"
+  },
+  {
+    "id": "otdb-9ff038787dcc63a0",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What was the first James Bond film produced by Eon, starring Sean Connery in 1962?",
+    "answer": "Dr. No",
+    "acceptedAnswers": [
+      "Doctor No"
+    ]
+  },
+  {
+    "id": "otdb-0bc93a7bbce1be31",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year was the movie \"Police Academy\" released?",
+    "answer": "1984"
+  },
+  {
+    "id": "otdb-5ea2854eb4462741",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "What is the correct phrase for the Latin saying \"Romanes Eunt Domus\" in Monty Python's Life of Brian?",
+    "answer": "Romani Ite Domum"
+  },
+  {
+    "id": "otdb-ca5e8ae4b5178959",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Johnny Depp made his big-screen acting debut in which film?",
+    "answer": "A Nightmare on Elm Street"
+  },
+  {
+    "id": "otdb-853bcb47b1197218",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Who played the Cenobite called \"Pinhead\" in the original Hellraiser films?",
+    "answer": "Doug Bradley"
+  },
+  {
+    "id": "otdb-c0684d4f41f5bbae",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Which iconic character is featured in movies such as \"The Enforcer\", \"Sudden Impact\", and \"The Dead Pool\"?",
+    "answer": "Dirty Harry"
+  },
+  {
+    "id": "otdb-b52da65403e0859b",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In which 1973 film does Yul Brynner play a robotic cowboy who malfunctions and goes on a killing spree?",
+    "answer": "Westworld"
+  },
+  {
+    "id": "otdb-14ed38e0d8b9cdc1",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Who provided a majority of the songs and lyrics for \"Spirit: Stallion of the Cimarron\"?",
+    "answer": "Bryan Adams"
+  },
+  {
+    "id": "otdb-2d6d9b25754d2fbe",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "When was the movie 'Con Air' released?",
+    "answer": "1997"
+  },
+  {
+    "id": "otdb-649acb6ecbf13f5d",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In which country did Peter Jackson film most of The Lord of the Rings trilogy?",
+    "answer": "New Zealand"
+  },
+  {
+    "id": "otdb-35e40eefb05de2fc",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What was Bruce Campbell's iconic one-liner after getting a chainsaw hand in Evil Dead 2?",
+    "answer": "Groovy."
+  },
+  {
+    "id": "otdb-bb51f857f2341469",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Daniel Radcliffe became a global star in the film industry due to his performance in which film franchise?",
+    "answer": "Harry Potter"
+  },
+  {
+    "id": "otdb-58c4069e304465b5",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In which 1995 space film does Tom Hanks say, ‘Houston, we have a problem’?",
+    "answer": "Apollo 13",
+    "acceptedAnswers": [
+      "Apollo Thirteen"
+    ]
+  },
+  {
+    "id": "otdb-366263fd638e5b83",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Which 1958 movie starred Kirk Douglas and Tony Curtis as half-brothers Einar and Eric?",
+    "answer": "The Vikings"
+  },
+  {
+    "id": "otdb-a531fc27ff63016b",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Which director duo made Avengers: Endgame?",
+    "answer": "The Russo Brothers",
+    "acceptedAnswers": [
+      "Anthony and Joe Russo",
+      "Joe and Anthony Russo",
+      "The Russos"
+    ]
+  },
+  {
+    "id": "otdb-e2f84289959ef4b6",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Who directed Pan’s Labyrinth?",
+    "answer": "Guillermo del Toro"
+  },
+  {
+    "id": "otdb-679d19babd8f712d",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "What is the name of the island that \"Jurassic Park\" is built on?",
+    "answer": "Isla Nublar"
+  },
+  {
+    "id": "otdb-11a456e6a958c664",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Which sound designer created R2-D2’s signature beeps for the original Star Wars?",
+    "answer": "Ben Burtt"
+  },
+  {
+    "id": "otdb-9e5a0d314be6ee57",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "The film Mad Max: Fury Road features the Dies Irae from which composer's requiem?",
+    "answer": "Verdi"
+  },
+  {
+    "id": "otdb-e05e6771604f2bde",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Who composed the score for Ridley Scott’s original Blade Runner?",
+    "answer": "Vangelis"
+  },
+  {
+    "id": "otdb-4524495d69d022fd",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "In what year did Clint Eastwood star as Inspector Harry Callahan in the film \"Dirty Harry\"?",
+    "answer": "1971"
+  },
+  {
+    "id": "otdb-a78d062045a84cad",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Which actor and martial artist starred as Colonel Guile in the 1994 action film adaptation of Street Fighter?",
+    "answer": "Jean-Claude Van Damme"
+  },
+  {
+    "id": "otdb-269ffbf31a7aaf5e",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Who voices the main character Blu in the 2011 animated film \"Rio\"?",
+    "answer": "Jesse Eisenberg"
+  },
+  {
+    "id": "otdb-a911a8a47567f8ab",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "What character in the Winnie the Pooh films was added by Disney and does not appear in the original books?",
+    "answer": "Gopher"
+  },
+  {
+    "id": "otdb-09eefb695bfc83a6",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who directed the 2015 movie \"The Revenant\"?",
+    "answer": "Alejandro G. Iñárritu"
+  },
+  {
+    "id": "otdb-57b47d088a45a19d",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In Speed, how fast must the bus keep moving to prevent the bomb from exploding?",
+    "answer": "50 mph",
+    "acceptedAnswers": [
+      "50 miles per hour",
+      "50 mph or faster"
+    ]
+  },
+  {
+    "id": "otdb-481510cf8b0743e7",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In the 1971 film \"Willy Wonka & the Chocolate Factory\", who played Willy Wonka?",
+    "answer": "Gene Wilder"
+  },
+  {
+    "id": "otdb-049f1681f997e5b5",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who directed \"E.T. the Extra-Terrestrial\" (1982)?",
+    "answer": "Steven Spielberg"
+  },
+  {
+    "id": "otdb-01522d5e631104af",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "What subtitle was later added to the original 1977 Star Wars film?",
+    "answer": "A New Hope",
+    "acceptedAnswers": [
+      "Episode IV: A New Hope"
+    ]
+  },
+  {
+    "id": "otdb-1ee484e42fa032ac",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Which member of Scooby-Doo’s extended family is revealed as the villain of the 2002 live-action movie?",
+    "answer": "Scrappy Doo",
+    "acceptedAnswers": [
+      "Scrappy",
+      "Scrappy-Doo"
+    ]
+  },
+  {
+    "id": "otdb-66e6564e0f032993",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Which stand-up comedian voiced the talking parrot \"Iago\" in Disney's 1992 adaptation of Aladdin?",
+    "answer": "Gilbert Gottfried"
+  },
+  {
+    "id": "otdb-0d1f38c6df9f2db4",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "\"The first rule is: you don't talk about it\" is a reference to which movie?",
+    "answer": "Fight Club"
+  },
+  {
+    "id": "otdb-8f95e42d334ec75a",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?",
+    "answer": "The Muppets Take Manhattan"
+  },
+  {
+    "id": "otdb-235ae8c3dcd258f8",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In Big Hero 6, what fictional city is the Big Hero 6 from?",
+    "answer": "San Fransokyo"
+  },
+  {
+    "id": "otdb-704a63c2369446a7",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who starred as Bruce Wayne and Batman in Tim Burton's 1989 movie \"Batman\"?",
+    "answer": "Michael Keaton"
+  },
+  {
+    "id": "otdb-e2596f86a010a293",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who played Deputy Marshal Samuel Gerard in the 1993 film \"The Fugitive\"?",
+    "answer": "Tommy Lee Jones"
+  },
+  {
+    "id": "otdb-f237446032027540",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In Metal Gear Solid, what is the codename of Solid Snake’s twin brother?",
+    "answer": "Liquid Snake"
+  },
+  {
+    "id": "otdb-79bacd5c86e11714",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What is the name of the dog companion you meet at the Red Rocket truck stop in Fallout 4?",
+    "answer": "Dogmeat"
+  },
+  {
+    "id": "otdb-58e0a8699df2f227",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In Yakuza 4 who is the first character you play as?",
+    "answer": "Shun Akiyama"
+  },
+  {
+    "id": "otdb-7d22dd1df2d0e9ce",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "What is the name of the virus that infected New York in Tom Clancy's The Division?",
+    "answer": "Dollar Flu"
+  },
+  {
+    "id": "otdb-12350b87887329a6",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What is the name of the recurring evil scientist in Crash Bandicoot?",
+    "answer": "Dr. Neo Cortex",
+    "acceptedAnswers": [
+      "Neo Cortex",
+      "Dr. Cortex",
+      "Cortex"
+    ]
+  },
+  {
+    "id": "otdb-5f2b5c2c2a1c2033",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "Which Half-Life 2 scientist is the default player model in Garry’s Mod?",
+    "answer": "Isaac Kleiner",
+    "acceptedAnswers": [
+      "Dr. Kleiner",
+      "Kleiner"
+    ]
+  },
+  {
+    "id": "otdb-6080761fed69ab4e",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What is the name of the island introduced in the ARMA III: APEX expansion pack?",
+    "answer": "Tanoa"
+  },
+  {
+    "id": "otdb-6ff134803bf08c71",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In \"Call Of Duty: Zombies\", what is the name of the machine that upgrades weapons?",
+    "answer": "Pack-A-Punch"
+  },
+  {
+    "id": "otdb-1587eb2e37a191c5",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In \"Civilization 5\", which civilization can only settle one city?",
+    "answer": "Venice"
+  },
+  {
+    "id": "otdb-f79127a9dcf2a0ce",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What color is Q*bert’s body in the original arcade game?",
+    "answer": "Orange"
+  },
+  {
+    "id": "otdb-f91213f0d4ec1073",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In Call Of Duty: Black Ops II, who is the main antagonist?",
+    "answer": "Raul Menéndez"
+  },
+  {
+    "id": "otdb-73dd2e07d85deccb",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "What was the nickname of the original model for Half-Life's protagonist Gordon Freeman?",
+    "answer": "Ivan the Space Biker"
+  },
+  {
+    "id": "otdb-c836152ae7fd2b18",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "Which PlayStation game about catching monkeys required a DualShock controller when it launched?",
+    "answer": "Ape Escape"
+  },
+  {
+    "id": "otdb-4830468c18451726",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "Which occupation did John Tanner, the main protagonist for Driver and Driver 2, had before turning into an undercover cop?",
+    "answer": "Racing Driver"
+  },
+  {
+    "id": "otdb-43bd334fa873dbca",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What is the name of the machine that fails and essentially dooms mankind in the beginning of the first Half-Life game?",
+    "answer": "Anti-mass spectrometer"
+  },
+  {
+    "id": "otdb-62e622deaeb42b91",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What is the name of the main human character in Deltarune: Chapter 1?",
+    "answer": "Kris"
+  },
+  {
+    "id": "otdb-d92e3766e2b81a4e",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Who runs the town shop in the original Animal Crossing?",
+    "answer": "Tom Nook"
+  },
+  {
+    "id": "otdb-ac717735a32f113c",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In Splatoon 2's Hero Mode, which agent does the player take the role of?",
+    "answer": "Agent 4"
+  },
+  {
+    "id": "otdb-db42d0b254af12de",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "What vault in the video game \"Fallout 3\" is the home of multiple clones named Gary?",
+    "answer": "Vault 108"
+  },
+  {
+    "id": "otdb-ceadb919a3aec8a6",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What is the name of the scientist you play as in Half-Life 2?",
+    "answer": "Gordon Freeman",
+    "acceptedAnswers": [
+      "Gordon Freeman"
+    ]
+  },
+  {
+    "id": "otdb-a7e71690481d03fa",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In the video game franchise \"Halo\", what is the UNSC's main opposing faction called?",
+    "answer": "The Covenant"
+  },
+  {
+    "id": "otdb-45b3dea56387cf99",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "What is the name of Mario’s first playable partner, a young Goomba, in the original Paper Mario?",
+    "answer": "Goombario"
+  },
+  {
+    "id": "otdb-e1fc695f7a38cdb3",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "Killing Floor started as a mod for which Unreal Engine 2 game?",
+    "answer": "Unreal Tournament 2004"
+  },
+  {
+    "id": "otdb-8715bf1e57224ddb",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In the video game \"League of Legends\" which character is known as \"The Sinister Blade\"?",
+    "answer": "Katarina"
+  },
+  {
+    "id": "otdb-e64fdddde6028277",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "Which studio developed the original Rock Band rhythm game?",
+    "answer": "Harmonix"
+  },
+  {
+    "id": "otdb-64065ada60fa8c9e",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In the game \"Fire Emblem: Shadow Dragon\", what is the central protagonist's name?",
+    "answer": "Marth"
+  },
+  {
+    "id": "otdb-27354fe59d9c303e",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What was the first game released in the Battlefield series?",
+    "answer": "Battlefield 1942"
+  },
+  {
+    "id": "otdb-a3efd34f3648ca2a",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "Name the three starter Pokémon in Pokémon Gold and Silver.",
+    "answer": "Chikorita, Cyndaquil, and Totodile"
+  },
+  {
+    "id": "otdb-440c58bf71bdf343",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In what city in the dystopia alternate future of Half-Life 2 do you first start in?",
+    "answer": "City 17"
+  },
+  {
+    "id": "otdb-bebb23cff461b6c0",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Which Greek letter represents the \"Half-Life\" logo?",
+    "answer": "Lambda"
+  },
+  {
+    "id": "otdb-c5ce40a6a7133285",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In gaming slang, a 360 no-scope involves one full spin. How many full spins is a 1080?",
+    "answer": "3",
+    "acceptedAnswers": [
+      "Three"
+    ]
+  },
+  {
+    "id": "otdb-38b00428d426af9c",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Which company created the PC gaming store Steam?",
+    "answer": "Valve"
+  },
+  {
+    "id": "otdb-dbd7e35e7c236819",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "Who was the mascot of SEGA before \"Sonic the Hedgehog\"?",
+    "answer": "Alex Kidd"
+  },
+  {
+    "id": "otdb-3644cbc42b09fd6f",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Which Kirby game first introduced Copy Abilities?",
+    "answer": "Kirby's Adventure"
+  },
+  {
+    "id": "otdb-0d1cde41098a20c9",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "What title does the main playable character of 2016’s Doom go by?",
+    "answer": "Doom Slayer"
+  },
+  {
+    "id": "otdb-f6ec9a65a52b3b68",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In Portal 2, GLaDOS is temporarily powered by what vegetable?",
+    "answer": "A potato",
+    "acceptedAnswers": [
+      "Potato"
+    ]
+  },
+  {
+    "id": "otdb-bcda9f66fd4b1678",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "In Diablo lore, which Lesser Evil is called the Maiden of Anguish?",
+    "answer": "Andariel"
+  },
+  {
+    "id": "otdb-3300a4c8cb7fe2cc",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In what year was \"Metal Gear Solid\" released in North America?",
+    "answer": "1998"
+  },
+  {
+    "id": "otdb-795290f8bf7e411c",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In Grand Theft Auto V, what was Michael De Santa's former surname?",
+    "answer": "Townley"
+  },
+  {
+    "id": "otdb-6df38dda24a9fbe9",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "Which 1994 Hideo Kojima game introduced a version of Meryl Silverburgh before Metal Gear Solid?",
+    "answer": "Policenauts"
+  },
+  {
+    "id": "otdb-56281d183412ab28",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "How old is Chloe Price in Life is Strange: Before the Storm?",
+    "answer": "16"
+  },
+  {
+    "id": "otdb-91c97da4e773a1c9",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In what year did the original Xbox launch in North America?",
+    "answer": "2001"
+  },
+  {
+    "id": "otdb-c65c172b8254803c",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "What is the name of the game developer who created \"Call Of Duty: Zombies\"?",
+    "answer": "Treyarch"
+  },
+  {
+    "id": "otdb-51960535e8b141e1",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In World of Warcraft lore, who was first to have the title \"The Ashbringer\"?",
+    "answer": "Alexandros Mograine"
+  },
+  {
+    "id": "otdb-9ba52d9c3ec92fb6",
+    "theme": "games",
+    "difficulty": "hard",
+    "prompt": "What first name does Solid Snake reveal at the end of Metal Gear Solid?",
+    "answer": "David"
+  },
+  {
+    "id": "otdb-d9edd50ce3318b9a",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In the Portal series, Aperture Science was founded under what name in the early 1940s?",
+    "answer": "Aperture Fixtures"
+  },
+  {
+    "id": "otdb-37e45a4864ddc114",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many countries share a land border with Mexico?",
+    "answer": "3",
+    "acceptedAnswers": [
+      "Three",
+      "Three: United States, Guatemala and Belize"
+    ]
+  },
+  {
+    "id": "otdb-5e145d69cd0bbc1b",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many countries share a land border with the United States?",
+    "answer": "2",
+    "acceptedAnswers": [
+      "Two",
+      "Canada and Mexico"
+    ]
+  },
+  {
+    "id": "otdb-5f04c64ac2c05618",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Denmark?",
+    "answer": "Copenhagen"
+  },
+  {
+    "id": "otdb-b5a49848bc129bf9",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which US state has a swallowtail-shaped flag instead of a rectangle?",
+    "answer": "Ohio"
+  },
+  {
+    "id": "otdb-6b866c80bed5a864",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which two countries share the world’s longest international land border?",
+    "answer": "Canada and the United States",
+    "acceptedAnswers": [
+      "Canada and the US",
+      "The United States and Canada"
+    ]
+  },
+  {
+    "id": "otdb-0715b2ea6d5bbe60",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Senegal?",
+    "answer": "Dakar"
+  },
+  {
+    "id": "otdb-43e213dc9742859d",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the official language of Liechtenstein?",
+    "answer": "German"
+  },
+  {
+    "id": "otdb-8e91eb220d3e6b71",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the world’s largest island by area, excluding continents?",
+    "answer": "Greenland"
+  },
+  {
+    "id": "otdb-374c696676e500ce",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "On what date does Finland celebrate its Independence Day?",
+    "answer": "December 6th",
+    "acceptedAnswers": [
+      "December 6",
+      "6 December"
+    ]
+  },
+  {
+    "id": "otdb-2b2d8bf2175e6d4b",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "In which country is Haarlem, the city that gave New York’s Harlem its name?",
+    "answer": "The Netherlands",
+    "acceptedAnswers": [
+      "Netherlands",
+      "Holland"
+    ]
+  },
+  {
+    "id": "otdb-55cc896b37dc3460",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What colour is the circle on the Japanese flag?",
+    "answer": "Red"
+  },
+  {
+    "id": "otdb-bf5f26b55961d9b7",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Gibraltar, at the southern tip of the Iberian Peninsula, is an overseas territory of which country?",
+    "answer": "United Kingdom",
+    "acceptedAnswers": [
+      "UK",
+      "Britain"
+    ]
+  },
+  {
+    "id": "otdb-79d1a9920acda4c7",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "The formerly East-Prussian city of Königsberg is known as which Russian City today?",
+    "answer": "Kaliningrad"
+  },
+  {
+    "id": "otdb-840265957303f190",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of the US State of New York?",
+    "answer": "Albany"
+  },
+  {
+    "id": "otdb-1050e9a90627e5b0",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country has a flag made of two triangular pennants?",
+    "answer": "Nepal",
+    "acceptedAnswers": [
+      "Nepal"
+    ]
+  },
+  {
+    "id": "otdb-8003820229d41520",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "On which continent does the Andes mountain range lie?",
+    "answer": "South America"
+  },
+  {
+    "id": "otdb-a65003bc59d3774a",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the name of the former country that was succeeded by countries such as Serbia, Croatia and Slovenia?",
+    "answer": "Yugoslavia"
+  },
+  {
+    "id": "otdb-a5a6d3e2d55fab31",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which mountain has the highest summit above sea level?",
+    "answer": "Mount Everest",
+    "acceptedAnswers": [
+      "Everest"
+    ]
+  },
+  {
+    "id": "otdb-f4cce017854dd409",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What's the first National Park designated in the United States?",
+    "answer": "Yellowstone"
+  },
+  {
+    "id": "otdb-a601ce7803b26f05",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "In which country is the Suez Canal?",
+    "answer": "Egypt"
+  },
+  {
+    "id": "otdb-074f6b0c91bb5b1f",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Estonia?",
+    "answer": "Tallinn"
+  },
+  {
+    "id": "otdb-388fce0f1d624118",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many stars are featured on New Zealand's flag?",
+    "answer": "4"
+  },
+  {
+    "id": "otdb-e15dbc09e681f18a",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is Canada’s smallest province by land area?",
+    "answer": "Prince Edward Island",
+    "acceptedAnswers": [
+      "PEI",
+      "P.E.I."
+    ]
+  },
+  {
+    "id": "otdb-b7e4598d7f315625",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which major port city on Sri Lanka’s west coast is immediately west of Sri Jayawardenepura Kotte?",
+    "answer": "Colombo",
+    "acceptedAnswers": [
+      "Colombo"
+    ]
+  },
+  {
+    "id": "otdb-27e2f7e4f495b28d",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Vietnam?",
+    "answer": "Hanoi"
+  },
+  {
+    "id": "otdb-80f4720daccd6e45",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "In which part of the United Kingdom are the White Cliffs of Dover?",
+    "answer": "England"
+  },
+  {
+    "id": "otdb-f8346fd11b2f2788",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the name of the peninsula containing Spain and Portugal?",
+    "answer": "Iberian Peninsula"
+  },
+  {
+    "id": "otdb-ff7c38acdc07f863",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Montreal is in which Canadian province?",
+    "answer": "Quebec"
+  },
+  {
+    "id": "otdb-784eb19b40571174",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "How many countries border Kyrgyzstan?",
+    "answer": "4"
+  },
+  {
+    "id": "otdb-4acb45d2e29558f1",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Slovakia?",
+    "answer": "Bratislava"
+  },
+  {
+    "id": "otdb-29b8ffc0f11635b7",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "How many of Ireland’s 32 traditional counties are in the Republic of Ireland?",
+    "answer": "26"
+  },
+  {
+    "id": "otdb-4532d296c23c6e37",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "How many states does Australia have, excluding territories?",
+    "answer": "6",
+    "acceptedAnswers": [
+      "Six"
+    ]
+  },
+  {
+    "id": "otdb-4c14e71e36985f91",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the Capital of the United States?",
+    "answer": "Washington, D.C."
+  },
+  {
+    "id": "otdb-6c926f8f06ed506a",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the highest mountain in Canada?",
+    "answer": "Mount Logan",
+    "acceptedAnswers": [
+      "Logan"
+    ]
+  },
+  {
+    "id": "otdb-9cbfd7fea81438be",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is Japan’s largest island, home to Tokyo and Osaka?",
+    "answer": "Honshu"
+  },
+  {
+    "id": "otdb-3939ca0203eccbac",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What name did the Byzantine capital now called Istanbul go by?",
+    "answer": "Constantinople",
+    "acceptedAnswers": [
+      "Constantinople"
+    ]
+  },
+  {
+    "id": "otdb-361b02bb23253e96",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of India?",
+    "answer": "New Delhi"
+  },
+  {
+    "id": "otdb-06ba1cbf8199d4c1",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the name of the vast region of old exposed rock that surrounds Hudson Bay?",
+    "answer": "Canadian Shield"
+  },
+  {
+    "id": "otdb-69419366330745e9",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which small country sits in the Pyrenees between France and Spain?",
+    "answer": "Andorra"
+  },
+  {
+    "id": "otdb-bc03deca014fed7e",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which former Spanish colony in Central Africa is home to Bata and Bioko Island?",
+    "answer": "Equatorial Guinea"
+  },
+  {
+    "id": "otdb-bd532b86a9a22761",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which two countries does the historic Khyber Pass link?",
+    "answer": "Afghanistan and Pakistan",
+    "acceptedAnswers": [
+      "Pakistan and Afghanistan"
+    ]
+  },
+  {
+    "id": "otdb-39a15e1f5cffaf0c",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Broome is a town in which state of Australia?",
+    "answer": "Western Australia"
+  },
+  {
+    "id": "otdb-91f9730bb184b52c",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which river was dammed to form Gatún Lake for the Panama Canal?",
+    "answer": "Chagres River",
+    "acceptedAnswers": [
+      "Chagres"
+    ]
+  },
+  {
+    "id": "otdb-7fc0e471e5894a97",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "In Washington, D.C. what does the \"C\" stand for?",
+    "answer": "Columbia"
+  },
+  {
+    "id": "otdb-8e55a83a2b0881eb",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "In which English county is the city of Portsmouth?",
+    "answer": "Hampshire"
+  },
+  {
+    "id": "otdb-c6e3fea0a77c19f9",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Burkina Faso?",
+    "answer": "Ouagadougou"
+  },
+  {
+    "id": "otdb-9c0774b69605f8dd",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Lithuania?",
+    "answer": "Vilnius"
+  },
+  {
+    "id": "otdb-d8200a05f4a7b3e9",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Bangladesh?",
+    "answer": "Dhaka"
+  },
+  {
+    "id": "otdb-02c6b00c5e7b7fee",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "How many official time zones does mainland China use?",
+    "answer": "1",
+    "acceptedAnswers": [
+      "One",
+      "A single time zone"
+    ]
+  },
+  {
+    "id": "otdb-8f5ac8e62265c59b",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "The Maluku islands (informally known as the Spice Islands) belong to which country?",
+    "answer": "Indonesia"
+  },
+  {
+    "id": "otdb-48764c03dd2dda6d",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "What mountain range lines the border between Spain and France?",
+    "answer": "Pyrenees"
+  },
+  {
+    "id": "otdb-6621e5aa3df4ad03",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the official language of Costa Rica?",
+    "answer": "Spanish"
+  },
+  {
+    "id": "otdb-a8b594dc10eda68e",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country borders both Uruguay and Venezuela?",
+    "answer": "Brazil"
+  },
+  {
+    "id": "otdb-78b5d3c79751b705",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is Russia's second-largest city?",
+    "answer": "Saint Petersburg"
+  },
+  {
+    "id": "otdb-d77d621f6d4fed7f",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which US state is nicknamed \"The Golden State\"?",
+    "answer": "California"
+  },
+  {
+    "id": "otdb-d7e51d5e542ce89c",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "What narrow strip of land links North and South America and is crossed by a major canal?",
+    "answer": "Isthmus of Panama",
+    "acceptedAnswers": [
+      "Panama Isthmus"
+    ]
+  },
+  {
+    "id": "otdb-1bf640dfe5a282c3",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country of the United Kingdom has a red dragon on its flag?",
+    "answer": "Wales"
+  },
+  {
+    "id": "otdb-bc2ca0d0b3a271d3",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Finland?",
+    "answer": "Helsinki"
+  },
+  {
+    "id": "otdb-b8b9e62200c837c2",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "On what date did the Battle of Gettysburg begin in 1863?",
+    "answer": "July 1",
+    "acceptedAnswers": [
+      "July 1, 1863",
+      "1 July"
+    ]
+  },
+  {
+    "id": "otdb-22994365a64df7dc",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did Jamaica gain independence from the United Kingdom?",
+    "answer": "1962"
+  },
+  {
+    "id": "otdb-e6d0f5b99dae96a9",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Who assassinated President James A. Garfield?",
+    "answer": "Charles Guiteau"
+  },
+  {
+    "id": "otdb-22ccc86a2706d5f0",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which US president was the first born after the Declaration of Independence?",
+    "answer": "Martin Van Buren"
+  },
+  {
+    "id": "otdb-207edbda37787198",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which US president signed the Indian Removal Act of 1830?",
+    "answer": "Andrew Jackson"
+  },
+  {
+    "id": "otdb-e81b6590fdc4dd66",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "In which country did the protests that sparked the Arab Spring begin in 2010?",
+    "answer": "Tunisia"
+  },
+  {
+    "id": "otdb-f180b3a18d6c6059",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which American city was the Titanic sailing toward on its maiden voyage?",
+    "answer": "New York City",
+    "acceptedAnswers": [
+      "New York",
+      "NYC"
+    ]
+  },
+  {
+    "id": "otdb-6a2627f79a62c5ab",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What regnal name did William of Orange use as king of England?",
+    "answer": "William III",
+    "acceptedAnswers": [
+      "William the Third",
+      "William III of England"
+    ]
+  },
+  {
+    "id": "otdb-ad963bcdf2c6359b",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "In what month and year was the siege of Leningrad fully lifted?",
+    "answer": "January 1944",
+    "acceptedAnswers": [
+      "January of 1944"
+    ]
+  },
+  {
+    "id": "otdb-b707977bce5f67fe",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Name both republics that declared independence from Yugoslavia on June 25, 1991.",
+    "answer": "Slovenia, Croatia",
+    "acceptedAnswers": [
+      "Croatia and Slovenia"
+    ]
+  },
+  {
+    "id": "otdb-f926f5736083208a",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which South American country fought Great Britain over the Falkland Islands in 1982?",
+    "answer": "Argentina"
+  },
+  {
+    "id": "otdb-b4d56c86774f0dc8",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Who led the Bolsheviks in Russia’s October Revolution of 1917?",
+    "answer": "Vladimir Lenin",
+    "acceptedAnswers": [
+      "Lenin"
+    ]
+  },
+  {
+    "id": "otdb-c4b801d343bcb58d",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "The Korean War started in what year?",
+    "answer": "1950"
+  },
+  {
+    "id": "otdb-46fb5c6c6d60d630",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "How many sister ships did the Titanic have in the Olympic class?",
+    "answer": "2",
+    "acceptedAnswers": [
+      "Two",
+      "Olympic and Britannic"
+    ]
+  },
+  {
+    "id": "otdb-0e1b7eedcfdb37b7",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which Carthaginian commander crossed the Alps with war elephants?",
+    "answer": "Hannibal",
+    "acceptedAnswers": [
+      "Hannibal Barca"
+    ]
+  },
+  {
+    "id": "otdb-aaafe8e9091f0623",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Who designed Fallingwater, the house built over a waterfall in Pennsylvania?",
+    "answer": "Frank Lloyd Wright"
+  },
+  {
+    "id": "otdb-96167deb418d4aa1",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which papal name did Rodrigo Borgia choose?",
+    "answer": "Alexander VI"
+  },
+  {
+    "id": "otdb-5edd655f14458607",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did Canadian Confederation take place?",
+    "answer": "1867"
+  },
+  {
+    "id": "otdb-1bdbaba9a6cf1932",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "The Panama Canal was finished under the administration of which U.S. president?",
+    "answer": "Woodrow Wilson"
+  },
+  {
+    "id": "otdb-477ec092c4c24d65",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did Texas declare independence from Mexico?",
+    "answer": "1836"
+  },
+  {
+    "id": "otdb-eea06927c3487c20",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "When is the Ides of March?",
+    "answer": "March 15"
+  },
+  {
+    "id": "otdb-885e514934da6103",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which English king was married to Eleanor of Aquitaine?",
+    "answer": "Henry II"
+  },
+  {
+    "id": "otdb-d94204795eb9a48e",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which country fought Bolivia and Peru in the War of the Pacific that began in 1879?",
+    "answer": "Chile"
+  },
+  {
+    "id": "otdb-95e31610f579abfb",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "What year did World War II end?",
+    "answer": "1945"
+  },
+  {
+    "id": "otdb-b127354bb3baa9c2",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Who became the first president of independent Kenya?",
+    "answer": "Jomo Kenyatta"
+  },
+  {
+    "id": "otdb-fd86c1b69471cddd",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Under which emperor did the Roman Empire reach its largest territorial extent?",
+    "answer": "Trajan"
+  },
+  {
+    "id": "otdb-cd3a91a3d827d323",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which English king faced the Peasants’ Revolt of 1381?",
+    "answer": "Richard II"
+  },
+  {
+    "id": "otdb-de3dca46baf32020",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which political party nominated Abraham Lincoln for president in 1860?",
+    "answer": "Republican",
+    "acceptedAnswers": [
+      "Republican Party"
+    ]
+  },
+  {
+    "id": "otdb-a771f512514a4e4e",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Who was the British Prime Minister at the outbreak of the Second World War in 1939?",
+    "answer": "Neville Chamberlain"
+  },
+  {
+    "id": "otdb-d959cb884d0bef6d",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What kind of severe storms disrupted the Mongol fleets that attempted to invade Japan?",
+    "answer": "Typhoons",
+    "acceptedAnswers": [
+      "Typhoon",
+      "Hurricanes"
+    ]
+  },
+  {
+    "id": "otdb-1c34d9a75622af8d",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What was the code name for the German invasion of the Soviet Union in WW2?",
+    "answer": "Operation Barbarossa"
+  },
+  {
+    "id": "otdb-0f0eaafefee6cbc2",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "What name is commonly given to the Allied landings in Normandy on June 6, 1944?",
+    "answer": "D-Day",
+    "acceptedAnswers": [
+      "D Day",
+      "Normandy landings",
+      "Operation Neptune"
+    ]
+  },
+  {
+    "id": "otdb-61612dec98ecb085",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In which year did the First World War begin?",
+    "answer": "1914"
+  },
+  {
+    "id": "otdb-417b856ea06f4adf",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did the fall of Saigon end the Vietnam War?",
+    "answer": "1975"
+  },
+  {
+    "id": "otdb-b60ebcace8633464",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "What is the name of the Boeing B-29 that dropped the 'Little Boy' atomic bomb on Hiroshima?",
+    "answer": "Enola Gay"
+  },
+  {
+    "id": "otdb-76d28580b99506b9",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "What war did George Orwell famously volunteer for and nearly died in?",
+    "answer": "Spanish Civil War"
+  },
+  {
+    "id": "otdb-ca2f91ab1d9fdc4f",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Before the American colonies switched to the Gregorian calendar in 1752, on what date did their new year start?",
+    "answer": "March 25th"
+  },
+  {
+    "id": "otdb-82ad4fa9f2cc4495",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "How many years elapsed between 1337 and 1453, the conventional start and end dates of the Hundred Years’ War?",
+    "answer": "116",
+    "acceptedAnswers": [
+      "One hundred and sixteen"
+    ]
+  },
+  {
+    "id": "otdb-ca41e465ce2b4910",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Who served as British prime minister during most of World War II?",
+    "answer": "Winston Churchill",
+    "acceptedAnswers": [
+      "Churchill"
+    ]
+  },
+  {
+    "id": "otdb-de3cb61a9cc51581",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which two countries were involved in the 1960s dispute over lobster fishing off Brazil’s coast?",
+    "answer": "France and Brazil",
+    "acceptedAnswers": [
+      "Brazil and France"
+    ]
+  },
+  {
+    "id": "otdb-4d74df23428b0b12",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which sultanate lost Syria to the Ottoman Empire after the Battle of Marj Dabiq in 1516?",
+    "answer": "Mamluk Sultanate",
+    "acceptedAnswers": [
+      "Mamluks",
+      "Mamluk"
+    ]
+  },
+  {
+    "id": "otdb-6f8b34ae875adc13",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Who is traditionally credited with composing the ancient Greek epic The Odyssey?",
+    "answer": "Homer"
+  },
+  {
+    "id": "otdb-1050751ac68c26cc",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which U.S. president took part in the Potsdam Conference, where the Allies reached a peace settlement with Germany?",
+    "answer": "Harry S. Truman"
+  },
+  {
+    "id": "otdb-c84c1f08c933be35",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which physicist’s 1928 equation led to the prediction of antimatter?",
+    "answer": "Paul Dirac",
+    "acceptedAnswers": [
+      "Dirac"
+    ]
+  },
+  {
+    "id": "otdb-2a2f53bad56e627a",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Who is the only US president to have won four presidential elections?",
+    "answer": "Franklin Roosevelt",
+    "acceptedAnswers": [
+      "FDR",
+      "Franklin D. Roosevelt"
+    ]
+  },
+  {
+    "id": "otdb-19655c049d552535",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which country gifted the Statue of Liberty to the United States of America?",
+    "answer": "France"
+  },
+  {
+    "id": "otdb-36600ea51e7c0d7d",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which German field marshal was nicknamed the Desert Fox?",
+    "answer": "Erwin Rommel",
+    "acceptedAnswers": [
+      "Rommel"
+    ]
+  },
+  {
+    "id": "otdb-2b3d4188285ad4ec",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Who was Japan’s prime minister at the time of the attack on Pearl Harbor?",
+    "answer": "Hideki Tojo",
+    "acceptedAnswers": [
+      "Tojo"
+    ]
+  },
+  {
+    "id": "otdb-d2f071b45a8666f2",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which rider warned colonists in Massachusetts in 1775 and was later immortalized in a poem by Longfellow?",
+    "answer": "Paul Revere"
+  },
+  {
+    "id": "otdb-3895ba758ef1c6c5",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What film title became a nickname for the US Strategic Defense Initiative in the 1980s?",
+    "answer": "Star Wars",
+    "acceptedAnswers": [
+      "Star Wars"
+    ]
+  },
+  {
+    "id": "otdb-62c55276464b81bc",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Ferdinand II, who married Isabella of Castile in 1469, was heir to which Iberian kingdom?",
+    "answer": "Aragon",
+    "acceptedAnswers": [
+      "Aragón"
+    ]
+  },
+  {
+    "id": "otdb-25a5385e298b4fd8",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Who chaired the People’s Republic of China when it was founded in 1949?",
+    "answer": "Mao Zedong",
+    "acceptedAnswers": [
+      "Chairman Mao",
+      "Mao",
+      "Mao Tse-tung"
+    ]
+  },
+  {
+    "id": "otdb-7d0dc2981ba81dd4",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What year did the Boxing Day earthquake & tsunami occur in the Indian Ocean?",
+    "answer": "2004"
+  },
+  {
+    "id": "otdb-0da19026869d07c6",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In which city did the summer of 1858 become known as the Great Stink?",
+    "answer": "London"
+  },
+  {
+    "id": "otdb-56ee423d01e66ba8",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which city on the Congo River became the capital of Free France in 1940?",
+    "answer": "Brazzaville"
+  },
+  {
+    "id": "otdb-907629d0a6d11d9a",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "Which naval battle was considered the turning point of the Pacific Ocean Theater during World War 2?",
+    "answer": "Battle of Midway"
+  },
+  {
+    "id": "otdb-34607b5b11a3212e",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Who tutored Alexander the Great?",
+    "answer": "Aristotle"
+  },
+  {
+    "id": "otdb-650a753f48a2aa11",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "On which street did the Great Fire of London start in 1666?",
+    "answer": "Pudding Lane"
+  },
+  {
+    "id": "otdb-3557bfad57a8824f",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did the Berlin Wall fall?",
+    "answer": "1989"
+  },
+  {
+    "id": "otdb-e20ef97f60f3921c",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "What was the name of the spy ring that helped the United States win the Revolutionary War?",
+    "answer": "Culper Ring"
+  },
+  {
+    "id": "otdb-418232b3065cb904",
+    "theme": "history",
+    "difficulty": "hard",
+    "prompt": "What did the Dutch call their colonial settlement at the southern tip of Manhattan?",
+    "answer": "New Amsterdam"
+  },
+  {
+    "id": "otdb-af38cc05e3b999a9",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What word describes a wind at force 8 on the Beaufort scale?",
+    "answer": "Gale",
+    "acceptedAnswers": [
+      "A gale",
+      "Gale force"
+    ]
+  },
+  {
+    "id": "otdb-1f074d6aa1bae62e",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "How many permanent teeth are in a full adult set, including wisdom teeth?",
+    "answer": "32",
+    "acceptedAnswers": [
+      "Thirty-two"
+    ]
+  },
+  {
+    "id": "otdb-5341c1a3f8ddd668",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "In which joint would you find the medial meniscus?",
+    "answer": "Knee",
+    "acceptedAnswers": [
+      "Knee joint"
+    ]
+  },
+  {
+    "id": "otdb-cf34cd9a8bb157bc",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What letter labels the bedrock layer in a standard soil profile?",
+    "answer": "R"
+  },
+  {
+    "id": "otdb-d8db9ceb7b3decc6",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What is the anatomical term for the belly button?",
+    "answer": "Umbilicus",
+    "acceptedAnswers": [
+      "Navel"
+    ]
+  },
+  {
+    "id": "otdb-69df6585036f3614",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "Which SI unit of electric potential is named after Alessandro Volta?",
+    "answer": "Volt"
+  },
+  {
+    "id": "otdb-4817d0b32dd28ed2",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What does the letter 'S' stand for in 'NASA'?",
+    "answer": "Space"
+  },
+  {
+    "id": "otdb-44c3285c2ea13208",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What is the auditory illusion of a tone that seems to rise forever called?",
+    "answer": "Shepard Tone",
+    "acceptedAnswers": [
+      "Shepard’s tone"
+    ]
+  },
+  {
+    "id": "otdb-c71552727196ad6e",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "At sea level, what temperature does pure water boil at in degrees Celsius?",
+    "answer": "100 °C",
+    "acceptedAnswers": [
+      "100",
+      "One hundred"
+    ]
+  },
+  {
+    "id": "otdb-d07b8e4e8e025de4",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the hottest planet in our solar system?",
+    "answer": "Venus"
+  },
+  {
+    "id": "otdb-dfe90ba5534028f6",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "How many lobes does the human right lung have?",
+    "answer": "3",
+    "acceptedAnswers": [
+      "Three"
+    ]
+  },
+  {
+    "id": "otdb-754a9fa75c463304",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What two elements make up most of the Sun?",
+    "answer": "Hydrogen & Helium",
+    "acceptedAnswers": [
+      "Hydrogen and helium",
+      "Helium and hydrogen"
+    ]
+  },
+  {
+    "id": "otdb-d26c567876cb90e3",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What kind of pendulum, named after a French physicist, demonstrates Earth’s rotation?",
+    "answer": "Foucault Pendulum",
+    "acceptedAnswers": [
+      "Foucault’s pendulum"
+    ]
+  },
+  {
+    "id": "otdb-2eae99c08cef44af",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the base SI unit of length?",
+    "answer": "Metre",
+    "acceptedAnswers": [
+      "Meter"
+    ]
+  },
+  {
+    "id": "otdb-e9352ea2270d700a",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What is the study of the microscopic structure of tissues called?",
+    "answer": "Histology"
+  },
+  {
+    "id": "otdb-5fc28b07f61fd4ac",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What animal is in the box in Schrödinger’s thought experiment?",
+    "answer": "Cat"
+  },
+  {
+    "id": "otdb-dc2c8ad72e95e154",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What is the unit of electrical capacitance?",
+    "answer": "Farad"
+  },
+  {
+    "id": "otdb-111dbf1c6e5e43df",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Rhinoplasty is surgery on which part of the body?",
+    "answer": "Nose"
+  },
+  {
+    "id": "otdb-773329f78f8808ad",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which joint is where the humerus meets the radius and ulna?",
+    "answer": "Elbow",
+    "acceptedAnswers": [
+      "Elbow joint"
+    ]
+  },
+  {
+    "id": "otdb-dd1fcb1b4ff51b05",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "How many pairs of chromosomes are usually found in a human body cell?",
+    "answer": "23 pairs",
+    "acceptedAnswers": [
+      "23",
+      "Twenty-three"
+    ]
+  },
+  {
+    "id": "otdb-4d3cb7a26a56b8ca",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "How many protons are in an oxygen atom?",
+    "answer": "Eight",
+    "acceptedAnswers": [
+      "8"
+    ]
+  },
+  {
+    "id": "otdb-fbd4a8cfea61547c",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "Coulrophobia is the irrational fear of what?",
+    "answer": "Clowns"
+  },
+  {
+    "id": "otdb-2eaf9226ff7bab8b",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "To the nearest minute, how long does sunlight take to reach Earth?",
+    "answer": "8 Minutes",
+    "acceptedAnswers": [
+      "Eight minutes",
+      "About eight minutes"
+    ]
+  },
+  {
+    "id": "otdb-8947f9583efaa6b0",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What physics principle relates the net electric flux out of a closed surface to the charge enclosed by that surface?",
+    "answer": "Gauss's Law"
+  },
+  {
+    "id": "otdb-b66812af726c2688",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "How many teeth are in a full set of baby teeth?",
+    "answer": "20",
+    "acceptedAnswers": [
+      "Twenty"
+    ]
+  },
+  {
+    "id": "otdb-83c0317caff548ec",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Who developed the first successful polio vaccine in the 1950s?",
+    "answer": "Jonas Salk"
+  },
+  {
+    "id": "otdb-86d6a48782e9d6c4",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "Which moon of Saturn is known for its thick, nitrogen-rich atmosphere?",
+    "answer": "Titan"
+  },
+  {
+    "id": "otdb-c54a72e98949fb3c",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the chemical symbol for mercury?",
+    "answer": "Hg"
+  },
+  {
+    "id": "otdb-68c3164fcb1beff5",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which structures are nicknamed the powerhouses of the cell?",
+    "answer": "Mitochondria",
+    "acceptedAnswers": [
+      "Mitochondrion"
+    ]
+  },
+  {
+    "id": "otdb-388c5ec6bb748075",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the familiar name of the star Polaris?",
+    "answer": "North Star",
+    "acceptedAnswers": [
+      "Pole Star"
+    ]
+  },
+  {
+    "id": "otdb-23e242a42db5e2c8",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What kind of plant did Gregor Mendel grow for his famous inheritance experiments?",
+    "answer": "Peas",
+    "acceptedAnswers": [
+      "Pea plants",
+      "Garden peas"
+    ]
+  },
+  {
+    "id": "otdb-b60b204579fbeac3",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "Which element has atomic number 92?",
+    "answer": "Uranium"
+  },
+  {
+    "id": "otdb-fff009c134b76126",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the largest planet in the Solar System?",
+    "answer": "Jupiter"
+  },
+  {
+    "id": "otdb-c0ccc7549f2e4e6c",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "The tibia is the larger of the two bones below which joint?",
+    "answer": "Knee",
+    "acceptedAnswers": [
+      "Knee joint"
+    ]
+  },
+  {
+    "id": "otdb-9e8ea8aee5baaef0",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Deuterium is an isotope of which element?",
+    "answer": "Hydrogen"
+  },
+  {
+    "id": "otdb-e4ec74562d081756",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What kind of object is Sagittarius A*, at the center of the Milky Way?",
+    "answer": "A black hole",
+    "acceptedAnswers": [
+      "Supermassive black hole"
+    ]
+  },
+  {
+    "id": "otdb-493f756aa2c6d9e8",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which element has the chemical symbol 'Fe'?",
+    "answer": "Iron"
+  },
+  {
+    "id": "otdb-422a4c21a0368133",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which part of the body does glaucoma affect?",
+    "answer": "Eyes"
+  },
+  {
+    "id": "otdb-4917921d2d80f371",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What is the molecular formula of glucose?",
+    "answer": "C6H12O6",
+    "acceptedAnswers": [
+      "C six H twelve O six"
+    ]
+  },
+  {
+    "id": "otdb-e3dc27e8589bd7c1",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "To the nearest million degrees Celsius, how hot is the center of the Sun?",
+    "answer": "15 million °C",
+    "acceptedAnswers": [
+      "Fifteen million degrees Celsius",
+      "15 million"
+    ]
+  },
+  {
+    "id": "otdb-6904924857f5ff04",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "The Fujita scale rates the intensity of what kind of storm?",
+    "answer": "Tornadoes",
+    "acceptedAnswers": [
+      "Tornado"
+    ]
+  },
+  {
+    "id": "otdb-c2cf73edb02949a9",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What is the anatomical name of the kneecap?",
+    "answer": "Patella"
+  },
+  {
+    "id": "otdb-5205f3024a00b565",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What structures closing inside the heart produce the usual ‘lub-dub’ sounds?",
+    "answer": "Heart valves",
+    "acceptedAnswers": [
+      "Valves"
+    ]
+  },
+  {
+    "id": "otdb-4907f7b6d0fdd76a",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What was the name of the first artificial satellite, launched in 1957?",
+    "answer": "Sputnik 1",
+    "acceptedAnswers": [
+      "Sputnik"
+    ]
+  },
+  {
+    "id": "otdb-438955d73b563714",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which element has the atomic number of 7?",
+    "answer": "Nitrogen"
+  },
+  {
+    "id": "otdb-ccb3f4723871db36",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "To the nearest hundred thousand kilometers per second, what is the speed of light in a vacuum?",
+    "answer": "300,000 kilometers per second",
+    "acceptedAnswers": [
+      "About 300,000 km/s"
+    ]
+  },
+  {
+    "id": "otdb-1e851262091aa532",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What produces the green colour of most plant leaves?",
+    "answer": "Chlorophyll"
+  },
+  {
+    "id": "otdb-65cd2e1b12103f7b",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which two scientists gave the element curium its name?",
+    "answer": "Marie and Pierre Curie",
+    "acceptedAnswers": [
+      "Pierre and Marie Curie",
+      "The Curies"
+    ]
+  },
+  {
+    "id": "otdb-30ffd339cb506079",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the chemical symbol for Helium?",
+    "answer": "He"
+  },
+  {
+    "id": "otdb-33e7dd30631d823c",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What part of the body produces insulin?",
+    "answer": "Pancreas"
+  },
+  {
+    "id": "otdb-af4aa3f86654ce77",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Approximately how many Earth years does Uranus take to orbit the Sun?",
+    "answer": "84 Earth years",
+    "acceptedAnswers": [
+      "84"
+    ]
+  },
+  {
+    "id": "otdb-dd519c1b71f14976",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "At what temperature do the Celsius and Fahrenheit scales show the same number?",
+    "answer": "-40",
+    "acceptedAnswers": [
+      "Minus forty",
+      "Negative 40"
+    ]
+  },
+  {
+    "id": "otdb-dccf1ceda141aea3",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What extinction event wiped out the non-avian dinosaurs about 66 million years ago?",
+    "answer": "Cretaceous-Paleogene",
+    "acceptedAnswers": [
+      "K–Pg extinction",
+      "K-T extinction",
+      "Cretaceous–Tertiary extinction"
+    ]
+  },
+  {
+    "id": "otdb-527ffea4fb23de26",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "To the nearest percent, how much of Earth’s dry atmosphere is oxygen by volume?",
+    "answer": "21%",
+    "acceptedAnswers": [
+      "21 percent"
+    ]
+  },
+  {
+    "id": "otdb-688882e86e11b265",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What do you call a baby kangaroo?",
+    "answer": "Joey",
+    "acceptedAnswers": [
+      "A joey"
+    ]
+  },
+  {
+    "id": "otdb-dd8aea219918db6b",
+    "theme": "science",
+    "difficulty": "hard",
+    "prompt": "What is the standard SI unit for luminous intensity?",
+    "answer": "Candela"
+  },
+  {
+    "id": "otdb-f82e240a07e8746f",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What is the lowest layer of the Earth's atmosphere named?",
+    "answer": "Troposphere"
+  },
+  {
+    "id": "otdb-7a6ba73a9b9c04ee",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who painted a pipe with the words ‘This is not a pipe’ beneath it?",
+    "answer": "René Magritte",
+    "acceptedAnswers": [
+      "Magritte"
+    ]
+  },
+  {
+    "id": "otdb-d1fc7c9430e3dfcf",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who painted The Persistence of Memory, the painting with the melting clocks?",
+    "answer": "Salvador Dalí",
+    "acceptedAnswers": [
+      "Dalí",
+      "Dali"
+    ]
+  },
+  {
+    "id": "otdb-e7e5e0be095d0124",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Which art movement followed Impressionism and is associated with artists such as Van Gogh and Cézanne?",
+    "answer": "Post-Impressionism"
+  },
+  {
+    "id": "otdb-6f8d728590c1ecb8",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Which South Pacific island did Paul Gauguin return to in 1895?",
+    "answer": "Tahiti"
+  },
+  {
+    "id": "otdb-5580ca45fe57391d",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What color do you get when you mix black and white paint?",
+    "answer": "Grey",
+    "acceptedAnswers": [
+      "Gray"
+    ]
+  },
+  {
+    "id": "otdb-f269947a16ce9d36",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "In which country was Pablo Picasso born?",
+    "answer": "Spain"
+  },
+  {
+    "id": "otdb-345dde775103b61d",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Which Renaissance artist painted The Creation of Adam on the Sistine Chapel ceiling?",
+    "answer": "Michelangelo",
+    "acceptedAnswers": [
+      "Michelangelo Buonarroti"
+    ]
+  },
+  {
+    "id": "otdb-ecb2699ce022c665",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who painted Nighthawks, the picture of people sitting in a brightly lit late-night diner?",
+    "answer": "Edward Hopper",
+    "acceptedAnswers": [
+      "Hopper"
+    ]
+  },
+  {
+    "id": "otdb-a1d83a87dc0e7caa",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Which French sculptor designed the Statue of Liberty?",
+    "answer": "Frédéric Auguste Bartholdi",
+    "acceptedAnswers": [
+      "Auguste Bartholdi",
+      "Bartholdi"
+    ]
+  },
+  {
+    "id": "otdb-bba503c6170b97df",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "How many painted or pastel versions of The Scream did Edvard Munch make?",
+    "answer": "4",
+    "acceptedAnswers": [
+      "Four"
+    ]
+  },
+  {
+    "id": "otdb-88e3f761308ad351",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "In which German city was the artist Albrecht Dürer born?",
+    "answer": "Nuremberg",
+    "acceptedAnswers": [
+      "Nürnberg"
+    ]
+  },
+  {
+    "id": "otdb-b9a8b54c32d0e7c7",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In \"Last Supper\" by Leonardo Da Vinci, what two colors were the robes worn by Jesus?",
+    "answer": "Red and Blue"
+  },
+  {
+    "id": "otdb-f81fd46a93d3db58",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Which war was Picasso responding to when he painted Guernica?",
+    "answer": "Spanish Civil War",
+    "acceptedAnswers": [
+      "The Spanish Civil War"
+    ]
+  },
+  {
+    "id": "otdb-552c717367a7a6de",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What is the Japanese art of folding paper into figures called?",
+    "answer": "Origami"
+  },
+  {
+    "id": "otdb-5d6087cc81d7fd00",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "What year did Albrecht Dürer create the painting \"The Young Hare\"?",
+    "answer": "1502"
+  },
+  {
+    "id": "otdb-57f47f05bf3bdf13",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who carved the marble David on display at the Accademia in Florence?",
+    "answer": "Michelangelo"
+  },
+  {
+    "id": "otdb-171bf0fcf77ef166",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "What time signature is known as cut time in musical notation?",
+    "answer": "2/2",
+    "acceptedAnswers": [
+      "Two-two",
+      "Two over two"
+    ]
+  },
+  {
+    "id": "otdb-31344d0d18e8c08c",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who painted \"The Scream\"?",
+    "answer": "Edvard Munch"
+  },
+  {
+    "id": "otdb-38ae60a4640e7fb2",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "What art movement and style did Piet Mondrian call ‘the new plastic art’?",
+    "answer": "Neoplasticism",
+    "acceptedAnswers": [
+      "Neo-Plasticism"
+    ]
+  },
+  {
+    "id": "otdb-758306e9d2e0b81d",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who painted The Last Supper in the convent of Santa Maria delle Grazie in Milan?",
+    "answer": "Leonardo da Vinci",
+    "acceptedAnswers": [
+      "Leonardo",
+      "Da Vinci"
+    ]
+  },
+  {
+    "id": "otdb-573e6f66aa1a079e",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Which artist designed the daisy-shaped Chupa Chups logo?",
+    "answer": "Salvador Dalí",
+    "acceptedAnswers": [
+      "Dalí",
+      "Dali"
+    ]
+  },
+  {
+    "id": "otdb-476354dfdc317520",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Who painted American Gothic, the picture of a woman and a man holding a pitchfork?",
+    "answer": "Grant Wood",
+    "acceptedAnswers": [
+      "Wood"
+    ]
+  },
+  {
+    "id": "otdb-ac1812b9c4724634",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "What did Marcel Duchamp call his artworks made by presenting ordinary manufactured objects as art?",
+    "answer": "Readymades",
+    "acceptedAnswers": [
+      "Readymade",
+      "Ready-mades"
+    ]
+  },
+  {
+    "id": "otdb-64278969b8e1007c",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "What photographic process, named after Louis Daguerre, used a polished silver-coated plate?",
+    "answer": "Daguerreotype"
+  },
+  {
+    "id": "otdb-8f8469d02848559b",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Which artist’s studio was known as 'The Factory'?",
+    "answer": "Andy Warhol"
+  },
+  {
+    "id": "otdb-ee582e39c8fcd0e9",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What style of church architecture is known for pointed arches, ribbed vaults, and flying buttresses?",
+    "answer": "Gothic",
+    "acceptedAnswers": [
+      "Gothic architecture"
+    ]
+  },
+  {
+    "id": "otdb-15d2cec56f56b773",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Which art movement was Pablo Picasso known for co-founding?",
+    "answer": "Cubism"
+  },
+  {
+    "id": "otdb-99c2043680ef517a",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Which ancient Greek sculptor created the statue of Athena that stood inside the Parthenon?",
+    "answer": "Phidias"
+  },
+  {
+    "id": "otdb-14b1c7f097115cb3",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who painted the black-and-white mural Guernica?",
+    "answer": "Pablo Picasso",
+    "acceptedAnswers": [
+      "Picasso"
+    ]
+  },
+  {
+    "id": "otdb-874110657a2ea3e8",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "What nationality was the famous artist Van Gogh?",
+    "answer": "Dutch"
+  },
+  {
+    "id": "otdb-a1e45601b9f83eb3",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "In what year did Salvador Dalí paint The Persistence of Memory?",
+    "answer": "1931"
+  },
+  {
+    "id": "otdb-575943dbf6c3dcbd",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What book series published by Jim Butcher follows a wizard in modern day Chicago?",
+    "answer": "The Dresden Files"
+  },
+  {
+    "id": "otdb-4dbec12cdfa2dbce",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What's Harry Potter's dad's name?",
+    "answer": "James Potter"
+  },
+  {
+    "id": "otdb-49691d16794f9e45",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Which American author was also a budding travel writer and wrote of his adventures with his dog Charley?",
+    "answer": "John Steinbeck"
+  },
+  {
+    "id": "otdb-1c4eadd4d1cc3d54",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What is the name of Sherlock Holmes's brother?",
+    "answer": "Mycroft Holmes"
+  },
+  {
+    "id": "otdb-82a2f5b91ed26281",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Which famous book is sub-titled 'The Modern Prometheus'?",
+    "answer": "Frankenstein"
+  },
+  {
+    "id": "otdb-d4176820d79de2a9",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Who wrote the original seven-book Harry Potter series?",
+    "answer": "J.K. Rowling",
+    "acceptedAnswers": [
+      "J. K. Rowling",
+      "Rowling"
+    ]
+  },
+  {
+    "id": "otdb-a5a0b1c31dc72b6c",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "How many novels are in the original Harry Potter series?",
+    "answer": "7",
+    "acceptedAnswers": [
+      "Seven"
+    ]
+  },
+  {
+    "id": "otdb-5a5cd02c9bc20166",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Who was the original author of Frankenstein?",
+    "answer": "Mary Shelley"
+  },
+  {
+    "id": "otdb-ff763639c11d4561",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "In Bram Stoker’s Dracula, in which English seaside town does the vampire come ashore?",
+    "answer": "Whitby"
+  },
+  {
+    "id": "otdb-f791247acc815d94",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What is the name of Eragon's dragon in \"Eragon\"?",
+    "answer": "Saphira"
+  },
+  {
+    "id": "otdb-4a2ab37276aa4912",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What kind of snake is Kaa in Rudyard Kipling’s The Jungle Book?",
+    "answer": "Python",
+    "acceptedAnswers": [
+      "A python"
+    ]
+  },
+  {
+    "id": "otdb-56d5fb50bbad2e92",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who is the author of the series \"Malazan Book of the Fallen\"?",
+    "answer": "Steven Erikson"
+  },
+  {
+    "id": "otdb-5991b41a8dc14f8d",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In Alice in Wonderland, what is the name of Alice's kitten?",
+    "answer": "Dinah"
+  },
+  {
+    "id": "otdb-9f32beed61c2ed82",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who brings down the dragon Smaug in The Hobbit?",
+    "answer": "Bard",
+    "acceptedAnswers": [
+      "Bard the Bowman",
+      "Bard of Lake-town"
+    ]
+  },
+  {
+    "id": "otdb-6ef28976b50829bb",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Who wrote the young adult novel \"The Fault in Our Stars\"?",
+    "answer": "John Green"
+  },
+  {
+    "id": "otdb-c2dd2bacd5238d6e",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who wrote the fantasy novels that begin with A Game of Thrones?",
+    "answer": "George R. R. Martin",
+    "acceptedAnswers": [
+      "George R.R. Martin",
+      "George Martin"
+    ]
+  },
+  {
+    "id": "otdb-2cdc61d228706cd6",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "What was the first Sherlock Holmes novel?",
+    "answer": "A Study in Scarlet"
+  },
+  {
+    "id": "otdb-7ba908784edf89e9",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In the Lord of the Rings, who is the father of the dwarf Gimli?",
+    "answer": "Gloin"
+  },
+  {
+    "id": "otdb-d425d733cb1bd216",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "In which Charles Dickens novel does Abel Magwitch appear?",
+    "answer": "Great Expectations"
+  },
+  {
+    "id": "otdb-e6530c80a4dc6238",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Under what pen name did the novelist Mary Ann Evans publish Middlemarch?",
+    "answer": "George Eliot"
+  },
+  {
+    "id": "otdb-12031a081480d33c",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What picture book by Maurice Sendak follows a boy named Max who sails to an island of monsters?",
+    "answer": "Where The Wild Things Are"
+  },
+  {
+    "id": "otdb-f1c19821ec0884f6",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In The Lord of the Rings, how many Rings of Power were given to Men?",
+    "answer": "9",
+    "acceptedAnswers": [
+      "Nine"
+    ]
+  },
+  {
+    "id": "otdb-dd025f46f4844944",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who wrote the children's story \"The Little Match Girl\"?",
+    "answer": "Hans Christian Andersen"
+  },
+  {
+    "id": "otdb-fb5c198630595c19",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Who wrote Green Eggs and Ham?",
+    "answer": "Dr. Seuss"
+  },
+  {
+    "id": "otdb-364734f25b6a3151",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In Little Women, which March sister marries Laurie?",
+    "answer": "Amy",
+    "acceptedAnswers": [
+      "Amy March"
+    ]
+  },
+  {
+    "id": "otdb-873d8dc4a0eb967e",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In the books, what country did Paddington Bear travel from?",
+    "answer": "Peru",
+    "acceptedAnswers": [
+      "Darkest Peru",
+      "Deepest Darkest Peru"
+    ]
+  },
+  {
+    "id": "otdb-3409fdeee21b0c47",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Under what pen name did Eric Arthur Blair publish Animal Farm?",
+    "answer": "George Orwell",
+    "acceptedAnswers": [
+      "Orwell"
+    ]
+  },
+  {
+    "id": "otdb-b5abc1e031e8810d",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What is the name of the author of book series 'Percy Jackson'?",
+    "answer": "Rick Riordan"
+  },
+  {
+    "id": "otdb-06728721f26cabb1",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Who wrote the poem The Female of the Species?",
+    "answer": "Rudyard Kipling",
+    "acceptedAnswers": [
+      "Kipling"
+    ]
+  },
+  {
+    "id": "otdb-d91d81e98004e45d",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What position does Harry Potter play in Quidditch?",
+    "answer": "Seeker"
+  },
+  {
+    "id": "otdb-fa3f1e608c65b1b1",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who wrote the novel Lord of the Flies?",
+    "answer": "William Golding",
+    "acceptedAnswers": [
+      "Golding"
+    ]
+  },
+  {
+    "id": "otdb-f35f431c58ce7f10",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who wrote Moby-Dick?",
+    "answer": "Herman Melville",
+    "acceptedAnswers": [
+      "Melville"
+    ]
+  },
+  {
+    "id": "otdb-decbdead27c6f525",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What nickname does the young pickpocket Jack Dawkins go by in Oliver Twist?",
+    "answer": "The Artful Dodger"
+  },
+  {
+    "id": "otdb-80feac10146d3fed",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "What is the name of the protagonist of J.D. Salinger's novel Catcher in the Rye?",
+    "answer": "Holden Caulfield"
+  },
+  {
+    "id": "otdb-a3c1dcf55e247aaa",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Which famous spy novelist wrote the childrens' story \"Chitty-Chitty-Bang-Bang\"?",
+    "answer": "Ian Fleming"
+  }
+]
