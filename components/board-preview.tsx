@@ -13,17 +13,20 @@ export function BoardPreview() {
   const [rolling, setRolling] = useState(false);
 
   function previewRoll() {
-    const value = Math.floor(Math.random() * 6) + 1;
+    const faces: [number, number] = [1 + Math.floor(Math.random() * 6), 1 + Math.floor(Math.random() * 6)];
+    const value = faces[0] + faces[1];
+    const duration = rollDuration(value);
     setRoll({
       playerId: player.id,
       from: player.position,
       sequence: (roll?.sequence ?? 0) + 1,
       value,
-      endsAt: Date.now() + rollDuration,
+      faces,
+      endsAt: Date.now() + duration,
     });
     setPlayer({ ...player, position: (player.position + value) % boardLength });
     setRolling(true);
-    window.setTimeout(() => setRolling(false), rollDuration);
+    window.setTimeout(() => setRolling(false), duration);
   }
 
   return (
@@ -33,7 +36,7 @@ export function BoardPreview() {
         <button className="secondary-button" type="button" onClick={previewRoll} disabled={rolling}>
           {rolling ? "Rolling…" : "Try the dice"}
         </button>
-        {!rolling && roll && <output className="rolled-number">Rolled {roll.value}</output>}
+        {!rolling && roll && <output className="rolled-number">{roll.faces.join(" + ")} = {roll.value}</output>}
       </div>
     </div>
   );

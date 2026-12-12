@@ -36,7 +36,8 @@ const spoken: Question[] = [...original, ...reviewed, ...media];
 export function questionPool(settings: RoomSettings, used: Set<string>) {
   const enabled = new Set<string>(settings.themes);
   const difficulty = settings.difficulty.toLowerCase();
-  return spoken.filter((card) => enabled.has(card.theme) && !used.has(card.id)
+  const deck = settings.questionSet === "media" ? media : spoken;
+  return deck.filter((card) => enabled.has(card.theme) && !used.has(card.id)
     && (difficulty === "mixed" || card.difficulty === difficulty));
 }
 

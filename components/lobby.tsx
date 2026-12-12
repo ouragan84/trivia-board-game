@@ -2,28 +2,52 @@
 
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { Brand } from "./brand";
 import { BoardPreview } from "./board-preview";
 import {
   defaultSettings,
   difficulties,
   normalizeCode,
+  playerColors,
   themes,
   type Difficulty,
+  type PlayerColor,
   type Theme,
 } from "@/lib/game-options";
 import { rememberSeat, roomAction } from "@/lib/room-client";
+import type { RoomView } from "@/lib/room-view";
 
 export function Lobby({ initialCode }: { initialCode: string }) {
   const router = useRouter();
   const [mode, setMode] = useState<"host" | "join" | "tv">(initialCode ? "join" : "host");
   const [code, setCode] = useState(normalizeCode(initialCode));
   const [name, setName] = useState("");
+  const [color, setColor] = useState<PlayerColor | "">("");
+  const [roomColors, setRoomColors] = useState<{ code: string; used: string[] }>();
+  const [colorRefresh, setColorRefresh] = useState(0);
   const [difficulty, setDifficulty] = useState<Difficulty>(defaultSettings.difficulty);
   const [selected, setSelected] = useState<Theme[]>(defaultSettings.themes);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+
+  const unavailableColors = mode === "join" && roomColors?.code === code ? roomColors.used : [];
+  const selectedColor = unavailableColors.includes(color) ? "" : color;
+
+  useEffect(() => {
+    if (mode !== "join" || code.length !== 5) return;
+    const controller = new AbortController();
+    fetch(`/api/rooms?code=${encodeURIComponent(code)}`, { signal: controller.signal, cache: "no-store" })
+      .then(async (response) => {
+        if (!response.ok) return;
+        const { room } = await response.json() as { room: RoomView };
+        if (!controller.signal.aborted) {
+          setRoomColors({ code, used: room.players.map((player) => player.color) });
+        }
+      })
+      .catch(() => { /* The join action reports room and connectivity errors. */ });
+    return () => controller.abort();
+  }, [mode, code, colorRefresh]);
 
   function toggleTheme(theme: Theme) {
     setSelected((previous) => previous.includes(theme)
@@ -45,12 +69,13 @@ export function Lobby({ initialCode }: { initialCode: string }) {
     setBusy(true);
     try {
       const result = await roomAction(mode === "join"
-        ? { action: "join", name, code }
-        : { action: "create", name, settings: { difficulty, themes: selected } });
+        ? { action: "join", name, code, color: selectedColor || undefined }
+        : { action: "create", name, color: selectedColor || undefined, settings: { difficulty, themes: selected } });
       if (result.seat) rememberSeat(result.room.code, result.seat);
       router.push(`/play/${result.room.code}`);
     } catch (failure) {
       setError(failure instanceof Error ? failure.message : "Try again.");
+      if (mode === "join") setColorRefresh((revision) => revision + 1);
       setBusy(false);
     }
   }
@@ -83,14 +108,35 @@ export function Lobby({ initialCode }: { initialCode: string }) {
               <input value={name} onChange={(event) => setName(event.target.value)}
                 required maxLength={24} autoComplete="nickname" placeholder="Player name" />
             </label>}
-            {mode !== "host" ? (
+            {mode !== "host" && (
               <label className="field">
                 <span>Room code</span>
                 <input className="code-input" value={code}
                   onChange={(event) => setCode(normalizeCode(event.target.value))}
                   minLength={5} maxLength={5} required autoComplete="off" placeholder="ABCDE" />
               </label>
-            ) : (
+            )}
+            {mode !== "tv" && (
+              <fieldset>
+                <legend>Token color</legend>
+                <div className="token-colors">
+                  {([{ name: "Auto", value: "" }, ...playerColors] as const).map((option) => {
+                    const taken = unavailableColors.includes(option.value);
+                    const label = taken ? `${option.name}, taken` : option.name;
+                    return (
+                      <label className="token-choice" key={option.name} title={label}>
+                        <input type="radio" name="token-color" aria-label={label} disabled={taken}
+                          checked={option.value === selectedColor} onChange={() => setColor(option.value)} />
+                        <span aria-hidden="true" style={{ backgroundColor: option.value || undefined }}>
+                          {option.value ? null : "Auto"}
+                        </span>
+                      </label>
+                    );
+                  })}
+                </div>
+              </fieldset>
+            )}
+            {mode === "host" && (
               <>
                 <fieldset>
                   <legend>Difficulty</legend>

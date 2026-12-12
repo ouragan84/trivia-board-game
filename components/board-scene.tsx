@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
-import { boardLength, rollDuration } from "@/lib/game-options";
+import { boardLength, boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
 import type { BoardRoll, PlayerView } from "@/lib/room-view";
 
 const tiles = [
@@ -14,7 +14,6 @@ const tiles = [
 ] as const;
 const tileColors = [0x99ebbb, 0x5dccac, 0x64d7c2, 0x679ff7, 0xffb779, 0x6bcead, 0xb593ff, 0x65c5b4];
 const landing = new THREE.Vector3(1.63, 0.14, 0.81);
-const dieFlight = 1080;
 
 type BoardProps = { players: PlayerView[]; roll: BoardRoll | null };
 
@@ -58,9 +57,11 @@ function addLandmarks(scene: THREE.Scene) {
 
   const pad = new THREE.Mesh(new THREE.CylinderGeometry(1.23, 1.28, 0.095, 44), material(0x444568));
   pad.position.set(landing.x, 0.09, landing.z);
+  pad.scale.x = 1.22;
   const rim = new THREE.Mesh(new THREE.TorusGeometry(1.18, 0.023, 8, 48), material(0xe7bb79));
   rim.rotation.x = -Math.PI / 2;
   rim.position.set(landing.x, 0.145, landing.z);
+  rim.scale.x = 1.22;
   scene.add(pad, rim);
 
   for (const [x, z, size] of [[-1.05, 0.83, 0.21], [-0.74, 0.95, 0.13], [3.28, -1.12, 0.23], [-1.36, -1.73, 0.16]]) {
@@ -201,11 +202,15 @@ export function BoardScene(props: BoardProps) {
     }
     scene.add(makeShop(), makeTree(-3.35, -1.17, 1.2), makeTree(-3.0, 1.1, 0.9),
       makeTree(-3.75, 0.9, 0.72), makeTree(2.52, -1.12, 0.75), makeTree(3.35, -0.69, 1.03));
-    const die = makeDie();
-    const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.77, 40),
-      new THREE.MeshBasicMaterial({ color: 0x101630, transparent: true, opacity: 0.25, depthWrite: false }));
-    shadow.rotation.x = -Math.PI / 2;
-    scene.add(die, shadow);
+    const dice = [0, 1].map((index) => {
+      const die = makeDie();
+      die.scale.setScalar(0.77);
+      const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.59, 40),
+        new THREE.MeshBasicMaterial({ color: 0x101630, transparent: true, opacity: 0.25, depthWrite: false }));
+      shadow.rotation.x = -Math.PI / 2;
+      scene.add(die, shadow);
+      return { die, shadow, shown: index ? 3 : 5, orientation: restOrientation(index ? 3 : 5) };
+    });
 
     const tokens = new Map<string, THREE.Group>();
     renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
@@ -226,16 +231,16 @@ export function BoardScene(props: BoardProps) {
     });
     resize.observe(element);
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let shownDie = 5;
-    let orientation = restOrientation(shownDie);
     const tiltAxis = new THREE.Vector3(0.35, 0.31, 1).normalize();
     const localUp = new THREE.Vector3();
     const reverseRotation = new THREE.Quaternion();
     renderer.setAnimationLoop(() => {
       const { players, roll } = snapshot.current;
       const now = Date.now();
-      const elapsed = roll ? now - (roll.endsAt - rollDuration) : rollDuration;
-      const progress = reduceMotion ? 1 : THREE.MathUtils.clamp((elapsed - dieFlight) / 1350, 0, 1);
+      const elapsed = roll ? now - (roll.endsAt - rollDuration(roll.value)) : dieFlightMs;
+      const traveled = roll
+        ? reduceMotion ? roll.value : THREE.MathUtils.clamp((elapsed - dieFlightMs) / boardStepMs, 0, roll.value)
+        : 0;
 
       players.forEach((player, index) => {
         let token = tokens.get(player.id);
@@ -244,8 +249,7 @@ export function BoardScene(props: BoardProps) {
           scene.add(token);
           tokens.set(player.id, token);
         }
-        const movement = roll?.playerId === player.id ? roll.value * progress : 0;
-        const space = roll?.playerId === player.id ? roll.from + movement : player.position;
+        const space = roll?.playerId === player.id ? roll.from + traveled : player.position;
         const floor = Math.floor(space);
         const step = space - floor;
         const [x, z] = tiles[floor % boardLength];
@@ -254,22 +258,27 @@ export function BoardScene(props: BoardProps) {
         token.position.set(THREE.MathUtils.lerp(x, nextX, step) + offset,
           0.29 + Math.sin(step * Math.PI) * 0.36, THREE.MathUtils.lerp(z, nextZ, step));
       });
-      if (roll && shownDie !== roll.value) {
-        shownDie = roll.value;
-        orientation = restOrientation(shownDie);
-      }
-      const flight = reduceMotion || !roll ? 1 : THREE.MathUtils.clamp(elapsed / dieFlight, 0, 1);
-      const travel = 1 - (1 - flight) ** 2.4;
-      const lift = flight < 1 ? bounceHeight(Math.max(0, elapsed)) : 0;
-      die.quaternion.copy(orientation);
-      if (flight < 1) die.rotateOnWorldAxis(tiltAxis, -((1 - flight) ** 1.65) * Math.PI * 6);
-      localUp.set(0, 1, 0).applyQuaternion(reverseRotation.copy(die.quaternion).invert());
-      const support = 0.21 + 0.515 * (Math.abs(localUp.x) + Math.abs(localUp.y) + Math.abs(localUp.z));
-      die.position.set(THREE.MathUtils.lerp(3.76, landing.x, travel), landing.y + support + lift,
-        THREE.MathUtils.lerp(0.25, landing.z, travel));
-      shadow.position.set(die.position.x + 0.10, (travel > 0.57 ? landing.y : 0.047) + 0.012, die.position.z + 0.10);
-      shadow.scale.setScalar(1 + lift * 0.23);
-      shadow.material.opacity = 0.34 / (1 + lift * 2);
+      dice.forEach((item, index) => {
+        const { die, shadow } = item;
+        const face = roll?.faces[index];
+        if (face && item.shown !== face) {
+          item.shown = face;
+          item.orientation = restOrientation(face);
+        }
+        const flight = reduceMotion || !roll ? 1 : THREE.MathUtils.clamp(elapsed / dieFlightMs, 0, 1);
+        const travel = 1 - (1 - flight) ** (index ? 2.0 : 2.4);
+        const lift = flight < 1 ? bounceHeight(Math.max(0, elapsed)) * (index ? 0.77 : 1) : 0;
+        die.quaternion.copy(item.orientation);
+        if (flight < 1) die.rotateOnWorldAxis(tiltAxis, -((1 - flight) ** 1.65) * Math.PI * (index ? 4 : 6));
+        localUp.set(0, 1, 0).applyQuaternion(reverseRotation.copy(die.quaternion).invert());
+        const support = 0.77 * (0.21 + 0.515 * (Math.abs(localUp.x) + Math.abs(localUp.y) + Math.abs(localUp.z)));
+        const offset = index ? 0.72 : -0.72;
+        die.position.set(THREE.MathUtils.lerp(3.35 + offset, landing.x + offset, travel), landing.y + support + lift,
+          THREE.MathUtils.lerp(index ? -0.06 : 0.38, landing.z + (index ? -0.14 : 0.14), travel));
+        shadow.position.set(die.position.x + 0.10, (travel > 0.57 ? landing.y : 0.047) + 0.012, die.position.z + 0.10);
+        shadow.scale.setScalar(1 + lift * 0.23);
+        shadow.material.opacity = 0.34 / (1 + lift * 2);
+      });
       renderer.render(scene, camera);
     });
     setReady(true);
@@ -289,7 +298,7 @@ export function BoardScene(props: BoardProps) {
   }, []);
 
   return (
-    <div className="board-scene" role="img" aria-label="3D trivia board and die">
+    <div className="board-scene" role="img" aria-label="3D trivia board and dice">
       {!ready && (
         <div className="board-fallback" aria-hidden="true">
           <div className="fallback-map">
@@ -298,7 +307,8 @@ export function BoardScene(props: BoardProps) {
                 backgroundColor: `#${tileColors[index % tileColors.length].toString(16).padStart(6, "0")}` }} />
             ))}
           </div>
-          <span className="fallback-die">{props.roll?.value ?? "⚄"}</span>
+          <span className="fallback-die">{props.roll?.faces[0] ?? "⚄"}</span>
+          <span className="fallback-die fallback-die-second">{props.roll?.faces[1] ?? "⚂"}</span>
         </div>
       )}
       <div className="board-canvas" ref={root} aria-hidden="true" />

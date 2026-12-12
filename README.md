@@ -9,9 +9,13 @@ npm ci
 npm run dev
 ```
 
-On the moderator's phone, create a room. On the computer connected to the TV, open the app, choose **TV screen**, and enter the room code. Other players can scan the QR code or enter the room code on their phones. The moderator chooses **Start trivia** and plays in the same turn order. On one device, **Open TV screen** opens the shared view in a second tab.
+On the moderator's phone, create a room. On the computer connected to the TV, open the app, choose **TV screen**, and enter the room code. Other players can scan the QR code or enter the room code on their phones. The moderator chooses **Turn & Steal** or **Open Buzzer** and plays in the same turn order. On one device, **Open TV screen** opens the shared view in a second tab.
 
-For a solo smoke test, open **Playtest**, then select **3 players** or **4 players**. The TV and real phone controls share a fresh room on one screen. Player 1 is the moderator and starts the game.
+For a solo smoke test, open **Playtest**, then select **3 players** or **4 players**. The TV and real phone controls share a fresh room on one screen. Player 1 is the moderator and picks the round type.
+
+Select **Media clues only** before creating a playtest room to draw from flags, maps, film stills, and music clips on every question.
+
+The named rounds' availability, coin awards, and buzzer windows live in [round-rules.ts](lib/round-rules.ts).
 
 For phones on the same network during development, open the app using the computer's network address on the TV browser so the QR points to an address phones can reach. Use `npm run dev -- --hostname 0.0.0.0` when you want other devices on the local network to connect.
 

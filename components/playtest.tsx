@@ -14,12 +14,14 @@ export function Playtest() {
   const [test, setTest] = useState<PlaytestRoom>();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [mediaOnly, setMediaOnly] = useState(false);
 
   async function setUp(count: 3 | 4) {
     setBusy(true);
     setError("");
     try {
-      const created = await roomAction({ action: "create", name: "Player 1", settings: defaultSettings });
+      const settings = mediaOnly ? { ...defaultSettings, questionSet: "media" } : defaultSettings;
+      const created = await roomAction({ action: "create", name: "Player 1", settings });
       const { code } = created.room;
       if (!created.seat) throw new Error("Could not create the moderator seat.");
       const seats = [created.seat];
@@ -42,6 +44,10 @@ export function Playtest() {
         <Brand />
         <h1>Split-screen playtest</h1>
         <div className="playtest-actions" aria-label="Open a new test room">
+          <label className="playtest-media">
+            <input type="checkbox" checked={mediaOnly} disabled={busy} onChange={(event) => setMediaOnly(event.target.checked)} />
+            Media clues only
+          </label>
           <button className="secondary-button" disabled={busy} onClick={() => setUp(3)}>3 players</button>
           <button className="secondary-button" disabled={busy} onClick={() => setUp(4)}>4 players</button>
         </div>

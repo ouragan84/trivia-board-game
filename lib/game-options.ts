@@ -14,6 +14,7 @@ export type Difficulty = (typeof difficulties)[number];
 export type RoomSettings = {
   difficulty: Difficulty;
   themes: Theme[];
+  questionSet?: "media";
 };
 
 export const defaultSettings: RoomSettings = {
@@ -21,9 +22,23 @@ export const defaultSettings: RoomSettings = {
   themes: themes.map(({ id }) => id),
 };
 
-export const playerColors = ["#ff885d", "#9c8cff", "#f8d05a", "#70e5bb", "#ff9ed1", "#79d8ff"];
+export const playerColors = [
+  { name: "Coral", value: "#ff885d" },
+  { name: "Lavender", value: "#9c8cff" },
+  { name: "Gold", value: "#f8d05a" },
+  { name: "Mint", value: "#70e5bb" },
+  { name: "Pink", value: "#ff9ed1" },
+  { name: "Sky blue", value: "#79d8ff" },
+] as const;
+
+export type PlayerColor = (typeof playerColors)[number]["value"];
 export const boardLength = 16;
-export const rollDuration = 2500;
+export const dieFlightMs = 1080;
+export const boardStepMs = 225;
+
+export function rollDuration(steps: number) {
+  return dieFlightMs + steps * boardStepMs + 100;
+}
 
 export function normalizeCode(code: string) {
   return code.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 5);

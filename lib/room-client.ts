@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import type { RoomView, Seat } from "./room-view";
 import type { AnswerKey } from "./question-bank";
+import { roundRules } from "./round-rules";
 
 export async function roomAction(payload: Record<string, unknown>) {
   const response = await fetch("/api/rooms", {
@@ -55,13 +56,13 @@ export function useRoom(code: string) {
         } else {
           const next = data.room as RoomView;
           setRoom((previous) => previous?.code === next.code && previous.revision > next.revision ? previous : next);
+          setTime(typeof data.now === "number" ? data.now : Date.now());
           setError("");
         }
       } catch {
         if (controller.signal.aborted) return;
         setError("Reconnecting…");
       }
-      setTime(Date.now());
       timer = setTimeout(refresh, 400);
     }
 
@@ -72,5 +73,9 @@ export function useRoom(code: string) {
     };
   }, [code]);
 
-  return { room, error, setRoom, rolling: !!room?.roll && room.roll.endsAt > time };
+  const round = room?.roundType && roundRules[room.roundType];
+  const buzzerSeconds = room?.turn?.stage === "buzz" && round
+    ? Math.max(0, Math.ceil(Math.min(round.buzzerMs, room.turn.endsAt - time) / 1000))
+    : null;
+  return { room, error, setRoom, rolling: !!room?.roll && room.roll.endsAt > time, buzzerSeconds };
 }

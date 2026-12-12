@@ -8,6 +8,7 @@ Living design notes. Updated December 12, 2026.
 - The virtual die passes between players. Each roll moves the current player's token, and the landing space starts a question, event, or special action. Offer different boards over time, with trivia as the main activity on each.
 - Trivia earns coins. Players bank them between turns and must reach a shop to buy a power-up or trade coins for a trophy. Crossroads let the active player choose their direction. A board action that can boot another player is of interest, with its effect still open.
 - Use the [Aariz lobby](https://play.aariz.app/) as a reference for the moderator and player join flow. The moderator is always in the player lineup and also handles room controls.
+- Players can choose an available token color when creating or joining a room. Auto assigns a free color. Taken colors are shown as unavailable.
 - Spoken questions use the players' own words and a human ruling. Some spaces can use multiple choice. All-play spaces give the whole room an opportunity to answer, with the format determining how answers are checked.
 - Start with English. French is a later pass, with AI-assisted translation and review of clues, accepted answers, film titles, and wordplay.
 - Theme labels help players choose the sort of question they feel like answering. Use a flexible theme for each card. The overall deck can pull from many sources and subjects without inheriting their category lists.
@@ -19,7 +20,7 @@ Living design notes. Updated December 12, 2026.
 - Keep the fun in the room. Players look up, think, buzz when eligible, say their answers aloud, and react together. The phone should make the next action obvious.
 - Give everyone regular chances to contribute. A slower buzzer still gets the first shot on their own turn. Try occasional all-play moments if clean streaks leave the room quiet.
 - Make hosting feel like playing along. The moderator should follow the conversation and have their own turn. Aim for one obvious ruling when a human decision is needed. Give slower players time to think on their own turns and chances to earn rewards in accuracy-based events. Use the same difficulty setting for everyone in a room.
-- Make a miss feel like an opening for the room. Celebrate a good steal without taking already-earned points from the player who missed. This is a playtest suggestion for the basic round. Player-to-player events can explore small setbacks separately.
+- Make a miss feel like an opening for the room. A miss is free in **Turn & Steal**. In **Open Buzzer**, a wrong answer costs one coin when the player has a coin to lose.
 
 ## From lobby to final ranking
 
@@ -28,10 +29,10 @@ The die, movement, landing-space action, and handoff are the chosen structure. T
 1. **Start a room.** Pick a board, let everyone join on their phone, and show the turn order and trophy goal on the TV. The moderator plays in the turn order.
 2. **Roll and move.** The active player's phone offers **Roll**. If their token reaches a crossroad, the TV shows the branches and the phone offers the direction choice. Reaching a shop gives that player a chance to buy something or keep their coins.
 3. **Play the space.** A regular trivia space gives the active player first shot. An all-play space gives the room its own question. Most questions pay coins. An all-play event could occasionally award a power-up.
-4. **Show the result.** Reveal the answer and award on the TV, then pass the die. The game handles balances, purchases, and the handoff.
+4. **Show the payoff.** Reveal the answer and animate each player's coin pile from its starting balance to its new balance on the TV. Show the gain or loss beside the total, then let the moderator pass the die.
 5. **Finish and rank.** Show the winner and the complete ranking. The suggested order is trophies first, then leftover coins for players with equal trophies. The goal, finish timing, and exact ties remain open.
 
-## Spoken question
+## Turn & Steal
 
 1. The player whose turn it is chooses a theme and gets the first chance to answer the question aloud.
 2. A correct answer earns the turn reward and closes that question. The room gets a shot at the same question only after the turn player misses. Whether a pass also opens it is still open.
@@ -51,15 +52,17 @@ Each person can check their own spoken answer privately after they say it, leavi
 
 | Format | How it plays | Tradeoff |
 | --- | --- | --- |
-| **Turn first, one steal** | Give the featured player one spoken guess. If they miss, the TV cues the steal, the first eligible phone buzz claims the floor, and that player answers aloud. | Everyone gets protected turns. During a streak of correct answers, the rest of the room may go several turns without an action. |
-| **All-play sprint** | Show a short, approachable question or a picture simultaneously to everyone. One buzz gives the first shot at answering. Try it as an occasional board event. | Gives the whole room a shared moment. A frequent sprinter may dominate if this becomes the main format. |
+| **Turn & Steal** | Give the featured player one spoken guess, then open steals on a miss. A correct main answer earns 5 coins and a correct steal earns 3. | Everyone gets protected turns. During a streak of correct answers, the rest of the room may go several turns without an action. |
+| **Open Buzzer** | Everyone can buzz after seeing or hearing the clue. Each player has one spoken attempt. A wrong answer reopens the buzzers for the remaining players. | Everyone has a shot from the start. The one-coin miss cost makes blind buzzing less attractive. |
+| **Group Pick** | Everyone chooses an answer in the same time window. | Future multiple-choice round. Reward correctness across the table. |
+| **Split Pot** | The moderator divides an award for distinct correct contributions. | Saved for a multi-answer question where each contributor can add something new. |
 | **Second clue on a steal** | Add a short, clearer clue when a miss opens the floor. Everyone has something new to react to. | Useful when the room is stumped. The second clue needs to be written and timed so players have a chance to see it before buzzing. |
 | **Pair challenge** | Two players work out a short clue together, with one speaking for the pair. | Saved for later. It gives people a reason to talk across the table, though a loud teammate can do all the answering. |
 | **Several valid answers** | Players take turns naming different acceptable answers to one short prompt. A fixed small award per answer or a split reward is possible. | Saved for later. More voices get heard, with extra judgment calls for the moderator. |
 
 Example turn. Alex picks geography and guesses the wrong country. The TV flashes **Open to the room** and plays a short cue. Sam buzzes first, the TV shows Sam's name, and Sam says the answer. One ruling settles the steal, then the TV reveals the answer and shows the small award. On Alex's next turn, a correct answer would go straight to the reveal and full award. An all-play space can give the room its own quick question regardless of how Alex's turn went.
 
-Keep the earlier all-play **+100 correct and −50 incorrect** idea as a branch. A penalty could curb blind buzzing, but it can also make hesitant family members guess less. Try a plain miss with no deduction for the first comparison. With a moderator who sees the key, options include sitting out that question or having all eligible guesses committed before the key opens.
+Keep the earlier all-play **+100 correct and −50 incorrect** idea as a branch. The live playtest uses small awards and penalties. The moderator picks one named round type for the room. The live formats and tuning settings are in [round-rules.ts](lib/round-rules.ts). Use the same names to request changes or to enable or disable a format in future iterations.
 
 ## Spaces and power-ups
 
@@ -68,19 +71,19 @@ These are candidate spaces. Keep regular trivia the most common landing for the 
 | Space | What happens | How it is scored |
 | --- | --- | --- |
 | **Spoken trivia** | The turn player chooses a theme and answers aloud. A miss opens a steal. | A human checks the spoken answer. The turn reward is larger than the steal reward. |
-| **All-play multiple choice** | The TV shows a fresh prompt and choices. Everyone locks in one answer on their phone, then the TV reveals the result. Picture clues fit well here. | Score automatically and give every correct player the same small bonus. This gives slower players a way to earn points in all-play rounds. |
-| **All-play buzzer** | Everyone sees a fresh question. The first eligible player to buzz gets one spoken attempt. | Check one answer. Award a small bonus if it's right. A second attempt is a branch to test if rounds end too abruptly. |
+| **Group Pick** | The TV shows a fresh prompt and choices. Everyone locks in one answer on their phone, then the TV reveals the result. Picture clues fit well here. | Score automatically and give every correct player the same small bonus. This gives slower players a way to earn points in all-play rounds. |
+| **Open Buzzer** | Everyone sees a fresh question. The first eligible player to buzz gets one spoken attempt. A miss gives the other players another chance. | First correct answer earns 5 coins. A wrong answer costs 1 coin down to a floor of zero. |
 | **All-play for a power-up** | An occasional event gives the room a fresh question for a visible prize, such as a reroll. A buzzer version gives the first eligible player a spoken attempt. | Suggested as a special event. One correct answer awards the prize. Shops are the regular source of power-ups. |
 
 All-play can mean everyone participates simultaneously or everyone is eligible to claim the floor. Multiple choice handles simultaneous answers with automatic scoring. For a live spoken round, use the buzzer and give the first eligible player the floor. Keep simultaneous typed guesses as an earlier branch. The current preference is to answer aloud.
 
-### All-play buzzer proposal
+### Open Buzzer
 
-1. Show the full clue before making the buzzer live. For music, let everyone hear the opening clip first. A short TV cue makes it clear when phones can buzz.
-2. One player speaks and checks the answer privately. If they miss, show **Open again** and return the buzzer to the players who have yet to try. Keep the clue visible or replayable and the answer key off the TV.
-3. The first correct answer can close the question and earn the award. If nobody else buzzes or everyone has tried, reveal the answer and continue. The exact end rule and coin award are open.
+1. Show the clue, then let the moderator open the buzzers once everyone has seen or heard it. The TV shows the countdown.
+2. The first buzzer speaks and checks their answer privately. On a miss, show **Buzz again** for the players who have yet to try. Each opening lasts eight seconds. Keep the clue visible or replayable and the answer key off the TV during the attempts.
+3. Close on the first correct answer, no eligible players left, or an unclaimed eight-second window. Reveal the answer and settle the coins together. Award 5 coins to the winner and deduct 1 for each wrong attempt by a player who has a coin. No one goes below zero.
 
-For a four-person example, Jules buzzes and guesses wrong. Jules sits out the rest of that question. The remaining three phones can buzz again as soon as they see **Open again**. Sam gets it right, the TV shows the answer, and the room gets a fresh clue on the next question. One person gets the floor in each attempt, so the moderator never has a pile of free-text guesses to grade.
+For a four-person example, Jules buzzes and guesses wrong. Jules sits out the rest of that question. The remaining three phones can buzz again as soon as they see **Buzz again**. Sam gets it right and gains five coins. Jules's pile loses one coin if they started the question with a coin.
 
 Keep moderator point splitting as a different kind of round, where several distinct answers can earn credit. For a simultaneous round that gives slower players the same chance to score, let everyone pick a multiple-choice answer within a shared window and award by correctness. These two formats can coexist in a game.
 
@@ -97,13 +100,23 @@ Example. Maya rolls four and reaches a crossroad with 35 coins already banked. S
 
 ## Coins, trophies, and final ranking
 
-Coins carry over between turns. Spending them changes what a player can afford at their next shop visit. Trophies are the main measure of progress toward winning. The spoken turn pays **5 coins** for a correct featured answer or **3 coins** for a correct steal. All-play rewards, shop pricing, and stock are open. Try to place the shop so players with enough coins get a realistic chance to reach it.
+Coins carry over between turns. Spending them changes what a player can afford at their next shop visit. Trophies are the main measure of progress toward winning. Settle each question's coins together during the payoff. Other event rewards, shop pricing, and stock are open. Try to place the shop so players with enough coins get a realistic chance to reach it.
 
 - **Suggested ranking.** Sort by most trophies, then by most coins still held. Two trophies and 5 coins beat one trophy and 60 coins. At equal trophy and coin totals, players could share a rank, with a short tiebreaker question available if the group wants one winner.
 - **Suggested finish.** Reaching the trophy goal starts the end of the current rotation. Finish that rotation so everyone has had the same number of scheduled rolls, then rank all players. The person who reached the goal first can still be overtaken. An immediate trophy-goal finish or a set number of rotations are alternatives. A fixed length is useful to try if detours or die rolls make the trophy race drag.
 - **Separate speed recognition.** If the family wants a buzzer ranking, try showing the order after a round or a fastest-correct mention at the end. Compare whether a separate speed award makes the game more fun for fast players while leaving younger players time to think.
 
 Plain score and a single spendable score remain earlier scoring alternatives. The chosen direction is coins plus trophies.
+
+## Spoken playtest revision
+
+The last playtest exposed a problem with self-judging: the contestant could read the key and then claim they knew it. Separate answering from judging. Let the person who took the roll pick between two available themes on the TV and pass the dice after the payoff.
+
+Factile offers open spoken play and a first-buzzer mode. In both, the host scores the spoken answer. That makes the buzzer an optional way to decide who gets the floor while keeping the ruling the same. [Factile FAQ](https://www.playfactile.com/faq)
+
+The Party Quiz uses a dedicated host screen for spoken scoring and automatic checks for phone multiple choice. Those are useful roles to keep separate when mixing formats. Outsmarted ties categories to board spaces, which is a useful reference for later route decisions. [The Party Quiz FAQ](https://www.thepartyquiz.com/faq), [Outsmarted rules](https://es.outsmarted.com/pages/instructions)
+
+For a shout round, a moderator can let the table talk, open the reveal when ready, and award the result. Partial or shared awards are worth testing. Keep quick awards on one screen so the moderator can pay attention to the room.
 
 ## Board ideas saved for later
 
@@ -165,4 +178,8 @@ Suggested implementation for the in-game guarantee. Curate the bank before play 
 
 The first playable slice covers room creation and joining, the three-dimensional board and die, themed spoken questions, private rulings, steals, and coin awards. Shop purchases, power-up use, gameplay at crossroads or special spaces, additional boards, moderator handoff, and final trophy ranking remain design work.
 
-The Playtest screen creates a room with the TV and three or four phone controllers side by side. The die travels across the scene, bounces, and settles with the room's rolled value facing up. The pond, roll pad, and shop path are part of the board art.
+The Playtest screen creates a room with the TV and three or four phone controllers side by side. Its **Media clues only** option makes the picture and music cards easy to reach. The die travels across the scene, bounces, and settles with the room's rolled value facing up. The token uses the same 225 ms per space on every roll. The pond, roll pad, and shop path are part of the board art.
+
+Both dice contribute to movement. The prototype adds their values and animates each space at the same pace. The effect and movement value of a special face, and the effects of board spaces, are still open.
+
+It is okay to mix round formats within one game. The TV and phones should always show which action comes next. For spoken rounds, the player who guesses should be able to stay in suspense and react with the room. Who judges when the moderator wants to steal is open. A moderator who sees the key could sit out that question's steal, or someone else could judge.

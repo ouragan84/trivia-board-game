@@ -5,7 +5,10 @@ import { useEffect, useState } from "react";
 import QRCode from "qrcode";
 import { BoardScene } from "./board-scene";
 import { Brand } from "./brand";
+import { CoinPayoff } from "./coin-payoff";
 import { useRoom } from "@/lib/room-client";
+import { roundRules } from "@/lib/round-rules";
+import { themes } from "@/lib/game-options";
 
 export function TvRoom({ code }: { code: string }) {
   const connection = useRoom(code);
@@ -14,7 +17,7 @@ export function TvRoom({ code }: { code: string }) {
 
 export function TvDisplay({
   code,
-  connection: { room, error, rolling },
+  connection: { room, error, rolling, buzzerSeconds },
   embedded = false,
 }: {
   code: string;
@@ -55,61 +58,81 @@ export function TvDisplay({
   }
 
   return (
-    <div className={embedded ? "tv-page" : "page tv-page"}>
+    <div className={embedded ? "tv-page" : "page tv-page tv-full"}>
       {!embedded && <header className="topbar"><Brand /><span className="room-tag">{code}</span></header>}
       <div className="tv-layout">
-        <section className="tv-stage">
-          <div className="tv-heading">
-            <span>{turn ? "Trivia" : room.previewStarted ? "Board preview" : "Lobby"}</span>
-            <h1 aria-live="polite">
-              {!turn && !room.previewStarted ? "Join the room" : rolling ? "Rolling…" : `${active?.name ?? "Next player"}’s turn`}
-            </h1>
-          </div>
-          <BoardScene players={room.players} roll={room.roll} />
-          {room.roll && !rolling && <output className="tv-result">Rolled {room.roll.value}</output>}
-          {turn && "prompt" in turn && (
-            <article className={`question-overlay ${image ? "has-image" : ""}`}>
-              <div>
-                <p className="question-state" role="status">
-                  {turn.stage === "buzz" ? "Buzz now" : turn.stage === "answer" ? `${speaker}, say your answer`
-                    : turn.stage === "check" ? "Checking the answer…" : winner ? `${winner.name} +${turn.coins} coins` : "Answer"}
-                </p>
-                <h2>{turn.stage === "reveal" ? turn.key.answer : turn.prompt}</h2>
-                {turn.stage === "reveal" && turn.key.explanation && <p>{turn.key.explanation}</p>}
-                {audio && (
-                  <figure className="question-audio">
-                    <audio key={audio.url} controls preload="none" src={audio.url} aria-label="Play the music clue" />
-                    {turn.stage === "reveal" && turn.key.audio?.credit && <figcaption>
-                      <a href={turn.key.audio.sourceUrl} target="_blank" rel="noreferrer">{turn.key.audio.credit}</a>
+        <div className={turn?.stage === "reveal" ? "tv-content has-payoff" : "tv-content"}>
+          <section className="tv-stage">
+            <div className="tv-heading">
+              <span>{room.roundType ? roundRules[room.roundType].name : room.previewStarted ? "Board preview" : "Lobby"}</span>
+              <h1 aria-live="polite">
+                {!turn && !room.previewStarted ? "Join the room" : rolling ? "Rolling…"
+                  : room.roundType === "open-buzzer" && turn && "prompt" in turn ? "Everyone plays"
+                  : `${active?.name ?? "Next player"}’s turn`}
+              </h1>
+            </div>
+            <BoardScene players={room.players} roll={room.roll} />
+            {room.roll && !rolling && <output className="tv-result">{room.roll.faces.join(" + ")} = {room.roll.value}</output>}
+            {turn?.stage === "theme" && !rolling && turn.choices.length > 0 && (
+              <div className="tv-theme-options" aria-label="Theme choices">
+                {turn.choices.map((id) => {
+                  const theme = themes.find((item) => item.id === id);
+                  return theme && <span key={id} style={{ borderColor: theme.color }}>{theme.name}</span>;
+                })}
+              </div>
+            )}
+            {turn && "prompt" in turn && (
+              <article className={`question-overlay ${image ? "has-image" : ""}`}>
+                <div>
+                  <div className="question-status">
+                    <p className="question-state" role="status">
+                      {turn.stage === "buzz" ? (turn.reopened ? "Buzz again" : "Buzz now")
+                        : turn.stage === "ready" ? (audio ? "Listen first" : "Get ready")
+                        : turn.stage === "answer" ? `${speaker}, say your answer`
+                        : turn.stage === "check" ? "Checking the answer…" : winner ? `${winner.name} +${turn.coins} coins` : "Answer"}
+                    </p>
+                    {buzzerSeconds !== null && (
+                      <span className="buzz-timer" role="timer" aria-label={`${buzzerSeconds} seconds left`}>{buzzerSeconds}s</span>
+                    )}
+                  </div>
+                  <h2>{turn.stage === "reveal" ? turn.key.answer : turn.prompt}</h2>
+                  {turn.stage === "reveal" && turn.key.explanation && <p>{turn.key.explanation}</p>}
+                  {audio && (
+                    <figure className="question-audio">
+                      <audio key={audio.url} controls preload="none" src={audio.url} aria-label="Play the music clue" />
+                      {turn.stage === "reveal" && turn.key.audio?.credit && <figcaption>
+                        <a href={turn.key.audio.sourceUrl} target="_blank" rel="noreferrer">{turn.key.audio.credit}</a>
+                      </figcaption>}
+                    </figure>
+                  )}
+                </div>
+                {image && (
+                  <figure>
+                    <img src={image.url} alt={image.alt} />
+                    {turn.stage === "reveal" && turn.key.image?.credit && <figcaption>
+                      <a href={turn.key.image.sourceUrl} target="_blank" rel="noreferrer">{turn.key.image.credit}</a>
                     </figcaption>}
                   </figure>
                 )}
-              </div>
-              {image && (
-                <figure>
-                  <img src={image.url} alt={image.alt} />
-                  {turn.stage === "reveal" && turn.key.image?.credit && <figcaption>
-                    <a href={turn.key.image.sourceUrl} target="_blank" rel="noreferrer">{turn.key.image.credit}</a>
-                  </figcaption>}
-                </figure>
-              )}
-            </article>
-          )}
-        </section>
+              </article>
+            )}
+          </section>
+          {turn?.stage === "reveal" && <CoinPayoff players={room.players} changes={turn.coinChanges} />}
+        </div>
         <aside className="tv-sidebar">
           {!embedded && <section className="join-instructions">
             {qr && <img className="room-qr" src={qr} width={160} height={160} alt="Scan to join on your phone" />}
             <span>Room code</span>
             <strong>{code}</strong>
           </section>}
-          <ul className="seat-list" aria-label="Players">
+          {turn?.stage !== "reveal" && <ul className="seat-list" aria-label="Players">
             {room.players.map((player) => (
               <li key={player.id} className={active?.id === player.id && (room.previewStarted || turn) ? "active-seat" : ""}>
-                <i style={{ background: player.color }} aria-hidden="true" />{player.name}
+                <i className="seat-avatar" style={{ background: player.color }} aria-hidden="true">{player.name.slice(0, 1).toUpperCase()}</i>{player.name}
                 {turn && <span className="seat-coins" aria-label={`${player.coins} coins`}>{player.coins}</span>}
               </li>
             ))}
-          </ul>
+          </ul>}
         </aside>
       </div>
       {error && <p className="error" role="alert">{error}</p>}
