@@ -87,7 +87,6 @@ export function TvDisplay({
                   <div className="question-status">
                     <p className="question-state" role="status">
                       {turn.stage === "buzz" ? (turn.reopened ? "Buzz again" : "Buzz now")
-                        : turn.stage === "ready" ? (audio ? "Listen first" : "Get ready")
                         : turn.stage === "answer" ? `${speaker}, say your answer`
                         : turn.stage === "check" ? "Checking the answer…" : winner ? `${winner.name} +${turn.coins} coins` : "Answer"}
                     </p>
@@ -99,7 +98,8 @@ export function TvDisplay({
                   {turn.stage === "reveal" && turn.key.explanation && <p>{turn.key.explanation}</p>}
                   {audio && (
                     <figure className="question-audio">
-                      <audio key={audio.url} controls preload="none" src={audio.url} aria-label="Play the music clue" />
+                      <audio key={audio.url} controls autoPlay={turn.stage !== "reveal"} preload="auto"
+                        src={audio.url} aria-label="Play the audio clue" />
                       {turn.stage === "reveal" && turn.key.audio?.credit && <figcaption>
                         <a href={turn.key.audio.sourceUrl} target="_blank" rel="noreferrer">{turn.key.audio.credit}</a>
                       </figcaption>}

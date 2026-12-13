@@ -101,5 +101,63 @@
       "credit": "Traditional melody · Game Night recording",
       "sourceUrl": "https://fr.wikisource.org/wiki/Fr%C3%A8re_Jacques"
     }
+  },
+  {
+    "id": "visual-film-silent-star",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who is the silent-film star on the left?",
+    "answer": "Charlie Chaplin",
+    "acceptedAnswers": ["Chaplin", "Charles Chaplin"],
+    "explanation": "Chaplin stars as the Tramp opposite Jackie Coogan in The Kid (1921).",
+    "clueImage": {
+      "url": "/clues/frame-02.jpg",
+      "alt": "Outside a brick building, a man in a bowler hat stands to the left of a boy in a flat cap.",
+      "credit": "First National Pictures, Wikimedia Commons · Public domain in the U.S.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kid_(1921)_-_8.jpg"
+    }
+  },
+  {
+    "id": "visual-history-giza-monument",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Name this Egyptian monument.",
+    "answer": "The Great Sphinx of Giza",
+    "acceptedAnswers": ["The Sphinx", "Great Sphinx", "Sphinx of Giza"],
+    "explanation": "The sculpture has a human head and a lion’s body.",
+    "clueImage": {
+      "url": "/clues/landmark-01.jpg",
+      "alt": "A large weathered stone statue with the head of a person and the body of a reclining lion.",
+      "credit": "Jane Hamrin, Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sphinx_in_Giza.jpeg"
+    }
+  },
+  {
+    "id": "visual-science-planet-storm",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "This giant storm is on which planet?",
+    "answer": "Jupiter",
+    "explanation": "The oval storm is the Great Red Spot, photographed here by the Juno spacecraft.",
+    "clueImage": {
+      "url": "/clues/space-01.jpg",
+      "alt": "A red oval storm surrounded by swirling stripes of beige and orange clouds.",
+      "credit": "NASA/JPL-Caltech/SwRI/MSSS · Image processing by Kevin M. Gill · CC BY · Resized",
+      "sourceUrl": "https://science.nasa.gov/photojournal/the-great-red-spot/"
+    }
+  },
+  {
+    "id": "audio-choral-finale",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "What is the common name of this melody from Beethoven’s Ninth Symphony?",
+    "answer": "Ode to Joy",
+    "acceptedAnswers": ["An die Freude", "Hymn to Joy"],
+    "explanation": "Beethoven used the theme in the symphony’s final movement, set to words from Friedrich Schiller’s poem.",
+    "clueAudio": {
+      "url": "/clues/audio-03.wav",
+      "credit": "Ludwig van Beethoven · Game Night recording",
+      "sourceUrl": "https://www.esm.rochester.edu/beethoven/symphony-no-9/"
+    }
   }
 ]

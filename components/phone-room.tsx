@@ -80,17 +80,6 @@ export function PhoneController({
         </>
       );
     }
-    if (turn.stage === "ready") {
-      return (
-        <><h1>{turn.clueAudio ? "Listen to the clip" : "Look at the TV"}</h1>
-          {player.isHost && (
-            <button className="primary-button" onClick={() => perform("open-buzzers")} disabled={busy}>
-              Open buzzers
-            </button>
-          )}
-        </>
-      );
-    }
     if (turn.stage === "buzz") {
       return turn.eligible.includes(player.id) ? (
         <><h1>{turn.reopened ? "Buzz again" : "Buzz now"}</h1>

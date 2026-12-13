@@ -37,7 +37,6 @@ export type RoomView = {
 export type TriviaTurn =
   | { stage: "roll" }
   | { stage: "theme"; choices: Theme[] }
-  | (PublicClue & { stage: "ready" })
   | (PublicClue & { stage: "answer" | "check"; judgeId: string; stealing: boolean })
   | (PublicClue & { stage: "buzz"; eligible: string[]; endsAt: number; reopened: boolean })
   | { stage: "reveal"; prompt: string; key: AnswerKey; winnerId: string | null; coins: number; coinChanges: CoinChange[] };

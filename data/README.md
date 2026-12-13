@@ -8,7 +8,7 @@ The game uses its own copy of the question bank stored in this repository. Games
 
 `original-questions.json` is the game's hand-authored spoken deck. Review each prompt for a single intended answer and give enough context for it to make sense when read aloud. Add common pronunciations, titles, names, or units to `acceptedAnswers` when they convey the same answer.
 
-`media-questions.json` adds flags, country maps, a film still, and melody clips to the spoken deck. `clueImage` and `clueAudio` point to locally served files with neutral filenames. Their public clue contains only the URL and, for images, an answer-free description. The credit and its source link appear at the reveal. The maps, flags, and frame use the sources credited on their cards. The audio files are Game Night's synthesized clips of the melodies named in the reveal.
+`media-questions.json` adds flags, country maps, film stills, landmarks, space photography, and melody clips to the spoken deck. `clueImage` and `clueAudio` point to locally served files with neutral filenames. The public clue contains the URL and, for images, an answer-free description. The credit and its source link appear at the reveal. The audio files are Game Night's synthesized clips of the melodies named in the reveal.
 
 Add optional `explanation` text for the answer reveal. An optional `image` contains `url`, `alt`, and, when available, `credit`, `licenseUrl`, and `sourceUrl`. Use an image on the reveal if it would give the answer away. The app shares reveal media with the TV after the ruling.
 

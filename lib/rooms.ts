@@ -143,9 +143,11 @@ export function chooseQuestion(room: Room, player: PlayerView, theme: string) {
   room.used.add(card.id);
   room.attempts.clear();
   room.pendingPenalties.clear();
-  room.view.turn = room.view.roundType === "open-buzzer"
-    ? { stage: "ready", ...getClue(card) }
-    : { stage: "answer", ...getClue(card), judgeId: player.id, stealing: false };
+  if (room.view.roundType === "open-buzzer") {
+    openBuzzers(room);
+  } else {
+    room.view.turn = { stage: "answer", ...getClue(card), judgeId: player.id, stealing: false };
+  }
   return true;
 }
 
@@ -188,12 +190,6 @@ function openBuzzers(room: Room) {
     reopened: room.attempts.size > 0,
     endsAt: Date.now() + roundRules[roundType].buzzerMs,
   };
-}
-
-export function startBuzzerWindow(room: Room, player: PlayerView) {
-  if (!player.isHost || room.view.turn?.stage !== "ready") return false;
-  openBuzzers(room);
-  return true;
 }
 
 export function ruleOnAnswer(room: Room, player: PlayerView, correct: boolean) {

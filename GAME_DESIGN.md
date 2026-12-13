@@ -45,7 +45,7 @@ Each person can check their own spoken answer privately after they say it, leavi
 
 - Use the same TV cues in spoken trivia, steals, and all-play buzzer rounds. **[Name], say your answer** tells one person to talk. **Buzz now** opens the floor to eligible players. Show the buzzer winner's name and use a short sound as well as the text.
 - Give the player one obvious action at a time. Say an answer aloud, tap the large buzzer when it opens, or pick a pictured choice. Use the same words on the TV and phone. Keep the prompt to a short sentence and try read-aloud for younger players.
-- Start all-play buzzers after everyone has had a chance to see or hear the full question. The TV can show the first buzzer and optionally the buzz order after the reveal. A fastest-correct award is an idea for the results screen. Keep trophy ranking tied to trophies and coins in the first scoring proposal.
+- Open the all-play buzzers as soon as the clue appears. The TV can show the first buzzer and optionally the buzz order after the reveal. A fastest-correct award is an idea for the results screen. Keep trophy ranking tied to trophies and coins in the first scoring proposal.
 - Let younger players earn coins from all-play multiple choice by getting the answer right at their own pace within the round. Use readable text and distinct pictures or labels. The app scores these rounds automatically.
 
 ## Round formats and alternatives
@@ -53,7 +53,7 @@ Each person can check their own spoken answer privately after they say it, leavi
 | Format | How it plays | Tradeoff |
 | --- | --- | --- |
 | **Turn & Steal** | Give the featured player one spoken guess, then open steals on a miss. A correct main answer earns 5 coins and a correct steal earns 3. | Everyone gets protected turns. During a streak of correct answers, the rest of the room may go several turns without an action. |
-| **Open Buzzer** | Everyone can buzz after seeing or hearing the clue. Each player has one spoken attempt. A wrong answer reopens the buzzers for the remaining players. | Everyone has a shot from the start. The one-coin miss cost makes blind buzzing less attractive. |
+| **Open Buzzer** | Everyone can buzz as soon as the clue appears. Each player has one spoken attempt. A wrong answer reopens the buzzers for the remaining players. | Everyone has a shot from the start. The one-coin miss cost makes blind buzzing less attractive. |
 | **Group Pick** | Everyone chooses an answer in the same time window. | Future multiple-choice round. Reward correctness across the table. |
 | **Split Pot** | The moderator divides an award for distinct correct contributions. | Saved for a multi-answer question where each contributor can add something new. |
 | **Second clue on a steal** | Add a short, clearer clue when a miss opens the floor. Everyone has something new to react to. | Useful when the room is stumped. The second clue needs to be written and timed so players have a chance to see it before buzzing. |
@@ -79,7 +79,7 @@ All-play can mean everyone participates simultaneously or everyone is eligible t
 
 ### Open Buzzer
 
-1. Show the clue, then let the moderator open the buzzers once everyone has seen or heard it. The TV shows the countdown.
+1. Show the clue and open the buzzers together. The TV shows the countdown and plays audio clues automatically where the browser allows it. The TV player also has a Play control.
 2. The first buzzer speaks and checks their answer privately. On a miss, show **Buzz again** for the players who have yet to try. Each opening lasts eight seconds. Keep the clue visible or replayable and the answer key off the TV during the attempts.
 3. Close on the first correct answer, no eligible players left, or an unclaimed eight-second window. Reveal the answer and settle the coins together. Award 5 coins to the winner and deduct 1 for each wrong attempt by a player who has a coin. No one goes below zero.
 

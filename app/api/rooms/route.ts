@@ -10,7 +10,7 @@ import {
 } from "@/lib/game-options";
 import {
   addSeat, advanceTurn, buzz, checkAnswer, chooseQuestion, createRoom, findSeat, getRoom,
-  rollBoardPreview, rollForTrivia, ruleOnAnswer, startBuzzerWindow, startTrivia,
+  rollBoardPreview, rollForTrivia, ruleOnAnswer, startTrivia,
 } from "@/lib/rooms";
 import { isRoundType, roundRules } from "@/lib/round-rules";
 
@@ -105,8 +105,6 @@ export async function POST(request: NextRequest) {
     if (!("correct" in body) || typeof body.correct !== "boolean" || !ruleOnAnswer(room, player, body.correct)) {
       return error("This answer is unavailable for your ruling.", 409);
     }
-  } else if (action === "open-buzzers") {
-    if (!startBuzzerWindow(room, player)) return error("Wait for the moderator to open buzzers.", 409);
   } else if (action === "buzz") {
     if (!buzz(room, player)) return error("The floor has already been claimed.", 409);
   } else if (action === "next") {
