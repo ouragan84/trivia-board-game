@@ -14,7 +14,7 @@ type QuestionMedia = {
 };
 
 export type QuestionImage = QuestionMedia & { alt: string };
-export type QuestionAudio = QuestionMedia;
+export type QuestionAudio = QuestionMedia & { recording?: boolean; startSeconds?: number; clipSeconds?: number };
 
 export type AnswerKey = {
   answer: string;
@@ -40,7 +40,8 @@ export type Question = AnswerKey & {
 const decks: Record<RoundType, Question[]> = {
   "shout-out": [...original, ...reviewed],
   "picture-this": media.filter((card) => card.clueImage),
-  "name-that-tune": media.filter((card) => card.clueAudio),
+  "name-that-tune": (media as Question[]).filter((card) => card.clueAudio?.recording)
+    .map((card) => ({ ...card, theme: "music" })),
   "quick-picks": choices,
   "closest-to": estimates,
 };
@@ -79,6 +80,6 @@ export function getClue(question: Question) {
   return {
     prompt: question.prompt,
     clueImage: image && { url: image.url, alt: image.alt },
-    clueAudio: audio && { url: audio.url },
+    clueAudio: audio && { url: audio.url, startSeconds: audio.startSeconds, clipSeconds: audio.clipSeconds },
   };
 }

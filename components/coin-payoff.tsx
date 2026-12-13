@@ -1,88 +1,124 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import type { CoinChange, PlayerView } from "@/lib/room-view";
+import { useLayoutEffect, useRef, useState, type CSSProperties, type RefObject } from "react";
+import { maxCoins } from "@/lib/game-options";
+import type { PlayerView, RoundAward } from "@/lib/room-view";
 
-const coinsPerStack = 6;
-const maxDiscs = 3 * coinsPerStack;
+const coinsPerStack = 7;
+const stackPitch = 22;
+const flightTime = 560;
+const stagger = 122;
 const maxFlights = 8;
-const leadIn = 150;
-const flightTime = 390;
-const stagger = 100;
 
 function coinPosition(index: number) {
   return {
-    left: Math.floor(index / coinsPerStack) * 27,
-    bottom: (index % coinsPerStack) * 6 + 1,
+    left: Math.floor(index / coinsPerStack) * stackPitch,
+    bottom: (index % coinsPerStack) * 4 + 1,
   };
 }
 
-export function CoinPayoff({ players, changes }: { players: PlayerView[]; changes: CoinChange[] }) {
-  const [elapsed, setElapsed] = useState(0);
-  const flights = Math.min(maxFlights, Math.max(0, ...changes.map(({ before, after }) => Math.abs(after - before))));
-  const duration = leadIn + Math.max(0, flights - 1) * stagger + flightTime;
+export function TrophyMark({ image }: { image?: string }) {
+  return image
+    ? <img className="trophy-mark" src={image} alt="" />
+    : <span className="trophy-mark trophy-fallback" aria-hidden="true">🏆</span>;
+}
 
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setElapsed(duration);
-      return;
-    }
-    const start = performance.now();
+export function PlayerPiles({ players, activeId, awards, source, trophy }: {
+  players: PlayerView[];
+  activeId?: string;
+  awards?: RoundAward[];
+  source: RefObject<HTMLElement | null>;
+  trophy?: string;
+}) {
+  return (
+    <ul className="tv-piles" aria-label="Player scores">
+      {players.map((player) => {
+        const award = awards?.find(({ playerId }) => playerId === player.id);
+        return (
+          <li key={player.id} className={`tv-pile ${player.connected ? "" : "seat-offline"}`}
+            data-active={player.id === activeId}
+            data-winner={award?.placement === 1}
+            style={{ "--player-color": player.color } as CSSProperties}>
+            <div className="pile-name">
+              <i className="pile-avatar" aria-hidden="true" style={{ background: player.color }}>
+                {player.name.slice(0, 1).toUpperCase()}
+              </i>
+              <strong>{player.name}</strong>
+            </div>
+            <div className="pile-totals">
+              <CoinStack coins={player.coins} source={source} />
+              <div className="pile-trophies" aria-label={`${player.trophies} trophies`}>
+                <TrophyMark image={trophy} />
+                <b key={player.trophies} className="trophy-pop">{player.trophies}</b>
+              </div>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+function CoinStack({ coins, source }: { coins: number; source: RefObject<HTMLElement | null> }) {
+  const slot = useRef<HTMLDivElement>(null);
+  const previous = useRef(coins);
+  const [motion, setMotion] = useState<{ from: number; to: number; dx: number; dy: number; id: number }>();
+  const [elapsed, setElapsed] = useState(0);
+  const delta = motion ? motion.to - motion.from : 0;
+  const arrivals = Math.min(Math.abs(delta), maxFlights);
+  const start = delta > 0 ? flightTime : 0;
+  const completed = Math.max(0, Math.min(arrivals, 1 + Math.floor((elapsed - start) / stagger)));
+  const visible = motion && completed < arrivals ? motion.from + Math.sign(delta) * completed : coins;
+
+  useLayoutEffect(() => {
+    const from = previous.current;
+    previous.current = coins;
+    const destination = slot.current?.getBoundingClientRect();
+    if (!destination || from === coins || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const origin = source.current?.getBoundingClientRect();
+    const id = performance.now();
+    const duration = flightTime + (Math.min(Math.abs(coins - from), maxFlights) - 1) * stagger;
+    setElapsed(0);
+    setMotion({
+      from, to: coins, id,
+      dx: origin ? origin.left + origin.width * 0.52 - destination.left : 65,
+      dy: origin ? origin.top + origin.height * 0.46 - destination.bottom : -90,
+    });
     let frame: number;
     const tick = (time: number) => {
-      setElapsed(Math.min(duration, time - start));
-      if (time - start < duration) frame = requestAnimationFrame(tick);
+      const passed = time - id;
+      if (passed >= duration) {
+        setMotion(undefined);
+        return;
+      }
+      setElapsed(passed);
+      frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, [duration]);
+  }, [coins, source]);
 
   return (
-    <section className="coin-payoff" aria-label="Coin payoff">
-      <h2>Coin payoff</h2>
-      <ul className="coin-piles">
-        {changes.map(({ playerId, before, after }) => {
-          const player = players.find(({ id }) => id === playerId);
-          if (!player) return null;
-          const change = after - before;
-          const gaining = change > 0;
-          const flightCount = Math.min(Math.abs(change), maxFlights);
-          const firstUpdate = leadIn + (gaining ? flightTime : 0);
-          const completed = Math.max(0, Math.min(flightCount, 1 + Math.floor((elapsed - firstUpdate) / stagger)));
-          const visible = completed === flightCount ? after : before + Math.sign(change) * completed;
-          const stackSlots = Math.min(maxDiscs, Math.max(before, after));
+    <div className="pile-count">
+      <div className="coin-stack" ref={slot} aria-hidden="true">
+        {Array.from({ length: Math.min(maxCoins, visible) }, (_, index) => (
+          <span className="coin-disc" key={index} style={coinPosition(index)} />
+        ))}
+        {motion && Array.from({ length: arrivals }, (_, index) => {
+          const pos = coinPosition(delta > 0 ? motion.from + index : motion.from - 1 - index);
           return (
-            <li key={playerId} aria-label={`${player.name}, ${before} to ${after} coins`}>
-              <span className="pile-name">
-                <i className="pile-avatar" aria-hidden="true" style={{ background: player.color }}>
-                  {player.name.slice(0, 1).toUpperCase()}
-                </i>{player.name}
-              </span>
-              <div className="pile-count" aria-hidden="true">
-                <div className="coin-stack" style={{ width: Math.max(1, Math.ceil(stackSlots / coinsPerStack)) * 27 + 6 }}>
-                  {Array.from({ length: Math.min(visible, maxDiscs) }, (_, index) => (
-                    <span className="coin-disc" key={index} style={coinPosition(index)} />
-                  ))}
-                  {Array.from({ length: flightCount }, (_, index) => (
-                    <span key={`moving-${index}`} className={`coin-disc flying-coin ${gaining ? "coin-in" : "coin-out"}`}
-                      style={{
-                        ...coinPosition(Math.min(maxDiscs - 1, gaining ? before + index : before - 1 - index)),
-                        animationDelay: `${leadIn + index * stagger}ms`,
-                        animationDuration: `${flightTime}ms`,
-                      }} />
-                  ))}
-                </div>
-                <div className="pile-balance">
-                  <strong>{visible} {visible === 1 ? "coin" : "coins"}</strong>
-                  {change !== 0 && <small className={gaining ? "coin-gain" : "coin-loss"}>
-                    {Math.abs(change)} {gaining ? "earned" : "lost"}
-                  </small>}
-                </div>
-              </div>
-            </li>
+            <span className={`coin-disc flying-coin ${delta > 0 ? "coin-in" : "coin-out"}`}
+              key={`${motion.id}-${index}`} style={{
+                ...pos,
+                "--flight-x": `${motion.dx - pos.left - 12}px`,
+                "--flight-y": `${motion.dy + pos.bottom + 5}px`,
+                animationDelay: `${index * stagger}ms`,
+                animationDuration: `${flightTime}ms`,
+              } as CSSProperties} />
           );
         })}
-      </ul>
-    </section>
+      </div>
+      <strong className="pile-balance" aria-label={`${coins} coins`}>{visible}</strong>
+    </div>
   );
 }

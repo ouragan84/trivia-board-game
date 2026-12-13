@@ -114,7 +114,8 @@ export async function POST(request: NextRequest) {
       return error("That shop action is unavailable.", 409);
     }
   } else if (action === "reveal") {
-    if (!revealShout(room, player)) return error("The moderator can reveal an open spoken question.", 409);
+    const skip = "skip" in body && body.skip === true;
+    if (!revealShout(room, player, skip)) return error("The moderator can reveal an open spoken question.", 409);
   } else if (action === "award") {
     const ids = "ids" in body ? body.ids : undefined;
     if (!Array.isArray(ids) || !ids.every((id) => typeof id === "string") || !awardShout(room, player, ids)) {

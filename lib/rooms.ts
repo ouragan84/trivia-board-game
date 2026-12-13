@@ -6,7 +6,7 @@ import {
 } from "./game-options";
 import { getAnswer, getClue, markQuestionUsed, questionPool, questionThemes, type Question } from "./question-bank";
 import { canSkipTurn, type GuessResult, type PlayerView, type RoomView, type Seat } from "./room-view";
-import { isSpokenRound, phoneRoundMs, roundTypes, shoutCoins } from "./round-rules";
+import { isSpokenRound, roundRules, roundTypes, shoutCoins } from "./round-rules";
 
 type Room = {
   view: RoomView;
@@ -52,6 +52,10 @@ export function getRoom(code: string, tokens: string[] = []) {
   }
   if ((turn?.stage === "picks" || turn?.stage === "estimate") && now >= turn.endsAt) {
     scorePhoneRound(room);
+    room.view.revision++;
+  }
+  if (turn?.stage === "shout" && now >= turn.endsAt) {
+    settle(room, new Map());
     room.view.revision++;
   }
   return room;
@@ -179,7 +183,7 @@ function move(room: Room, player: PlayerView, faces: [number, number], steps: nu
   } else if (segment.steps > 0) {
     room.view.turn = { stage: "fork", exits: boardExits(segment.tile), steps: segment.steps };
   } else {
-    pickRound(room);
+    pickThemes(room);
   }
 }
 
@@ -222,21 +226,24 @@ export function visitShop(room: Room, player: PlayerView, buy: boolean) {
   return true;
 }
 
-function pickRound(room: Room) {
+function pickThemes(room: Room) {
   const { settings } = room.view;
-  const available = roundTypes.map((type) => ({ type, themes: questionThemes(type, settings, room.used) }))
-    .filter((round) => round.themes.length > 0);
-  const [round] = sample(available, 1);
-  room.view.roundType = round?.type ?? null;
-  room.view.turn = { stage: "theme", choices: round ? sample(round.themes, 2) : [] };
+  const available = new Set(roundTypes.flatMap((type) => questionThemes(type, settings, room.used)));
+  room.view.roundType = null;
+  room.view.turn = { stage: "theme", choices: sample(settings.themes.filter((theme) => available.has(theme)), 2) };
 }
 
 export function chooseQuestion(room: Room, player: PlayerView, theme: string) {
-  const { turn, roundType, settings } = room.view;
-  if (turn?.stage !== "theme" || !roundType || !turn.choices.some((choice) => choice === theme)
+  const { turn, settings } = room.view;
+  if (turn?.stage !== "theme" || !turn.choices.some((choice) => choice === theme)
       || !canActOnBoard(room, player)) return false;
-  const [card] = sample(questionPool(roundType, settings, room.used).filter((item) => item.theme === theme), 1);
-  if (!card) return false;
+  const pools = roundTypes.map((type) => ({
+    type, cards: questionPool(type, settings, room.used).filter((item) => item.theme === theme),
+  })).filter(({ cards }) => cards.length > 0);
+  const [pool] = sample(pools, 1);
+  if (!pool) return false;
+  const [card] = sample(pool.cards, 1);
+  room.view.roundType = pool.type;
   room.question = card;
   markQuestionUsed(room.used, card);
   room.guesses.clear();
@@ -249,21 +256,28 @@ function showQuestion(room: Room) {
   const { question } = room;
   if (!roundType || !question) return;
   const clue = getClue(question);
+  const endsAt = Date.now() + roundRules[roundType].durationMs;
   if (isSpokenRound(roundType)) {
-    room.view.turn = { stage: "shout", ...clue };
+    room.view.turn = { stage: "shout", ...clue, endsAt };
   } else if (roundType === "closest-to") {
-    room.view.turn = { stage: "estimate", ...clue, unit: question.unit ?? "", submitted: [], endsAt: Date.now() + phoneRoundMs };
+    room.view.turn = { stage: "estimate", ...clue, unit: question.unit ?? "", submitted: [], endsAt };
   } else if (question.choices) {
     room.view.turn = {
       stage: "picks", ...clue, choices: sample(question.choices, question.choices.length),
-      submitted: [], endsAt: Date.now() + phoneRoundMs,
+      submitted: [], endsAt,
     };
   }
 }
 
-export function revealShout(room: Room, player: PlayerView) {
-  if (room.view.moderatorId !== player.id || room.view.turn?.stage !== "shout" || !room.question) return false;
-  room.view.turn = { stage: "award", prompt: room.question.prompt, key: getAnswer(room.question) };
+export function revealShout(room: Room, player: PlayerView, skip = false) {
+  const { turn, roundType, moderatorId } = room.view;
+  if (moderatorId !== player.id || turn?.stage !== "shout" || !room.question || Date.now() >= turn.endsAt) return false;
+  if (skip) {
+    if (roundType !== "shout-out") return false;
+    settle(room, new Map());
+  } else {
+    room.view.turn = { stage: "award", prompt: room.question.prompt, key: getAnswer(room.question) };
+  }
   return true;
 }
 
@@ -301,20 +315,24 @@ function scorePhoneRound(room: Room) {
       .sort((a, b) => a.distance - b.distance);
     const first = ordered.filter(({ distance }) => distance === ordered[0]?.distance);
     const awards = new Map(first.map(({ playerId }) => [playerId, shoutCoins(first.length)]));
+    const second = new Set<string>();
     if (first.length === 1 && ordered.length > 1) {
       const secondDistance = ordered[1].distance;
       for (const { playerId, distance } of ordered) {
-        if (distance === secondDistance) awards.set(playerId, 1);
+        if (distance === secondDistance) {
+          awards.set(playerId, 1);
+          second.add(playerId);
+        }
       }
     }
     const format = new Intl.NumberFormat("en");
     settle(room, awards, ordered.map(({ playerId, value, distance }) => ({
       playerId, answer: format.format(value), detail: distance === 0 ? "exact" : `${format.format(distance)} off`,
-    })));
+    })), second);
   }
 }
 
-function settle(room: Room, awards: ReadonlyMap<string, number>, guesses?: GuessResult[]) {
+function settle(room: Room, awards: ReadonlyMap<string, number>, guesses?: GuessResult[], second?: ReadonlySet<string>) {
   if (!room.question) return;
   const coinChanges = room.view.players.map((player) => {
     const before = player.coins;
@@ -324,6 +342,7 @@ function settle(room: Room, awards: ReadonlyMap<string, number>, guesses?: Guess
   });
   room.view.turn = {
     stage: "reveal", prompt: room.question.prompt, key: getAnswer(room.question), coinChanges, guesses,
+    awards: Array.from(awards, ([playerId, coins]) => ({ playerId, coins, placement: second?.has(playerId) ? 2 : 1 })),
   };
 }
 

@@ -258,5 +258,408 @@
       "credit": "Wolfgang Amadeus Mozart · Game Night recording",
       "sourceUrl": "https://imslp.org/wiki/Eine_kleine_Nachtmusik,_K.525_(Mozart,_Wolfgang_Amadeus)"
     }
+  },
+  {
+    "id": "visual-film-paris-thriller",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name this 1963 Paris thriller starring Audrey Hepburn and Cary Grant.",
+    "answer": "Charade",
+    "explanation": "Stanley Donen directed the film.",
+    "clueImage": {
+      "url": "/clues/frame-04.jpg",
+      "alt": "Two well-dressed adults are shown talking in a color film still.",
+      "credit": "Stanley Donen / Universal Pictures · Public domain in the U.S.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cary_Grant_and_Audrey_Hepburn_in_Charade.jpg"
+    }
+  },
+  {
+    "id": "visual-film-night-siege",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name this 1968 horror film about survivors barricading themselves in a farmhouse.",
+    "answer": "Night of the Living Dead",
+    "acceptedAnswers": [
+      "The Night of the Living Dead"
+    ],
+    "explanation": "Duane Jones plays Ben in George A. Romero’s original film.",
+    "clueImage": {
+      "url": "/clues/frame-05.jpg",
+      "alt": "A black-and-white still of two characters in a dark room.",
+      "credit": "George A. Romero · Public domain in the U.S.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nightofthelivingdead_screenshot.jpg"
+    }
+  },
+  {
+    "id": "visual-film-florist",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name this comedy-horror film about a florist's assistant and a hungry plant.",
+    "answer": "The Little Shop of Horrors",
+    "acceptedAnswers": [
+      "Little Shop of Horrors"
+    ],
+    "explanation": "Roger Corman directed the original 1960 film. The story later became a musical.",
+    "clueImage": {
+      "url": "/clues/frame-06.jpg",
+      "alt": "A cast of characters in a black-and-white film still.",
+      "credit": "Roger Corman · Public domain in the U.S. · Cropped and resized",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Little_Shop_of_Horrors_cast_cropped.png"
+    }
+  },
+  {
+    "id": "visual-film-blender-bunny",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "What is the title of this 2008 Blender short about a giant rabbit?",
+    "answer": "Big Buck Bunny",
+    "explanation": "The Blender Foundation released the film under a Creative Commons license.",
+    "clueImage": {
+      "url": "/clues/frame-07.jpg",
+      "alt": "A large animated rabbit with tall ears and a round belly.",
+      "credit": "Blender Foundation, screenshot by Church of emacs · CC BY 3.0 · Resized",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big.Buck.Bunny.-.Bunny.Portrait.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  },
+  {
+    "id": "visual-film-sprite-woods",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Name Blender Studio’s 2021 horror-comedy short about little creatures in a forest.",
+    "answer": "Sprite Fright",
+    "explanation": "This open movie premiered in October 2021.",
+    "clueImage": {
+      "url": "/clues/frame-08.jpg",
+      "alt": "Dark animated woodland with a clearing full of red mushrooms.",
+      "credit": "Blender Studio / Blender Foundation, screenshot by VulcanSphere · CC BY 4.0 · Cropped and resized",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mpv_0.34_screenshot.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "visual-flag-golden-lion",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country flies this flag with a lion holding a sword?",
+    "answer": "Sri Lanka",
+    "explanation": "The design has different colored stripes and four leaves around the lion.",
+    "clueImage": {
+      "url": "/clues/flag-04.png",
+      "alt": "A golden lion with a sword on a maroon field, beside green and orange stripes.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
+    }
+  },
+  {
+    "id": "visual-flag-black-eagle",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country flies this red flag with a black two-headed eagle?",
+    "answer": "Albania",
+    "acceptedAnswers": [
+      "Republic of Albania"
+    ],
+    "explanation": "Albania also uses the double-headed eagle in its coat of arms.",
+    "clueImage": {
+      "url": "/clues/flag-05.png",
+      "alt": "A black double-headed eagle on a red field.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg"
+    }
+  },
+  {
+    "id": "visual-flag-equator-star",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Name this Pacific island country from its flag.",
+    "answer": "Nauru",
+    "acceptedAnswers": [
+      "Republic of Nauru"
+    ],
+    "explanation": "The blue field represents the Pacific Ocean, with the island shown just south of the Equator.",
+    "clueImage": {
+      "url": "/clues/flag-06.png",
+      "alt": "A yellow horizontal stripe on dark blue with a white star below the stripe.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg"
+    }
+  },
+  {
+    "id": "visual-map-southwest-africa",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country, north of South Africa and on the Atlantic coast, is highlighted?",
+    "answer": "Namibia",
+    "explanation": "Its capital is Windhoek.",
+    "clueImage": {
+      "url": "/clues/map-05.png",
+      "alt": "A map of southern Africa highlighting a country on the southwest coast.",
+      "credit": "Vardion, Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LocationNamibia.png"
+    }
+  },
+  {
+    "id": "visual-games-handheld-grey",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Name this handheld console from 1989.",
+    "answer": "Game Boy",
+    "acceptedAnswers": [
+      "Nintendo Game Boy",
+      "Original Game Boy"
+    ],
+    "explanation": "The original Game Boy has a greenish monochrome screen.",
+    "clueImage": {
+      "url": "/clues/object-01.jpg",
+      "alt": "A gray handheld console with a greenish screen, black direction pad, and red buttons.",
+      "credit": "Evan-Amos · Public domain · Label blurred",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Game-Boy-Original.jpg"
+    }
+  },
+  {
+    "id": "visual-games-disc-console",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Name this original disc-based console and its controller.",
+    "answer": "PlayStation",
+    "acceptedAnswers": [
+      "Sony PlayStation",
+      "PlayStation 1",
+      "PS1",
+      "PSX"
+    ],
+    "explanation": "The first PlayStation launched in Japan in 1994.",
+    "clueImage": {
+      "url": "/clues/object-02.jpg",
+      "alt": "A gray disc console with a wired controller bearing four colored shapes.",
+      "credit": "Evan-Amos · Public domain · Labels blurred",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.png"
+    }
+  },
+  {
+    "id": "visual-games-purple-console",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "Which console is pictured here?",
+    "answer": "Nintendo GameCube",
+    "acceptedAnswers": [
+      "GameCube"
+    ],
+    "explanation": "The console has a carrying handle and four controller ports.",
+    "clueImage": {
+      "url": "/clues/object-03.jpg",
+      "alt": "A purple cube-shaped games console, with a purple controller plugged in.",
+      "credit": "Evan-Amos · Public domain · Labels blurred",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GameCube-Console-Set.png"
+    }
+  },
+  {
+    "id": "visual-history-moon-rocket",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "This photo shows the launch of the first mission to land people on the Moon. Name the mission.",
+    "answer": "Apollo 11",
+    "acceptedAnswers": [
+      "Apollo Eleven"
+    ],
+    "explanation": "It left the launch pad on July 16, 1969.",
+    "clueImage": {
+      "url": "/clues/historic-01.jpg",
+      "alt": "A tall rocket lifting off beside a launch tower with a plume of smoke underneath.",
+      "credit": "NASA Marshall Space Flight Center · Public domain in the U.S.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launched_Via_Saturn_V_Rocket.jpg"
+    }
+  },
+  {
+    "id": "visual-science-ring-of-light",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What kind of eclipse is pictured?",
+    "answer": "Total solar eclipse",
+    "acceptedAnswers": [
+      "Solar eclipse",
+      "Total eclipse of the Sun"
+    ],
+    "explanation": "The Moon blocks the bright disk of the Sun, so the corona becomes visible.",
+    "clueImage": {
+      "url": "/clues/science-01.jpg",
+      "alt": "A black circle in a dark sky surrounded by a white halo of wispy light.",
+      "credit": "Curtisbeimborn · CC BY 4.0 · Resized",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "visual-arts-breaking-wave",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Which Japanese artist made this famous print of a breaking wave?",
+    "answer": "Katsushika Hokusai",
+    "acceptedAnswers": [
+      "Hokusai"
+    ],
+    "explanation": "Mount Fuji is the small mountain on the horizon in The Great Wave off Kanagawa.",
+    "clueImage": {
+      "url": "/clues/art-02.jpg",
+      "alt": "A Japanese woodblock print of a huge breaking wave above boats and a distant mountain.",
+      "credit": "Katsushika Hokusai, Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GreatWave.jpg"
+    }
+  },
+  {
+    "id": "audio-meme-monkeys",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name this viral internet tune. Its title starts and ends with the same animal.",
+    "answer": "Monkeys Spinning Monkeys",
+    "acceptedAnswers": [
+      "Monkeys Spinning"
+    ],
+    "explanation": "Kevin MacLeod released the flute-and-pizzicato track in 2014.",
+    "clueAudio": {
+      "url": "/clues/audio-07.mp3",
+      "recording": true,
+      "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "audio-meme-snitch",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name this tiptoeing internet tune. The second word in the title rhymes with witch.",
+    "answer": "Sneaky Snitch",
+    "explanation": "Kevin MacLeod’s track uses oboe, strings, and a snare drum.",
+    "clueAudio": {
+      "url": "/clues/audio-08.mp3",
+      "recording": true,
+      "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "audio-comic-duck",
+    "theme": "music",
+    "difficulty": "hard",
+    "prompt": "Name this comedy track. The last word in the title is a kind of waterbird.",
+    "answer": "Fluffing a Duck",
+    "explanation": "Kevin MacLeod wrote this piece for cartoon-like comedy.",
+    "clueAudio": {
+      "url": "/clues/audio-09.mp3",
+      "recording": true,
+      "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "audio-carefree-pop",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "What one-word title, meaning free of worries, goes with this cheerful tune?",
+    "answer": "Carefree",
+    "explanation": "Kevin MacLeod released this recording in 2014.",
+    "clueAudio": {
+      "url": "/clues/audio-10.mp3",
+      "recording": true,
+      "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "audio-ghosts-band",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Name the band behind this recording, later sampled in Lil Nas X’s Old Town Road.",
+    "answer": "Nine Inch Nails",
+    "acceptedAnswers": [
+      "NIN"
+    ],
+    "explanation": "The clip is from 34 Ghosts IV, which Trent Reznor and Atticus Ross wrote.",
+    "clueAudio": {
+      "url": "/clues/audio-12.mp3",
+      "recording": true,
+      "credit": "Nine Inch Nails · CC BY-NC-SA 3.0 US · Excerpt",
+      "sourceUrl": "https://archive.org/details/nineinchnails_ghosts_I_IV",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/"
+    }
+  },
+  {
+    "id": "audio-waiting-elevator",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Name this elevator-music track. The title begins with Local.",
+    "answer": "Local Forecast – Elevator",
+    "acceptedAnswers": [
+      "Local Forecast",
+      "Local Forecast Elevator"
+    ],
+    "explanation": "The track is Local Forecast – Elevator by Kevin MacLeod.",
+    "clueAudio": {
+      "url": "/clues/audio-13.mp3",
+      "recording": true,
+      "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300012",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "audio-buckley-winter",
+    "theme": "music",
+    "difficulty": "hard",
+    "prompt": "Which composer released this 2023 track, The Long Dark?",
+    "answer": "Scott Buckley",
+    "acceptedAnswers": [
+      "Buckley"
+    ],
+    "explanation": "The piece was inspired by the winter darkness in northern Sweden.",
+    "clueAudio": {
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/01/TheLongDark.mp3",
+      "recording": true,
+      "credit": "The Long Dark by Scott Buckley · CC BY 4.0 · Excerpt",
+      "sourceUrl": "https://www.scottbuckley.com.au/library/the-long-dark/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "startSeconds": 24,
+      "clipSeconds": 10
+    }
+  },
+  {
+    "id": "audio-buckley-hiraeth",
+    "theme": "music",
+    "difficulty": "hard",
+    "prompt": "What is the title of this Scott Buckley track? It is the Welsh word for a longing for home.",
+    "answer": "Hiraeth",
+    "explanation": "Scott Buckley released the track in 2020.",
+    "clueAudio": {
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/06/sb_hiraeth.mp3",
+      "recording": true,
+      "credit": "Hiraeth by Scott Buckley · CC BY 4.0 · Excerpt",
+      "sourceUrl": "https://www.scottbuckley.com.au/library/hiraeth/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "startSeconds": 53,
+      "clipSeconds": 10
+    }
+  },
+  {
+    "id": "visual-history-wall-fall",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What barrier had just opened when this 1989 photo was taken?",
+    "answer": "The Berlin Wall",
+    "acceptedAnswers": [
+      "Berlin Wall"
+    ],
+    "explanation": "The border opened on November 9, 1989.",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Fall_of_the_Berlin_Wall_1989%2C_people_walking.jpg/960px-Fall_of_the_Berlin_Wall_1989%2C_people_walking.jpg",
+      "alt": "People walking beside a long concrete wall painted with graffiti.",
+      "credit": "Raphaël Thiémard · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fall_of_the_Berlin_Wall_1989,_people_walking.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
   }
 ]

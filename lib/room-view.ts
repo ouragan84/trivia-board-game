@@ -26,6 +26,7 @@ export type BoardRoll = {
 
 export type CoinChange = { playerId: string; before: number; after: number };
 export type GuessResult = { playerId: string; answer: string; detail?: string };
+export type RoundAward = { playerId: string; coins: number; placement: 1 | 2 };
 
 export type RoomView = {
   revision: number;
@@ -44,7 +45,7 @@ export type RoomView = {
 type PublicClue = {
   prompt: string;
   clueImage?: Pick<QuestionImage, "url" | "alt">;
-  clueAudio?: Pick<QuestionAudio, "url">;
+  clueAudio?: Pick<QuestionAudio, "url" | "startSeconds" | "clipSeconds">;
 };
 
 export type TriviaTurn =
@@ -53,11 +54,11 @@ export type TriviaTurn =
   | { stage: "shop"; steps: number }
   | { stage: "theme"; choices: Theme[] }
   | { stage: "countdown"; endsAt: number }
-  | (PublicClue & { stage: "shout" })
+  | (PublicClue & { stage: "shout"; endsAt: number })
   | (PublicClue & { stage: "picks"; choices: string[]; submitted: string[]; endsAt: number })
   | (PublicClue & { stage: "estimate"; unit: string; submitted: string[]; endsAt: number })
   | { stage: "award"; prompt: string; key: AnswerKey }
-  | { stage: "reveal"; prompt: string; key: AnswerKey; coinChanges: CoinChange[]; guesses?: GuessResult[] }
+  | { stage: "reveal"; prompt: string; key: AnswerKey; coinChanges: CoinChange[]; awards: RoundAward[]; guesses?: GuessResult[] }
   | { stage: "finished" };
 
 export type Seat = { playerId: string; token: string };

@@ -1,14 +1,13 @@
 export const roundRules = {
-  "shout-out": { name: "Shout Out", instruction: "Say the answer out loud." },
-  "picture-this": { name: "Picture This", instruction: "Look at the TV. Shout the answer." },
-  "name-that-tune": { name: "Name That Tune", instruction: "Listen. Shout the title first." },
-  "quick-picks": { name: "Quick Picks", instruction: "Pick one answer on your phone." },
-  "closest-to": { name: "Closest To", instruction: "Enter your best guess on your phone." },
+  "shout-out": { name: "Shout Out", instruction: "Say the answer out loud.", durationMs: 20_000 },
+  "picture-this": { name: "Picture This", instruction: "Look at the TV. Shout the answer.", durationMs: 30_000 },
+  "name-that-tune": { name: "Name That Tune", instruction: "Listen, then shout your guess.", durationMs: 30_000 },
+  "quick-picks": { name: "Quick Picks", instruction: "Pick one answer on your phone.", durationMs: 20_000 },
+  "closest-to": { name: "Closest To", instruction: "Enter your best guess on your phone.", durationMs: 20_000 },
 } as const;
 
 export type RoundType = keyof typeof roundRules;
 export const roundTypes = Object.keys(roundRules) as RoundType[];
-export const phoneRoundMs = 20_000;
 
 export function isSpokenRound(type: RoundType) {
   return type === "shout-out" || type === "picture-this" || type === "name-that-tune";

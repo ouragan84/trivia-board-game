@@ -8,6 +8,7 @@ import { formatCoinChange, roundRules, shoutCoins } from "@/lib/round-rules";
 import { useRoom, useSeat, roomAction } from "@/lib/room-client";
 import { canSkipTurn, type PlayerView, type Seat } from "@/lib/room-view";
 import { Brand } from "./brand";
+import { QuestionTimer } from "./question-timer";
 
 export function PhoneRoom({ code }: { code: string }) {
   const seat = useSeat(code);
@@ -18,7 +19,7 @@ export function PhoneRoom({ code }: { code: string }) {
 export function PhoneController({
   code,
   seat,
-  connection: { room, rolling, secondsLeft, error, setRoom, recognizedSeats },
+  connection: { room, rolling, secondsLeft, timeFraction, error, setRoom, recognizedSeats },
   embedded = false,
 }: {
   code: string;
@@ -33,6 +34,8 @@ export function PhoneController({
   const isTurn = !!player && active?.id === player.id;
   const turn = room?.turn;
   const round = room?.roundType ? roundRules[room.roundType] : null;
+  const timer = secondsLeft !== null && timeFraction !== null
+    ? <QuestionTimer seconds={secondsLeft} fraction={timeFraction} /> : null;
   const moderating = !!player && room?.moderatorId === player.id;
   const skipTarget = moderating && !rolling && !active?.connected && canSkipTurn(turn ?? null) ? active : undefined;
   const reclaimed = !!player && !!recognizedSeats && !recognizedSeats.includes(player.id);
@@ -117,10 +120,13 @@ export function PhoneController({
     if (turn.stage === "shout") {
       return (
         <><h1>{round?.instruction}</h1>
+          {timer}
           {!turn.clueImage && !turn.clueAudio && <p className="phone-question">{turn.prompt}</p>}
-          {moderating && <button className="primary-button" onClick={() => perform("reveal")} disabled={busy}>
-            Reveal answer
-          </button>}
+          {moderating && <div className="ruling-buttons">
+            <button className="primary-button" onClick={() => perform("reveal")} disabled={busy}>Reveal answer</button>
+            {room.roundType === "shout-out" && <button className="secondary-button" disabled={busy}
+              onClick={() => perform("reveal", { skip: true })}>Skip question</button>}
+          </div>}
         </>
       );
     }
@@ -132,9 +138,8 @@ export function PhoneController({
     }
     if (turn.stage === "picks" || turn.stage === "estimate") {
       if (turn.submitted.includes(player.id)) return <h1>Locked in ✓</h1>;
-      const timer = secondsLeft !== null && <span className="buzz-timer">{secondsLeft}s</span>;
       return (
-        <><div className="answer-phone-heading"><h1>{round?.name}</h1>{timer}</div>
+        <><h1>{round?.name}</h1>{timer}
           <p className="phone-question">{turn.prompt}</p>
           {turn.stage === "picks"
             ? <div className="pick-grid">{turn.choices.map((choice, index) => (

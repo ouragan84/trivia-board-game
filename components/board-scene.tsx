@@ -14,7 +14,12 @@ function tileColor(index: number) {
   return roadColor(index);
 }
 
-type BoardProps = { players: PlayerView[]; roll: BoardRoll | null; activePlayerId?: string };
+type BoardProps = {
+  players: PlayerView[];
+  roll: BoardRoll | null;
+  activePlayerId?: string;
+  onTrophyImage?: (image: string) => void;
+};
 
 function material(color: THREE.ColorRepresentation) {
   return new THREE.MeshStandardMaterial({ color, roughness: 0.68 });
@@ -87,6 +92,13 @@ function makeShop() {
   shop.add(building, roof, window, door);
   const [x, z] = boardTiles[shopTile];
   shop.position.set(x, 0.06, z - 0.94);
+  const trophy = makeTrophy();
+  trophy.position.set(0, 1.34, 0.42);
+  shop.add(trophy);
+  return shop;
+}
+
+function makeTrophy() {
   const trophy = new THREE.Group();
   const gold = new THREE.MeshStandardMaterial({ color: 0xffca4f, metalness: 0.45, roughness: 0.3 });
   const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.23, 0.11, 0.31, 18), gold);
@@ -98,9 +110,26 @@ function makeShop() {
     handle.position.set(x, 0.28, 0);
     trophy.add(handle);
   }
-  trophy.position.set(0, 1.34, 0.42);
-  shop.add(trophy);
-  return shop;
+  return trophy;
+}
+
+function renderTrophy(renderer: THREE.WebGLRenderer) {
+  const scene = new THREE.Scene();
+  const trophy = makeTrophy();
+  const camera = new THREE.OrthographicCamera(-0.45, 0.45, 0.45, -0.45, 0.1, 10);
+  camera.position.set(0.95, 0.85, 2.4);
+  camera.lookAt(0, 0.22, 0);
+  const light = new THREE.DirectionalLight(0xfff6d7, 3.5);
+  light.position.set(-2, 3, 4);
+  scene.add(trophy, light, new THREE.HemisphereLight(0xfff6d7, 0xe08324, 2.15));
+  renderer.setSize(80, 80, false);
+  renderer.render(scene, camera);
+  const image = renderer.domElement.toDataURL("image/png");
+  trophy.traverse((object) => {
+    if (object instanceof THREE.Mesh) object.geometry.dispose();
+  });
+  (trophy.children[0] as THREE.Mesh<THREE.BufferGeometry, THREE.Material>).material.dispose();
+  return image;
 }
 
 const pipLayouts = [
@@ -170,6 +199,14 @@ function makeToken(color: string) {
   return token;
 }
 
+function pawnSlot(index: number, count: number) {
+  if (count <= 1) return { x: 0, z: 0, scale: 1 };
+  const angle = (index / count - 0.125) * Math.PI * 2;
+  const radius = count === 2 ? 0.31 : 0.36;
+  const scale = Math.min(0.77, radius * Math.sin(Math.PI / count) / 0.32);
+  return { x: Math.cos(angle) * radius, z: Math.sin(angle) * radius, scale };
+}
+
 export function BoardScene(props: BoardProps) {
   const root = useRef<HTMLDivElement>(null);
   const snapshot = useRef(props);
@@ -230,6 +267,7 @@ export function BoardScene(props: BoardProps) {
     renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.08;
+    if (snapshot.current.onTrophyImage) snapshot.current.onTrophyImage(renderTrophy(renderer));
     element.appendChild(renderer.domElement);
     const resize = new ResizeObserver(() => {
       const { clientWidth: width, clientHeight: height } = element;
@@ -249,6 +287,7 @@ export function BoardScene(props: BoardProps) {
     const localUp = new THREE.Vector3();
     const reverseRotation = new THREE.Quaternion();
     const target = new THREE.Vector3();
+    const pawnTarget = new THREE.Vector3();
     renderer.setAnimationLoop(() => {
       const { players, roll, activePlayerId } = snapshot.current;
       const now = Date.now();
@@ -258,27 +297,53 @@ export function BoardScene(props: BoardProps) {
       const elapsed = roll ? now - (roll.endsAt - rollDuration(hops, flightMs)) : dieFlightMs;
       const traveled = reduceMotion ? hops : THREE.MathUtils.clamp((elapsed - flightMs) / boardStepMs, 0, hops);
 
-      players.forEach((player, index) => {
+      const floor = Math.floor(traveled);
+      const fromTile = path?.[floor];
+      const nextTile = path?.[floor + 1] ?? fromTile;
+      const occupants = new Map<number, string[]>();
+      for (const player of players) {
+        const onPath = roll?.playerId === player.id && fromTile !== undefined;
+        const places = onPath && nextTile !== fromTile && nextTile !== undefined ? [fromTile, nextTile]
+          : [onPath ? fromTile : player.position];
+        for (const place of places) {
+          if (!occupants.has(place)) occupants.set(place, []);
+          occupants.get(place)?.push(player.id);
+        }
+      }
+      const slot = (tile: number, id: string) => {
+        const group = occupants.get(tile) ?? [];
+        return pawnSlot(group.indexOf(id), group.length);
+      };
+      players.forEach((player) => {
         let token = tokens.get(player.id);
         if (!token) {
           token = makeToken(player.color);
           scene.add(token);
           tokens.set(player.id, token);
         }
-        const moving = roll?.playerId === player.id && path;
-        const floor = Math.floor(traveled);
+        const moving = roll?.playerId === player.id && fromTile !== undefined;
         const step = moving ? traveled - floor : 0;
-        const tile = moving ? path[floor] : player.position;
+        const tile = moving ? fromTile : player.position;
+        const destination = moving ? nextTile ?? tile : tile;
         const [x, z] = boardTiles[tile];
-        const [nextX, nextZ] = boardTiles[moving ? (path[floor + 1] ?? tile) : tile];
-        const offset = players.length > 1 ? (index % 4 - 1.5) * 0.20 : 0;
-        token.position.set(THREE.MathUtils.lerp(x, nextX, step) + offset,
-          0.29 + Math.sin(step * Math.PI) * 0.36, THREE.MathUtils.lerp(z, nextZ, step));
+        const [nextX, nextZ] = boardTiles[destination];
+        const near = slot(tile, player.id);
+        const far = slot(destination, player.id);
+        pawnTarget.set(THREE.MathUtils.lerp(x + near.x, nextX + far.x, step),
+          0.29 + Math.sin(step * Math.PI) * 0.38, THREE.MathUtils.lerp(z + near.z, nextZ + far.z, step));
+        if (moving || reduceMotion || token.position.y === 0) token.position.copy(pawnTarget);
+        else token.position.lerp(pawnTarget, 0.21);
+        token.scale.setScalar(THREE.MathUtils.lerp(near.scale, far.scale, step));
       });
       const following = roll && now < roll.endsAt ? roll.playerId : activePlayerId;
       const tracked = following ? tokens.get(following) : undefined;
       target.set((tracked?.position.x ?? 0) * 0.76, 0.25, (tracked?.position.z ?? 0) * 0.76);
       focus.lerp(target, reduceMotion ? 1 : 0.12);
+      const zoom = THREE.MathUtils.lerp(camera.zoom, tracked ? 1.12 : 1, reduceMotion ? 1 : 0.06);
+      if (Math.abs(zoom - camera.zoom) > 0.0002) {
+        camera.zoom = zoom;
+        camera.updateProjectionMatrix();
+      }
       camera.position.copy(focus).add(cameraOffset);
       camera.lookAt(focus);
       const [originX, originZ] = roll ? boardTiles[roll.from] : [0, 0];

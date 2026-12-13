@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import type { RoomView, Seat } from "./room-view";
 import { roundCountdownMs } from "./game-options";
-import { phoneRoundMs } from "./round-rules";
+import { roundRules } from "./round-rules";
 
 export async function roomAction(payload: Record<string, unknown>) {
   const response = await fetch("/api/rooms", {
@@ -78,9 +78,11 @@ export function useRoom(code: string, seatTokens = "") {
   }, [code, seatTokens]);
 
   const turn = room?.turn;
-  const secondsLeft = turn && "endsAt" in turn
-    ? Math.max(0, Math.ceil(Math.min(turn.stage === "countdown" ? roundCountdownMs : phoneRoundMs,
-      turn.endsAt - (time || Date.now())) / 1000))
-    : null;
-  return { room, error, setRoom, recognizedSeats, rolling: !!room?.roll && room.roll.endsAt > time, secondsLeft };
+  const duration = turn?.stage === "countdown" ? roundCountdownMs
+    : room?.roundType ? roundRules[room.roundType].durationMs : 0;
+  const millisecondsLeft = turn && "endsAt" in turn && duration > 0
+    ? Math.max(0, Math.min(duration, turn.endsAt - (time || Date.now()))) : null;
+  const secondsLeft = millisecondsLeft === null ? null : Math.ceil(millisecondsLeft / 1000);
+  const timeFraction = millisecondsLeft === null ? null : millisecondsLeft / duration;
+  return { room, error, setRoom, recognizedSeats, rolling: !!room?.roll && room.roll.endsAt > time, secondsLeft, timeFraction };
 }

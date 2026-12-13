@@ -24,19 +24,19 @@ Living design notes. Updated December 12, 2026.
 
 1. The moderator starts the race and plays in the same turn order. The active player rolls two dice, and the TV camera follows their token step by step. At forks, the token pauses for a road choice. It resumes with the remaining steps.
 2. The shop is a checkpoint on the board. Passing through or landing on its tile pauses movement. The active player can buy one trophy for 10 coins or skip. Both choices resume any remaining movement, followed by trivia.
-3. On landing, draw from the available named round formats at random. The roller picks from up to two random available themes. Keep the room's enabled themes and difficulty. The TV and phones show the format and instructions during a **3, 2, 1** countdown. Reveal the clue when the countdown ends.
-4. The TV reveals the answer and animates coin changes. Balances stay between zero and 20. The roller passes the dice after the payoff.
+3. On landing, offer up to two random themes with fresh questions in the room's chosen difficulty. The roller picks the theme, then the game draws an available format for it. Picture This can come up in Film & TV, Video games, Geography, History, Science & nature, or Arts & culture. Name That Tune is a theme choice that always plays a song. The TV and phones show the format and instructions during a **3, 2, 1** countdown. Reveal the clue when the countdown ends.
+4. The TV reveals the answer and identifies the winners in their token colors. Scores, coin piles, and trophies stay visible as coins fly into or out of the same piles. Balances stay between zero and 20. The roller passes the dice after the payoff.
 5. The first purchase that brings a player to five trophies triggers the end of the current rotation. Finish that rotation and rank everyone by trophies, then remaining coins. Equal scores share a place.
 
 | Round | Play | Coins |
 | --- | --- | --- |
-| **Shout Out** | Everyone guesses aloud, including the moderator. The moderator reveals the answer to close guessing, then taps whoever got it first or together and confirms. | One winner earns 3. Two earn 2 each. Three or more earn 1 each. No deduction for misses. |
-| **Picture This** | Shout Out with a picture on the TV, such as a country map, flag, film still, artwork, landmark, or space photo. | Same as Shout Out. |
-| **Name That Tune** | Hear a short clip on the TV and shout the title. The moderator uses the same reveal and award controls. | Same as Shout Out. |
+| **Shout Out** | Everyone guesses aloud, including the moderator. The moderator can reveal and award an answer, or skip. Guessing closes after 20 seconds. | One winner earns 3. Two earn 2 each. Three or more earn 1 each. No deduction for misses. |
+| **Picture This** | Shout Out with a picture on the TV, such as a country map, flag, film still, artwork, landmark, or space photo. Guessing closes after 30 seconds. | Same as Shout Out. |
+| **Name That Tune** | Hear a recording and shout the requested title or artist. The moderator uses the same reveal and award controls. Guessing closes after 30 seconds. | Same as Shout Out. |
 | **Quick Picks** | Everyone taps one answer on their phone. Reveal when everyone locks in or after 20 seconds. | A sole correct player earns 3. Multiple correct players earn 2 each. Wrong or missing guesses earn zero. |
 | **Closest To** | Everyone locks in a whole number or year using the phone's number pad. Reveal when everyone locks in or after 20 seconds. | A sole closest player earns 3 and everyone tied for second earns 1 each. If first is tied, split first like Shout Out and skip second-place awards. |
 
-The answer key stays hidden until the public reveal. Player self-checking is retired after the family playtest showed that it spoiled answers. Picture This and Name That Tune have their own slots in the random draw, giving media regular turns. Use **Media clues only** in split-screen playtest to sample those two formats. Audio plays automatically where the browser allows it, with a Play control on the TV.
+The answer key stays hidden until the public reveal. Player self-checking is retired after the family playtest showed that it spoiled answers. Every question has a shrinking timer bar. An unanswered spoken question reveals without an award so the roller can pass the dice. Use **Media clues only** in split-screen playtest to sample visual and audio clues. Audio clues have a Play control on the TV. The TV has a sound toggle for game cues and the original background loop, which pauses during audio clues.
 
 After a phone has been offline for 30 seconds, the moderator can skip its player's turn. Later rotations skip that seat automatically while it stays offline. A skipped turn counts in the current rotation. An open question can still finish with the connected players. Returning players can resume from their existing seat, or choose their disconnected name on the join screen from another phone. Rejoining keeps their place, coins, and trophies. New players wait for the next game. If the moderator is offline, one connected player is picked at random to handle room controls until the moderator returns.
 
