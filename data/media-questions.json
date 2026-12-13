@@ -5,7 +5,9 @@
     "difficulty": "medium",
     "prompt": "Which country flies this flag?",
     "answer": "Bhutan",
-    "acceptedAnswers": ["Kingdom of Bhutan"],
+    "acceptedAnswers": [
+      "Kingdom of Bhutan"
+    ],
     "explanation": "The white dragon is the Druk, or Thunder Dragon.",
     "clueImage": {
       "url": "/clues/flag-01.png",
@@ -20,7 +22,10 @@
     "difficulty": "hard",
     "prompt": "Which Indian Ocean island country flies this flag?",
     "answer": "Seychelles",
-    "acceptedAnswers": ["The Seychelles", "Republic of Seychelles"],
+    "acceptedAnswers": [
+      "The Seychelles",
+      "Republic of Seychelles"
+    ],
     "explanation": "The five bands fan outward from the lower corner.",
     "clueImage": {
       "url": "/clues/flag-02.png",
@@ -35,7 +40,9 @@
     "difficulty": "medium",
     "prompt": "Which country is highlighted inside South Africa?",
     "answer": "Lesotho",
-    "acceptedAnswers": ["Kingdom of Lesotho"],
+    "acceptedAnswers": [
+      "Kingdom of Lesotho"
+    ],
     "explanation": "Lesotho is an independent country entirely surrounded by South Africa.",
     "clueImage": {
       "url": "/clues/map-01.png",
@@ -50,7 +57,9 @@
     "difficulty": "hard",
     "prompt": "Which Pacific island country is marked here, west of Fiji and north of New Caledonia?",
     "answer": "Vanuatu",
-    "acceptedAnswers": ["Republic of Vanuatu"],
+    "acceptedAnswers": [
+      "Republic of Vanuatu"
+    ],
     "explanation": "Vanuatu is a chain of islands in the South Pacific.",
     "clueImage": {
       "url": "/clues/map-02.png",
@@ -65,7 +74,10 @@
     "difficulty": "medium",
     "prompt": "Name this 1902 Georges Méliès film from the frame.",
     "answer": "A Trip to the Moon",
-    "acceptedAnswers": ["Le Voyage dans la Lune", "Voyage dans la Lune"],
+    "acceptedAnswers": [
+      "Le Voyage dans la Lune",
+      "Voyage dans la Lune"
+    ],
     "explanation": "Méliès turned a lunar expedition into one of early cinema’s most recognizable special-effects scenes.",
     "clueImage": {
       "url": "/clues/frame-01.jpg",
@@ -80,7 +92,12 @@
     "difficulty": "medium",
     "prompt": "Which Beethoven symphony opens with this motif?",
     "answer": "Symphony No. 5",
-    "acceptedAnswers": ["The Fifth", "Beethoven's Fifth", "Fifth Symphony", "Five"],
+    "acceptedAnswers": [
+      "The Fifth",
+      "Beethoven's Fifth",
+      "Fifth Symphony",
+      "Five"
+    ],
     "explanation": "The opening is built around a short-short-short-long rhythm.",
     "clueAudio": {
       "url": "/clues/audio-01.wav",
@@ -94,7 +111,11 @@
     "difficulty": "easy",
     "prompt": "Name this traditional French tune.",
     "answer": "Frère Jacques",
-    "acceptedAnswers": ["Brother John", "Are You Sleeping?", "Frere Jacques"],
+    "acceptedAnswers": [
+      "Brother John",
+      "Are You Sleeping?",
+      "Frere Jacques"
+    ],
     "explanation": "The tune is often sung as a round, with each singer starting at a different time.",
     "clueAudio": {
       "url": "/clues/audio-02.wav",
@@ -108,7 +129,10 @@
     "difficulty": "easy",
     "prompt": "Who is the silent-film star on the left?",
     "answer": "Charlie Chaplin",
-    "acceptedAnswers": ["Chaplin", "Charles Chaplin"],
+    "acceptedAnswers": [
+      "Chaplin",
+      "Charles Chaplin"
+    ],
     "explanation": "Chaplin stars as the Tramp opposite Jackie Coogan in The Kid (1921).",
     "clueImage": {
       "url": "/clues/frame-02.jpg",
@@ -123,7 +147,11 @@
     "difficulty": "easy",
     "prompt": "Name this Egyptian monument.",
     "answer": "The Great Sphinx of Giza",
-    "acceptedAnswers": ["The Sphinx", "Great Sphinx", "Sphinx of Giza"],
+    "acceptedAnswers": [
+      "The Sphinx",
+      "Great Sphinx",
+      "Sphinx of Giza"
+    ],
     "explanation": "The sculpture has a human head and a lion’s body.",
     "clueImage": {
       "url": "/clues/landmark-01.jpg",
@@ -152,7 +180,10 @@
     "difficulty": "medium",
     "prompt": "What is the common name of this melody from Beethoven’s Ninth Symphony?",
     "answer": "Ode to Joy",
-    "acceptedAnswers": ["An die Freude", "Hymn to Joy"],
+    "acceptedAnswers": [
+      "An die Freude",
+      "Hymn to Joy"
+    ],
     "explanation": "Beethoven used the theme in the symphony’s final movement, set to words from Friedrich Schiller’s poem.",
     "clueAudio": {
       "url": "/clues/audio-03.wav",
@@ -194,7 +225,10 @@
     "difficulty": "hard",
     "prompt": "Name this Buster Keaton silent film about a stolen locomotive.",
     "answer": "The General",
-    "acceptedAnswers": ["General", "Le Mécano de la Générale"],
+    "acceptedAnswers": [
+      "General",
+      "Le Mécano de la Générale"
+    ],
     "explanation": "The film drew on a real chase that took place during the U.S. Civil War.",
     "clueImage": {
       "url": "/clues/frame-03.jpg",
@@ -209,7 +243,10 @@
     "difficulty": "medium",
     "prompt": "Who painted this portrait of a girl wearing a pearl earring?",
     "answer": "Johannes Vermeer",
-    "acceptedAnswers": ["Vermeer", "Jan Vermeer"],
+    "acceptedAnswers": [
+      "Vermeer",
+      "Jan Vermeer"
+    ],
     "explanation": "The painting is known as Girl with a Pearl Earring.",
     "clueImage": {
       "url": "/clues/art-01.jpg",
@@ -224,7 +261,9 @@
     "difficulty": "easy",
     "prompt": "Name this song from its chorus.",
     "answer": "Jingle Bells",
-    "acceptedAnswers": ["The One Horse Open Sleigh"],
+    "acceptedAnswers": [
+      "The One Horse Open Sleigh"
+    ],
     "explanation": "The song was published in 1857 as The One Horse Open Sleigh.",
     "clueAudio": {
       "url": "/clues/audio-04.wav",
@@ -251,7 +290,11 @@
     "difficulty": "hard",
     "prompt": "Name this Mozart piece from its opening.",
     "answer": "Eine kleine Nachtmusik",
-    "acceptedAnswers": ["A Little Night Music", "Serenade No. 13", "K. 525"],
+    "acceptedAnswers": [
+      "A Little Night Music",
+      "Serenade No. 13",
+      "K. 525"
+    ],
     "explanation": "The serenade's German nickname translates to A Little Night Music.",
     "clueAudio": {
       "url": "/clues/audio-06.wav",
@@ -534,7 +577,7 @@
     "explanation": "Kevin MacLeod’s track uses oboe, strings, and a snare drum.",
     "clueAudio": {
       "url": "/clues/audio-08.mp3",
-      "recording": true,
+      "recording": false,
       "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
       "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
@@ -549,7 +592,7 @@
     "explanation": "Kevin MacLeod wrote this piece for cartoon-like comedy.",
     "clueAudio": {
       "url": "/clues/audio-09.mp3",
-      "recording": true,
+      "recording": false,
       "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
       "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
@@ -564,7 +607,7 @@
     "explanation": "Kevin MacLeod released this recording in 2014.",
     "clueAudio": {
       "url": "/clues/audio-10.mp3",
-      "recording": true,
+      "recording": false,
       "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
       "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
@@ -601,7 +644,7 @@
     "explanation": "The track is Local Forecast – Elevator by Kevin MacLeod.",
     "clueAudio": {
       "url": "/clues/audio-13.mp3",
-      "recording": true,
+      "recording": false,
       "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
       "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300012",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
@@ -619,7 +662,7 @@
     "explanation": "The piece was inspired by the winter darkness in northern Sweden.",
     "clueAudio": {
       "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2023/01/TheLongDark.mp3",
-      "recording": true,
+      "recording": false,
       "credit": "The Long Dark by Scott Buckley · CC BY 4.0 · Excerpt",
       "sourceUrl": "https://www.scottbuckley.com.au/library/the-long-dark/",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -636,7 +679,7 @@
     "explanation": "Scott Buckley released the track in 2020.",
     "clueAudio": {
       "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2020/06/sb_hiraeth.mp3",
-      "recording": true,
+      "recording": false,
       "credit": "Hiraeth by Scott Buckley · CC BY 4.0 · Excerpt",
       "sourceUrl": "https://www.scottbuckley.com.au/library/hiraeth/",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -660,6 +703,156 @@
       "credit": "Raphaël Thiémard · CC BY-SA 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fall_of_the_Berlin_Wall_1989,_people_walking.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
+  },
+  {
+    "id": "video-jude-recipient",
+    "theme": "music",
+    "difficulty": "hard",
+    "prompt": "Who did Paul McCartney originally write Hey Jude to comfort?",
+    "answer": "Julian Lennon",
+    "acceptedAnswers": [
+      "Julian",
+      "John Lennon's son"
+    ],
+    "explanation": "The working title was Hey Jules.",
+    "sourceUrl": "https://www.thebeatles.com/hey-jude",
+    "clueVideo": {
+      "videoId": "A_MjCqQoLLA",
+      "startSeconds": 10,
+      "clipSeconds": 24
+    }
+  },
+  {
+    "id": "video-queen-album",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which Queen album originally included Bohemian Rhapsody?",
+    "answer": "A Night at the Opera",
+    "acceptedAnswers": [
+      "Night at the Opera"
+    ],
+    "explanation": "Queen released the album in 1975.",
+    "sourceUrl": "https://queen.band/news/queen-bohemian-rhapsody-munich-live-1979/",
+    "clueVideo": {
+      "videoId": "fJ9rUzIMcZQ",
+      "startSeconds": 8,
+      "clipSeconds": 24
+    }
+  },
+  {
+    "id": "video-aha-animation",
+    "theme": "music",
+    "difficulty": "hard",
+    "prompt": "What is the name of the technique where animators trace live-action footage, as in Take On Me?",
+    "answer": "Rotoscoping",
+    "acceptedAnswers": [
+      "Rotoscope",
+      "Rotoscope animation"
+    ],
+    "explanation": "The drawn scenes were based on live-action performances.",
+    "sourceUrl": "https://www.youtube.com/watch?v=djV11Xbc914",
+    "clueVideo": {
+      "videoId": "djV11Xbc914",
+      "startSeconds": 18,
+      "clipSeconds": 24
+    }
+  },
+  {
+    "id": "video-nirvana-album",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which Nirvana album opens with Smells Like Teen Spirit?",
+    "answer": "Nevermind",
+    "acceptedAnswers": [
+      "Never Mind"
+    ],
+    "explanation": "The album came out in 1991.",
+    "sourceUrl": "https://www.nirvana.com/videos/",
+    "clueVideo": {
+      "videoId": "hTWKbfoikeg",
+      "startSeconds": 9,
+      "clipSeconds": 24
+    }
+  },
+  {
+    "id": "video-jovi-couple",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "What are the names of the couple in Livin’ on a Prayer?",
+    "answer": "Tommy and Gina",
+    "acceptedAnswers": [
+      "Gina and Tommy"
+    ],
+    "explanation": "The song follows the couple through hard times.",
+    "sourceUrl": "https://www.youtube.com/watch?v=lDK9QqIzhwk",
+    "clueVideo": {
+      "videoId": "lDK9QqIzhwk",
+      "startSeconds": 44,
+      "clipSeconds": 24
+    }
+  },
+  {
+    "id": "video-white-stripes-members",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name either member of the duo that recorded Seven Nation Army.",
+    "answer": "Jack White or Meg White",
+    "acceptedAnswers": [
+      "Jack White",
+      "Meg White"
+    ],
+    "explanation": "The White Stripes were a Detroit duo.",
+    "sourceUrl": "https://www.youtube.com/watch?v=0J2QdDbelmY",
+    "clueVideo": {
+      "videoId": "0J2QdDbelmY",
+      "startSeconds": 0,
+      "clipSeconds": 24
+    }
+  },
+  {
+    "id": "video-dua-levitating-album",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which Dua Lipa album features Levitating?",
+    "answer": "Future Nostalgia",
+    "explanation": "The album was released in 2020.",
+    "sourceUrl": "https://www.youtube.com/watch?v=N000qglmmY0",
+    "clueVideo": {
+      "videoId": "N000qglmmY0",
+      "startSeconds": 6,
+      "clipSeconds": 24
+    }
+  },
+  {
+    "id": "video-film-barbie-director",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Who directed the 2023 film Barbie?",
+    "answer": "Greta Gerwig",
+    "acceptedAnswers": [
+      "Gerwig"
+    ],
+    "explanation": "Gerwig also co-wrote the screenplay with Noah Baumbach.",
+    "sourceUrl": "https://www.youtube.com/watch?v=pBk4NYhWNMM",
+    "clueVideo": {
+      "videoId": "pBk4NYhWNMM",
+      "startSeconds": 0,
+      "clipSeconds": 24
+    }
+  },
+  {
+    "id": "video-film-dune-desert",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "What is the name of the desert planet in this Dune trailer?",
+    "answer": "Arrakis",
+    "explanation": "Arrakis is the source of the spice melange.",
+    "sourceUrl": "https://www.youtube.com/watch?v=8g18jFHCLXk",
+    "clueVideo": {
+      "videoId": "8g18jFHCLXk",
+      "startSeconds": 0,
+      "clipSeconds": 24
     }
   }
 ]

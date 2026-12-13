@@ -7,26 +7,31 @@ import { BoardScene } from "./board-scene";
 import { Brand } from "./brand";
 import { PlayerPiles, TrophyMark } from "./coin-payoff";
 import { GameAudio } from "./game-audio";
+import { TvLobby } from "./tv-lobby";
 import { CluePlayer } from "./clue-player";
+import { VideoClue } from "./video-clue";
 import { QuestionTimer } from "./question-timer";
 import { roadColor, roadName } from "@/lib/board";
-import { useRoom } from "@/lib/room-client";
+import { useRoom, useTvHost } from "@/lib/room-client";
 import { canSkipTurn, rankedPlayers } from "@/lib/room-view";
 import { roundRules } from "@/lib/round-rules";
 import { themes, trophyGoal, trophyPrice } from "@/lib/game-options";
 
 export function TvRoom({ code }: { code: string }) {
-  return <TvDisplay code={code} connection={useRoom(code)} />;
+  const hostToken = useTvHost(code);
+  return <TvDisplay code={code} connection={useRoom(code)} hostToken={hostToken} />;
 }
 
 export function TvDisplay({
   code,
-  connection: { room, error, rolling, secondsLeft, timeFraction },
+  connection: { room, error, rolling, secondsLeft, timeFraction, setRoom },
   embedded = false,
+  hostToken,
 }: {
   code: string;
   connection: ReturnType<typeof useRoom>;
   embedded?: boolean;
+  hostToken?: string;
 }) {
   const [qr, setQr] = useState("");
   const [trophy, setTrophy] = useState<string>();
@@ -37,6 +42,10 @@ export function TvDisplay({
   const exposed = turn?.stage === "award" || turn?.stage === "reveal";
   const image = exposed ? turn.key.image : turn && "clueImage" in turn ? turn.clueImage : undefined;
   const audio = exposed ? turn.key.audio : turn && "clueAudio" in turn ? turn.clueAudio : undefined;
+  const video = exposed ? turn.key.video : turn && "clueVideo" in turn ? turn.clueVideo : undefined;
+  const isMusicVideo = room?.roundType === "name-that-tune" && (video || (turn?.stage === "countdown" && turn.videoClue));
+  const format = isMusicVideo ? "Music Video" : round?.name;
+  const instruction = isMusicVideo ? "Watch the clip. Shout your guess." : round?.instruction;
   const awards = turn?.stage === "reveal" ? turn.awards : undefined;
 
   useEffect(() => {
@@ -44,7 +53,7 @@ export function TvDisplay({
     let mounted = true;
     const join = new URL("/", window.location.origin);
     join.searchParams.set("code", code);
-    QRCode.toDataURL(join.href, { margin: 2, width: 200 }).then((data) => {
+    QRCode.toDataURL(join.href, { margin: 4, width: 720 }).then((data) => {
       if (mounted) setQr(data);
     }).catch(() => { /* The room code also works without a QR image. */ });
     return () => { mounted = false; };
@@ -63,8 +72,22 @@ export function TvDisplay({
     );
   }
 
-  const heading = !turn && !room.previewStarted ? "Join the room"
-    : turn?.stage === "finished" ? "Final standings"
+  if (!turn && !room.previewStarted) {
+    return (
+      <div className={embedded ? "tv-page" : "page tv-page tv-full"}>
+        {!embedded && <header className="topbar"><Brand /></header>}
+        <TvLobby room={room} qr={qr} hostToken={hostToken} embedded={embedded}
+          onRoom={(next) => setRoom((previous) => previous && previous.revision > next.revision ? previous : next)} />
+      </div>
+    );
+  }
+
+  const theme = themes.find(({ id }) => id === room.selectedTheme);
+  const phoneCue = !rolling && (turn?.stage === "picks" || turn?.stage === "estimate") ? "Everyone · use your phone"
+    : turn?.stage === "award" ? "Moderator · use your phone"
+    : !rolling && (turn?.stage === "roll" || turn?.stage === "theme" || turn?.stage === "fork" || turn?.stage === "shop"
+      || turn?.stage === "reveal") ? `${active?.name ?? "Roller"} · use your phone` : null;
+  const heading = turn?.stage === "finished" ? "Final standings"
     : rolling ? `${(room.players.find(({ id }) => id === room.roll?.playerId) ?? active)?.name} is moving`
     : active && !active.connected && canSkipTurn(turn ?? null) ? `Waiting for ${active.name}`
     : turn?.stage === "shop" ? "Trophy shop"
@@ -78,13 +101,16 @@ export function TvDisplay({
       <div className="tv-layout">
         <div className="tv-content">
           <section className="tv-stage" ref={stageRef}>
-            <GameAudio room={room} secondsLeft={secondsLeft} hasAudioClue={!!audio} />
+            <GameAudio room={room} secondsLeft={secondsLeft} hasAudioClue={!!(audio || video)} />
             <div className="tv-heading">
               <span>{[
                 room.finalRotation && turn?.stage !== "finished" ? "Final rotation" : null,
-                round && !rolling ? round.name : null,
-              ].filter(Boolean).join(" · ") || (room.previewStarted ? "Board preview" : `First to ${trophyGoal} trophies`)}</span>
+                theme?.name,
+                !rolling ? format : null,
+              ].filter(Boolean).join(" · ") || (room.previewStarted ? "Board preview" : `First to ${room.settings.trophyGoal ?? trophyGoal} trophies`)}</span>
               <h1 aria-live="polite">{heading}</h1>
+              {turn?.stage === "shop" && active && <p className="tv-turn-owner">{active.name}’s turn</p>}
+              {phoneCue && <p className="tv-phone-cue">{phoneCue}</p>}
             </div>
             <BoardScene players={room.players} roll={room.roll} onTrophyImage={setTrophy}
               activePlayerId={turn || room.previewStarted ? active?.id : undefined} />
@@ -114,9 +140,9 @@ export function TvDisplay({
               </article>
             )}
             {turn?.stage === "countdown" && round && (
-              <article className="question-overlay round-countdown" aria-label={round.name}>
-                <h2>{round.name}</h2>
-                <p>{round.instruction}</p>
+              <article className="question-overlay round-countdown" aria-label={format}>
+                <h2>{format}</h2>
+                <p>{instruction}</p>
                 <strong role="timer" key={secondsLeft}>{secondsLeft || 1}</strong>
               </article>
             )}
@@ -138,12 +164,12 @@ export function TvDisplay({
               </article>
             )}
             {turn && "prompt" in turn && (
-              <article className={`question-overlay ${image ? "has-image" : ""}`}
+              <article className={`question-overlay ${image || (video && !exposed) ? "has-image" : ""}`}
                 key={turn.stage === "reveal" ? "result" : "clue"}>
                 <div>
                   <div className="question-status">
                     <p className="question-state" role="status">
-                      {turn.stage === "award" ? "Moderator is awarding coins" : turn.stage === "reveal" ? "Answer" : round?.instruction}
+                      {turn.stage === "award" ? "Moderator is awarding coins" : turn.stage === "reveal" ? "Answer" : instruction}
                     </p>
                   </div>
                   {"endsAt" in turn && secondsLeft !== null && timeFraction !== null
@@ -207,16 +233,12 @@ export function TvDisplay({
                     </figcaption>}
                   </figure>
                 )}
+                {video && <VideoClue key={`${video.videoId}-${exposed}`} {...video} active={!exposed} />}
               </article>
             )}
           </section>
         </div>
         <aside className="tv-sidebar">
-          {!embedded && !turn && <section className="join-instructions">
-            {qr && <img className="room-qr" src={qr} width={160} height={160} alt="Scan to join on your phone" />}
-            <span>Room code</span>
-            <strong>{code}</strong>
-          </section>}
           <PlayerPiles players={room.players} source={stageRef} trophy={trophy} awards={awards}
             activeId={turn?.stage !== "finished" && (room.previewStarted || turn) ? active?.id : undefined} />
         </aside>

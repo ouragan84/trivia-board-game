@@ -1,5 +1,5 @@
 import type { RoomSettings, Theme } from "./game-options";
-import type { AnswerKey, QuestionAudio, QuestionImage } from "./question-bank";
+import type { AnswerKey, QuestionAudio, QuestionImage, QuestionVideo } from "./question-bank";
 import type { RoundType } from "./round-rules";
 
 export type PlayerView = {
@@ -9,7 +9,6 @@ export type PlayerView = {
   position: number;
   coins: number;
   trophies: number;
-  isHost: boolean;
   connected: boolean;
 };
 
@@ -35,6 +34,8 @@ export type RoomView = {
   players: PlayerView[];
   activePlayerId: string;
   moderatorId: string | null;
+  assignedModeratorId: string | null;
+  selectedTheme: Theme | null;
   previewStarted: boolean;
   roundType: RoundType | null;
   turn: TriviaTurn | null;
@@ -46,6 +47,7 @@ type PublicClue = {
   prompt: string;
   clueImage?: Pick<QuestionImage, "url" | "alt">;
   clueAudio?: Pick<QuestionAudio, "url" | "startSeconds" | "clipSeconds">;
+  clueVideo?: QuestionVideo;
 };
 
 export type TriviaTurn =
@@ -53,7 +55,7 @@ export type TriviaTurn =
   | { stage: "fork"; exits: readonly number[]; steps: number }
   | { stage: "shop"; steps: number }
   | { stage: "theme"; choices: Theme[] }
-  | { stage: "countdown"; endsAt: number }
+  | { stage: "countdown"; endsAt: number; videoClue?: boolean }
   | (PublicClue & { stage: "shout"; endsAt: number })
   | (PublicClue & { stage: "picks"; choices: string[]; submitted: string[]; endsAt: number })
   | (PublicClue & { stage: "estimate"; unit: string; submitted: string[]; endsAt: number })

@@ -12,11 +12,12 @@ export function CluePlayer({ url, startSeconds = 0, clipSeconds, active }: Pick<
   useEffect(() => {
     const element = audio.current;
     if (!element) return;
+    element.volume = .32;
     if (!active) {
       element.pause();
       return;
     }
-    element.currentTime = startSeconds;
+    if (element.currentTime < startSeconds || element.ended) element.currentTime = startSeconds;
     void element.play().catch(() => {});
     return () => element.pause();
   }, [url, active, startSeconds]);
@@ -28,7 +29,7 @@ export function CluePlayer({ url, startSeconds = 0, clipSeconds, active }: Pick<
       element.pause();
       return;
     }
-    element.currentTime = startSeconds;
+    if (element.ended || !clipSeconds || element.currentTime >= startSeconds + clipSeconds) element.currentTime = startSeconds;
     void element.play().catch(() => setFailed(true));
   }
 

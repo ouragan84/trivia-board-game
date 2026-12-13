@@ -13,11 +13,27 @@ export async function roomAction(payload: Record<string, unknown>) {
   });
   const data = await response.json();
   if (!response.ok) throw new Error(data.error);
-  return data as { room: RoomView; seat?: Seat };
+  return data as { room: RoomView; seat?: Seat; hostToken?: string };
 }
 
 export function rememberSeat(code: string, seat: Seat) {
   sessionStorage.setItem(`game-night-seat:${code}`, JSON.stringify(seat));
+}
+
+export function rememberTvHost(code: string, token: string) {
+  sessionStorage.setItem(`game-night-host:${code}`, token);
+}
+
+export function useTvHost(code: string) {
+  const [hostToken, setHostToken] = useState("");
+  useEffect(() => {
+    try {
+      setHostToken(sessionStorage.getItem(`game-night-host:${code}`) ?? "");
+    } catch {
+      setHostToken("");
+    }
+  }, [code]);
+  return hostToken;
 }
 
 export function useSeat(code: string) {
@@ -67,7 +83,7 @@ export function useRoom(code: string, seatTokens = "") {
         if (controller.signal.aborted) return;
         setError("Reconnecting…");
       }
-      timer = setTimeout(refresh, 400);
+      timer = setTimeout(refresh, seatTokens ? 200 : 180);
     }
 
     void refresh();

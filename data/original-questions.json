@@ -1506,5 +1506,101 @@
     "difficulty": "hard",
     "prompt": "What is the name of the French cooking technique of sealing food in a bag and cooking it in a precisely heated water bath?",
     "answer": "Sous vide"
+  },
+  {
+    "id": "spoken-music-abbey-road-crossing",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which Beatles album shows the four band members crossing a street on its cover?",
+    "answer": "Abbey Road",
+    "sourceUrl": "https://www.thebeatles.com/abbey-road"
+  },
+  {
+    "id": "spoken-music-respect-writer",
+    "theme": "music",
+    "difficulty": "hard",
+    "prompt": "Who first wrote and recorded Respect, before Aretha Franklin’s version?",
+    "answer": "Otis Redding",
+    "sourceUrl": "https://www.grammy.com/artists/aretha-franklin/11503/"
+  },
+  {
+    "id": "spoken-music-respect-1967",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Who had a number-one US hit with her version of Respect in 1967?",
+    "answer": "Aretha Franklin",
+    "sourceUrl": "https://www.grammy.com/artists/aretha-franklin/11503/"
+  },
+  {
+    "id": "spoken-music-abba-waterloo",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which song won Eurovision for ABBA in 1974?",
+    "answer": "Waterloo",
+    "sourceUrl": "https://www.abbaofficial.com/abba_the_story.html"
+  },
+  {
+    "id": "spoken-music-abba-country",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "What country did ABBA represent when they won Eurovision with Waterloo?",
+    "answer": "Sweden",
+    "sourceUrl": "https://www.abbaofficial.com/abba_the_story.html"
+  },
+  {
+    "id": "spoken-music-mac-rumours",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "What band released the album Rumours?",
+    "answer": "Fleetwood Mac",
+    "sourceUrl": "https://www.grammy.com/songs/rumours/"
+  },
+  {
+    "id": "spoken-music-purple-revolution",
+    "theme": "music",
+    "difficulty": "hard",
+    "prompt": "What was the name of Prince’s backing band on Purple Rain?",
+    "answer": "The Revolution",
+    "sourceUrl": "https://www.grammy.com/albums/purple-rain/"
+  },
+  {
+    "id": "spoken-music-thriller-billie-jean",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which Michael Jackson album features both Billie Jean and Beat It?",
+    "answer": "Thriller",
+    "sourceUrl": "https://www.michaeljackson.com/watch/thriller/"
+  },
+  {
+    "id": "spoken-music-swift-1989",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which Taylor Swift album originally included Blank Space and Shake It Off?",
+    "answer": "1989",
+    "sourceUrl": "https://www.grammy.com/news/taylor-swift-1989-record-1/"
+  },
+  {
+    "id": "spoken-music-beyonce-renaissance",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "On which 2022 Beyoncé album was Break My Soul the lead single?",
+    "answer": "Renaissance",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/beyonce--releases-renaissance-301595753.html"
+  },
+  {
+    "id": "spoken-music-daft-lucky-guitar",
+    "theme": "music",
+    "difficulty": "hard",
+    "prompt": "Which Chic guitarist plays on Daft Punk’s Get Lucky?",
+    "answer": "Nile Rodgers",
+    "sourceUrl": "https://www.daftpunk.com/"
+  },
+  {
+    "id": "spoken-music-prince-soundtrack",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "What is the name of the 1984 film whose soundtrack features Prince’s song of the same name?",
+    "answer": "Purple Rain",
+    "sourceUrl": "https://www.grammy.com/albums/purple-rain/"
   }
 ]

@@ -5,7 +5,7 @@ export const themes = [
   { id: "history", name: "History", color: "#ffc768" },
   { id: "science", name: "Science & nature", color: "#75d6f2" },
   { id: "arts", name: "Arts & culture", color: "#ffa4bf" },
-  { id: "music", name: "Name That Tune", color: "#ff8fba" },
+  { id: "music", name: "Music", color: "#ff8fba" },
 ] as const;
 
 export const difficulties = ["Mixed", "Easy", "Medium", "Hard"] as const;
@@ -15,6 +15,7 @@ export type Difficulty = (typeof difficulties)[number];
 export type RoomSettings = {
   difficulty: Difficulty;
   themes: Theme[];
+  trophyGoal?: number;
   questionSet?: "media";
 };
 

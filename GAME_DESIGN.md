@@ -22,23 +22,30 @@ Living design notes. Updated December 12, 2026.
 - Make hosting feel like playing along. The moderator should follow the conversation and have their own turn. Aim for one obvious ruling when a human decision is needed. Give slower players time to think on their own turns and chances to earn rewards in accuracy-based events. Use the same difficulty setting for everyone in a room.
 ## Current playtest
 
-1. The moderator starts the race and plays in the same turn order. The active player rolls two dice, and the TV camera follows their token step by step. At forks, the token pauses for a road choice. It resumes with the remaining steps.
-2. The shop is a checkpoint on the board. Passing through or landing on its tile pauses movement. The active player can buy one trophy for 10 coins or skip. Both choices resume any remaining movement, followed by trivia.
-3. On landing, offer up to two random themes with fresh questions in the room's chosen difficulty. The roller picks the theme, then the game draws an available format for it. Picture This can come up in Film & TV, Video games, Geography, History, Science & nature, or Arts & culture. Name That Tune is a theme choice that always plays a song. The TV and phones show the format and instructions during a **3, 2, 1** countdown. Reveal the clue when the countdown ends.
+1. The casting computer opens the room and shows the large join QR. The first phone to join becomes the moderator. The TV host can choose a different moderator, select difficulty and themes, edit the trophy target, and start. The moderator plays in the same turn order. The active player rolls two dice, and the TV camera follows their token. At forks, the token pauses for a road choice and resumes with the remaining steps.
+2. The Orchard and Lakeside routes have separate shops. Passing through or landing on a shop tile pauses movement for a purchase. Buying a trophy for 10 coins or skipping resumes any remaining movement, followed by trivia.
+3. On landing, offer up to two random themes with fresh questions in the room's chosen difficulty. The roller picks the theme, then the game draws an available format for it. Picture This can come up in Film & TV, Video games, Geography, History, Science & nature, or Arts & culture. Music mixes spoken questions, Quick Picks, and media. The TV keeps the chosen theme and turn owner visible. The TV tells players when to use their phones, and phones direct the table to look up for shared clues. The format and instructions appear during a **3, 2, 1** countdown.
 4. The TV reveals the answer and identifies the winners in their token colors. Scores, coin piles, and trophies stay visible as coins fly into or out of the same piles. Balances stay between zero and 20. The roller passes the dice after the payoff.
-5. The first purchase that brings a player to five trophies triggers the end of the current rotation. Finish that rotation and rank everyone by trophies, then remaining coins. Equal scores share a place.
+5. The first purchase that meets the room's trophy target triggers the end of the current rotation. Finish that rotation and rank everyone by trophies, then remaining coins. Equal scores share a place.
 
 | Round | Play | Coins |
 | --- | --- | --- |
 | **Shout Out** | Everyone guesses aloud, including the moderator. The moderator can reveal and award an answer, or skip. Guessing closes after 20 seconds. | One winner earns 3. Two earn 2 each. Three or more earn 1 each. No deduction for misses. |
 | **Picture This** | Shout Out with a picture on the TV, such as a country map, flag, film still, artwork, landmark, or space photo. Guessing closes after 30 seconds. | Same as Shout Out. |
-| **Name That Tune** | Hear a recording and shout the requested title or artist. The moderator uses the same reveal and award controls. Guessing closes after 30 seconds. | Same as Shout Out. |
+| **Music clip** | Listen to a recording or watch an official video. Shout the requested title, performer, or another detail. Video questions avoid answers displayed in the player title. Guessing closes after 30 seconds. | Same as Shout Out. |
 | **Quick Picks** | Everyone taps one answer on their phone. Reveal when everyone locks in or after 20 seconds. | A sole correct player earns 3. Multiple correct players earn 2 each. Wrong or missing guesses earn zero. |
 | **Closest To** | Everyone locks in a whole number or year using the phone's number pad. Reveal when everyone locks in or after 20 seconds. | A sole closest player earns 3 and everyone tied for second earns 1 each. If first is tied, split first like Shout Out and skip second-place awards. |
 
 The answer key stays hidden until the public reveal. Player self-checking is retired after the family playtest showed that it spoiled answers. Every question has a shrinking timer bar. An unanswered spoken question reveals without an award so the roller can pass the dice. Use **Media clues only** in split-screen playtest to sample visual and audio clues. Audio clues have a Play control on the TV. The TV has a sound toggle for game cues and the original background loop, which pauses during audio clues.
 
 After a phone has been offline for 30 seconds, the moderator can skip its player's turn. Later rotations skip that seat automatically while it stays offline. A skipped turn counts in the current rotation. An open question can still finish with the connected players. Returning players can resume from their existing seat, or choose their disconnected name on the join screen from another phone. Rejoining keeps their place, coins, and trophies. New players wait for the next game. If the moderator is offline, one connected player is picked at random to handle room controls until the moderator returns.
+
+### Event and shop ideas for the branching board
+
+- **Trophy Duel.** Compete for a coupon that makes the next trophy cheaper. Put it on a detour so players who are saving for a trophy have a reason to leave the outer road.
+- **Coin Cache.** A trivia question awards a coin bonus. Put it on a longer route with a nearby shop so an accurate answer can improve the value of the detour.
+- **Shortcut Challenge.** Win a question to unlock a shortcut. Make the ordinary route clear so players can judge the risk before choosing.
+- **Rotating shop shelf.** Both shops carry trophies and two other offers drawn from a small inventory. Item effects, prices, rotation schedule, and event scoring are design choices being discussed.
 
 ## Earlier prototypes and ideas
 

@@ -1,5 +1,5 @@
 import { randomBytes, randomInt } from "node:crypto";
-import { boardExits, boardPath, shopTile } from "./board";
+import { boardExits, boardPath, isShopTile } from "./board";
 import {
   dieFlightMs, maxCoins, playerColors, rollDuration, roundCountdownMs, trophyGoal, trophyPrice,
   type PlayerColor, type RoomSettings,
@@ -10,6 +10,7 @@ import { isSpokenRound, roundRules, roundTypes, shoutCoins } from "./round-rules
 
 type Room = {
   view: RoomView;
+  hostToken: string;
   tokens: Map<string, string>;
   connections: Map<string, { lastSeen: number; skipped: boolean }>;
   question: Question | null;
@@ -72,7 +73,7 @@ function updateConnections(room: Room, now: number) {
       changed = true;
     }
   }
-  const host = view.players.find(({ isHost }) => isHost);
+  const host = view.players.find(({ id }) => id === view.assignedModeratorId);
   const continuing = view.players.find(({ id, connected }) => id === view.moderatorId && connected);
   const moderator = host?.connected || !view.turn ? host
     : continuing ?? sample(view.players.filter(({ connected }) => connected), 1)[0];
@@ -90,13 +91,18 @@ function issueSeat(room: Room, playerId: string): Seat {
   return { playerId, token };
 }
 
-export function addSeat(room: Room, name: string, isHost = false, color?: PlayerColor): Seat {
+export function addSeat(room: Room, name: string, color?: PlayerColor): Seat {
   const id = randomBytes(8).toString("hex");
   const takenColors = new Set(room.view.players.map((player) => player.color));
   const spareColor = playerColors.find(({ value }) => !takenColors.has(value))?.value;
   const extraColor = `hsl(${(room.view.players.length * 137.508) % 360}, 75%, 66%)`;
   room.view.players.push({ id, name, color: color ?? spareColor ?? extraColor,
-    position: 0, coins: 0, trophies: 0, isHost, connected: true });
+    position: 0, coins: 0, trophies: 0, connected: true });
+  if (!room.view.assignedModeratorId) {
+    room.view.activePlayerId = id;
+    room.view.assignedModeratorId = id;
+    room.view.moderatorId = id;
+  }
   room.view.revision++;
   return issueSeat(room, id);
 }
@@ -112,25 +118,36 @@ export function reclaimSeat(room: Room, playerId: string) {
   return seat;
 }
 
-export function createRoom(name: string, settings: RoomSettings, color?: PlayerColor) {
+export function createRoom(settings: RoomSettings) {
   let code = makeCode();
   while (rooms.has(code)) code = makeCode();
   const room: Room = {
     view: {
       revision: 0, code, settings, players: [], activePlayerId: "", moderatorId: null, previewStarted: false,
+      assignedModeratorId: null, selectedTheme: null,
       roundType: null, turn: null, roll: null, finalRotation: false,
     },
+    hostToken: randomBytes(24).toString("base64url"),
     tokens: new Map(),
     connections: new Map(),
     question: null,
     used: new Set(),
     guesses: new Map(),
   };
-  const seat = addSeat(room, name, true, color);
-  room.view.activePlayerId = seat.playerId;
-  room.view.moderatorId = seat.playerId;
   rooms.set(code, room);
-  return { room: room.view, seat };
+  return { room: room.view, hostToken: room.hostToken };
+}
+
+export function isTvHost(room: Room, token: string) {
+  return !!token && token === room.hostToken;
+}
+
+export function assignModerator(room: Room, id: string) {
+  const { view } = room;
+  if (view.turn || view.previewStarted || !view.players.some((player) => player.id === id && player.connected)) return false;
+  view.assignedModeratorId = id;
+  view.moderatorId = id;
+  return true;
 }
 
 export function findSeat(room: Room, token: string) {
@@ -142,6 +159,7 @@ function passDie(room: Room) {
   const { view } = room;
   const index = view.players.findIndex(({ id }) => id === view.activePlayerId);
   view.roundType = null;
+  view.selectedTheme = null;
   for (let offset = 1; offset <= view.players.length; offset++) {
     const nextIndex = (index + offset) % view.players.length;
     if (view.finalRotation && nextIndex === 0) {
@@ -178,7 +196,7 @@ function move(room: Room, player: PlayerView, faces: [number, number], steps: nu
   }
   player.position = segment.tile;
   if (preview) return;
-  if (segment.path.length > 1 && segment.tile === shopTile) {
+  if (segment.path.length > 1 && isShopTile(segment.tile)) {
     room.view.turn = { stage: "shop", steps: segment.steps };
   } else if (segment.steps > 0) {
     room.view.turn = { stage: "fork", exits: boardExits(segment.tile), steps: segment.steps };
@@ -194,7 +212,7 @@ export function rollBoardPreview(room: Room, player: PlayerView) {
 }
 
 export function startTrivia(room: Room) {
-  if (room.view.previewStarted || room.view.turn) return false;
+  if (room.view.previewStarted || room.view.turn || !room.view.moderatorId || !room.view.players.some((player) => player.connected)) return false;
   room.view.turn = { stage: "roll" };
   return true;
 }
@@ -220,7 +238,7 @@ export function visitShop(room: Room, player: PlayerView, buy: boolean) {
     if (player.coins < trophyPrice) return false;
     player.coins -= trophyPrice;
     player.trophies++;
-    if (player.trophies >= trophyGoal) room.view.finalRotation = true;
+    if (player.trophies >= (room.view.settings.trophyGoal ?? trophyGoal)) room.view.finalRotation = true;
   }
   move(room, player, roll.faces, turn.steps, false, false);
   return true;
@@ -244,10 +262,11 @@ export function chooseQuestion(room: Room, player: PlayerView, theme: string) {
   if (!pool) return false;
   const [card] = sample(pool.cards, 1);
   room.view.roundType = pool.type;
+  room.view.selectedTheme = turn.choices.find((choice) => choice === theme) ?? null;
   room.question = card;
   markQuestionUsed(room.used, card);
   room.guesses.clear();
-  room.view.turn = { stage: "countdown", endsAt: Date.now() + roundCountdownMs };
+  room.view.turn = { stage: "countdown", endsAt: Date.now() + roundCountdownMs, videoClue: !!card.clueVideo };
   return true;
 }
 

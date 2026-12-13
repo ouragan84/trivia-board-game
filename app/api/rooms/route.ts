@@ -9,8 +9,8 @@ import {
   type Theme,
 } from "@/lib/game-options";
 import {
-  addSeat, advanceTurn, awardShout, chooseQuestion, chooseRoad, createRoom, findSeat, getRoom,
-  reclaimSeat, revealShout, rollBoardPreview, rollForTrivia, skipOfflineTurn, startTrivia, submitGuess, visitShop,
+  addSeat, advanceTurn, assignModerator, awardShout, chooseQuestion, chooseRoad, createRoom, findSeat, getRoom,
+  isTvHost, reclaimSeat, revealShout, rollBoardPreview, rollForTrivia, skipOfflineTurn, startTrivia, submitGuess, visitShop,
 } from "@/lib/rooms";
 
 export const runtime = "nodejs";
@@ -29,9 +29,12 @@ function readSettings(value: unknown): RoomSettings | null {
   const selection = value.themes;
   const enabled = themes.map(({ id }) => id).filter((id) => selection.includes(id));
   if (!enabled.length || enabled.length !== selection.length) return null;
+  const goal = "trophyGoal" in value ? value.trophyGoal : undefined;
+  if (goal !== undefined && (typeof goal !== "number" || !Number.isSafeInteger(goal) || goal < 1)) return null;
   return {
     difficulty: difficulty as Difficulty,
     themes: enabled as Theme[],
+    trophyGoal: goal,
     ...("questionSet" in value && value.questionSet === "media" ? { questionSet: "media" as const } : {}),
   };
 }
@@ -56,16 +59,16 @@ export async function POST(request: NextRequest) {
   const action = body.action;
   const name = "name" in body && typeof body.name === "string" ? body.name.trim() : "";
   const color = playerColors.find(({ value }) => "color" in body && body.color === value)?.value;
-  if ((action === "create" || action === "join") && (!name || name.length > 24)) {
+  if (action === "join" && (!name || name.length > 24)) {
     return error("Enter a name of up to 24 characters.", 400);
   }
-  if ((action === "create" || action === "join") && "color" in body && !color) {
+  if (action === "join" && "color" in body && !color) {
     return error("Choose one of the token colors.", 400);
   }
   if (action === "create") {
     const settings = readSettings("settings" in body ? body.settings : null);
     if (!settings) return error("Choose a difficulty and at least one theme.", 400);
-    return NextResponse.json(createRoom(name, settings, color), { status: 201 });
+    return NextResponse.json(createRoom(settings), { status: 201 });
   }
 
   const code = normalizeCode("code" in body && typeof body.code === "string" ? body.code : "");
@@ -83,20 +86,31 @@ export async function POST(request: NextRequest) {
     if (color && room.view.players.some((player) => player.color === color)) {
       return error("That token color was just taken. Choose another color or use Auto.", 409);
     }
-    const seat = addSeat(room, name, false, color);
+    const seat = addSeat(room, name, color);
     return NextResponse.json({ room: room.view, seat }, { status: 201 });
+  }
+
+  if (action === "start-trivia" || action === "start-preview" || action === "assign-moderator") {
+    if (!isTvHost(room, token)) return error("Use the original TV host tab to manage the lobby.", 403);
+    if (action === "assign-moderator") {
+      const id = "playerId" in body && typeof body.playerId === "string" ? body.playerId : "";
+      if (!assignModerator(room, id)) return error("Choose a connected player in the lobby.", 409);
+    } else if (action === "start-preview") {
+      if (room.view.turn || !room.view.activePlayerId || room.view.previewStarted) return error("The board preview is unavailable.", 409);
+      room.view.previewStarted = true;
+    } else {
+      const settings = "settings" in body ? readSettings(body.settings) : room.view.settings;
+      if (!settings) return error("Choose a difficulty, themes, and a positive trophy goal.", 400);
+      if (!startTrivia(room)) return error("Wait for a player to join before starting.", 409);
+      room.view.settings = settings;
+    }
+    room.view.revision++;
+    return NextResponse.json({ room: room.view });
   }
 
   const player = findSeat(room, token);
   if (!player) return error("Join this room on your phone first.", 403);
-  if (action === "start-preview") {
-    if (!player.isHost) return error("Only the moderator can start the preview.", 403);
-    if (room.view.turn) return error("Trivia has already started.", 409);
-    room.view.previewStarted = true;
-  } else if (action === "start-trivia") {
-    if (!player.isHost) return error("Only the moderator can start trivia.", 403);
-    if (!startTrivia(room)) return error("A game is already running in this room.", 409);
-  } else if (action === "roll") {
+  if (action === "roll") {
     if (room.view.activePlayerId !== player.id || (room.view.roll?.endsAt ?? 0) > Date.now()) {
       return error("Wait for your turn to roll.", 409);
     }

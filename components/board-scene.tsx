@@ -3,13 +3,13 @@
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
-import { boardExits, boardTiles, roadColor, shopTile } from "@/lib/board";
+import { boardExits, boardTiles, isShopTile, roadColor, shopTiles } from "@/lib/board";
 import { boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
 import type { BoardRoll, PlayerView } from "@/lib/room-view";
 
 function tileColor(index: number) {
   if (index === 0) return 0xb593ff;
-  if (index === shopTile) return 0xffdd55;
+  if (isShopTile(index)) return 0xffdd55;
   if (boardExits(index).length > 1) return 0xf396ce;
   return roadColor(index);
 }
@@ -78,7 +78,7 @@ function addLandmarks(scene: THREE.Scene) {
   scene.add(meadow, makeTree(-2.08, 2.26, 1.08), makeTree(-1.37, 2.5, 0.77), makeTree(-0.92, 1.95, 0.89));
 }
 
-function makeShop() {
+function makeShop(tile: number) {
   const shop = new THREE.Group();
   const building = box(1.42, 0.88, 1.15, 0.11, 0xffb16f);
   building.position.y = 0.44;
@@ -90,7 +90,7 @@ function makeShop() {
   roof.rotation.y = Math.PI / 4;
   roof.position.y = 1.13;
   shop.add(building, roof, window, door);
-  const [x, z] = boardTiles[shopTile];
+  const [x, z] = boardTiles[tile];
   shop.position.set(x, 0.06, z - 0.94);
   const trophy = makeTrophy();
   trophy.position.set(0, 1.34, 0.42);
@@ -235,11 +235,11 @@ export function BoardScene(props: BoardProps) {
     sun.position.set(-7, 12, 6);
     scene.add(sun);
 
-    const board = box(17.3, 0.75, 10.75, 0.34, 0x264c61);
+    const board = box(26.0, 0.75, 14.8, 0.34, 0x264c61);
     board.position.y = -0.43;
-    const trim = box(17.35, 0.11, 10.79, 0.05, 0x66878d);
+    const trim = box(26.05, 0.11, 14.84, 0.05, 0x66878d);
     trim.position.y = -0.49;
-    const top = box(17.21, 0.21, 10.66, 0.10, 0x416c75);
+    const top = box(25.91, 0.21, 14.71, 0.10, 0x416c75);
     top.position.y = -0.06;
     scene.add(board, trim, top);
     addLandmarks(scene);
@@ -249,10 +249,12 @@ export function BoardScene(props: BoardProps) {
       tile.rotation.y = (index % 3 - 1) * 0.075;
       scene.add(tile);
     });
-    scene.add(makeShop(), makeTree(-3.35, -1.17, 1.2), makeTree(-3.0, 1.1, 0.9),
+    scene.add(...shopTiles.map(makeShop), makeTree(-3.35, -1.17, 1.2), makeTree(-3.0, 1.1, 0.9),
       makeTree(-3.75, 0.9, 0.72), makeTree(2.52, -1.12, 0.75), makeTree(3.35, -0.69, 1.03),
       makeTree(-6.05, 0.16, 1.18), makeTree(-5.7, 0.65, 0.8), makeTree(5.2, -2.3, 1.1),
-      makeTree(6.05, -1.2, 0.82), makeTree(0.15, 2.9, 1.1));
+      makeTree(6.05, -1.2, 0.82), makeTree(.15, 2.18, 1.1),
+      makeTree(-9.45, 1.3, 1.25), makeTree(-9.1, .3, 1.05), makeTree(-8.9, 2.7, .84),
+      makeTree(9.4, -2.5, 1.3), makeTree(7.9, -2.85, 1.07), makeTree(6.9, -4.8, .82));
     const dice = [0, 1].map((index) => {
       const die = makeDie();
       die.scale.setScalar(0.77);
@@ -393,7 +395,7 @@ export function BoardScene(props: BoardProps) {
         <div className="board-fallback" aria-hidden="true">
           <div className="fallback-map">
             {boardTiles.map(([x, z], index) => (
-              <i key={index} style={{ left: `${50 + x * 5.4}%`, top: `${50 + z * 8.5}%`,
+              <i key={index} style={{ left: `${50 + x * 3.6}%`, top: `${50 + z * 6.2}%`,
                 backgroundColor: `#${tileColor(index).toString(16).padStart(6, "0")}` }} />
             ))}
           </div>

@@ -8,7 +8,7 @@ import { defaultSettings } from "@/lib/game-options";
 import { roomAction, useRoom } from "@/lib/room-client";
 import type { Seat } from "@/lib/room-view";
 
-type PlaytestRoom = { code: string; seats: Seat[] };
+type PlaytestRoom = { code: string; hostToken: string; seats: Seat[] };
 
 export function Playtest() {
   const [test, setTest] = useState<PlaytestRoom>();
@@ -21,16 +21,16 @@ export function Playtest() {
     setError("");
     try {
       const settings = mediaOnly ? { ...defaultSettings, questionSet: "media" } : defaultSettings;
-      const created = await roomAction({ action: "create", name: "Player 1", settings });
+      const created = await roomAction({ action: "create", settings });
       const { code } = created.room;
-      if (!created.seat) throw new Error("Could not create the moderator seat.");
-      const seats = [created.seat];
-      for (let number = 2; number <= count; number++) {
+      if (!created.hostToken) throw new Error("Could not create the TV host.");
+      const seats: Seat[] = [];
+      for (let number = 1; number <= count; number++) {
         const joined = await roomAction({ action: "join", code, name: `Player ${number}` });
         if (!joined.seat) throw new Error(`Could not join Player ${number}.`);
         seats.push(joined.seat);
       }
-      setTest({ code, seats });
+      setTest({ code, hostToken: created.hostToken, seats });
     } catch (failure) {
       setError(failure instanceof Error ? failure.message : "Could not create the playtest.");
     } finally {
@@ -60,12 +60,12 @@ export function Playtest() {
   );
 }
 
-function PlaytestScreens({ code, seats }: PlaytestRoom) {
+function PlaytestScreens({ code, seats, hostToken }: PlaytestRoom) {
   const connection = useRoom(code, seats.map(({ token }) => token).join(","));
   return (
     <div className="playtest-layout">
       <section className="playtest-tv" aria-label="TV">
-        <TvDisplay code={code} embedded connection={connection} />
+        <TvDisplay code={code} embedded connection={connection} hostToken={hostToken} />
       </section>
       <div className="playtest-phones" role="group" aria-label="Phone controllers">
         {seats.map((seat) => (

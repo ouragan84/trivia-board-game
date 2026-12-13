@@ -7,15 +7,11 @@ import { Brand } from "./brand";
 import { BoardPreview } from "./board-preview";
 import {
   defaultSettings,
-  difficulties,
   normalizeCode,
   playerColors,
-  themes,
-  type Difficulty,
   type PlayerColor,
-  type Theme,
 } from "@/lib/game-options";
-import { rememberSeat, roomAction, useRoom, useSeat } from "@/lib/room-client";
+import { rememberSeat, rememberTvHost, roomAction, useRoom, useSeat } from "@/lib/room-client";
 
 export function Lobby({ initialCode }: { initialCode: string }) {
   const router = useRouter();
@@ -23,8 +19,6 @@ export function Lobby({ initialCode }: { initialCode: string }) {
   const [code, setCode] = useState(normalizeCode(initialCode));
   const [name, setName] = useState("");
   const [color, setColor] = useState<PlayerColor | "">("");
-  const [difficulty, setDifficulty] = useState<Difficulty>(defaultSettings.difficulty);
-  const [selected, setSelected] = useState<Theme[]>(defaultSettings.themes);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -38,26 +32,16 @@ export function Lobby({ initialCode }: { initialCode: string }) {
   const unavailableColors = joinRoom?.players.map(({ color }) => color) ?? [];
   const selectedColor = unavailableColors.includes(color) ? "" : color;
 
-  function toggleTheme(theme: Theme) {
-    setSelected((previous) => previous.includes(theme)
-      ? previous.filter((item) => item !== theme)
-      : [...previous, theme]);
-  }
-
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (mode === "tv") {
       router.push(`/tv/${code}`);
       return;
     }
-    if (mode === "host" && selected.length === 0) {
-      setError("Choose at least one theme.");
-      return;
-    }
     if (inProgress) return;
     await enterRoom(mode === "join"
       ? { action: "join", name, code, color: selectedColor || undefined }
-      : { action: "create", name, color: selectedColor || undefined, settings: { difficulty, themes: selected } });
+      : { action: "create", settings: defaultSettings });
   }
 
   async function enterRoom(action: Record<string, unknown>) {
@@ -65,8 +49,13 @@ export function Lobby({ initialCode }: { initialCode: string }) {
     setBusy(true);
     try {
       const result = await roomAction(action);
-      if (result.seat) rememberSeat(result.room.code, result.seat);
-      router.push(`/play/${result.room.code}`);
+      if (result.hostToken) {
+        rememberTvHost(result.room.code, result.hostToken);
+        router.push(`/tv/${result.room.code}`);
+      } else if (result.seat) {
+        rememberSeat(result.room.code, result.seat);
+        router.push(`/play/${result.room.code}`);
+      }
     } catch (failure) {
       setError(failure instanceof Error ? failure.message : "Try again.");
       setBusy(false);
@@ -96,7 +85,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
             </button>
           </div>
           <form onSubmit={submit}>
-            {mode !== "tv" && !inProgress && <label className="field">
+            {mode === "join" && !inProgress && <label className="field">
               <span>Your name</span>
               <input value={name} onChange={(event) => setName(event.target.value)}
                 required maxLength={24} autoComplete="nickname" placeholder="Player name" />
@@ -109,7 +98,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
                   minLength={5} maxLength={5} required autoComplete="off" placeholder="ABCDE" />
               </label>
             )}
-            {mode !== "tv" && !inProgress && (
+            {mode === "join" && !inProgress && (
               <fieldset>
                 <legend>Token color</legend>
                 <div className="token-colors">
@@ -129,34 +118,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
                 </div>
               </fieldset>
             )}
-            {mode === "host" && (
-              <>
-                <fieldset>
-                  <legend>Difficulty</legend>
-                  <div className="difficulty-group">
-                    {difficulties.map((option) => (
-                      <label key={option} className="choice">
-                        <input type="radio" name="difficulty" value={option} checked={option === difficulty}
-                          onChange={() => setDifficulty(option)} />
-                        <span>{option}</span>
-                      </label>
-                    ))}
-                  </div>
-                </fieldset>
-                <fieldset className="theme-field">
-                  <legend>Themes</legend>
-                  <div className="theme-grid">
-                    {themes.map((theme) => (
-                      <label key={theme.id} className="theme">
-                        <input type="checkbox" checked={selected.includes(theme.id)}
-                          onChange={() => toggleTheme(theme.id)} />
-                        <span><i aria-hidden="true" style={{ backgroundColor: theme.color }} />{theme.name}</span>
-                      </label>
-                    ))}
-                  </div>
-                </fieldset>
-              </>
-            )}
+            {mode === "host" && <p className="muted">Open this on the computer you’re casting from. Players join on their phones.</p>}
             {inProgress && (
               <div className="rejoin-options">
                 {!!disconnected.length && <strong>Were you already playing?</strong>}

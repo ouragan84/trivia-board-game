@@ -34,6 +34,8 @@ export function PhoneController({
   const isTurn = !!player && active?.id === player.id;
   const turn = room?.turn;
   const round = room?.roundType ? roundRules[room.roundType] : null;
+  const isMusicVideo = room?.roundType === "name-that-tune" && (turn?.stage === "shout" ? !!turn.clueVideo
+    : turn?.stage === "countdown" && turn.videoClue);
   const timer = secondsLeft !== null && timeFraction !== null
     ? <QuestionTimer seconds={secondsLeft} fraction={timeFraction} /> : null;
   const moderating = !!player && room?.moderatorId === player.id;
@@ -114,14 +116,16 @@ export function PhoneController({
       );
     }
     if (turn.stage === "countdown") {
-      return <><h1>{round?.name}</h1><p className="muted">{round?.instruction}</p>
+      return <><h1>{isMusicVideo ? "Music Video" : round?.name}</h1>
+        <p className="muted">{isMusicVideo ? "Watch the TV. Shout your guess." : round?.instruction}</p>
         <strong className="phone-countdown">{secondsLeft || 1}</strong></>;
     }
     if (turn.stage === "shout") {
       return (
-        <><h1>{round?.instruction}</h1>
+        <><h1>{isMusicVideo ? "Watch, then shout" : round?.instruction}</h1>
           {timer}
-          {!turn.clueImage && !turn.clueAudio && <p className="phone-question">{turn.prompt}</p>}
+          <p className="muted">Look up at the TV</p>
+          {!turn.clueImage && !turn.clueAudio && !turn.clueVideo && <p className="phone-question">{turn.prompt}</p>}
           {moderating && <div className="ruling-buttons">
             <button className="primary-button" onClick={() => perform("reveal")} disabled={busy}>Reveal answer</button>
             {room.roundType === "shout-out" && <button className="secondary-button" disabled={busy}
@@ -137,7 +141,7 @@ export function PhoneController({
         : <h1>{turn.key.answer}</h1>;
     }
     if (turn.stage === "picks" || turn.stage === "estimate") {
-      if (turn.submitted.includes(player.id)) return <h1>Locked in ✓</h1>;
+      if (turn.submitted.includes(player.id)) return <><h1>Locked in ✓</h1><p className="muted">Look up at the TV</p></>;
       return (
         <><h1>{round?.name}</h1>{timer}
           <p className="phone-question">{turn.prompt}</p>
@@ -157,7 +161,8 @@ export function PhoneController({
       const delta = change ? change.after - change.before : 0;
       return (
         <><h1>{delta ? formatCoinChange(delta) : turn.key.answer}</h1>
-          {isTurn && <button className="primary-button" onClick={() => perform("next")} disabled={busy}>Pass the dice</button>}
+          {isTurn ? <button className="primary-button" onClick={() => perform("next")} disabled={busy}>Pass the dice</button>
+            : <p className="muted">Look up at the TV</p>}
         </>
       );
     }
@@ -179,10 +184,10 @@ export function PhoneController({
             <i style={{ background: player.color }} aria-hidden="true" />
             <span>{player.name}</span>
             {turn && <span className="coin-balance">{player.coins} coins</span>}
-            {turn && <span className="trophy-balance" aria-label={`${player.trophies} of ${trophyGoal} trophies`}>
-              <span aria-hidden="true">🏆</span> {player.trophies}/{trophyGoal}
+            {turn && <span className="trophy-balance" aria-label={`${player.trophies} of ${room.settings.trophyGoal ?? trophyGoal} trophies`}>
+              <span aria-hidden="true">🏆</span> {player.trophies}/{room.settings.trophyGoal ?? trophyGoal}
             </span>}
-              {moderating && <small>{player.isHost ? "Moderator" : "Acting moderator"}</small>}
+              {moderating && <small>{player.id === room.assignedModeratorId ? "Moderator" : "Acting moderator"}</small>}
           </div>
           {turn ? triviaControl() : room.previewStarted ? rollControl() : (
             <>
@@ -190,12 +195,7 @@ export function PhoneController({
               {!embedded && <ul className="seat-list" aria-label="Players">
                 {room.players.map((item) => <li key={item.id}><i aria-hidden="true" style={{ background: item.color }} />{item.name}</li>)}
               </ul>}
-              {player.isHost ? (
-                <div className="lobby-buttons">
-                  <button className="primary-button" disabled={busy} onClick={() => perform("start-trivia")}>Start game</button>
-                  <button className="secondary-button" disabled={busy} onClick={() => perform("start-preview")}>Board preview</button>
-                </div>
-              ) : <p className="muted" role="status">Waiting for the moderator.</p>}
+              <p className="muted" role="status">Look up at the TV · waiting for the host</p>
             </>
           )}
           {skipTarget && <button className="secondary-button skip-offline" disabled={busy}

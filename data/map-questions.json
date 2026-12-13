@@ -1,0 +1,502 @@
+[
+  {
+    "id": "map-ne-prt",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is highlighted on the Iberian Peninsula?",
+    "answer": "Portugal",
+    "clueImage": {
+      "url": "/clues/maps/region-01.webp",
+      "alt": "A regional map with an orange country highlighted on the Iberian Peninsula.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-bel",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted between France and the Netherlands?",
+    "answer": "Belgium",
+    "clueImage": {
+      "url": "/clues/maps/region-02.webp",
+      "alt": "A regional map with an orange country highlighted between France and the Netherlands.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-aut",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted in Central Europe?",
+    "answer": "Austria",
+    "clueImage": {
+      "url": "/clues/maps/region-03.webp",
+      "alt": "A regional map with an orange country highlighted in Central Europe.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-cze",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted east of Germany?",
+    "answer": "Czechia",
+    "acceptedAnswers": [
+      "Czech Republic"
+    ],
+    "clueImage": {
+      "url": "/clues/maps/region-04.webp",
+      "alt": "A regional map with an orange country highlighted east of Germany.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-hrv",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the Adriatic coast?",
+    "answer": "Croatia",
+    "clueImage": {
+      "url": "/clues/maps/region-05.webp",
+      "alt": "A regional map with an orange country highlighted on the Adriatic coast.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-svn",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted between Italy and Croatia?",
+    "answer": "Slovenia",
+    "clueImage": {
+      "url": "/clues/maps/region-06.webp",
+      "alt": "A regional map with an orange country highlighted between Italy and Croatia.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-alb",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted in the western Balkans?",
+    "answer": "Albania",
+    "clueImage": {
+      "url": "/clues/maps/region-07.webp",
+      "alt": "A regional map with an orange country highlighted in the western Balkans.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mne",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the Adriatic Sea?",
+    "answer": "Montenegro",
+    "clueImage": {
+      "url": "/clues/maps/region-08.webp",
+      "alt": "A regional map with an orange country highlighted on the Adriatic Sea.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-isl",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is highlighted in the North Atlantic?",
+    "answer": "Iceland",
+    "clueImage": {
+      "url": "/clues/maps/region-09.webp",
+      "alt": "A regional map with an orange country highlighted in the North Atlantic.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-nor",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is highlighted on the Scandinavian Peninsula?",
+    "answer": "Norway",
+    "clueImage": {
+      "url": "/clues/maps/region-10.webp",
+      "alt": "A regional map with an orange country highlighted on the Scandinavian Peninsula.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-fin",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted between Sweden and Russia?",
+    "answer": "Finland",
+    "clueImage": {
+      "url": "/clues/maps/region-11.webp",
+      "alt": "A regional map with an orange country highlighted between Sweden and Russia.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-est",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the Baltic Sea?",
+    "answer": "Estonia",
+    "clueImage": {
+      "url": "/clues/maps/region-12.webp",
+      "alt": "A regional map with an orange country highlighted on the Baltic Sea.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-jor",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted east of the Dead Sea?",
+    "answer": "Jordan",
+    "clueImage": {
+      "url": "/clues/maps/region-13.webp",
+      "alt": "A regional map with an orange country highlighted east of the Dead Sea.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-omn",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the southeast of the Arabian Peninsula?",
+    "answer": "Oman",
+    "clueImage": {
+      "url": "/clues/maps/region-14.webp",
+      "alt": "A regional map with an orange country highlighted on the southeast of the Arabian Peninsula.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-geo",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted in the Caucasus?",
+    "answer": "Georgia",
+    "clueImage": {
+      "url": "/clues/maps/region-15.webp",
+      "alt": "A regional map with an orange country highlighted in the Caucasus.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-arm",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted in the South Caucasus?",
+    "answer": "Armenia",
+    "clueImage": {
+      "url": "/clues/maps/region-16.webp",
+      "alt": "A regional map with an orange country highlighted in the South Caucasus.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-lka",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted off southern India?",
+    "answer": "Sri Lanka",
+    "clueImage": {
+      "url": "/clues/maps/region-17.webp",
+      "alt": "A regional map with an orange country highlighted off southern India.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-npl",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted in the Himalayas?",
+    "answer": "Nepal",
+    "clueImage": {
+      "url": "/clues/maps/region-18.webp",
+      "alt": "A regional map with an orange country highlighted in the Himalayas.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-lao",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted in mainland Southeast Asia?",
+    "answer": "Laos",
+    "clueImage": {
+      "url": "/clues/maps/region-19.webp",
+      "alt": "A regional map with an orange country highlighted in mainland Southeast Asia.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-khm",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted near the Gulf of Thailand?",
+    "answer": "Cambodia",
+    "clueImage": {
+      "url": "/clues/maps/region-20.webp",
+      "alt": "A regional map with an orange country highlighted near the Gulf of Thailand.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-vnm",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is highlighted on the eastern coast of mainland Southeast Asia?",
+    "answer": "Vietnam",
+    "clueImage": {
+      "url": "/clues/maps/region-21.webp",
+      "alt": "A regional map with an orange country highlighted on the eastern coast of mainland Southeast Asia.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mng",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted between Russia and China?",
+    "answer": "Mongolia",
+    "clueImage": {
+      "url": "/clues/maps/region-22.webp",
+      "alt": "A regional map with an orange country highlighted between Russia and China.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mar",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is highlighted near the Strait of Gibraltar?",
+    "answer": "Morocco",
+    "clueImage": {
+      "url": "/clues/maps/region-23.webp",
+      "alt": "A regional map with an orange country highlighted near the Strait of Gibraltar.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-tun",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the southern Mediterranean?",
+    "answer": "Tunisia",
+    "clueImage": {
+      "url": "/clues/maps/region-24.webp",
+      "alt": "A regional map with an orange country highlighted on the southern Mediterranean.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-sen",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the Atlantic coast of West Africa?",
+    "answer": "Senegal",
+    "clueImage": {
+      "url": "/clues/maps/region-25.webp",
+      "alt": "A regional map with an orange country highlighted on the Atlantic coast of West Africa.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-gmb",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted almost surrounded by Senegal?",
+    "answer": "The Gambia",
+    "acceptedAnswers": [
+      "Gambia"
+    ],
+    "clueImage": {
+      "url": "/clues/maps/region-26.webp",
+      "alt": "A regional map with an orange country highlighted almost surrounded by Senegal.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-gha",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the Gulf of Guinea?",
+    "answer": "Ghana",
+    "clueImage": {
+      "url": "/clues/maps/region-27.webp",
+      "alt": "A regional map with an orange country highlighted on the Gulf of Guinea.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-rwa",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted in the African Great Lakes region?",
+    "answer": "Rwanda",
+    "clueImage": {
+      "url": "/clues/maps/region-28.webp",
+      "alt": "A regional map with an orange country highlighted in the African Great Lakes region.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-uga",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted north of Lake Victoria?",
+    "answer": "Uganda",
+    "clueImage": {
+      "url": "/clues/maps/region-29.webp",
+      "alt": "A regional map with an orange country highlighted north of Lake Victoria.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mdg",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is highlighted off the southeastern coast of Africa?",
+    "answer": "Madagascar",
+    "clueImage": {
+      "url": "/clues/maps/region-30.webp",
+      "alt": "A regional map with an orange country highlighted off the southeastern coast of Africa.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-ury",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted south of Brazil?",
+    "answer": "Uruguay",
+    "clueImage": {
+      "url": "/clues/maps/region-31.webp",
+      "alt": "A regional map with an orange country highlighted south of Brazil.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-pry",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted in the interior of South America?",
+    "answer": "Paraguay",
+    "clueImage": {
+      "url": "/clues/maps/region-32.webp",
+      "alt": "A regional map with an orange country highlighted in the interior of South America.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-ecu",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the Pacific coast of South America?",
+    "answer": "Ecuador",
+    "clueImage": {
+      "url": "/clues/maps/region-33.webp",
+      "alt": "A regional map with an orange country highlighted on the Pacific coast of South America.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-pan",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted at the southern end of Central America?",
+    "answer": "Panama",
+    "clueImage": {
+      "url": "/clues/maps/region-34.webp",
+      "alt": "A regional map with an orange country highlighted at the southern end of Central America.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-gtm",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted south of Mexico?",
+    "answer": "Guatemala",
+    "clueImage": {
+      "url": "/clues/maps/region-35.webp",
+      "alt": "A regional map with an orange country highlighted south of Mexico.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-cri",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted between Nicaragua and Panama?",
+    "answer": "Costa Rica",
+    "clueImage": {
+      "url": "/clues/maps/region-36.webp",
+      "alt": "A regional map with an orange country highlighted between Nicaragua and Panama.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-jam",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country is highlighted in the Caribbean?",
+    "answer": "Jamaica",
+    "clueImage": {
+      "url": "/clues/maps/region-37.webp",
+      "alt": "A regional map with an orange country highlighted in the Caribbean.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-dom",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the eastern side of Hispaniola?",
+    "answer": "Dominican Republic",
+    "clueImage": {
+      "url": "/clues/maps/region-38.webp",
+      "alt": "A regional map with an orange country highlighted on the eastern side of Hispaniola.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  }
+]

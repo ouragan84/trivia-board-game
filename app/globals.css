@@ -472,9 +472,45 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .tv-full .tv-layout { display: block; position: relative; margin-top: 8px; }
 .tv-full .tv-stage .board-scene { height: max(485px, calc(100svh - 76px)); }
 .tv-full .tv-sidebar { position: absolute; z-index: 4; right: 12px; bottom: 12px; left: 12px; pointer-events: none; }
-.tv-full .join-instructions { position: absolute; bottom: 0; right: 0; padding: 8px; }
-.tv-full .room-qr { width: 85px; }
-.tv-full .tv-sidebar:has(.join-instructions) .tv-piles { padding-right: 120px; }
+.tv-join-lobby {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(310px, .95fr);
+  gap: clamp(18px, 4vw, 65px); align-items: center;
+  min-height: calc(100svh - 90px); max-width: 1320px; margin: auto; padding: 20px clamp(12px, 4vw, 48px);
+}
+.tv-join-card { display: grid; justify-items: center; text-align: center; gap: 9px; }
+.tv-join-card h1 { margin: 0 0 7px; font: 800 clamp(35px, 5.5vw, 78px)/1 var(--heading); letter-spacing: -.05em; }
+.tv-join-card .room-qr { width: min(100%, 460px, 53vh); border: 7px solid #fff; border-radius: 20px; }
+.tv-join-card strong { font: 800 clamp(27px, 5vw, 61px)/1 var(--heading); letter-spacing: .16em; color: var(--peach); }
+.tv-join-card p { margin: 0; color: var(--muted); }
+.tv-lobby-controls { padding: clamp(15px, 2vw, 34px); border: 1px solid var(--edge); border-radius: 20px; background: #252741ef; }
+.tv-lobby-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tv-lobby-fields .field:first-child { grid-column: 1 / -1; }
+.tv-lobby-fields select, .tv-lobby-fields input {
+  min-width: 0; width: 100%; min-height: 45px; border: 1px solid var(--edge); border-radius: 9px;
+  color: #fff; background: #191f36; padding: 8px; font: inherit;
+}
+.tv-lobby-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.tv-lobby-seats { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; margin: 14px 0 0; padding: 0; }
+.tv-lobby-seats li { display: flex; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 10px; background: #1a2139; }
+.tv-lobby-seats i { width: 10px; height: 10px; border-radius: 50%; }
+.embedded-lobby { grid-template-columns: 1fr; min-height: 0; padding: 12px; gap: 12px; }
+.embedded-lobby .tv-join-card h1 { font-size: 30px; }
+.embedded-lobby .tv-join-card strong { font-size: 29px; }
+.tv-turn-owner, .tv-phone-cue { margin: 6px 0; font-size: clamp(16px, 1.55vw, 28px); font-weight: 800; }
+.tv-phone-cue { display: inline-block; padding: 4px 10px; border-radius: 8px; background: #251d3cf5; color: var(--peach); }
+.tv-full .tv-heading h1 { font-size: clamp(42px, 5.6vw, 100px); }
+.tv-full .tv-heading > span { font-size: clamp(16px, 1.9vw, 32px); }
+.tv-full .tv-theme-options { top: clamp(160px, 17vw, 215px); }
+.tv-full .question-overlay { width: min(94%, 1220px); }
+.tv-full .question-overlay h2 { font-size: clamp(32px, 5.2vw, 86px); }
+.tv-full .question-overlay.has-image h2 { font-size: clamp(28px, 4.2vw, 72px); }
+.tv-full .question-overlay p, .tv-full .pick-tv-grid li { font-size: clamp(16px, 2vw, 34px); }
+.tv-full .question-overlay img:not(.trophy-mark) { max-height: 39vh; }
+.tv-full .winner-chip { font-size: clamp(15px, 1.65vw, 28px); }
+.video-frame { min-width: 200px; min-height: 200px; aspect-ratio: 16/9; border-radius: 13px; background: #101423; }
+.video-frame iframe { display: block; width: 100%; height: 100%; min-height: 200px; border: 0; }
+.video-frame[hidden] { display: none; }
+.tv-full .pile-name { font-size: clamp(14px, 1.55vw, 24px); }
 .tv-full .tv-result { bottom: 91px; }
 .tv-full .question-overlay { max-height: calc(100% - 185px); }
 .tv-seat-name { overflow-wrap: anywhere; }
@@ -632,6 +668,10 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 }
 
 @media (max-width: 800px) {
+  .tv-join-lobby { grid-template-columns: 1fr; }
+  .tv-join-card .room-qr { width: min(100%, 320px); }
+  .tv-full .tv-heading h1 { font-size: clamp(27px, 6vw, 47px); }
+  .tv-full .tv-theme-options { top: 117px; }
   .lobby-layout { grid-template-columns: 1fr; margin-top: 20px; align-items: start; }
   .lobby-intro { display: contents; }
   .lobby-intro h1 { grid-row: 2; font-size: clamp(54px, 11vw, 83px); }
