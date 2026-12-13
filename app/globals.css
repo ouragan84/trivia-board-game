@@ -452,6 +452,99 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 }
 .tv-full .tv-result { bottom: 67px; }
 .tv-full .coin-payoff { position: absolute; z-index: 4; bottom: 12px; left: 12px; right: 120px; }
+.tv-seat-name { overflow-wrap: anywhere; }
+.seat-offline { opacity: .55; }
+.rejoin-options { display: grid; gap: 8px; margin: 9px 0; }
+.rejoin-options p { margin: 4px 0; }
+.skip-offline { margin-top: 12px; }
+.seat-trophies, .trophy-balance { white-space: nowrap; color: #ffdf90; font-size: .86em; }
+.round-phone-label, .phone-question { margin: 0 0 12px; line-height: 1.35; }
+.phone-countdown { display: block; font: 800 42px/1 var(--heading); color: var(--peach); }
+.answer-phone-heading { display: flex; gap: 8px; align-items: start; justify-content: space-between; }
+.answer-phone-heading h1 { margin-bottom: 8px; }
+.round-countdown { text-align: center; gap: 8px; }
+.round-countdown p { margin: 0; font-size: clamp(16px, 2.4vw, 26px); }
+.round-countdown strong {
+  font: 800 clamp(64px, 12vw, 145px)/.95 var(--heading);
+  color: var(--peach);
+  text-shadow: 0 8px 32px #fc965a66;
+  animation: countdown-pop .32s ease-out;
+}
+@keyframes countdown-pop {
+  from { opacity: .25; scale: .76; }
+  to { opacity: 1; scale: 1; }
+}
+.shop-overlay { grid-template-columns: auto 1fr; width: max-content; max-width: 90%; }
+.shop-trophy { font-size: clamp(42px, 8vw, 88px); filter: drop-shadow(0 7px 12px #fdc85445); }
+.pick-grid, .pick-tv-grid, .award-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.pick-tv-grid { list-style: none; margin: 16px 0 0; padding: 0; }
+.pick-tv-grid li, .pick-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  padding: 9px;
+  background: #252f4b;
+  color: inherit;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.pick-button { min-height: 54px; justify-content: start; }
+.pick-button:hover, .award-options button[aria-pressed="true"] { background: #38534f; border-color: var(--mint); }
+.pick-tv-grid b, .pick-button > span {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background: #9f8ce6;
+  color: #17132f;
+}
+.pick-tv-grid li:nth-child(2) b, .pick-button:nth-child(2) > span { background: #77d9c2; }
+.pick-tv-grid li:nth-child(3) b, .pick-button:nth-child(3) > span { background: #ffbd85; }
+.pick-tv-grid li:nth-child(4) b, .pick-button:nth-child(4) > span { background: #f397b9; }
+.question-overlay .lock-count { color: var(--muted); font-size: 13px; }
+.guess-list { margin: 14px 0 0; padding: 0; display: grid; gap: 5px; list-style: none; }
+.guess-list li { color: var(--muted); }
+.guess-list b { color: #fff; margin-right: 5px; }
+.question-overlay .clue-source { font-size: 12px; }
+.final-standings ol { display: grid; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.final-standings li {
+  display: grid;
+  grid-template-columns: 24px 11px minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #202840;
+  font-size: clamp(12px, 2vw, 20px);
+}
+.final-standings li strong { color: var(--peach); }
+.final-standings li i { width: 9px; height: 9px; border-radius: 50%; }
+.final-standings li span:last-child { color: var(--muted); }
+.award-options { margin: 10px 0; }
+.award-options .secondary-button { justify-content: start; overflow-wrap: anywhere; }
+.award-options i { flex: none; width: 9px; height: 9px; border-radius: 50%; }
+.award-options strong { margin-left: auto; color: var(--mint); }
+.estimate-input { display: grid; gap: 10px; }
+.estimate-input label { display: grid; gap: 5px; color: var(--muted); font-weight: 700; font-size: 13px; }
+.estimate-input input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 51px;
+  padding: 9px 12px;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: #181c35;
+  color: #fff;
+  font: 800 24px/1 var(--heading);
+}
+.tv-full .tv-sidebar:has(.seat-trophies) .seat-list { padding-right: 0; }
+.tv-full .seat-list li:has(.seat-trophies) { flex-basis: 198px; }
+.tv-full .coin-payoff { right: 12px; }
+@media (prefers-reduced-motion: reduce) { .round-countdown strong { animation: none; } }
 .coin-stack {
   position: relative;
   flex: none;

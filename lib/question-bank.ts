@@ -1,7 +1,10 @@
 import original from "@/data/original-questions.json";
 import reviewed from "@/data/spoken-questions.json";
 import media from "@/data/media-questions.json";
+import choices from "@/data/open-trivia-db.json";
+import estimates from "@/data/estimate-questions.json";
 import type { RoomSettings, Theme } from "./game-options";
+import type { RoundType } from "./round-rules";
 
 type QuestionMedia = {
   url: string;
@@ -29,20 +32,39 @@ export type Question = AnswerKey & {
   prompt: string;
   clueImage?: QuestionImage;
   clueAudio?: QuestionAudio;
+  choices?: string[];
+  target?: number;
+  unit?: string;
 };
 
-const spoken: Question[] = [...original, ...reviewed, ...media];
+const decks: Record<RoundType, Question[]> = {
+  "shout-out": [...original, ...reviewed],
+  "picture-this": media.filter((card) => card.clueImage),
+  "name-that-tune": media.filter((card) => card.clueAudio),
+  "quick-picks": choices,
+  "closest-to": estimates,
+};
 
-export function questionPool(settings: RoomSettings, used: Set<string>) {
+function clueIdentity(card: Question) {
+  const prompt = card.prompt.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  return [prompt, card.clueImage?.url, card.clueAudio?.url].join("|");
+}
+
+export function markQuestionUsed(used: Set<string>, card: Question) {
+  used.add(card.id);
+  used.add(clueIdentity(card));
+}
+
+export function questionPool(type: RoundType, settings: RoomSettings, used: Set<string>) {
   const enabled = new Set<string>(settings.themes);
   const difficulty = settings.difficulty.toLowerCase();
-  const deck = settings.questionSet === "media" ? media : spoken;
-  return deck.filter((card) => enabled.has(card.theme) && !used.has(card.id)
+  if (settings.questionSet === "media" && type !== "picture-this" && type !== "name-that-tune") return [];
+  return decks[type].filter((card) => enabled.has(card.theme) && !used.has(card.id) && !used.has(clueIdentity(card))
     && (difficulty === "mixed" || card.difficulty === difficulty));
 }
 
-export function questionThemes(settings: RoomSettings, used: Set<string>): Theme[] {
-  const available = new Set(questionPool(settings, used).map(({ theme }) => theme));
+export function questionThemes(type: RoundType, settings: RoomSettings, used: Set<string>): Theme[] {
+  const available = new Set(questionPool(type, settings, used).map(({ theme }) => theme));
   return settings.themes.filter((theme) => available.has(theme));
 }
 

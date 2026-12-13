@@ -3,19 +3,18 @@
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
-import { boardLength, boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
+import { boardExits, boardTiles, roadColor, shopTile } from "@/lib/board";
+import { boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
 import type { BoardRoll, PlayerView } from "@/lib/room-view";
 
-const tiles = [
-  [-3.3, 2.35], [-1.65, 2.7], [0, 2.74], [1.66, 2.72], [3.26, 2.4],
-  [4.35, 1.37], [4.63, 0], [4.27, -1.45],
-  [3.2, -2.42], [1.61, -2.62], [0, -2.62], [-1.61, -2.62], [-3.23, -2.45],
-  [-4.36, -1.4], [-4.61, 0], [-4.35, 1.38],
-] as const;
-const tileColors = [0x99ebbb, 0x5dccac, 0x64d7c2, 0x679ff7, 0xffb779, 0x6bcead, 0xb593ff, 0x65c5b4];
-const landing = new THREE.Vector3(1.63, 0.14, 0.81);
+function tileColor(index: number) {
+  if (index === 0) return 0xb593ff;
+  if (index === shopTile) return 0xffdd55;
+  if (boardExits(index).length > 1) return 0xf396ce;
+  return roadColor(index);
+}
 
-type BoardProps = { players: PlayerView[]; roll: BoardRoll | null };
+type BoardProps = { players: PlayerView[]; roll: BoardRoll | null; activePlayerId?: string };
 
 function material(color: THREE.ColorRepresentation) {
   return new THREE.MeshStandardMaterial({ color, roughness: 0.68 });
@@ -39,8 +38,14 @@ function makeTree(x: number, z: number, scale: number) {
 }
 
 function addLandmarks(scene: THREE.Scene) {
-  const trail = new THREE.CatmullRomCurve3(tiles.map(([x, z]) => new THREE.Vector3(x, 0.085, z)), true);
-  scene.add(new THREE.Mesh(new THREE.TubeGeometry(trail, 80, 0.14, 8, true), material(0xc0ae84)));
+  const trailPaint = material(0xc0ae84);
+  boardTiles.forEach(([x, z], index) => {
+    for (const exit of boardExits(index)) {
+      const [endX, endZ] = boardTiles[exit];
+      const trail = new THREE.LineCurve3(new THREE.Vector3(x, 0.095, z), new THREE.Vector3(endX, 0.095, endZ));
+      scene.add(new THREE.Mesh(new THREE.TubeGeometry(trail, 1, 0.16, 8, false), trailPaint));
+    }
+  });
 
   const shore = new THREE.Mesh(new THREE.CylinderGeometry(0.99, 1.06, 0.11, 34), material(0x8dc2a8));
   shore.scale.x = 1.24;
@@ -55,21 +60,17 @@ function addLandmarks(scene: THREE.Scene) {
     scene.add(glint);
   }
 
-  const pad = new THREE.Mesh(new THREE.CylinderGeometry(1.23, 1.28, 0.095, 44), material(0x444568));
-  pad.position.set(landing.x, 0.09, landing.z);
-  pad.scale.x = 1.22;
-  const rim = new THREE.Mesh(new THREE.TorusGeometry(1.18, 0.023, 8, 48), material(0xe7bb79));
-  rim.rotation.x = -Math.PI / 2;
-  rim.position.set(landing.x, 0.145, landing.z);
-  rim.scale.x = 1.22;
-  scene.add(pad, rim);
-
   for (const [x, z, size] of [[-1.05, 0.83, 0.21], [-0.74, 0.95, 0.13], [3.28, -1.12, 0.23], [-1.36, -1.73, 0.16]]) {
     const stone = new THREE.Mesh(new THREE.DodecahedronGeometry(size), material(0xa1aca8));
     stone.scale.y = 0.6;
     stone.position.set(x, 0.07, z);
     scene.add(stone);
   }
+
+  const meadow = new THREE.Mesh(new THREE.CylinderGeometry(1.4, 1.55, 0.16, 32), material(0x6c9e84));
+  meadow.scale.z = 0.65;
+  meadow.position.set(-1.45, 0.1, 2.3);
+  scene.add(meadow, makeTree(-2.08, 2.26, 1.08), makeTree(-1.37, 2.5, 0.77), makeTree(-0.92, 1.95, 0.89));
 }
 
 function makeShop() {
@@ -84,7 +85,21 @@ function makeShop() {
   roof.rotation.y = Math.PI / 4;
   roof.position.y = 1.13;
   shop.add(building, roof, window, door);
-  shop.position.set(-2.05, 0.03, -0.39);
+  const [x, z] = boardTiles[shopTile];
+  shop.position.set(x, 0.06, z - 0.94);
+  const trophy = new THREE.Group();
+  const gold = new THREE.MeshStandardMaterial({ color: 0xffca4f, metalness: 0.45, roughness: 0.3 });
+  const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.23, 0.11, 0.31, 18), gold);
+  const foot = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.18, 0.1, 18), gold);
+  cup.position.y = 0.27;
+  trophy.add(cup, foot);
+  for (const x of [-0.21, 0.21]) {
+    const handle = new THREE.Mesh(new THREE.TorusGeometry(0.093, 0.025, 7, 18), gold);
+    handle.position.set(x, 0.28, 0);
+    trophy.add(handle);
+  }
+  trophy.position.set(0, 1.34, 0.42);
+  shop.add(trophy);
   return shop;
 }
 
@@ -174,34 +189,33 @@ export function BoardScene(props: BoardProps) {
 
     const scene = new THREE.Scene();
     const camera = new THREE.OrthographicCamera(-8, 8, 5, -5, 0.1, 100);
-    camera.position.set(6.8, 12, 15);
+    const cameraOffset = new THREE.Vector3(6.8, 12, 15);
+    const focus = new THREE.Vector3(0, 0.25, 0);
+    camera.position.copy(cameraOffset);
     camera.lookAt(0, 0.25, 0);
     scene.add(new THREE.HemisphereLight(0xffefd8, 0x607cb8, 2.25));
     const sun = new THREE.DirectionalLight(0xffebc7, 2.6);
     sun.position.set(-7, 12, 6);
     scene.add(sun);
 
-    const board = box(11.0, 0.75, 7.3, 0.34, 0x264c61);
+    const board = box(17.3, 0.75, 10.75, 0.34, 0x264c61);
     board.position.y = -0.43;
-    const trim = box(11.05, 0.11, 7.34, 0.05, 0x66878d);
+    const trim = box(17.35, 0.11, 10.79, 0.05, 0x66878d);
     trim.position.y = -0.49;
-    const top = box(10.91, 0.21, 7.21, 0.10, 0x416c75);
+    const top = box(17.21, 0.21, 10.66, 0.10, 0x416c75);
     top.position.y = -0.06;
     scene.add(board, trim, top);
     addLandmarks(scene);
-    tiles.forEach(([x, z], index) => {
-      const tile = box(1.25, 0.26, 1.03, 0.12, tileColors[index % tileColors.length]);
+    boardTiles.forEach(([x, z], index) => {
+      const tile = box(1.25, 0.26, 1.03, 0.12, tileColor(index));
       tile.position.set(x, 0.16, z);
       tile.rotation.y = (index % 3 - 1) * 0.075;
       scene.add(tile);
     });
-    for (const x of [-3.78, -3.37, -2.97]) {
-      const marker = box(0.29, 0.08, 0.38, 0.055, 0xe5c87a);
-      marker.position.set(x, 0.095, -0.38);
-      scene.add(marker);
-    }
     scene.add(makeShop(), makeTree(-3.35, -1.17, 1.2), makeTree(-3.0, 1.1, 0.9),
-      makeTree(-3.75, 0.9, 0.72), makeTree(2.52, -1.12, 0.75), makeTree(3.35, -0.69, 1.03));
+      makeTree(-3.75, 0.9, 0.72), makeTree(2.52, -1.12, 0.75), makeTree(3.35, -0.69, 1.03),
+      makeTree(-6.05, 0.16, 1.18), makeTree(-5.7, 0.65, 0.8), makeTree(5.2, -2.3, 1.1),
+      makeTree(6.05, -1.2, 0.82), makeTree(0.15, 2.9, 1.1));
     const dice = [0, 1].map((index) => {
       const die = makeDie();
       die.scale.setScalar(0.77);
@@ -221,7 +235,7 @@ export function BoardScene(props: BoardProps) {
       const { clientWidth: width, clientHeight: height } = element;
       if (!width || !height) return;
       const aspect = width / height;
-      const vertical = Math.max(4.2, 6.6 / aspect);
+      const vertical = Math.max(5.2, 8.7 / aspect);
       camera.left = -vertical * aspect;
       camera.right = vertical * aspect;
       camera.top = vertical;
@@ -234,13 +248,15 @@ export function BoardScene(props: BoardProps) {
     const tiltAxis = new THREE.Vector3(0.35, 0.31, 1).normalize();
     const localUp = new THREE.Vector3();
     const reverseRotation = new THREE.Quaternion();
+    const target = new THREE.Vector3();
     renderer.setAnimationLoop(() => {
-      const { players, roll } = snapshot.current;
+      const { players, roll, activePlayerId } = snapshot.current;
       const now = Date.now();
-      const elapsed = roll ? now - (roll.endsAt - rollDuration(roll.value)) : dieFlightMs;
-      const traveled = roll
-        ? reduceMotion ? roll.value : THREE.MathUtils.clamp((elapsed - dieFlightMs) / boardStepMs, 0, roll.value)
-        : 0;
+      const path = roll?.path;
+      const hops = Math.max(0, (path?.length ?? 1) - 1);
+      const flightMs = roll?.showDice === false ? 0 : dieFlightMs;
+      const elapsed = roll ? now - (roll.endsAt - rollDuration(hops, flightMs)) : dieFlightMs;
+      const traveled = reduceMotion ? hops : THREE.MathUtils.clamp((elapsed - flightMs) / boardStepMs, 0, hops);
 
       players.forEach((player, index) => {
         let token = tokens.get(player.id);
@@ -249,15 +265,23 @@ export function BoardScene(props: BoardProps) {
           scene.add(token);
           tokens.set(player.id, token);
         }
-        const space = roll?.playerId === player.id ? roll.from + traveled : player.position;
-        const floor = Math.floor(space);
-        const step = space - floor;
-        const [x, z] = tiles[floor % boardLength];
-        const [nextX, nextZ] = tiles[(floor + 1) % boardLength];
+        const moving = roll?.playerId === player.id && path;
+        const floor = Math.floor(traveled);
+        const step = moving ? traveled - floor : 0;
+        const tile = moving ? path[floor] : player.position;
+        const [x, z] = boardTiles[tile];
+        const [nextX, nextZ] = boardTiles[moving ? (path[floor + 1] ?? tile) : tile];
         const offset = players.length > 1 ? (index % 4 - 1.5) * 0.20 : 0;
         token.position.set(THREE.MathUtils.lerp(x, nextX, step) + offset,
           0.29 + Math.sin(step * Math.PI) * 0.36, THREE.MathUtils.lerp(z, nextZ, step));
       });
+      const following = roll && now < roll.endsAt ? roll.playerId : activePlayerId;
+      const tracked = following ? tokens.get(following) : undefined;
+      target.set((tracked?.position.x ?? 0) * 0.76, 0.25, (tracked?.position.z ?? 0) * 0.76);
+      focus.lerp(target, reduceMotion ? 1 : 0.12);
+      camera.position.copy(focus).add(cameraOffset);
+      camera.lookAt(focus);
+      const [originX, originZ] = roll ? boardTiles[roll.from] : [0, 0];
       dice.forEach((item, index) => {
         const { die, shadow } = item;
         const face = roll?.faces[index];
@@ -266,6 +290,7 @@ export function BoardScene(props: BoardProps) {
           item.orientation = restOrientation(face);
         }
         const flight = reduceMotion || !roll ? 1 : THREE.MathUtils.clamp(elapsed / dieFlightMs, 0, 1);
+        die.visible = shadow.visible = !roll || (roll.showDice !== false && elapsed < dieFlightMs + 470);
         const travel = 1 - (1 - flight) ** (index ? 2.0 : 2.4);
         const lift = flight < 1 ? bounceHeight(Math.max(0, elapsed)) * (index ? 0.77 : 1) : 0;
         die.quaternion.copy(item.orientation);
@@ -273,9 +298,9 @@ export function BoardScene(props: BoardProps) {
         localUp.set(0, 1, 0).applyQuaternion(reverseRotation.copy(die.quaternion).invert());
         const support = 0.77 * (0.21 + 0.515 * (Math.abs(localUp.x) + Math.abs(localUp.y) + Math.abs(localUp.z)));
         const offset = index ? 0.72 : -0.72;
-        die.position.set(THREE.MathUtils.lerp(3.35 + offset, landing.x + offset, travel), landing.y + support + lift,
-          THREE.MathUtils.lerp(index ? -0.06 : 0.38, landing.z + (index ? -0.14 : 0.14), travel));
-        shadow.position.set(die.position.x + 0.10, (travel > 0.57 ? landing.y : 0.047) + 0.012, die.position.z + 0.10);
+        die.position.set(originX + THREE.MathUtils.lerp(2.2 + offset, offset, travel), 0.16 + support + lift,
+          originZ + THREE.MathUtils.lerp(index ? -0.9 : -0.45, index ? -1.05 : -0.77, travel));
+        shadow.position.set(die.position.x + 0.10, 0.18, die.position.z + 0.10);
         shadow.scale.setScalar(1 + lift * 0.23);
         shadow.material.opacity = 0.34 / (1 + lift * 2);
       });
@@ -302,9 +327,9 @@ export function BoardScene(props: BoardProps) {
       {!ready && (
         <div className="board-fallback" aria-hidden="true">
           <div className="fallback-map">
-            {tiles.map(([x, z], index) => (
-              <i key={index} style={{ left: `${50 + x * 8}%`, top: `${50 + z * 13}%`,
-                backgroundColor: `#${tileColors[index % tileColors.length].toString(16).padStart(6, "0")}` }} />
+            {boardTiles.map(([x, z], index) => (
+              <i key={index} style={{ left: `${50 + x * 5.4}%`, top: `${50 + z * 8.5}%`,
+                backgroundColor: `#${tileColor(index).toString(16).padStart(6, "0")}` }} />
             ))}
           </div>
           <span className="fallback-die">{props.roll?.faces[0] ?? "⚄"}</span>

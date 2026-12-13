@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { useEffect, useState, type FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 import { Brand } from "./brand";
 import { BoardPreview } from "./board-preview";
 import {
@@ -15,8 +15,7 @@ import {
   type PlayerColor,
   type Theme,
 } from "@/lib/game-options";
-import { rememberSeat, roomAction } from "@/lib/room-client";
-import type { RoomView } from "@/lib/room-view";
+import { rememberSeat, roomAction, useRoom, useSeat } from "@/lib/room-client";
 
 export function Lobby({ initialCode }: { initialCode: string }) {
   const router = useRouter();
@@ -24,30 +23,20 @@ export function Lobby({ initialCode }: { initialCode: string }) {
   const [code, setCode] = useState(normalizeCode(initialCode));
   const [name, setName] = useState("");
   const [color, setColor] = useState<PlayerColor | "">("");
-  const [roomColors, setRoomColors] = useState<{ code: string; used: string[] }>();
-  const [colorRefresh, setColorRefresh] = useState(0);
   const [difficulty, setDifficulty] = useState<Difficulty>(defaultSettings.difficulty);
   const [selected, setSelected] = useState<Theme[]>(defaultSettings.themes);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
-  const unavailableColors = mode === "join" && roomColors?.code === code ? roomColors.used : [];
+  const seat = useSeat(code);
+  const { room: lookedUp, recognizedSeats } = useRoom(mode === "join" && code.length === 5 ? code : "", seat?.token ?? "");
+  const joinRoom = mode === "join" && lookedUp?.code === code ? lookedUp : null;
+  const inProgress = !!joinRoom?.turn;
+  const knownPlayer = joinRoom?.players.find(({ id }) => id === seat?.playerId && recognizedSeats?.includes(id));
+  const disconnected = inProgress && joinRoom.turn?.stage !== "finished"
+    ? joinRoom.players.filter(({ connected }) => !connected) : [];
+  const unavailableColors = joinRoom?.players.map(({ color }) => color) ?? [];
   const selectedColor = unavailableColors.includes(color) ? "" : color;
-
-  useEffect(() => {
-    if (mode !== "join" || code.length !== 5) return;
-    const controller = new AbortController();
-    fetch(`/api/rooms?code=${encodeURIComponent(code)}`, { signal: controller.signal, cache: "no-store" })
-      .then(async (response) => {
-        if (!response.ok) return;
-        const { room } = await response.json() as { room: RoomView };
-        if (!controller.signal.aborted) {
-          setRoomColors({ code, used: room.players.map((player) => player.color) });
-        }
-      })
-      .catch(() => { /* The join action reports room and connectivity errors. */ });
-    return () => controller.abort();
-  }, [mode, code, colorRefresh]);
 
   function toggleTheme(theme: Theme) {
     setSelected((previous) => previous.includes(theme)
@@ -65,17 +54,21 @@ export function Lobby({ initialCode }: { initialCode: string }) {
       setError("Choose at least one theme.");
       return;
     }
+    if (inProgress) return;
+    await enterRoom(mode === "join"
+      ? { action: "join", name, code, color: selectedColor || undefined }
+      : { action: "create", name, color: selectedColor || undefined, settings: { difficulty, themes: selected } });
+  }
+
+  async function enterRoom(action: Record<string, unknown>) {
     setError("");
     setBusy(true);
     try {
-      const result = await roomAction(mode === "join"
-        ? { action: "join", name, code, color: selectedColor || undefined }
-        : { action: "create", name, color: selectedColor || undefined, settings: { difficulty, themes: selected } });
+      const result = await roomAction(action);
       if (result.seat) rememberSeat(result.room.code, result.seat);
       router.push(`/play/${result.room.code}`);
     } catch (failure) {
       setError(failure instanceof Error ? failure.message : "Try again.");
-      if (mode === "join") setColorRefresh((revision) => revision + 1);
       setBusy(false);
     }
   }
@@ -103,7 +96,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
             </button>
           </div>
           <form onSubmit={submit}>
-            {mode !== "tv" && <label className="field">
+            {mode !== "tv" && !inProgress && <label className="field">
               <span>Your name</span>
               <input value={name} onChange={(event) => setName(event.target.value)}
                 required maxLength={24} autoComplete="nickname" placeholder="Player name" />
@@ -116,7 +109,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
                   minLength={5} maxLength={5} required autoComplete="off" placeholder="ABCDE" />
               </label>
             )}
-            {mode !== "tv" && (
+            {mode !== "tv" && !inProgress && (
               <fieldset>
                 <legend>Token color</legend>
                 <div className="token-colors">
@@ -164,10 +157,21 @@ export function Lobby({ initialCode }: { initialCode: string }) {
                 </fieldset>
               </>
             )}
+            {inProgress && (
+              <div className="rejoin-options">
+                {!!disconnected.length && <strong>Were you already playing?</strong>}
+                {knownPlayer && <Link className="secondary-button" href={`/play/${code}`}>Return as {knownPlayer.name}</Link>}
+                {disconnected.filter(({ id }) => id !== knownPlayer?.id).map(({ id, name }) => (
+                  <button type="button" className="secondary-button" key={id} disabled={busy}
+                    onClick={() => enterRoom({ action: "rejoin", code, playerId: id })}>Rejoin as {name}</button>
+                ))}
+                <p className="muted">New players can join the next game.</p>
+              </div>
+            )}
             {error && <p className="error" role="alert">{error}</p>}
-            <button className="primary-button" disabled={busy}>
+            {!inProgress && <button className="primary-button" disabled={busy}>
               {busy ? "Connecting…" : mode === "host" ? "Create room" : mode === "join" ? "Join room" : "Open TV screen"} <span aria-hidden="true">↗</span>
-            </button>
+            </button>}
           </form>
         </section>
       </div>

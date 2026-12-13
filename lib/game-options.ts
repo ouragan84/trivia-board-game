@@ -32,12 +32,15 @@ export const playerColors = [
 ] as const;
 
 export type PlayerColor = (typeof playerColors)[number]["value"];
-export const boardLength = 16;
 export const dieFlightMs = 1080;
 export const boardStepMs = 225;
+export const maxCoins = 20;
+export const trophyPrice = 10;
+export const trophyGoal = 5;
+export const roundCountdownMs = 3000;
 
-export function rollDuration(steps: number) {
-  return dieFlightMs + steps * boardStepMs + 100;
+export function rollDuration(steps: number, flightMs = dieFlightMs) {
+  return flightMs + steps * boardStepMs + 100;
 }
 
 export function normalizeCode(code: string) {

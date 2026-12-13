@@ -9,10 +9,9 @@ import {
   type Theme,
 } from "@/lib/game-options";
 import {
-  addSeat, advanceTurn, buzz, checkAnswer, chooseQuestion, createRoom, findSeat, getRoom,
-  rollBoardPreview, rollForTrivia, ruleOnAnswer, startTrivia,
+  addSeat, advanceTurn, awardShout, chooseQuestion, chooseRoad, createRoom, findSeat, getRoom,
+  reclaimSeat, revealShout, rollBoardPreview, rollForTrivia, skipOfflineTurn, startTrivia, submitGuess, visitShop,
 } from "@/lib/rooms";
-import { isRoundType, roundRules } from "@/lib/round-rules";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -39,9 +38,14 @@ function readSettings(value: unknown): RoomSettings | null {
 
 export function GET(request: NextRequest) {
   const code = normalizeCode(request.nextUrl.searchParams.get("code") ?? "");
-  const room = getRoom(code);
+  const tokens = request.headers.get("x-room-seats")?.split(",") ?? [];
+  const room = getRoom(code, tokens);
   if (!room) return error("Room not found. Check the code or start a new room.", 404);
-  return NextResponse.json({ room: room.view, now: Date.now() }, { headers: { "Cache-Control": "no-store" } });
+  const recognizedSeats = tokens.flatMap((token) => {
+    const player = findSeat(room, token);
+    return player ? [player.id] : [];
+  });
+  return NextResponse.json({ room: room.view, now: Date.now(), recognizedSeats }, { headers: { "Cache-Control": "no-store" } });
 }
 
 export async function POST(request: NextRequest) {
@@ -65,9 +69,17 @@ export async function POST(request: NextRequest) {
   }
 
   const code = normalizeCode("code" in body && typeof body.code === "string" ? body.code : "");
-  const room = getRoom(code);
+  const token = "token" in body && typeof body.token === "string" ? body.token : "";
+  const room = getRoom(code, token ? [token] : []);
   if (!room) return error("Room not found. Check the code or start a new room.", 404);
+  if (action === "rejoin") {
+    const id = "playerId" in body && typeof body.playerId === "string" ? body.playerId : "";
+    const seat = reclaimSeat(room, id);
+    return seat ? NextResponse.json({ room: room.view, seat })
+      : error("That seat is active. New players can join the next game.", 409);
+  }
   if (action === "join") {
+    if (room.view.turn) return error("This race has started. New players can join the next game.", 409);
     if (color && room.view.players.some((player) => player.color === color)) {
       return error("That token color was just taken. Choose another color or use Auto.", 409);
     }
@@ -75,7 +87,6 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ room: room.view, seat }, { status: 201 });
   }
 
-  const token = "token" in body && typeof body.token === "string" ? body.token : "";
   const player = findSeat(room, token);
   if (!player) return error("Join this room on your phone first.", 403);
   if (action === "start-preview") {
@@ -84,9 +95,7 @@ export async function POST(request: NextRequest) {
     room.view.previewStarted = true;
   } else if (action === "start-trivia") {
     if (!player.isHost) return error("Only the moderator can start trivia.", 403);
-    const roundType = "roundType" in body ? body.roundType : "turn-and-steal";
-    if (!isRoundType(roundType) || !roundRules[roundType].enabled) return error("That round is unavailable.", 400);
-    if (!startTrivia(room, roundType)) return error("A game is already running in this room.", 409);
+    if (!startTrivia(room)) return error("A game is already running in this room.", 409);
   } else if (action === "roll") {
     if (room.view.activePlayerId !== player.id || (room.view.roll?.endsAt ?? 0) > Date.now()) {
       return error("Wait for your turn to roll.", 409);
@@ -96,17 +105,27 @@ export async function POST(request: NextRequest) {
   } else if (action === "choose-theme") {
     const theme = "theme" in body && typeof body.theme === "string" ? body.theme : "";
     if (!chooseQuestion(room, player, theme)) return error("That theme is unavailable.", 409);
-  } else if (action === "check-answer") {
-    const key = checkAnswer(room, player);
-    if (!key) return error("Wait for an answer you can check.", 409);
-    room.view.revision++;
-    return NextResponse.json({ room: room.view, key }, { headers: { "Cache-Control": "no-store" } });
-  } else if (action === "rule") {
-    if (!("correct" in body) || typeof body.correct !== "boolean" || !ruleOnAnswer(room, player, body.correct)) {
-      return error("This answer is unavailable for your ruling.", 409);
+  } else if (action === "choose-road") {
+    if (!("exit" in body) || typeof body.exit !== "number" || !chooseRoad(room, player, body.exit)) {
+      return error("That road choice is unavailable.", 409);
     }
-  } else if (action === "buzz") {
-    if (!buzz(room, player)) return error("The floor has already been claimed.", 409);
+  } else if (action === "shop") {
+    if (!("buy" in body) || typeof body.buy !== "boolean" || !visitShop(room, player, body.buy)) {
+      return error("That shop action is unavailable.", 409);
+    }
+  } else if (action === "reveal") {
+    if (!revealShout(room, player)) return error("The moderator can reveal an open spoken question.", 409);
+  } else if (action === "award") {
+    const ids = "ids" in body ? body.ids : undefined;
+    if (!Array.isArray(ids) || !ids.every((id) => typeof id === "string") || !awardShout(room, player, ids)) {
+      return error("These coin awards are unavailable.", 409);
+    }
+  } else if (action === "answer") {
+    if (!("value" in body) || typeof body.value !== "number" || !submitGuess(room, player, body.value)) {
+      return error("That answer can’t be submitted.", 409);
+    }
+  } else if (action === "skip-offline") {
+    if (!skipOfflineTurn(room, player)) return error("This turn can’t be skipped yet.", 409);
   } else if (action === "next") {
     if (!advanceTurn(room, player)) return error("Wait for the roller to pass the dice.", 409);
   } else {

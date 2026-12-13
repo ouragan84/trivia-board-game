@@ -4,9 +4,9 @@ Living design notes. Updated December 12, 2026.
 
 ## Direction
 
-- A browser game for family nights. The TV is the shared stage for the board, prompts, pictures, reveals, and results. Phones are buzzers and private controls. The game should eventually run from Edgar's website.
+- A browser game for family nights. The TV is the shared stage for the board, prompts, pictures, reveals, and results. Phones are private controls for the board and selected question formats. The game runs on a Node server with rooms in memory.
 - The virtual die passes between players. Each roll moves the current player's token, and the landing space starts a question, event, or special action. Offer different boards over time, with trivia as the main activity on each.
-- Trivia earns coins. Players bank them between turns and must reach a shop to buy a power-up or trade coins for a trophy. Crossroads let the active player choose their direction. A board action that can boot another player is of interest, with its effect still open.
+- Trivia earns coins. Players bank them between turns and pass a shop to buy trophies. Crossroads let the active player choose their direction. Power-ups and a board action that can boot another player are ideas for later.
 - Use the [Aariz lobby](https://play.aariz.app/) as a reference for the moderator and player join flow. The moderator is always in the player lineup and also handles room controls.
 - Players can choose an available token color when creating or joining a room. Auto assigns a free color. Taken colors are shown as unavailable.
 - Spoken questions use the players' own words and a human ruling. Some spaces can use multiple choice. All-play spaces give the whole room an opportunity to answer, with the format determining how answers are checked.
@@ -16,13 +16,33 @@ Living design notes. Updated December 12, 2026.
 
 ## How it should feel
 
-- Keep it light, easy to learn, and easy to operate. Someone looking up at the TV should immediately know whose turn it is and whether they can buzz.
-- Keep the fun in the room. Players look up, think, buzz when eligible, say their answers aloud, and react together. The phone should make the next action obvious.
-- Give everyone regular chances to contribute. A slower buzzer still gets the first shot on their own turn. Try occasional all-play moments if clean streaks leave the room quiet.
+- Keep it light, easy to learn, and easy to operate. The TV shows whose turn it is and how the next question works. The phone shows the action a player can take now.
+- Keep the fun in the room. Let people answer out loud in spoken rounds and react to the reveal together.
+- Give everyone regular chances to contribute. Quick Picks and Closest To give players the full window to think and pay by accuracy.
 - Make hosting feel like playing along. The moderator should follow the conversation and have their own turn. Aim for one obvious ruling when a human decision is needed. Give slower players time to think on their own turns and chances to earn rewards in accuracy-based events. Use the same difficulty setting for everyone in a room.
-- Make a miss feel like an opening for the room. A miss is free in **Turn & Steal**. In **Open Buzzer**, a wrong answer costs one coin when the player has a coin to lose.
+## Current playtest
 
-## From lobby to final ranking
+1. The moderator starts the race and plays in the same turn order. The active player rolls two dice, and the TV camera follows their token step by step. At forks, the token pauses for a road choice. It resumes with the remaining steps.
+2. The shop is a checkpoint on the board. Passing through or landing on its tile pauses movement. The active player can buy one trophy for 10 coins or skip. Both choices resume any remaining movement, followed by trivia.
+3. On landing, draw from the available named round formats at random. The roller picks from up to two random available themes. Keep the room's enabled themes and difficulty. The TV and phones show the format and instructions during a **3, 2, 1** countdown. Reveal the clue when the countdown ends.
+4. The TV reveals the answer and animates coin changes. Balances stay between zero and 20. The roller passes the dice after the payoff.
+5. The first purchase that brings a player to five trophies triggers the end of the current rotation. Finish that rotation and rank everyone by trophies, then remaining coins. Equal scores share a place.
+
+| Round | Play | Coins |
+| --- | --- | --- |
+| **Shout Out** | Everyone guesses aloud, including the moderator. The moderator reveals the answer to close guessing, then taps whoever got it first or together and confirms. | One winner earns 3. Two earn 2 each. Three or more earn 1 each. No deduction for misses. |
+| **Picture This** | Shout Out with a picture on the TV, such as a country map, flag, film still, artwork, landmark, or space photo. | Same as Shout Out. |
+| **Name That Tune** | Hear a short clip on the TV and shout the title. The moderator uses the same reveal and award controls. | Same as Shout Out. |
+| **Quick Picks** | Everyone taps one answer on their phone. Reveal when everyone locks in or after 20 seconds. | A sole correct player earns 3. Multiple correct players earn 2 each. Wrong or missing guesses earn zero. |
+| **Closest To** | Everyone locks in a whole number or year using the phone's number pad. Reveal when everyone locks in or after 20 seconds. | A sole closest player earns 3 and everyone tied for second earns 1 each. If first is tied, split first like Shout Out and skip second-place awards. |
+
+The answer key stays hidden until the public reveal. Player self-checking is retired after the family playtest showed that it spoiled answers. Picture This and Name That Tune have their own slots in the random draw, giving media regular turns. Use **Media clues only** in split-screen playtest to sample those two formats. Audio plays automatically where the browser allows it, with a Play control on the TV.
+
+After a phone has been offline for 30 seconds, the moderator can skip its player's turn. Later rotations skip that seat automatically while it stays offline. A skipped turn counts in the current rotation. An open question can still finish with the connected players. Returning players can resume from their existing seat, or choose their disconnected name on the join screen from another phone. Rejoining keeps their place, coins, and trophies. New players wait for the next game. If the moderator is offline, one connected player is picked at random to handle room controls until the moderator returns.
+
+## Earlier prototypes and ideas
+
+### Earlier lobby-to-finish proposal
 
 The die, movement, landing-space action, and handoff are the chosen structure. The order and rules below are a proposal for a first playtest.
 
@@ -32,7 +52,7 @@ The die, movement, landing-space action, and handoff are the chosen structure. T
 4. **Show the payoff.** Reveal the answer and animate each player's coin pile from its starting balance to its new balance on the TV. Show the gain or loss beside the total, then let the moderator pass the die.
 5. **Finish and rank.** Show the winner and the complete ranking. The suggested order is trophies first, then leftover coins for players with equal trophies. The goal, finish timing, and exact ties remain open.
 
-## Turn & Steal
+### Turn & Steal prototype
 
 1. The player whose turn it is chooses a theme and gets the first chance to answer the question aloud.
 2. A correct answer earns the turn reward and closes that question. The room gets a shot at the same question only after the turn player misses. Whether a pass also opens it is still open.
@@ -41,14 +61,14 @@ The die, movement, landing-space action, and handoff are the chosen structure. T
 
 Each person can check their own spoken answer privately after they say it, leaving everyone who is still eligible for a steal in play. When nobody else needs to answer, the moderator can also do judging duties in a later variation. The earlier options of a multiple-choice first attempt or manually splitting awards are still available for future formats.
 
-### Make the next action obvious
+#### Earlier controller cues
 
 - Use the same TV cues in spoken trivia, steals, and all-play buzzer rounds. **[Name], say your answer** tells one person to talk. **Buzz now** opens the floor to eligible players. Show the buzzer winner's name and use a short sound as well as the text.
 - Give the player one obvious action at a time. Say an answer aloud, tap the large buzzer when it opens, or pick a pictured choice. Use the same words on the TV and phone. Keep the prompt to a short sentence and try read-aloud for younger players.
 - Open the all-play buzzers as soon as the clue appears. The TV can show the first buzzer and optionally the buzz order after the reveal. A fastest-correct award is an idea for the results screen. Keep trophy ranking tied to trophies and coins in the first scoring proposal.
 - Let younger players earn coins from all-play multiple choice by getting the answer right at their own pace within the round. Use readable text and distinct pictures or labels. The app scores these rounds automatically.
 
-## Round formats and alternatives
+### Round formats and alternatives
 
 | Format | How it plays | Tradeoff |
 | --- | --- | --- |
@@ -62,9 +82,9 @@ Each person can check their own spoken answer privately after they say it, leavi
 
 Example turn. Alex picks geography and guesses the wrong country. The TV flashes **Open to the room** and plays a short cue. Sam buzzes first, the TV shows Sam's name, and Sam says the answer. One ruling settles the steal, then the TV reveals the answer and shows the small award. On Alex's next turn, a correct answer would go straight to the reveal and full award. An all-play space can give the room its own quick question regardless of how Alex's turn went.
 
-Keep the earlier all-play **+100 correct and −50 incorrect** idea as a branch. The live playtest uses small awards and penalties. The moderator picks one named round type for the room. The live formats and tuning settings are in [round-rules.ts](lib/round-rules.ts). Use the same names to request changes or to enable or disable a format in future iterations.
+Keep the earlier all-play **+100 correct and −50 incorrect** idea as a branch. The earlier playtest picked one named round type for the room. Current format names are in [round-rules.ts](lib/round-rules.ts) and can be used to request future changes.
 
-## Spaces and power-ups
+### Spaces and power-ups
 
 These are candidate spaces. Keep regular trivia the most common landing for the first test. Different boards could change the route and spacing of events while using the same space rules.
 
@@ -77,7 +97,7 @@ These are candidate spaces. Keep regular trivia the most common landing for the 
 
 All-play can mean everyone participates simultaneously or everyone is eligible to claim the floor. Multiple choice handles simultaneous answers with automatic scoring. For a live spoken round, use the buzzer and give the first eligible player the floor. Keep simultaneous typed guesses as an earlier branch. The current preference is to answer aloud.
 
-### Open Buzzer
+#### Open Buzzer prototype
 
 1. Show the clue and open the buzzers together. The TV shows the countdown and plays audio clues automatically where the browser allows it. The TV player also has a Play control.
 2. The first buzzer speaks and checks their answer privately. On a miss, show **Buzz again** for the players who have yet to try. Each opening lasts eight seconds. Keep the clue visible or replayable and the answer key off the TV during the attempts.
@@ -89,7 +109,7 @@ Keep moderator point splitting as a different kind of round, where several disti
 
 For a first board comparison, try a **regular loop** with trivia spaces and occasional specials, and a **party loop** with more all-play spaces. A small chance-based event can be fun on either board when its effect is easy to read. Let the die decide which activity comes next and give trivia answers the bigger influence on the standings.
 
-## Shops, crossroads, and player bumps
+### Shops, crossroads, and player bumps
 
 - **Crossroads make saving matter.** Give a branch a clearly marked **Shop** and the other a reason to take it today, such as a shorter path or an earlier all-play space. Show both destinations on the TV when the active player reaches the fork. A simple first layout is a loop with one side route through a shop, then both routes rejoin.
 - **Make reaching the shop predictable.** Try a checkpoint on the route. Walking through the doorway pauses movement for a purchase even when the player has steps left. After they buy or skip, their piece finishes the roll and plays the landing space. Players can plan around the route, and the turn still has trivia.
@@ -98,7 +118,7 @@ For a first board comparison, try a **regular loop** with trivia spaces and occa
 
 Example. Maya rolls four and reaches a crossroad with 35 coins already banked. She takes the shop route, spends 30 on a trophy, then continues to her trivia space. A correct answer there puts 10 coins back in her purse for a future visit.
 
-## Coins, trophies, and final ranking
+### Earlier coins, trophies, and final ranking discussion
 
 Coins carry over between turns. Spending them changes what a player can afford at their next shop visit. Trophies are the main measure of progress toward winning. Settle each question's coins together during the payoff. Other event rewards, shop pricing, and stock are open. Try to place the shop so players with enough coins get a realistic chance to reach it.
 
@@ -108,7 +128,7 @@ Coins carry over between turns. Spending them changes what a player can afford a
 
 Plain score and a single spendable score remain earlier scoring alternatives. The chosen direction is coins plus trophies.
 
-## Spoken playtest revision
+### Spoken playtest revision notes
 
 The last playtest exposed a problem with self-judging: the contestant could read the key and then claim they knew it. Separate answering from judging. Let the person who took the roll pick between two available themes on the TV and pass the dice after the payoff.
 
@@ -150,7 +170,7 @@ Film and TV, video games, geography, history, science and nature, and arts and c
 
 For review, each card should have a clear prompt, expected answer, acceptable variants where useful, and a fact source. An image per card is a goal. Record its source, creator, license, and whether it is a clue or reveal. Those are editorial requirements for the bank. The file format and data model are open.
 
-Spoken rounds draw from the hand-authored deck, the explicitly reviewed Open Trivia DB adaptations, and the media clue cards. The raw multiple-choice import stays available for choice rounds. A spoken card should make sense read aloud on its own, with enough context to pin down the intended answer. Add common answer variants to make judging easy.
+Shout Out draws from the hand-authored deck and the reviewed Open Trivia DB adaptations. Picture This and Name That Tune draw from the media cards. Quick Picks uses the multiple-choice import, and Closest To uses a separate bank of sourced numbers and dates. A spoken card should make sense read aloud on its own, with enough context to pin down the intended answer. Add common answer variants to make judging easy.
 
 ### Sources and curation
 
@@ -166,7 +186,7 @@ Spoken rounds draw from the hand-authored deck, the explicitly reviewed Open Tri
 
 ### No repeats
 
-Suggested implementation for the in-game guarantee. Curate the bank before play and give each distinct question a stable identity. Group rewordings of the same clue and fact under that identity. Draw without replacement from the entire game, even when themes change or a player rejoins. A steal is part of the original question. What players can choose when a theme runs out is open. Roughly 100 questions per broad theme is a content target. Drawing without replacement is what guarantees uniqueness, and editorial review is what catches near duplicates across sources.
+Draw without replacement for the whole room, including when a player rejoins. Track stable IDs across formats, and also match normalized prompts and their media to catch exact duplicates with different IDs. Use editorial review to catch near duplicates and assign them a shared ID. Skip exhausted themes when drawing formats and offering choices. Roughly 100 questions per broad theme is a content target.
 
 ## Presentation and technology ideas
 

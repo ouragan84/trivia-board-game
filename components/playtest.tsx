@@ -61,7 +61,7 @@ export function Playtest() {
 }
 
 function PlaytestScreens({ code, seats }: PlaytestRoom) {
-  const connection = useRoom(code);
+  const connection = useRoom(code, seats.map(({ token }) => token).join(","));
   return (
     <div className="playtest-layout">
       <section className="playtest-tv" aria-label="TV">

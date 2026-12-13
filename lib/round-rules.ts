@@ -1,26 +1,23 @@
 export const roundRules = {
-  "turn-and-steal": {
-    name: "Turn & Steal",
-    enabled: true,
-    correctCoins: 5,
-    stealCoins: 3,
-    maxSteals: 3,
-    buzzerMs: 8000,
-  },
-  "open-buzzer": {
-    name: "Open Buzzer",
-    enabled: true,
-    correctCoins: 5,
-    wrongCoins: 1,
-    buzzerMs: 8000,
-  },
-};
+  "shout-out": { name: "Shout Out", instruction: "Say the answer out loud." },
+  "picture-this": { name: "Picture This", instruction: "Look at the TV. Shout the answer." },
+  "name-that-tune": { name: "Name That Tune", instruction: "Listen. Shout the title first." },
+  "quick-picks": { name: "Quick Picks", instruction: "Pick one answer on your phone." },
+  "closest-to": { name: "Closest To", instruction: "Enter your best guess on your phone." },
+} as const;
 
 export type RoundType = keyof typeof roundRules;
+export const roundTypes = Object.keys(roundRules) as RoundType[];
+export const phoneRoundMs = 20_000;
 
-export function isRoundType(value: unknown): value is RoundType {
-  return typeof value === "string" && Object.hasOwn(roundRules, value);
+export function isSpokenRound(type: RoundType) {
+  return type === "shout-out" || type === "picture-this" || type === "name-that-tune";
 }
 
-export const enabledRoundTypes = (Object.keys(roundRules) as RoundType[])
-  .filter((type) => roundRules[type].enabled);
+export function formatCoinChange(delta: number) {
+  return `${delta > 0 ? "+" : "−"}${Math.abs(delta)} ${Math.abs(delta) === 1 ? "coin" : "coins"}`;
+}
+
+export function shoutCoins(count: number) {
+  return count === 1 ? 3 : count === 2 ? 2 : count > 2 ? 1 : 0;
+}

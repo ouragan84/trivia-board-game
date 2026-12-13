@@ -159,5 +159,104 @@
       "credit": "Ludwig van Beethoven · Game Night recording",
       "sourceUrl": "https://www.esm.rochester.edu/beethoven/symphony-no-9/"
     }
+  },
+  {
+    "id": "visual-map-central-asia",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Name the country highlighted in Central Asia, west of China.",
+    "answer": "Kyrgyzstan",
+    "explanation": "Its capital is Bishkek.",
+    "clueImage": {
+      "url": "/clues/map-03.png",
+      "alt": "A map of Central Asia with a small country highlighted west of China.",
+      "credit": "Vardion, Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LocationKyrgyzstan.png"
+    }
+  },
+  {
+    "id": "visual-flag-two-pennants",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which country flies this double-pennant flag?",
+    "answer": "Nepal",
+    "explanation": "It is the only national flag with an outline made of two pennants.",
+    "clueImage": {
+      "url": "/clues/flag-03.png",
+      "alt": "Two red triangular pennants with blue edges, one showing a white moon and the other a white sun.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg"
+    }
+  },
+  {
+    "id": "visual-film-locomotive",
+    "theme": "film",
+    "difficulty": "hard",
+    "prompt": "Name this Buster Keaton silent film about a stolen locomotive.",
+    "answer": "The General",
+    "acceptedAnswers": ["General", "Le Mécano de la Générale"],
+    "explanation": "The film drew on a real chase that took place during the U.S. Civil War.",
+    "clueImage": {
+      "url": "/clues/frame-03.jpg",
+      "alt": "Black-and-white frame from a silent film involving a steam locomotive.",
+      "credit": "Buster Keaton, Wikimedia Commons · Public domain in the U.S.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_General_01.jpg"
+    }
+  },
+  {
+    "id": "visual-art-blue-headscarf",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Who painted this portrait of a girl wearing a pearl earring?",
+    "answer": "Johannes Vermeer",
+    "acceptedAnswers": ["Vermeer", "Jan Vermeer"],
+    "explanation": "The painting is known as Girl with a Pearl Earring.",
+    "clueImage": {
+      "url": "/clues/art-01.jpg",
+      "alt": "A painting of a girl with a blue and yellow headscarf looking back over her shoulder.",
+      "credit": "Johannes Vermeer, Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Girl_with_a_Pearl_Earring.jpg"
+    }
+  },
+  {
+    "id": "audio-open-sleigh",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this song from its chorus.",
+    "answer": "Jingle Bells",
+    "acceptedAnswers": ["The One Horse Open Sleigh"],
+    "explanation": "The song was published in 1857 as The One Horse Open Sleigh.",
+    "clueAudio": {
+      "url": "/clues/audio-04.wav",
+      "credit": "James Lord Pierpont · Game Night recording",
+      "sourceUrl": "https://www.loc.gov/item/2023812429/"
+    }
+  },
+  {
+    "id": "audio-french-moon-song",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this traditional French song.",
+    "answer": "Au clair de la lune",
+    "explanation": "The singer asks their friend Pierrot for a pen to write a note.",
+    "clueAudio": {
+      "url": "/clues/audio-05.wav",
+      "credit": "Traditional melody · Game Night recording",
+      "sourceUrl": "https://fr.wikisource.org/wiki/Au_clair_de_la_lune_(chanson)"
+    }
+  },
+  {
+    "id": "audio-little-night-music",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Name this Mozart piece from its opening.",
+    "answer": "Eine kleine Nachtmusik",
+    "acceptedAnswers": ["A Little Night Music", "Serenade No. 13", "K. 525"],
+    "explanation": "The serenade's German nickname translates to A Little Night Music.",
+    "clueAudio": {
+      "url": "/clues/audio-06.wav",
+      "credit": "Wolfgang Amadeus Mozart · Game Night recording",
+      "sourceUrl": "https://imslp.org/wiki/Eine_kleine_Nachtmusik,_K.525_(Mozart,_Wolfgang_Amadeus)"
+    }
   }
 ]

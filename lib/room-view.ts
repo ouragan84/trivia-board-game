@@ -8,7 +8,9 @@ export type PlayerView = {
   color: string;
   position: number;
   coins: number;
+  trophies: number;
   isHost: boolean;
+  connected: boolean;
 };
 
 export type BoardRoll = {
@@ -16,11 +18,14 @@ export type BoardRoll = {
   from: number;
   value: number;
   faces: [number, number];
+  path: number[];
+  showDice: boolean;
   sequence: number;
   endsAt: number;
 };
 
 export type CoinChange = { playerId: string; before: number; after: number };
+export type GuessResult = { playerId: string; answer: string; detail?: string };
 
 export type RoomView = {
   revision: number;
@@ -28,18 +33,13 @@ export type RoomView = {
   settings: RoomSettings;
   players: PlayerView[];
   activePlayerId: string;
+  moderatorId: string | null;
   previewStarted: boolean;
   roundType: RoundType | null;
   turn: TriviaTurn | null;
   roll: BoardRoll | null;
+  finalRotation: boolean;
 };
-
-export type TriviaTurn =
-  | { stage: "roll" }
-  | { stage: "theme"; choices: Theme[] }
-  | (PublicClue & { stage: "answer" | "check"; judgeId: string; stealing: boolean })
-  | (PublicClue & { stage: "buzz"; eligible: string[]; endsAt: number; reopened: boolean })
-  | { stage: "reveal"; prompt: string; key: AnswerKey; winnerId: string | null; coins: number; coinChanges: CoinChange[] };
 
 type PublicClue = {
   prompt: string;
@@ -47,4 +47,32 @@ type PublicClue = {
   clueAudio?: Pick<QuestionAudio, "url">;
 };
 
+export type TriviaTurn =
+  | { stage: "roll" }
+  | { stage: "fork"; exits: readonly number[]; steps: number }
+  | { stage: "shop"; steps: number }
+  | { stage: "theme"; choices: Theme[] }
+  | { stage: "countdown"; endsAt: number }
+  | (PublicClue & { stage: "shout" })
+  | (PublicClue & { stage: "picks"; choices: string[]; submitted: string[]; endsAt: number })
+  | (PublicClue & { stage: "estimate"; unit: string; submitted: string[]; endsAt: number })
+  | { stage: "award"; prompt: string; key: AnswerKey }
+  | { stage: "reveal"; prompt: string; key: AnswerKey; coinChanges: CoinChange[]; guesses?: GuessResult[] }
+  | { stage: "finished" };
+
 export type Seat = { playerId: string; token: string };
+
+export function canSkipTurn(turn: TriviaTurn | null) {
+  return turn?.stage === "roll" || turn?.stage === "fork" || turn?.stage === "shop"
+    || turn?.stage === "theme" || turn?.stage === "reveal";
+}
+
+export function rankedPlayers(players: readonly PlayerView[]) {
+  const ordered = [...players].sort((a, b) => b.trophies - a.trophies || b.coins - a.coins);
+  let rank = 0;
+  return ordered.map((player, index) => {
+    const previous = ordered[index - 1];
+    if (!previous || previous.trophies !== player.trophies || previous.coins !== player.coins) rank = index + 1;
+    return { player, rank };
+  });
+}

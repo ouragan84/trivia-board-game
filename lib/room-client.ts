@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 import type { RoomView, Seat } from "./room-view";
-import type { AnswerKey } from "./question-bank";
-import { roundRules } from "./round-rules";
+import { roundCountdownMs } from "./game-options";
+import { phoneRoundMs } from "./round-rules";
 
 export async function roomAction(payload: Record<string, unknown>) {
   const response = await fetch("/api/rooms", {
@@ -13,7 +13,7 @@ export async function roomAction(payload: Record<string, unknown>) {
   });
   const data = await response.json();
   if (!response.ok) throw new Error(data.error);
-  return data as { room: RoomView; seat?: Seat; key?: AnswerKey };
+  return data as { room: RoomView; seat?: Seat };
 }
 
 export function rememberSeat(code: string, seat: Seat) {
@@ -33,12 +33,14 @@ export function useSeat(code: string) {
   return seat;
 }
 
-export function useRoom(code: string) {
+export function useRoom(code: string, seatTokens = "") {
   const [room, setRoom] = useState<RoomView | null>(null);
+  const [recognizedSeats, setRecognizedSeats] = useState<string[]>();
   const [error, setError] = useState("");
   const [time, setTime] = useState(0);
 
   useEffect(() => {
+    if (!code) return;
     let timer: ReturnType<typeof setTimeout>;
     const controller = new AbortController();
 
@@ -47,6 +49,7 @@ export function useRoom(code: string) {
         const response = await fetch(`/api/rooms?code=${encodeURIComponent(code)}`, {
           cache: "no-store",
           signal: controller.signal,
+          headers: seatTokens ? { "x-room-seats": seatTokens } : undefined,
         });
         const data = await response.json();
         if (controller.signal.aborted) return;
@@ -56,6 +59,7 @@ export function useRoom(code: string) {
         } else {
           const next = data.room as RoomView;
           setRoom((previous) => previous?.code === next.code && previous.revision > next.revision ? previous : next);
+          setRecognizedSeats(data.recognizedSeats ?? []);
           setTime(typeof data.now === "number" ? data.now : Date.now());
           setError("");
         }
@@ -71,11 +75,12 @@ export function useRoom(code: string) {
       controller.abort();
       clearTimeout(timer);
     };
-  }, [code]);
+  }, [code, seatTokens]);
 
-  const round = room?.roundType && roundRules[room.roundType];
-  const buzzerSeconds = room?.turn?.stage === "buzz" && round
-    ? Math.max(0, Math.ceil(Math.min(round.buzzerMs, room.turn.endsAt - time) / 1000))
+  const turn = room?.turn;
+  const secondsLeft = turn && "endsAt" in turn
+    ? Math.max(0, Math.ceil(Math.min(turn.stage === "countdown" ? roundCountdownMs : phoneRoundMs,
+      turn.endsAt - (time || Date.now())) / 1000))
     : null;
-  return { room, error, setRoom, rolling: !!room?.roll && room.roll.endsAt > time, buzzerSeconds };
+  return { room, error, setRoom, recognizedSeats, rolling: !!room?.roll && room.roll.endsAt > time, secondsLeft };
 }
