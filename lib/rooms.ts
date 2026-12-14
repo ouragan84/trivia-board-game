@@ -545,7 +545,7 @@ function showQuestion(room: Room) {
   const { roundType } = room.view;
   const { question } = room;
   if (!roundType || !question) return;
-  const clue = getClue(question, roundType === "quick-picks");
+  const clue = getClue(question, roundType === "quick-picks", room.view.code);
   const endsAt = Date.now() + roundRules[roundType].durationMs;
   if (isSpokenRound(roundType)) {
     room.view.turn = { stage: "shout", ...clue, endsAt };
@@ -566,7 +566,7 @@ export function revealShout(room: Room, player: PlayerView, skip = false) {
     if (roundType !== "shout-out") return false;
     settle(room, new Map());
   } else {
-    room.view.turn = { stage: "award", prompt: room.question.prompt, key: getAnswer(room.question) };
+    room.view.turn = { stage: "award", prompt: room.question.prompt, key: getAnswer(room.question, room.view.code) };
   }
   return true;
 }
@@ -680,7 +680,7 @@ function settle(room: Room, awards: ReadonlyMap<string, number>, guesses?: Guess
     return { playerId: player.id, before, after };
   });
   room.view.turn = {
-    stage: "reveal", prompt: room.question.prompt, key: getAnswer(room.question), coinChanges, guesses,
+    stage: "reveal", prompt: room.question.prompt, key: getAnswer(room.question, room.view.code), coinChanges, guesses,
     awards: Array.from(awards, ([playerId, coins]) => ({ playerId, coins, placement: second?.has(playerId) ? 2 : 1 })),
   };
 }

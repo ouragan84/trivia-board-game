@@ -10,6 +10,7 @@ import estimates from "../data/estimate-questions.json";
 import type { RoomSettings, Theme } from "./game-options";
 import type { RoundType } from "./round-rules";
 import { questionTitleCatalog, revealedQuestionTitles, visibleQuestionTitles } from "./question-titles";
+import { loadLocalTunes, tuneClipForRoom } from "./local-tunes";
 
 type QuestionMedia = {
   url: string;
@@ -50,12 +51,14 @@ export type Question = AnswerKey & {
   unit?: string;
 };
 
+const localTunes = loadLocalTunes();
+const localTuneCredits = new Set(localTunes.map((card) => normalized(card.explanation ?? "")));
 const decks: Record<RoundType, Question[]> = {
   "shout-out": [...original, ...reviewed],
   "picture-this": [...(media as Question[]).filter((card) =>
     card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects, ...(maps as Question[])],
-  "name-that-tune": (media as Question[]).filter((card) =>
-    card.theme === "music" && card.clueAudio?.recording && !card.clueVideo),
+  "name-that-tune": [...localTunes, ...(media as Question[]).filter((card) =>
+    card.theme === "music" && card.clueAudio?.recording && !card.clueVideo && !localTuneCredits.has(normalized(card.explanation ?? "")))],
   "quick-picks": [...choices, ...importedChoices, ...popularMusic],
   "closest-to": estimates,
 };
@@ -93,9 +96,10 @@ export function questionThemes(type: RoundType, settings: RoomSettings, used: Se
   return settings.themes.filter((theme) => available.has(theme));
 }
 
-export function getAnswer(question: Question): AnswerKey {
+export function getAnswer(question: Question, roomCode?: string): AnswerKey {
   const { answer, answerParts, acceptedAnswers, explanation, image, clueImage, clueAudio, clueVideo, sourceUrl } = question;
-  return { answer, answerParts, acceptedAnswers, explanation, image: image ?? clueImage, audio: clueAudio, video: clueVideo,
+  const audio = clueAudio && { ...clueAudio, url: tuneClipForRoom(clueAudio.url, roomCode) };
+  return { answer, answerParts, acceptedAnswers, explanation, image: image ?? clueImage, audio, video: clueVideo,
     sourceUrl, protectedTitles: revealedQuestionTitles(question, titles) };
 }
 
@@ -103,7 +107,7 @@ export function answerPartHeading(parts?: AnswerKey["answerParts"]) {
   return parts?.map(({ label }) => label).join(" & ");
 }
 
-export function getClue(question: Question, showChoices: boolean) {
+export function getClue(question: Question, showChoices: boolean, roomCode?: string) {
   const image = question.clueImage;
   const audio = question.clueAudio;
   const choices = showChoices ? question.choices ?? [] : [];
@@ -111,7 +115,7 @@ export function getClue(question: Question, showChoices: boolean) {
     prompt: question.prompt,
     partHeading: answerPartHeading(question.answerParts),
     clueImage: image && { url: image.url, alt: image.alt },
-    clueAudio: audio && { url: audio.url, startSeconds: audio.startSeconds, clipSeconds: audio.clipSeconds },
+    clueAudio: audio && { url: tuneClipForRoom(audio.url, roomCode), startSeconds: audio.startSeconds, clipSeconds: audio.clipSeconds },
     clueVideo: question.clueVideo,
     protectedTitles: visibleQuestionTitles(question, [question.prompt, ...choices], titles, choices),
   };

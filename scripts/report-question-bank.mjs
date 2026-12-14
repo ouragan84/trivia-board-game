@@ -49,6 +49,7 @@ try {
     return [name, ...columns, idsOf(playable.filter((card) => card.theme === id)).size];
   });
   const playableIds = idsOf(playable);
+  const localTuneIds = idsOf(playable.filter(({ id }) => id.startsWith("local-tune-")));
   const listed = readdirSync(dataPath).filter((name) => name.endsWith(".json")).sort()
     .map((name) => ({ name, cards: JSON.parse(readFileSync(join(dataPath, name), "utf8")) }))
     .filter(({ cards }) => Array.isArray(cards) && cards.every((card) => typeof card.id === "string"));
@@ -99,6 +100,7 @@ try {
     ["New science pictures", countPrefix(pictureCards, "curated-picture-science-"), "NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts."],
     ["New history pictures", countPrefix(pictureCards, "curated-picture-history-"), "NASA and Wikimedia Commons archive photos, portraits, and artifacts."],
     ["Name That Tune", idsOf(tuneCards).size, "Recognizable song excerpts matched to track and artist, with album artwork on the reveal where available."],
+    ["Local Name That Tune clips", localTuneIds.size, "A private pack built from supplied audio files. Only available clips enter the draw."],
     ["Song release year", idsOf(releaseYearCards).size, "Closest To questions on the first release year of the credited recording. Each answer links to its release source."],
     ["Popular music Quick Picks", countPrefix(pickCards, "popular-music-"), "Curated artists and tracks with chart-matched watch pages and distractors from the catalog."],
   ]);
@@ -144,7 +146,7 @@ try {
 
   const report = [
     "# Question bank overview",
-    `**${number.format(playableIds.size)} unique playable cards** across ${themes.length} themes. The files contain ${number.format(bundledIds.size)} unique IDs in total, including ${number.format(unplayed)} archived or otherwise outside the live draw.`,
+    `**${number.format(playableIds.size)} unique playable cards** across ${themes.length} themes. The bundled question files contain ${number.format(bundledIds.size)} unique IDs. ${number.format(unplayed)} bundled cards are outside the current draw. The live count includes ${number.format(localTuneIds.size)} local clips from the configured pack.`,
     "## Playable questions by theme and format",
     tableOfFormats,
     "Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.",

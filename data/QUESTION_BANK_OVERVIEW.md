@@ -1,6 +1,6 @@
 # Question bank overview
 
-**6,765 unique playable cards** across 7 themes. The files contain 6,940 unique IDs in total, including 175 archived or otherwise outside the live draw.
+**6,765 unique playable cards** across 7 themes. The bundled question files contain 6,940 unique IDs. 175 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
 
 ## Playable questions by theme and format
 
@@ -32,6 +32,7 @@ Picture This includes still images and clips. Name That Tune counts recordings i
 | New science pictures | 29 | NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts. |
 | New history pictures | 28 | NASA and Wikimedia Commons archive photos, portraits, and artifacts. |
 | Name That Tune | 24 | Recognizable song excerpts matched to track and artist, with album artwork on the reveal where available. |
+| Local Name That Tune clips | 0 | A private pack built from supplied audio files. Only available clips enter the draw. |
 | Song release year | 22 | Closest To questions on the first release year of the credited recording. Each answer links to its release source. |
 | Popular music Quick Picks | 310 | Curated artists and tracks with chart-matched watch pages and distractors from the catalog. |
 

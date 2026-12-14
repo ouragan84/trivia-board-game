@@ -34,6 +34,14 @@ Name That Tune plays 15–30 second audio excerpts on the TV. The current clips 
 
 Use `node scripts/find-audius-tune-clips.mjs [catalog.csv]` to find exact matches on verified artist accounts. Review the uploader, version, cue point and any track-specific license before importing. Use `node scripts/import-tune-clips.mjs reviewed-cards.json` to verify playback and artwork URLs in a batch. Add `--write` to update the existing decks. The input is an array in the same format as `media-questions.json` and `estimate-questions.json`. The [song release-year shortlist](song-release-year-shortlist.csv) contains researched dates for additional cards that need matching audio. Run `node scripts/audit-question-media.mjs --online` to check media URLs. Add `--sources` to include cited source pages.
 
+### Private Name That Tune pack
+
+The [local song selection](local-tune-selection.csv) lists 475 target recordings across genres and decades, including 47 Disney soundtrack songs. The selections are matched by artist and title. A target enters the game once its audio file has been imported.
+
+Run `node scripts/build-local-tunes.mjs "<music folder>"` with FFmpeg and FFprobe on your PATH. The script recognizes artist and title tags or an exact `Artist - Title` filename. A file already 15–30 seconds long can be imported directly. For longer files, it writes a list of matches that need a cue in `.private-tunes/cues-needed.json`. Set `startSeconds` to the start of a recognizable section and pass the reviewed JSON file as the second argument. Imported excerpts use 128 kbps MP3.
+
+Start the TV server with the generated pack accessible as `.private-tunes` or set `TRIVIA_TUNE_PACK` to a private directory outside the repository. Restart the server after importing clips. The game serves the current clip to the active room during guessing and reveal. Keep the source recordings and generated pack out of Git. Existing streamed rounds remain available when the pack folder is absent.
+
 The [host song catalog](host-song-catalog.csv) spans chart hits and widely recognized songs across eras, with an emphasis on modern pop. Public video metadata from [Kworb](https://kworb.net/youtube/topvideos.html) supplies matched YouTube watch links. The 2026 selections also draw on [Billboard's year-end chart](https://www.billboard.com/charts/year-end/2026/hot-100-songs/). The search column helps find an official upload or clean edit on the host screen. The catalog stays out of the player-facing game.
 
 `popular-music-questions.json` supplies playable Quick Picks. Run `node scripts/build-popular-music-questions.mjs` to regenerate it from the song catalog. The generator requires a direct watch link for each featured track and chooses distractors from nearby artists and songs in the catalog.
