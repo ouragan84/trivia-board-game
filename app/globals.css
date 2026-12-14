@@ -32,6 +32,30 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 
 .page { max-width: 1320px; margin: auto; padding: 26px clamp(20px, 4vw, 64px) 40px; }
 .topbar { min-height: 46px; display: flex; align-items: center; justify-content: space-between; }
+.language-header, .tv-language-settings { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.topbar:has(.language-header), .topbar:has(.tv-language-settings) { flex-wrap: wrap; gap: 8px 14px; }
+.tv-language-settings { margin-inline-start: auto; }
+.tv-embedded-settings { display: flex; margin-bottom: 8px; }
+.language-select {
+  min-height: 38px;
+  max-width: 100%;
+  padding: 6px 9px;
+  border: 1px solid #ffffff36;
+  border-radius: 8px;
+  background: #262133;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+}
+.language-select:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; }
+.game-setting-check { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.game-setting-check input { margin: 0; accent-color: var(--mint); }
+.tv-lobby-controls .game-setting-check { margin-top: 12px; }
+.language-note { margin: 8px 0; color: var(--muted); font-size: .9rem; }
+.language-retry { margin-bottom: 8px; }
+.controller-language { display: flex; justify-content: flex-end; margin-bottom: 8px; }
+.french-line { display: block; margin-top: .25em; color: #cfc8dd; font-size: .82em; font-weight: 500; letter-spacing: normal; line-height: 1.22; }
+.choice-copy { min-width: 0; overflow-wrap: anywhere; }
 .brand { display: inline-flex; align-items: center; gap: 12px; font: 800 19px/1 var(--heading); letter-spacing: -.025em; }
 .brand-mark {
   position: relative;
@@ -545,6 +569,27 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .tv-full .pile-name { font-size: clamp(14px, 1.55vw, 24px); }
 .tv-full .tv-result { bottom: 91px; }
 .tv-full .question-overlay { max-height: calc(100% - 185px); }
+.question-overlay:has(h2 .french-line) {
+  container-type: inline-size;
+  padding: clamp(14px, 2.2vw, 28px);
+  gap: clamp(10px, 2vw, 22px);
+}
+.tv-stage .question-overlay:has(h2 .french-line) h2 {
+  font-size: clamp(19px, 4.4cqi, 50px);
+  line-height: 1.13;
+}
+.tv-stage .question-overlay[data-long="true"]:has(h2 .french-line) h2 {
+  font-size: clamp(18px, 3.7cqi, 43px);
+  text-wrap: pretty;
+}
+.tv-stage .question-overlay:has(h2 .french-line) img:not(.trophy-mark) {
+  max-height: min(30vh, 290px);
+}
+@media (min-width: 801px) {
+  .tv-stage .question-overlay.has-image[data-long="true"]:has(h2 .french-line) {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+}
 .tv-seat-name { overflow-wrap: anywhere; }
 .seat-offline { opacity: .55; }
 .rejoin-options { display: grid; gap: 8px; margin: 9px 0; }
@@ -654,7 +699,7 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .part-awards label { display: grid; gap: 4px; }
 .part-awards label > span, .part-awards small { color: var(--muted); }
 .part-awards select { min-width: 0; min-height: 44px; padding: 6px 10px; border: 1px solid var(--edge); border-radius: 9px; background: #191f36; color: inherit; font: inherit; }
-.pick-tv-grid b, .pick-button > span {
+.pick-tv-grid b, .pick-button > span[aria-hidden="true"] {
   flex: none;
   display: grid;
   place-items: center;
@@ -664,9 +709,9 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
   background: #9f8ce6;
   color: #17132f;
 }
-.pick-tv-grid li:nth-child(2) b, .pick-button:nth-child(2) > span { background: #77d9c2; }
-.pick-tv-grid li:nth-child(3) b, .pick-button:nth-child(3) > span { background: #ffbd85; }
-.pick-tv-grid li:nth-child(4) b, .pick-button:nth-child(4) > span { background: #f397b9; }
+.pick-tv-grid li:nth-child(2) b, .pick-button:nth-child(2) > span[aria-hidden="true"] { background: #77d9c2; }
+.pick-tv-grid li:nth-child(3) b, .pick-button:nth-child(3) > span[aria-hidden="true"] { background: #ffbd85; }
+.pick-tv-grid li:nth-child(4) b, .pick-button:nth-child(4) > span[aria-hidden="true"] { background: #f397b9; }
 .question-overlay .lock-count { color: var(--muted); font-size: 13px; }
 .guess-list { margin: 14px 0 0; padding: 0; display: grid; gap: 5px; list-style: none; }
 .guess-list li { color: var(--muted); }
@@ -803,6 +848,7 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
   .question-overlay.has-image { grid-template-columns: 1fr; }
   .tv-full .question-overlay.map-clue:not([data-long="true"]) { grid-template-columns: minmax(0, 1fr); }
   .question-overlay img { max-height: 120px; }
+  .tv-stage .question-overlay:has(h2 .french-line) img:not(.trophy-mark) { max-height: 120px; }
   .playtest-layout { grid-template-columns: 1fr; }
   .playtest-header h1 { order: 3; flex-basis: 100%; }
 }

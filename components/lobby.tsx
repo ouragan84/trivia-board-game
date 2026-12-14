@@ -15,10 +15,14 @@ import {
 } from "@/lib/game-options";
 import { rememberSeat, rememberTvHost, roomAction, useRoom, useSeat } from "@/lib/room-client";
 import { defaultPlayerPawn, playerPawns, type PlayerPawn } from "@/lib/player-pawns";
+import { LanguageSelect, useSessionLanguage } from "./language-controls";
+import { uiCopy } from "@/lib/ui-language";
 
 const pawnOptions = Object.keys(playerPawns) as PlayerPawn[];
 
 export function Lobby({ initialCode }: { initialCode: string }) {
+  const [language, selectLanguage] = useSessionLanguage("phone");
+  const t = uiCopy(language);
   const router = useRouter();
   const [mode, setMode] = useState<"host" | "join">(initialCode ? "join" : "host");
   const [code, setCode] = useState(normalizeCode(initialCode));
@@ -60,39 +64,41 @@ export function Lobby({ initialCode }: { initialCode: string }) {
         router.push(`/play/${result.room.code}`);
       }
     } catch (failure) {
-      setError(failure instanceof Error ? failure.message : "Try again.");
+      setError(failure instanceof Error ? failure.message : t("Try again."));
       setBusy(false);
     }
   }
 
   return (
-    <main className="page">
-      <header className="topbar"><Brand /><Link className="secondary-button" href="/playtest">Playtest</Link></header>
+    <main lang={language} className="page">
+      <header className="topbar"><Brand /><div className="language-header">
+        <LanguageSelect label={t("Language")} language={language} onChange={selectLanguage} />
+        <Link className="secondary-button" href="/playtest">{t("Playtest")}</Link></div></header>
       <div className="lobby-layout">
         <section className="lobby-intro" aria-labelledby="lobby-title">
-          <div className="intro-line"><span aria-hidden="true" /> Family trivia</div>
+          <div className="intro-line"><span aria-hidden="true" /> {t("Family trivia")}</div>
           <h1 id="lobby-title">Game <em>Night.</em></h1>
-          <p>One TV. Everyone gets a turn.</p>
+          <p>{t("One TV. Everyone gets a turn.")}</p>
           <BoardPreview />
         </section>
-        <section className="setup-card" aria-label="Room setup">
-          <div className="switcher" role="group" aria-label="Room action">
+        <section className="setup-card" aria-label={t("Room setup")}>
+          <div className="switcher" role="group" aria-label={t("Room action")}>
             <button type="button" aria-pressed={mode === "host"} onClick={() => { setMode("host"); setError(""); }}>
-              Host game
+              {t("Host game")}
             </button>
             <button type="button" aria-pressed={mode === "join"} onClick={() => { setMode("join"); setError(""); }}>
-              Join game
+              {t("Join game")}
             </button>
           </div>
           <form onSubmit={submit}>
             {mode === "join" && !inProgress && <label className="field">
-              <span>Your name</span>
+              <span>{t("Your name")}</span>
               <input value={name} onChange={(event) => setName(event.target.value)}
-                required maxLength={24} autoComplete="nickname" placeholder="Player name" />
+                required maxLength={24} autoComplete="nickname" placeholder={t("Player name")} />
             </label>}
             {mode === "join" && (
               <label className="field">
-                <span>Room code</span>
+                <span>{t("Room code")}</span>
                 <input className="code-input" value={code}
                   onChange={(event) => setCode(normalizeCode(event.target.value))}
                   minLength={5} maxLength={5} required autoComplete="off" placeholder="ABCDE" />
@@ -100,17 +106,17 @@ export function Lobby({ initialCode }: { initialCode: string }) {
             )}
             {mode === "join" && !inProgress && (
               <fieldset>
-                <legend>Token color</legend>
+                <legend>{t("Token color")}</legend>
                 <div className="token-colors">
                   {([{ name: "Auto", value: "" }, ...playerColors] as const).map((option) => {
                     const taken = unavailableColors.includes(option.value);
-                    const label = taken ? `${option.name}, taken` : option.name;
+                    const label = taken ? t("{0}, taken", t(option.name)) : t(option.name);
                     return (
                       <label className="token-choice" key={option.name} title={label}>
                         <input type="radio" name="token-color" aria-label={label} disabled={taken}
                           checked={option.value === selectedColor} onChange={() => setColor(option.value)} />
                         <span aria-hidden="true" style={{ backgroundColor: option.value || undefined }}>
-                          {option.value ? null : "Auto"}
+                          {option.value ? null : t("Auto")}
                         </span>
                       </label>
                     );
@@ -120,33 +126,33 @@ export function Lobby({ initialCode }: { initialCode: string }) {
             )}
             {mode === "join" && !inProgress && (
               <fieldset>
-                <legend>Pawn shape</legend>
+                <legend>{t("Pawn shape")}</legend>
                 <div className="pawn-choices" style={{ "--pawn-color": previewColor } as CSSProperties}>
                   {pawnOptions.map((option) => (
                     <label key={option} className="pawn-choice">
                       <input type="radio" name="pawn-shape" checked={option === pawn} onChange={() => setPawn(option)} />
                       <PawnMiniature pawn={option} color={previewColor} size={52} />
-                      <span>{playerPawns[option].name}</span>
+                      <span>{t(playerPawns[option].name)}</span>
                     </label>
                   ))}
                 </div>
               </fieldset>
             )}
-            {mode === "host" && <p className="muted">Create a room on the screen everyone will watch. Players join on their phones.</p>}
+            {mode === "host" && <p className="muted">{t("Create a room on the screen everyone will watch. Players join on their phones.")}</p>}
             {inProgress && (
               <div className="rejoin-options">
-                {!!disconnected.length && <strong>Were you already playing?</strong>}
-                {knownPlayer && <Link className="secondary-button" href={`/play/${code}`}>Return as {knownPlayer.name}</Link>}
+                {!!disconnected.length && <strong>{t("Were you already playing?")}</strong>}
+                {knownPlayer && <Link className="secondary-button" href={`/play/${code}`}>{t("Return as {0}", knownPlayer.name)}</Link>}
                 {disconnected.filter(({ id }) => id !== knownPlayer?.id).map(({ id, name }) => (
                   <button type="button" className="secondary-button" key={id} disabled={busy}
-                    onClick={() => enterRoom({ action: "rejoin", code, playerId: id })}>Rejoin as {name}</button>
+                    onClick={() => enterRoom({ action: "rejoin", code, playerId: id })}>{t("Rejoin as {0}", name)}</button>
                 ))}
-                <p className="muted">New players can join the next game.</p>
+                <p className="muted">{t("New players can join the next game.")}</p>
               </div>
             )}
-            {error && <p className="error" role="alert">{error}</p>}
+            {error && <p className="error" role="alert">{t(error)}</p>}
             {!inProgress && <button className="primary-button" disabled={busy}>
-              {busy ? "Connecting…" : mode === "host" ? "Create room" : "Join room"} <span aria-hidden="true">↗</span>
+              {busy ? t("Connecting…") : mode === "host" ? t("Create room") : t("Join room")} <span aria-hidden="true">↗</span>
             </button>}
           </form>
         </section>

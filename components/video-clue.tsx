@@ -2,10 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { QuestionVideo } from "@/lib/question-bank";
+import { useCopy } from "./language-controls";
 
 type Player = { destroy(): void; setVolume(value: number): void };
 type Youtube = { Player: new (target: HTMLElement, options: {
-  events: { onReady: (event: { target: Player }) => void; onError: () => void };
+  events: { onReady: (event: { target: Player }) => void; onError: () => void;
+    onStateChange: (event: { data: number }) => void };
 }) => Player };
 
 declare global {
@@ -35,7 +37,10 @@ function loadYoutube() {
   return load;
 }
 
-export function VideoClue({ videoId, startSeconds, clipSeconds, active }: QuestionVideo & { active: boolean }) {
+export function VideoClue({ videoId, startSeconds, clipSeconds, active, onPlaying }: QuestionVideo & {
+  active: boolean; onPlaying?: (playing: boolean) => void;
+}) {
+  const t = useCopy();
   const frame = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
   const [playReplay, setPlayReplay] = useState(false);
@@ -50,7 +55,7 @@ export function VideoClue({ videoId, startSeconds, clipSeconds, active }: Questi
       autoplay: "1", start: String(startSeconds), end: String(startSeconds + clipSeconds),
       enablejsapi: "1", playsinline: "1", rel: "0", origin: window.location.origin,
     }).toString();
-    target.title = "YouTube video excerpt";
+    target.title = t("YouTube video excerpt");
     target.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     target.referrerPolicy = "strict-origin-when-cross-origin";
     target.src = source.href;
@@ -60,25 +65,27 @@ export function VideoClue({ videoId, startSeconds, clipSeconds, active }: Questi
       player = new youtube.Player(target, {
         events: {
           onReady: ({ target: ready }) => ready.setVolume(30),
-          onError: () => setFailed(true),
+          onError: () => { setFailed(true); onPlaying?.(false); },
+          onStateChange: ({ data }) => { if (!canceled) onPlaying?.(data === 1 || data === 3); },
         },
       });
     }).catch(() => { if (!canceled) setFailed(true); });
     return () => {
       canceled = true;
+      onPlaying?.(false);
       player?.destroy();
       target.remove();
     };
-  }, [videoId, startSeconds, clipSeconds, live]);
+  }, [videoId, startSeconds, clipSeconds, live, onPlaying]);
 
   return (
     <div className="video-clue">
-      {!live && <button className="secondary-button" onClick={() => setPlayReplay(true)}>Replay excerpt</button>}
-      <div ref={frame} className="video-frame" hidden={!live || failed} aria-label="YouTube clip" />
+      {!live && <button className="secondary-button" onClick={() => setPlayReplay(true)}>{t("Replay excerpt")}</button>}
+      <div ref={frame} className="video-frame" hidden={!live || failed} aria-label={t("YouTube clip")} />
       {failed && <p role="status">
-        Video unavailable here.{" "}
+        {t("Video unavailable here.")}{" "}
         <a href={`https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}&t=${startSeconds}s`}
-          target="_blank" rel="noopener">Open clip on YouTube</a>
+          target="_blank" rel="noopener">{t("Open clip on YouTube")}</a>
       </p>}
     </div>
   );

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { isPlayerPawn } from "@/lib/player-pawns";
 import { shopItemKinds } from "@/lib/board-items";
+import { questionText } from "@/lib/question-translation";
 import {
   normalizeCode,
   playerColors,
@@ -33,6 +34,7 @@ function readSettings(value: unknown): RoomSettings | null {
   return {
     themes: enabled as Theme[],
     trophyGoal: goal,
+    translateQuestions: "translateQuestions" in value && value.translateQuestions === true,
     ...("questionSet" in value && value.questionSet === "media" ? { questionSet: "media" as const } : {}),
   };
 }
@@ -90,6 +92,29 @@ export async function POST(request: NextRequest) {
     }
     const seat = addSeat(room, name, color, pawn);
     return NextResponse.json({ room: room.view, seat }, { status: 201 });
+  }
+
+  if (action === "publish-translation") {
+    if (!isTvHost(room, token)) return error("Use the original TV host tab to translate questions.", 403);
+    if (!room.view.settings.translateQuestions) return error("Question translation is off.", 409);
+    if ("unavailable" in body && typeof body.unavailable === "boolean") {
+      if (!!room.view.translationUnavailable !== body.unavailable) {
+        room.view.translationUnavailable = body.unavailable;
+        room.view.revision++;
+      }
+    } else {
+      const source = questionText(room.view.turn);
+      const lines = "lines" in body ? body.lines : undefined;
+      if (!source.length || !("source" in body) || body.source !== JSON.stringify(source)
+          || !Array.isArray(lines) || lines.length !== source.length
+          || !lines.every((line) => typeof line === "string" && !!line.trim() && line.length <= 4000)) {
+        return error("The translation no longer matches the current question.", 409);
+      }
+      room.view.french = { source: body.source, lines };
+      room.view.translationUnavailable = false;
+      room.view.revision++;
+    }
+    return NextResponse.json({ room: room.view });
   }
 
   if (action === "start-trivia" || action === "start-preview" || action === "assign-moderator") {

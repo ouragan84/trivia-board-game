@@ -6,14 +6,18 @@ import { roomAction } from "@/lib/room-client";
 import type { RoomView } from "@/lib/room-view";
 import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
 import { PawnMiniature } from "./pawn-miniature";
+import { useCopy } from "./language-controls";
 
-export function TvLobby({ room, hostToken, qr, embedded, onRoom }: {
+export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslation }: {
   room: RoomView;
   hostToken?: string;
   qr: string;
   embedded: boolean;
   onRoom: (room: RoomView) => void;
+  prepareTranslation: () => void;
 }) {
+  const t = useCopy();
+  const [translate, setTranslate] = useState(!!room.settings.translateQuestions);
   const [selected, setSelected] = useState(room.settings.themes);
   const [goal, setGoal] = useState(String(room.settings.trophyGoal ?? trophyGoal));
   const [busy, setBusy] = useState(false);
@@ -28,7 +32,7 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom }: {
       const response = await roomAction({ action, code: room.code, token: hostToken, ...data });
       onRoom(response.room);
     } catch (failure) {
-      setError(failure instanceof Error ? failure.message : "Try again.");
+      setError(failure instanceof Error ? failure.message : t("Try again."));
     } finally {
       setBusy(false);
     }
@@ -39,55 +43,63 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom }: {
   }
 
   return (
-    <section className={`tv-join-lobby ${embedded ? "embedded-lobby" : ""}`} aria-label="TV lobby">
+    <section className={`tv-join-lobby ${embedded ? "embedded-lobby" : ""}`} aria-label={t("TV lobby")}>
       <div className="tv-join-card">
-        <h1>Join the game</h1>
-        {qr && <img className="room-qr" src={qr} width={480} height={480} alt="Scan to join on your phone" />}
-        <strong aria-label={`Room code ${room.code}`}>{room.code}</strong>
-        <p>{connected.length} {connected.length === 1 ? "player" : "players"} connected</p>
+        <h1>{t("Join the game")}</h1>
+        {qr && <img className="room-qr" src={qr} width={480} height={480} alt={t("Scan to join on your phone")} />}
+        <strong aria-label={t("Room code {0}", room.code)}>{room.code}</strong>
+        <p>{t(connected.length === 1 ? "{0} player connected" : "{0} players connected", connected.length)}</p>
       </div>
       <div className="tv-lobby-controls">
         {hostToken ? (
           <form onSubmit={(event) => {
             event.preventDefault();
-            void manage("start-trivia", { settings: { ...room.settings, trophyGoal: Number(goal), themes: selected } });
+            if (translate) prepareTranslation();
+            void manage("start-trivia", { settings: { ...room.settings, trophyGoal: Number(goal), themes: selected, translateQuestions: translate } });
           }}>
             <div className="tv-lobby-fields">
-              <label className="field">Moderator
+              <label className="field">{t("Moderator")}
                 <select value={room.assignedModeratorId ?? ""} disabled={busy || !connected.length}
                   onChange={(event) => void manage("assign-moderator", { playerId: event.target.value })}>
-                  <option value="" disabled>Waiting for players</option>
+                  <option value="" disabled>{t("Waiting for players")}</option>
                   {room.players.map(({ id, name, connected: online }) => <option key={id} value={id} disabled={!online}>{name}</option>)}
                 </select>
               </label>
-              <label className="field">Trophies to win
+              <label className="field">{t("Trophies to win")}
                 <input type="number" inputMode="numeric" value={goal} min="1" required onChange={(event) => setGoal(event.target.value)} />
               </label>
             </div>
             <fieldset>
-              <legend>Themes</legend>
+              <legend>{t("Themes")}</legend>
               <div className="theme-grid">
                 {themes.map((theme) => <label key={theme.id} className="theme">
                   <input type="checkbox" checked={selected.includes(theme.id)} onChange={() => toggle(theme.id)} />
-                  <span><i aria-hidden="true" style={{ backgroundColor: theme.color }} />{theme.name}</span>
+                  <span><i aria-hidden="true" style={{ backgroundColor: theme.color }} />{t(theme.name)}</span>
                 </label>)}
               </div>
             </fieldset>
+            <label className="game-setting-check">
+              <input type="checkbox" checked={translate} onChange={(event) => {
+                setTranslate(event.target.checked);
+                if (event.target.checked) prepareTranslation();
+              }} />
+              {t("Translate questions and answers")}
+            </label>
             <div className="tv-lobby-actions">
-              <button className="primary-button" disabled={busy || !connected.length || !selected.length || !validGoal}>Start game</button>
+              <button className="primary-button" disabled={busy || !connected.length || !selected.length || !validGoal}>{t("Start game")}</button>
               {embedded && <button type="button" className="secondary-button" disabled={busy || !connected.length}
-                onClick={() => void manage("start-preview")}>Board preview</button>}
+                onClick={() => void manage("start-preview")}>{t("Board preview")}</button>}
             </div>
           </form>
-        ) : <p>Waiting for the host to start</p>}
-        <ul className="tv-lobby-seats" aria-label="Joined players">
+        ) : <p>{t("Waiting for the host to start")}</p>}
+        <ul className="tv-lobby-seats" aria-label={t("Joined players")}>
           {room.players.map(({ id, name, color, pawn = defaultPlayerPawn, connected: online }) => <li key={id} className={online ? "" : "seat-offline"}>
             <PawnMiniature pawn={pawn} color={color} />
             <i aria-hidden="true" style={{ backgroundColor: color }} />
-            <span><strong>{name}</strong><br /><small>{playerPawns[pawn].name} · {online ? "Connected" : "Offline"}</small></span>
+            <span><strong>{name}</strong><br /><small>{t(playerPawns[pawn].name)} · {online ? t("Connected") : t("Offline")}</small></span>
           </li>)}
         </ul>
-        {error && <p className="error" role="alert">{error}</p>}
+        {error && <p className="error" role="alert">{t(error)}</p>}
       </div>
     </section>
   );

@@ -531,6 +531,7 @@ export function chooseQuestion(room: Room, player: PlayerView, theme: string) {
   room.view.roundType = pool.type;
   room.view.selectedTheme = turn.choices.find((choice) => choice === theme) ?? null;
   room.question = card;
+  delete room.view.french;
   markQuestionUsed(room.used, card);
   room.guesses.clear();
   room.view.turn = {

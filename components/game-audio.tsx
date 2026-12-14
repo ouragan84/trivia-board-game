@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useCopy } from "./language-controls";
 import type { BoardEvent, RoomView } from "@/lib/room-view";
 
 type Tone = [frequency: number, offset: number, length: number, volume: number, wave?: OscillatorType];
@@ -175,11 +176,12 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
     context.current = null;
   }, []);
 
+  const t = useCopy();
   return (
     <div className="game-audio">
       {playing && <button className="secondary-button audio-toggle" aria-pressed={musicOn}
         onClick={() => setMusicOn(!musicOn)}>
-        <span aria-hidden="true">{musicOn ? "♪" : "♩"}</span> Music {musicOn ? "on" : "off"}
+        <span aria-hidden="true">{musicOn ? "♪" : "♩"}</span> {t(musicOn ? "Music on" : "Music off")}
       </button>}
       <audio ref={track} loop preload="none" src="/audio/board-loop.mp3" />
     </div>

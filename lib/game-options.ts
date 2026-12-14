@@ -14,6 +14,7 @@ export type RoomSettings = {
   themes: Theme[];
   trophyGoal?: number;
   questionSet?: "media";
+  translateQuestions?: boolean;
 };
 
 export const defaultSettings: RoomSettings = {

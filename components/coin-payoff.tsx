@@ -1,5 +1,7 @@
 "use client";
 
+import { useCopy } from "./language-controls";
+
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type RefObject } from "react";
 import { loadCoinSprite } from "./board-props";
 import { maxCoins } from "@/lib/game-options";
@@ -41,8 +43,9 @@ export function PlayerPiles({ players, activeId, awards, source, trophy, isAucti
     return () => { active = false; };
   }, []);
 
+  const t = useCopy();
   return (
-    <ul className="tv-piles" aria-label="Player scores" data-coin-model={!!coinImage}
+    <ul className="tv-piles" aria-label={t("Player scores")} data-coin-model={!!coinImage}
       style={coinImage ? { "--board-coin-image": `url(${coinImage})` } as CSSProperties : undefined}>
       {players.map((player) => {
         const award = awards?.find(({ playerId }) => playerId === player.id);
@@ -59,14 +62,14 @@ export function PlayerPiles({ players, activeId, awards, source, trophy, isAucti
             </div>
             <div className="pile-totals">
               <CoinStack coins={player.coins} source={source} isAuction={isAuction} />
-              <div className="pile-trophies" aria-label={`${player.trophies} trophies`}>
+              <div className="pile-trophies" aria-label={t("{0} trophies", player.trophies)}>
                 <TrophyMark image={trophy} />
                 <b key={player.trophies} className="trophy-pop">{player.trophies}</b>
               </div>
             </div>
-            {player.items.length > 0 && <ul className="item-bag tv-item-bag" aria-label={`${player.name}’s items`}>
+            {player.items.length > 0 && <ul className="item-bag tv-item-bag" aria-label={t("{0}’s items", player.name)}>
               {player.items.map(({ kind, uses }, index) => (
-                <li key={`${kind}-${index}`} aria-label={`${boardItems[kind].name}, ${uses} left`} title={boardItems[kind].name}>
+                <li key={`${kind}-${index}`} aria-label={t("{0}, {1} left", t(boardItems[kind].name), uses)} title={boardItems[kind].name}>
                   <ItemMiniature kind={kind} /><b>{uses}</b>
                 </li>
               ))}
@@ -79,6 +82,7 @@ export function PlayerPiles({ players, activeId, awards, source, trophy, isAucti
 }
 
 function CoinStack({ coins, source, isAuction }: { coins: number; source: RefObject<HTMLElement | null>; isAuction: boolean }) {
+  const t = useCopy();
   const slot = useRef<HTMLDivElement>(null);
   const previous = useRef(coins);
   const [motion, setMotion] = useState<{ from: number; to: number; dx: number; dy: number; id: number }>();
@@ -137,7 +141,7 @@ function CoinStack({ coins, source, isAuction }: { coins: number; source: RefObj
           );
         })}
       </div>
-      <strong className="pile-balance" aria-label={`${coins} coins`}>{visible}</strong>
+      <strong className="pile-balance" aria-label={t("{0} coins", coins)}>{visible}</strong>
     </div>
   );
 }
