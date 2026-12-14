@@ -19,7 +19,17 @@ const groups = {
 };
 const ambiguousImageLabels = new Set(["castle", "jack", "last", "mouse", "plane", "record", "shuttle", "spider", "square", "torch"]);
 const rejectedUrls = new Set((await readFile(rejectedPhotos, "utf8")).split(/\r?\n/).slice(1)
-  .filter(Boolean).map(row => row.split("\t")[0]));
+  .filter(Boolean).map(row => photoKey(row.split("\t")[0])));
+
+function photoKey(url) {
+  const match = url.match(/\/wikipedia\/commons\/(?:thumb\/)?[\da-f]\/[\da-f]{2}\/([^/?]+)/i);
+  return match ? "commons:" + decodeURIComponent(match[1]) : url;
+}
+
+function rejectedImage(image) {
+  const describedFile = norm(decodeURIComponent(new URL(image.sourceUrl).pathname));
+  return rejectedUrls.has(photoKey(image.url)) || /\b(?:logo|wordmark)\b/.test(describedFile);
+}
 
 async function readJson(file, fallback) {
   try {
@@ -49,14 +59,14 @@ function parseCatalog(text) {
 }
 
 async function checkedImage(image) {
-  if (!image?.url || !image.sourceUrl || !image.licenseUrl || !image.credit || rejectedUrls.has(image.url)) return;
+  if (!image?.url || !image.sourceUrl || !image.licenseUrl || !image.credit || rejectedImage(image)) return;
   if (await ping(image.url, "image")) return image;
   const url = new URL(image.url);
   if (url.hostname !== "upload.wikimedia.org" || url.pathname.includes("/thumb/")) return;
   const file = url.pathname.split("/").at(-1);
   const thumbnail = "https://thumb.wikimedia.org" +
     url.pathname.replace("/wikipedia/commons/", "/wikipedia/commons/thumb/") + "/500px-" + file;
-  if (!rejectedUrls.has(thumbnail) && await ping(thumbnail, "image")) return { ...image, url: thumbnail };
+  if (!rejectedImage({ ...image, url: thumbnail }) && await ping(thumbnail, "image")) return { ...image, url: thumbnail };
 }
 
 function makeCard(row, image) {
@@ -72,6 +82,7 @@ function makeCard(row, image) {
     ...(acceptedAnswers.length ? { acceptedAnswers } : {}),
     clueImage: {
       ...image,
+      sourceUrl: image.sourceUrl.replace(/^http:/, "https:"),
       alt: "Image of the " + group.label + " described in the question.",
     },
   };
@@ -80,7 +91,7 @@ function makeCard(row, image) {
 const rows = parseCatalog(await readFile(catalog, "utf8"));
 const existing = await readJson(output, []);
 const standardClues = await readJson(media);
-const existingImages = new Map(existing.filter(card => !rejectedUrls.has(card.clueImage.url))
+const existingImages = new Map(existing.filter(card => !rejectedImage(card.clueImage))
   .map(card => [card.id, card.clueImage]));
 const missing = rows.filter(row => !existingImages.has(row.id));
 const terms = new Set(missing.flatMap(row => row.terms));
@@ -118,13 +129,13 @@ if (missing.length && !options.has("--offline")) {
   for (const [id, image] of found) existingImages.set(id, image);
 }
 
-const usedImages = new Set(standardClues.flatMap(card => card.clueImage ? [card.clueImage.url] : []));
+const usedImages = new Set(standardClues.flatMap(card => card.clueImage ? [photoKey(card.clueImage.url)] : []));
 const cards = [];
 const counts = {};
 for (const row of rows) {
   const image = existingImages.get(row.id);
-  if (!image || usedImages.has(image.url)) continue;
-  usedImages.add(image.url);
+  if (!image || usedImages.has(photoKey(image.url))) continue;
+  usedImages.add(photoKey(image.url));
   cards.push(makeCard(row, image));
   counts[row.group] = (counts[row.group] ?? 0) + 1;
 }

@@ -2043,7 +2043,7 @@
     "clueImage": {
       "url": "https://ids.si.edu/ids/deliveryService?id=NASM-202A971EEE3F2_001-000003&max=960",
       "credit": "Bendix Aviation Corp. · National Air and Space Museum · Smithsonian Open Access · CC0",
-      "sourceUrl": "http://n2t.net/ark:/65665/nv996a71e6e-54e6-4601-ba1e-1d1dbc20a86e",
+      "sourceUrl": "https://n2t.net/ark:/65665/nv996a71e6e-54e6-4601-ba1e-1d1dbc20a86e",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "alt": "Image of the object described in the question."
     }
@@ -2220,7 +2220,7 @@
     "clueImage": {
       "url": "https://ids.si.edu/ids/deliveryService?id=ACM-acmobj-200150010001-r2&max=960",
       "credit": "Anacostia Community Museum · Smithsonian Open Access · CC0",
-      "sourceUrl": "http://n2t.net/ark:/65665/dl862cc238a-d6f6-4685-85aa-9bb2af469d96",
+      "sourceUrl": "https://n2t.net/ark:/65665/dl862cc238a-d6f6-4685-85aa-9bb2af469d96",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "alt": "Image of the tool described in the question."
     }
@@ -2492,6 +2492,20 @@
     }
   },
   {
+    "id": "family-object-toys-furby",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. This fluffy electronic toy chatters and moves its eyes and ears.",
+    "answer": "Furby",
+    "clueImage": {
+      "url": "https://www.sciencemusings.com/wp-content/uploads/2021/12/7984574222_85a7642db0_o.jpg",
+      "credit": "Robert Gourley · CC BY 2.0",
+      "sourceUrl": "https://www.sciencemusings.com/the-day-the-furbies-said-no/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
     "id": "family-object-toys-kite",
     "theme": "arts",
     "difficulty": "easy",
@@ -2608,7 +2622,7 @@
     "clueImage": {
       "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-DD611FDE2DC72-000001&max=960",
       "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access · CC0",
-      "sourceUrl": "http://n2t.net/ark:/65665/kq48aa786f8-d4ae-434e-8b43-af03d333474c",
+      "sourceUrl": "https://n2t.net/ark:/65665/kq48aa786f8-d4ae-434e-8b43-af03d333474c",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "alt": "Image of the toy or game piece described in the question."
     }
@@ -2627,6 +2641,24 @@
       "credit": "Ptkfgs · Wikimedia Commons · Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Backgammon_lg.png",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-lego-bricks",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Studs on one block snap into another so the pieces hold together.",
+    "answer": "LEGO bricks",
+    "acceptedAnswers": [
+      "Lego",
+      "Lego blocks"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Playing_with_Lego_bricks.jpg/1280px-Playing_with_Lego_bricks.jpg",
+      "credit": "Nenad Stojkovic · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playing_with_Lego_bricks.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "alt": "Image of the toy or game piece described in the question."
     }
   },

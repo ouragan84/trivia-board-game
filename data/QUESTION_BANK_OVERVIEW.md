@@ -1,6 +1,6 @@
 # Question bank overview
 
-**6,303 unique playable cards** across 7 themes. The files contain 6,322 unique IDs in total, including 19 archived or otherwise outside the live draw.
+**6,305 unique playable cards** across 7 themes. The files contain 6,324 unique IDs in total, including 19 archived or otherwise outside the live draw.
 
 ## Playable questions by theme and format
 
@@ -11,9 +11,9 @@
 | Geography | 100 | 651 | 225 | 0 | 14 | 931 |
 | History | 102 | 642 | 59 | 0 | 14 | 756 |
 | Science & nature | 103 | 643 | 71 | 0 | 23 | 783 |
-| Arts & culture | 161 | 654 | 263 | 0 | 15 | 1,027 |
+| Arts & culture | 161 | 654 | 265 | 0 | 15 | 1,029 |
 | Music | 145 | 544 | 0 | 156 | 16 | 861 |
-| **All themes** | 1,125 | 4,213 | 1,044 | 156 | 112 | 6,303 |
+| **All themes** | 1,125 | 4,213 | 1,046 | 156 | 112 | 6,305 |
 
 Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.
 
@@ -28,7 +28,7 @@ Picture This includes still images and clips. Name That Tune counts audio record
 | Picture This | Technology | 42 |
 | Picture This | Older objects and instruments | 31 |
 | Picture This | Tools | 27 |
-| Picture This | Toys and game pieces | 12 |
+| Picture This | Toys and game pieces | 14 |
 | Shout Out | Movies | 126 |
 | Shout Out | TV | 108 |
 | Shout Out | Video games | 108 |
@@ -58,7 +58,7 @@ Object photos come from open collection and image datasets. The spoken questions
 | Geography | 127 | 729 | 86 |
 | History | 43 | 678 | 50 |
 | Science & nature | 79 | 662 | 48 |
-| Arts & culture | 195 | 766 | 78 |
+| Arts & culture | 197 | 766 | 78 |
 | Music | 77 | 720 | 64 |
 
 Difficulty labels are retained for editorial review. The game draws across the whole bank. OpenTriviaQA has no source difficulty ratings, so the importer labels those cards Medium.
@@ -413,7 +413,7 @@ Difficulty labels are retained for editorial review. The game draws across the w
 | [estimate-questions.json](estimate-questions.json) | 112 |
 | [map-questions.json](map-questions.json) | 175 |
 | [media-questions.json](media-questions.json) | 834 |
-| [object-questions.json](object-questions.json) | 210 |
+| [object-questions.json](object-questions.json) | 212 |
 | [open-trivia-db.json](open-trivia-db.json) | 660 |
 | [open-trivia-qa.json](open-trivia-qa.json) | 3,553 |
 | [original-questions.json](original-questions.json) | 779 |
