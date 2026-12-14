@@ -1,23 +1,23 @@
 # Question bank overview
 
-**6,732 unique playable cards** across 7 themes. The files contain 6,907 unique IDs in total, including 175 archived or otherwise outside the live draw.
+**6,765 unique playable cards** across 7 themes. The files contain 6,940 unique IDs in total, including 175 archived or otherwise outside the live draw.
 
 ## Playable questions by theme and format
 
 | Theme | Shout Out | Quick Picks | Picture This | Name That Tune | Closest To | Unique cards |
 | --- | --- | --- | --- | --- | --- | --- |
-| Film & TV | 809 | 647 | 318 | 0 | 14 | 1,730 |
-| Video games | 262 | 432 | 164 | 0 | 16 | 828 |
+| Film & TV | 809 | 644 | 318 | 0 | 14 | 1,727 |
+| Video games | 262 | 422 | 164 | 0 | 16 | 818 |
 | Geography | 100 | 651 | 225 | 0 | 14 | 931 |
 | History | 102 | 642 | 87 | 0 | 14 | 784 |
 | Science & nature | 103 | 643 | 135 | 0 | 23 | 847 |
 | Arts & culture | 161 | 654 | 301 | 0 | 15 | 1,065 |
-| Music | 221 | 310 | 0 | 0 | 16 | 547 |
-| **All themes** | 1,758 | 3,979 | 1,230 | 0 | 112 | 6,732 |
+| Music | 221 | 310 | 0 | 24 | 38 | 593 |
+| **All themes** | 1,758 | 3,966 | 1,230 | 24 | 134 | 6,765 |
 
 Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.
 
-Picture This includes still images and clips. Name That Tune counts audio recordings in the live draw. The legacy recordings and music video cards are archived.
+Picture This includes still images and clips. Name That Tune counts recordings in the live draw, using audio for the clue.
 
 ## Media collections
 
@@ -31,6 +31,8 @@ Picture This includes still images and clips. Name That Tune counts audio record
 | Identify the object | 267 | Museum exports and open image datasets joined to a curated object list, then reviewed visually. |
 | New science pictures | 29 | NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts. |
 | New history pictures | 28 | NASA and Wikimedia Commons archive photos, portraits, and artifacts. |
+| Name That Tune | 24 | Recognizable song excerpts matched to track and artist, with album artwork on the reveal where available. |
+| Song release year | 22 | Closest To questions on the first release year of the credited recording. Each answer links to its release source. |
 | Popular music Quick Picks | 310 | Curated artists and tracks with chart-matched watch pages and distractors from the catalog. |
 
 Verified title-answer coverage combines Picture This with the new title-answer Shout Out cards and collapses matching titles across both formats.
@@ -41,9 +43,20 @@ Verified title-answer coverage combines Picture This with the new title-answer S
 | TV shows | 124 |
 | Video games | 180 |
 
-The [host song catalog](host-song-catalog.csv) contains 740 tracks, with 320 direct YouTube watch links. It is a reference file for manual playback on a host screen.
+## Clue audio and reveal art
 
-The smallest formats are Name That Tune and Closest To. Cleared clips of recognizable songs would replenish Name That Tune. Official historical dates, NASA mission statistics, and national mapping data can supply new numeric clues for Closest To.
+| Format or collection | Cards with clue audio | Cards with separate reveal art |
+| --- | --- | --- |
+| Shout Out | 0 | 3 |
+| Quick Picks | 0 | 0 |
+| Picture This | 0 | 0 |
+| Name That Tune | 24 | 17 |
+| Closest To | 22 | 17 |
+| Song release year (Closest To) | 22 | 17 |
+
+These counts reflect media attached to playable card data. Reveal art is an image stored separately from the clue.
+
+The [host song catalog](host-song-catalog.csv) contains 740 tracks, including 320 direct YouTube watch links. The live round counts come from the playable pools above.
 
 ## Family question collections
 
@@ -79,13 +92,13 @@ Object photos come from open collection and image datasets. The spoken questions
 
 | Theme | Easy | Medium | Hard |
 | --- | --- | --- | --- |
-| Film & TV | 782 | 922 | 35 |
-| Video games | 257 | 522 | 60 |
+| Film & TV | 782 | 919 | 35 |
+| Video games | 257 | 512 | 60 |
 | Geography | 127 | 729 | 86 |
 | History | 54 | 695 | 50 |
 | Science & nature | 90 | 715 | 48 |
 | Arts & culture | 217 | 773 | 87 |
-| Music | 354 | 190 | 3 |
+| Music | 354 | 236 | 3 |
 
 Difficulty labels are retained for editorial review. The game draws across the whole bank. OpenTriviaQA has no source difficulty ratings, so the importer labels those cards Medium.
 
@@ -156,6 +169,39 @@ Difficulty labels are retained for editorial review. The game draws across the w
     "alt": "A white dragon on a flag divided diagonally into yellow and orange.",
     "credit": "Wikimedia Commons · Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+  }
+}
+```
+
+### Name That Tune
+
+```json
+{
+  "id": "audio-tune-gangstas-paradise",
+  "theme": "music",
+  "difficulty": "medium",
+  "image": {
+    "url": "https://v.monophonic.digital/content/QmWeqTrzvvWTodYRTqr1GpoVQnekWpUgkQA9ejqtinjBvg/480x480.jpg",
+    "alt": "Release artwork for Gangsta's Paradise",
+    "credit": "Coolio featuring L.V. · Audius",
+    "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363"
+  },
+  "prompt": "Name Coolio’s hit that sampled Stevie Wonder’s Pastime Paradise.",
+  "answer": "Gangsta's Paradise",
+  "acceptedAnswers": [
+    "Gangsta Paradise",
+    "Gangstas Paradise"
+  ],
+  "explanation": "Gangsta's Paradise · Coolio featuring L.V.",
+  "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363",
+  "clueAudio": {
+    "url": "https://api.audius.co/v1/tracks/zKQNP/stream",
+    "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363",
+    "credit": "Coolio featuring L.V. · Audius",
+    "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+    "startSeconds": 5,
+    "clipSeconds": 22,
+    "recording": true
   }
 }
 ```
@@ -413,12 +459,12 @@ Difficulty labels are retained for editorial review. The game draws across the w
 
 | File | Rows on disk |
 | --- | --- |
-| [estimate-questions.json](estimate-questions.json) | 112 |
+| [estimate-questions.json](estimate-questions.json) | 134 |
 | [map-questions.json](map-questions.json) | 175 |
-| [media-questions.json](media-questions.json) | 963 |
+| [media-questions.json](media-questions.json) | 987 |
 | [object-questions.json](object-questions.json) | 267 |
 | [open-trivia-db.json](open-trivia-db.json) | 660 |
-| [open-trivia-qa.json](open-trivia-qa.json) | 3,009 |
+| [open-trivia-qa.json](open-trivia-qa.json) | 2,996 |
 | [original-questions.json](original-questions.json) | 1,412 |
 | [popular-music-questions.json](popular-music-questions.json) | 310 |
 | [spoken-questions.json](spoken-questions.json) | 346 |

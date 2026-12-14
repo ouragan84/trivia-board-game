@@ -30,7 +30,9 @@ For family play, write one specific thing to name and give players a concrete cl
 
 For director and game-studio questions, the clip can identify the movie or game if the question only asks for its creator. For a two-part question, use a clue without the title or creator on screen. Skip title cards and production logos.
 
-Name That Tune uses direct web-playable audio with a cue point and track credit. The original recordings are archived in `media-questions.json` with their source credits. The tune format is currently absent from the live draw.
+Name That Tune plays 15–30 second audio excerpts on the TV. The current clips use verified artist or label uploads from [Audius](https://docs.audius.co/api/) and directly playable artist-licensed recordings. Album or single artwork uses the reveal-only `image` field. Original archive recordings remain in `media-questions.json` with their source credits.
+
+Use `node scripts/find-audius-tune-clips.mjs [catalog.csv]` to find exact matches on verified artist accounts. Review the uploader, version, cue point and any track-specific license before importing. Use `node scripts/import-tune-clips.mjs reviewed-cards.json` to verify playback and artwork URLs in a batch. Add `--write` to update the existing decks. The input is an array in the same format as `media-questions.json` and `estimate-questions.json`. The [song release-year shortlist](song-release-year-shortlist.csv) contains researched dates for additional cards that need matching audio. Run `node scripts/audit-question-media.mjs --online` to check media URLs. Add `--sources` to include cited source pages.
 
 The [host song catalog](host-song-catalog.csv) spans chart hits and widely recognized songs across eras, with an emphasis on modern pop. Public video metadata from [Kworb](https://kworb.net/youtube/topvideos.html) supplies matched YouTube watch links. The 2026 selections also draw on [Billboard's year-end chart](https://www.billboard.com/charts/year-end/2026/hot-100-songs/). The search column helps find an official upload or clean edit on the host screen. The catalog stays out of the player-facing game.
 

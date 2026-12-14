@@ -117,19 +117,6 @@
     ]
   },
   {
-    "id": "otqa-00b45051b921e527",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Which character or faction from the series Rurouni Kenshin does this theme song represent?",
-    "answer": "Sagara Sanosuke",
-    "choices": [
-      "Sekihoutai",
-      "Kamiya Kaoru",
-      "Sagara Sanosuke",
-      "Makimachi Misao"
-    ]
-  },
-  {
     "id": "otqa-00cf1629b1ed5ab9",
     "theme": "film",
     "difficulty": "medium",
@@ -270,19 +257,6 @@
       "Riders on the Storm",
       "Higher Gliders",
       "Curbing the Ocean"
-    ]
-  },
-  {
-    "id": "otqa-0164f04493b1db7b",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Which 1990 film does this strange sounding quote come from?",
-    "answer": "Total Recall",
-    "choices": [
-      "The Fifth Element",
-      "The Hitch-Hikers Guide to the Galaxy",
-      "Judge Dredd",
-      "Total Recall"
     ]
   },
   {
@@ -2727,19 +2701,6 @@
       "It was short for his last name.",
       "His favorite color was red.",
       "He had a horrible temper."
-    ]
-  },
-  {
-    "id": "otqa-0a8cf1963fbb7d68",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Which character or faction from the series Rurouni Kenshin does the theme song in the sound clip represent?",
-    "answer": "Sekihoutai",
-    "choices": [
-      "Hajime Saito",
-      "Jupangatana",
-      "Sanouske Sagara",
-      "Sekihoutai"
     ]
   },
   {
@@ -7761,19 +7722,6 @@
     ]
   },
   {
-    "id": "otqa-2f2e5a7a6424e97d",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "This sound clip is from what NES game featuring a creature that could eat anything?",
-    "answer": "Kirbys Adventure",
-    "choices": [
-      "Metroid",
-      "Legend of Zelda",
-      "Super Mario Bros.",
-      "Kirbys Adventure"
-    ]
-  },
-  {
     "id": "otqa-317c8acd6dd49019",
     "theme": "games",
     "difficulty": "medium",
@@ -8005,19 +7953,6 @@
       "Backyard Bash",
       "Yankee Stadium",
       "Mitchs Moose Lounge"
-    ]
-  },
-  {
-    "id": "otqa-40a06ebc652613de",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "This sound clip is from what classic Nintendo game?",
-    "answer": "Super Mario Bros",
-    "choices": [
-      "Star Fox",
-      "Donkey Kong",
-      "Super Mario Bros",
-      "The Legend of Zelda"
     ]
   },
   {
@@ -8372,19 +8307,6 @@
     ]
   },
   {
-    "id": "otqa-596ce4ec46328ffb",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "This sound clip is from what video game series?",
-    "answer": "Star Fox",
-    "choices": [
-      "Star Wars: Rouge Squadron",
-      "Final Fantasy",
-      "Star Fox",
-      "Halo"
-    ]
-  },
-  {
     "id": "otqa-5a571dc7b02c9ec9",
     "theme": "games",
     "difficulty": "medium",
@@ -8421,19 +8343,6 @@
       "Zoras Domain",
       "Death Moutain",
       "Sky World"
-    ]
-  },
-  {
-    "id": "otqa-5e28f028408ec102",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "This sound clip is a theme in which of the following Legend of Zelda games?",
-    "answer": "The Legend of Zelda: Ocarina of Time",
-    "choices": [
-      "The Legend of Zelda: A Link to the Past",
-      "The Legend of Zelda",
-      "The Legend of Zelda: The Wind Waker",
-      "The Legend of Zelda: Ocarina of Time"
     ]
   },
   {
@@ -8970,19 +8879,6 @@
     ]
   },
   {
-    "id": "otqa-75ebbbb159c76971",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "From which fighting game is this sound clip?",
-    "answer": "Super Smash Bros. Melee",
-    "choices": [
-      "Street Fighter II",
-      "Super Smash Bros. Melee",
-      "Teken 4",
-      "Soul Caliber II"
-    ]
-  },
-  {
     "id": "otqa-779516855c74ed75",
     "theme": "games",
     "difficulty": "medium",
@@ -9214,19 +9110,6 @@
       "The mutant virus",
       "Nuclear malaria",
       "The green flu"
-    ]
-  },
-  {
-    "id": "otqa-84b826162f5f6ce3",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "This sound clip is from what Game Boy game that spawned an anime TV show and a collectible card game?",
-    "answer": "Pokemon",
-    "choices": [
-      "Final Fantasy",
-      "Pokemon",
-      "Magic the Gathering",
-      "Yu-Gi-Oh"
     ]
   },
   {
@@ -9526,19 +9409,6 @@
       "a reindeer hat",
       "a Santa hat",
       "a polar bear suit"
-    ]
-  },
-  {
-    "id": "otqa-9709d56b171bfaca",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "Which computer game is this soundtrack from?",
-    "answer": "Double Dragon",
-    "choices": [
-      "Double Dragon",
-      "Final Fight",
-      "Punisher",
-      "Street Fighter"
     ]
   },
   {
@@ -10387,19 +10257,6 @@
     ]
   },
   {
-    "id": "otqa-cea1a7e3fc1c75f2",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "This sound clip is from what PC RTS game?",
-    "answer": "Age of Empires II",
-    "choices": [
-      "Age of Empires II",
-      "StarCraft",
-      "Command and Conquer",
-      "Warcraft III"
-    ]
-  },
-  {
     "id": "otqa-cfa7f1a5d99e7f3a",
     "theme": "games",
     "difficulty": "medium",
@@ -10748,19 +10605,6 @@
       "Links Awakening",
       "Wind Waker",
       "Majoras Mask"
-    ]
-  },
-  {
-    "id": "otqa-e9a30b95def0e785",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "Which movie is this Warcraft 3 quote from?",
-    "answer": "Cool Hand Luke",
-    "choices": [
-      "For a Fistful of Dollars",
-      "Dirty Sanchez",
-      "Cool Hand Luke",
-      "Metal Man"
     ]
   },
   {
@@ -11151,19 +10995,6 @@
       "Caribbean Islands",
       "Lingshan Islands",
       "North Korea"
-    ]
-  },
-  {
-    "id": "otqa-ff5227c85400de16",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "Which video game is the following quote from?",
-    "answer": "Escape from Monkey Island",
-    "choices": [
-      "Escape from Monkey Island",
-      "Simon the Sorcerer 3D",
-      "Grim Fandango",
-      "Monkey Island 2: LeChucks Revenge"
     ]
   },
   {

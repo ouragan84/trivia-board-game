@@ -1,6 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { resolve } from "node:path";
+import { requiresMissingQuote, requiresSoundClue } from "./audit-question-media.mjs";
 
 const input = resolve(process.argv[2] ?? ".next-cache-import");
 const catalog = {
@@ -62,6 +63,7 @@ for (const [theme, categories] of Object.entries(catalog)) {
       const choices = lines.filter((line) => /^[A-D] /.test(line)).map((line) => line.slice(2).trim());
       if (!answer || !prompt || !prompt.endsWith("?") || prompt.length < 22 || prompt.length > 185
           || /^true or false/i.test(prompt) || weakPrompt.test(prompt)
+          || requiresSoundClue(prompt) || requiresMissingQuote(prompt)
           || choices.some((choice) => /^none of the these\.?$/i.test(choice))
           || excluded.test([prompt, answer, ...choices].join(" "))
           || /[<>�]/.test([prompt, answer, ...choices].join(" "))

@@ -15181,5 +15181,578 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "alt": "Image accompanying the art question."
     }
+  },
+  {
+    "id": "audio-tune-gangstas-paradise",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://v.monophonic.digital/content/QmWeqTrzvvWTodYRTqr1GpoVQnekWpUgkQA9ejqtinjBvg/480x480.jpg",
+      "alt": "Release artwork for Gangsta's Paradise",
+      "credit": "Coolio featuring L.V. · Audius",
+      "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363"
+    },
+    "prompt": "Name Coolio’s hit that sampled Stevie Wonder’s Pastime Paradise.",
+    "answer": "Gangsta's Paradise",
+    "acceptedAnswers": [
+      "Gangsta Paradise",
+      "Gangstas Paradise"
+    ],
+    "explanation": "Gangsta's Paradise · Coolio featuring L.V.",
+    "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/zKQNP/stream",
+      "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363",
+      "credit": "Coolio featuring L.V. · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 5,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-c-u-when-u-get-there",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-discovery-1.altego.net/content/QmW8RN3BaB4e4UYZVSmPHyYXgyxy9mzHFSE9dEBgKDcnYR/480x480.jpg",
+      "alt": "Release artwork for C U When U Get There",
+      "credit": "Coolio featuring 40 Thevz · Audius",
+      "sourceUrl": "https://audius.co/Coolio/c-u-when-u-get-there-feat.-40-thevz-219364"
+    },
+    "prompt": "Name the Coolio song that builds its hook on a melody from Pachelbel’s Canon.",
+    "answer": "C U When U Get There",
+    "acceptedAnswers": [
+      "See You When You Get There",
+      "C U When You Get There"
+    ],
+    "explanation": "C U When U Get There · Coolio featuring 40 Thevz",
+    "sourceUrl": "https://audius.co/Coolio/c-u-when-u-get-there-feat.-40-thevz-219364",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/m74Vw/stream",
+      "sourceUrl": "https://audius.co/Coolio/c-u-when-u-get-there-feat.-40-thevz-219364",
+      "credit": "Coolio featuring 40 Thevz · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 57,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-a-moment-apart",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val014.open-audio-validator.com/content/QmWqUcZu6LVtxyKNHT4xNYyTzFCAgwRtYx4QgyzFnWoarb/480x480.jpg",
+      "alt": "Release artwork for A Moment Apart",
+      "credit": "ODESZA · Audius",
+      "sourceUrl": "https://audius.co/odesza/a-moment-apart-1"
+    },
+    "prompt": "Name the ODESZA track that plays in the opening of Forza Horizon 4.",
+    "answer": "A Moment Apart",
+    "acceptedAnswers": [
+      "Moment Apart"
+    ],
+    "explanation": "A Moment Apart · ODESZA",
+    "sourceUrl": "https://audius.co/odesza/a-moment-apart-1",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/WYKav/stream",
+      "sourceUrl": "https://audius.co/odesza/a-moment-apart-1",
+      "credit": "ODESZA · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 31,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-say-my-name",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-16.theblueprint.xyz/content/QmeePgz51wLK53MNs7uKL1qHbrxhsxjTrW83k3WszYEpps/480x480.jpg",
+      "alt": "Release artwork for Say My Name",
+      "credit": "ODESZA featuring Zyra · Audius",
+      "sourceUrl": "https://audius.co/odesza/say-my-name-feat-zyra"
+    },
+    "prompt": "Name the ODESZA song featuring Zyra that asks someone to speak up.",
+    "answer": "Say My Name",
+    "acceptedAnswers": [],
+    "explanation": "Say My Name · ODESZA featuring Zyra",
+    "sourceUrl": "https://audius.co/odesza/say-my-name-feat-zyra",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/K7vE9/stream",
+      "sourceUrl": "https://audius.co/odesza/say-my-name-feat-zyra",
+      "credit": "ODESZA featuring Zyra · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 40,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-line-of-sight",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val017.open-audio-validator.com/content/QmWqUcZu6LVtxyKNHT4xNYyTzFCAgwRtYx4QgyzFnWoarb/480x480.jpg",
+      "alt": "Release artwork for Line of Sight",
+      "credit": "ODESZA featuring WYNNE and Mansionair · Audius",
+      "sourceUrl": "https://audius.co/odesza/line-of-sight-feat-wynne-mansionair-1"
+    },
+    "prompt": "Name the ODESZA track featuring WYNNE and Mansionair that earned a Grammy nomination.",
+    "answer": "Line of Sight",
+    "acceptedAnswers": [],
+    "explanation": "Line of Sight · ODESZA featuring WYNNE and Mansionair",
+    "sourceUrl": "https://audius.co/odesza/line-of-sight-feat-wynne-mansionair-1",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/9kl12/stream",
+      "sourceUrl": "https://audius.co/odesza/line-of-sight-feat-wynne-mansionair-1",
+      "credit": "ODESZA featuring WYNNE and Mansionair · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 54,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-higher-ground",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val014.open-audio-validator.com/content/QmWqUcZu6LVtxyKNHT4xNYyTzFCAgwRtYx4QgyzFnWoarb/480x480.jpg",
+      "alt": "Release artwork for Higher Ground",
+      "credit": "ODESZA featuring Naomi Wild · Audius",
+      "sourceUrl": "https://audius.co/odesza/higher-ground-feat-naomi-wild-1"
+    },
+    "prompt": "Name this ODESZA and Naomi Wild track. Its title imagines finding a place above where you are.",
+    "answer": "Higher Ground",
+    "acceptedAnswers": [],
+    "explanation": "Higher Ground · ODESZA featuring Naomi Wild",
+    "sourceUrl": "https://audius.co/odesza/higher-ground-feat-naomi-wild-1",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/Q0Ob4/stream",
+      "sourceUrl": "https://audius.co/odesza/higher-ground-feat-naomi-wild-1",
+      "credit": "ODESZA featuring Naomi Wild · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 49,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-sun-models",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-discovery-3.altego.net/content/QmeePgz51wLK53MNs7uKL1qHbrxhsxjTrW83k3WszYEpps/480x480.jpg",
+      "alt": "Release artwork for Sun Models",
+      "credit": "ODESZA featuring Madelyn Grant · Audius",
+      "sourceUrl": "https://audius.co/odesza/sun-models-feat-madelyn-grant"
+    },
+    "prompt": "Name this ODESZA track featuring Madelyn Grant. Its two-word title starts with the star at the center of our solar system.",
+    "answer": "Sun Models",
+    "acceptedAnswers": [],
+    "explanation": "Sun Models · ODESZA featuring Madelyn Grant",
+    "sourceUrl": "https://audius.co/odesza/sun-models-feat-madelyn-grant",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/pRkj0/stream?app_name=GameNight",
+      "sourceUrl": "https://audius.co/odesza/sun-models-feat-madelyn-grant",
+      "credit": "ODESZA featuring Madelyn Grant · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 27,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-looking-for-love",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val011.open-audio-validator.com/content/01H5K06WT09VS25761Q5CEF86H/480x480.jpg",
+      "alt": "Release artwork for Looking for Love",
+      "credit": "Disclosure · Audius",
+      "sourceUrl": "https://audius.co/disclosure/looking-for-love-4"
+    },
+    "prompt": "Name the Disclosure track from Alchemy about searching for a connection.",
+    "answer": "Looking for Love",
+    "acceptedAnswers": [],
+    "explanation": "Looking for Love · Disclosure",
+    "sourceUrl": "https://audius.co/disclosure/looking-for-love-4",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/jY4AqVa/stream?app_name=GameNight",
+      "sourceUrl": "https://audius.co/disclosure/looking-for-love-4",
+      "credit": "Disclosure · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 38,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-waterfall",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-13.theblueprint.xyz/content/QmNSvkNLx5LNowf8BnESohRe741TNKhgbeZsjNr77D82Mc/480x480.jpg",
+      "alt": "Release artwork for Waterfall",
+      "credit": "Disclosure and RAYE · Audius",
+      "sourceUrl": "https://audius.co/disclosure/waterfall"
+    },
+    "prompt": "Name the Disclosure and RAYE single named after water tumbling over a ledge.",
+    "answer": "Waterfall",
+    "acceptedAnswers": [
+      "Water Fall"
+    ],
+    "explanation": "Waterfall · Disclosure and RAYE",
+    "sourceUrl": "https://audius.co/disclosure/waterfall",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/YaGMv/stream",
+      "sourceUrl": "https://audius.co/disclosure/waterfall",
+      "credit": "Disclosure and RAYE · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 45,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-kliptown-empyrean",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-4.theblueprint.xyz/content/QmSYdDTzSkFiVm9yWL7o9MfP4Qon4iSReDayK4KGQTPZDm/480x480.jpg",
+      "alt": "Release artwork for Kliptown Empyrean",
+      "credit": "Skrillex · Audius",
+      "sourceUrl": "https://audius.co/Skrillex/kliptown-empyrean-98562"
+    },
+    "prompt": "Name this Skrillex track whose title starts with a neighborhood in Soweto.",
+    "answer": "Kliptown Empyrean",
+    "acceptedAnswers": [],
+    "explanation": "Kliptown Empyrean · Skrillex",
+    "sourceUrl": "https://audius.co/Skrillex/kliptown-empyrean-98562",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/G0wyE/stream",
+      "sourceUrl": "https://audius.co/Skrillex/kliptown-empyrean-98562",
+      "credit": "Skrillex · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 44,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-tokyo-machine-play",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-11.theblueprint.xyz/content/Qma1c4kWvS58HzzrrmxxkyWhaehnqnqbddhGFD7YeeQ44u/480x480.jpg",
+      "alt": "Release artwork for PLAY",
+      "credit": "Tokyo Machine · Audius",
+      "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-play-192110"
+    },
+    "prompt": "Name this Rocket League track by Tokyo Machine. Its title is the word on the button you press to start a game.",
+    "answer": "PLAY",
+    "acceptedAnswers": [],
+    "explanation": "PLAY · Tokyo Machine",
+    "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-play-192110",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/NYvxQ/stream",
+      "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-play-192110",
+      "credit": "Tokyo Machine · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 34,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-rock-it",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://v.monophonic.digital/content/QmUbEsmpU9eivjyfJqwqmdH3P9SiwwboqsKERqrbBTuvAk/480x480.jpg",
+      "alt": "Release artwork for ROCK IT",
+      "credit": "Tokyo Machine · Audius",
+      "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-rock-it-189869"
+    },
+    "prompt": "Name this Tokyo Machine track that appeared in both Rocket League and Beat Saber.",
+    "answer": "ROCK IT",
+    "acceptedAnswers": [],
+    "explanation": "ROCK IT · Tokyo Machine",
+    "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-rock-it-189869",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/7l2OA/stream",
+      "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-rock-it-189869",
+      "credit": "Tokyo Machine · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 45,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-sun-and-moon",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-content-11.figment.io/content/QmXuVJrq1CTZbnSPGyHmu6FsUTXnjAmJgBSYnAUYEHDqKD/480x480.jpg",
+      "alt": "Release artwork for Sun & Moon",
+      "credit": "Above & Beyond featuring Richard Bedford · Audius",
+      "sourceUrl": "https://audius.co/anjunabeats/above-beyond-feat.-richard-bedford-sun-moon-448525"
+    },
+    "prompt": "Name the Above & Beyond single whose title pairs two objects in the sky.",
+    "answer": "Sun & Moon",
+    "acceptedAnswers": [
+      "Sun and Moon"
+    ],
+    "explanation": "Sun & Moon · Above & Beyond featuring Richard Bedford",
+    "sourceUrl": "https://audius.co/anjunabeats/above-beyond-feat.-richard-bedford-sun-moon-448525",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/7P0vr/stream",
+      "sourceUrl": "https://audius.co/anjunabeats/above-beyond-feat.-richard-bedford-sun-moon-448525",
+      "credit": "Above & Beyond featuring Richard Bedford · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 53,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-sunset-lover",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-content-14.figment.io/content/QmXajQyfNboCngTjYSct3XtNM6LBfE9zy1VMijDDzDUy8R/480x480.jpg",
+      "alt": "Release artwork for Sunset Lover",
+      "credit": "Petit Biscuit · Audius",
+      "sourceUrl": "https://audius.co/petitbiscuit/sunset-lover"
+    },
+    "prompt": "Name the Petit Biscuit hit with the chopped-up vocal melody. Its title starts with the time when the sun goes down.",
+    "answer": "Sunset Lover",
+    "acceptedAnswers": [],
+    "explanation": "Sunset Lover · Petit Biscuit",
+    "sourceUrl": "https://audius.co/petitbiscuit/sunset-lover",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/AVQk5Aw/stream",
+      "sourceUrl": "https://audius.co/petitbiscuit/sunset-lover",
+      "credit": "Petit Biscuit · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 30,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-real-love",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name the Dillon Francis single with Aleyna Tilki. Its title contrasts genuine feelings with a passing crush.",
+    "answer": "Real Love",
+    "acceptedAnswers": [],
+    "explanation": "Real Love · Dillon Francis featuring Aleyna Tilki",
+    "sourceUrl": "https://audius.co/DillonFrancis/dillon-francis-real-love-feat-aleyna-tilki",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/7d1qA/stream",
+      "sourceUrl": "https://audius.co/DillonFrancis/dillon-francis-real-love-feat-aleyna-tilki",
+      "credit": "Dillon Francis featuring Aleyna Tilki · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 35,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-gold-stupid-love",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-8.theblueprint.xyz/content/QmeEhHwyzyzMV88XV8r4ozifmpRX1jiEHPdrEHbt2H7xqf/480x480.jpg",
+      "alt": "Release artwork for Gold (Stupid Love)",
+      "credit": "Excision and Illenium featuring Shallows · Audius",
+      "sourceUrl": "https://audius.co/Excision/excision-illenium-gold-stupid-love-ft-shallows-149391"
+    },
+    "prompt": "Name the Excision and Illenium track featuring Shallows. Its title starts with the name of a precious metal.",
+    "answer": "Gold (Stupid Love)",
+    "acceptedAnswers": [
+      "Gold",
+      "Stupid Love"
+    ],
+    "explanation": "Gold (Stupid Love) · Excision and Illenium featuring Shallows",
+    "sourceUrl": "https://audius.co/Excision/excision-illenium-gold-stupid-love-ft-shallows-149391",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/bpoKb/stream",
+      "sourceUrl": "https://audius.co/Excision/excision-illenium-gold-stupid-love-ft-shallows-149391",
+      "credit": "Excision and Illenium featuring Shallows · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 49,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-one-by-one",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val012.open-audio-validator.com/content/QmXfbWoe14Kg89Qe5SQzwhBRz2DeaFaSBTrJQ5wxobtW5S/480x480.jpg",
+      "alt": "Release artwork for One By One",
+      "credit": "Diplo featuring Elderbrook and Andhim · Audius",
+      "sourceUrl": "https://audius.co/diplo/diplo-one-by-one-feat.-elderbrook-andhim-387962"
+    },
+    "prompt": "Name the Diplo single with Elderbrook and Andhim. Its title means taking things individually, in order.",
+    "answer": "One By One",
+    "acceptedAnswers": [],
+    "explanation": "One By One · Diplo featuring Elderbrook and Andhim",
+    "sourceUrl": "https://audius.co/diplo/diplo-one-by-one-feat.-elderbrook-andhim-387962",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/GY4Bl/stream",
+      "sourceUrl": "https://audius.co/diplo/diplo-one-by-one-feat.-elderbrook-andhim-387962",
+      "credit": "Diplo featuring Elderbrook and Andhim · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 45,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-monkeys-spinning-monkeys",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name the bouncy Kevin MacLeod instrumental heard in millions of short videos. Its title repeats the same animal twice.",
+    "answer": "Monkeys Spinning Monkeys",
+    "acceptedAnswers": [],
+    "explanation": "Monkeys Spinning Monkeys · Kevin MacLeod",
+    "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+    "clueAudio": {
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+      "credit": "Kevin MacLeod · Incompetech",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "startSeconds": 0,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-sneaky-snitch",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name Kevin MacLeod’s tiptoeing meme tune. Its alliterative title describes someone who might secretly tell on you.",
+    "answer": "Sneaky Snitch",
+    "acceptedAnswers": [],
+    "explanation": "Sneaky Snitch · Kevin MacLeod",
+    "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
+    "clueAudio": {
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
+      "credit": "Kevin MacLeod · Incompetech",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "startSeconds": 4,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-fluffing-a-duck",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name the jaunty instrumental that made Will Ferrell and Kristen Wiig break into a dance at the 2024 Golden Globes. Its title mentions a bird.",
+    "answer": "Fluffing a Duck",
+    "acceptedAnswers": [],
+    "explanation": "Fluffing a Duck · Kevin MacLeod",
+    "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768",
+    "clueAudio": {
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluffing%20a%20Duck.mp3",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768",
+      "credit": "Kevin MacLeod · Incompetech",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "startSeconds": 4,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-carefree",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name Kevin MacLeod’s upbeat ukulele tune. Its one-word title means ‘without a worry.’",
+    "answer": "Carefree",
+    "acceptedAnswers": [],
+    "explanation": "Carefree · Kevin MacLeod",
+    "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+    "clueAudio": {
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+      "credit": "Kevin MacLeod · Incompetech",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "startSeconds": 1,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-unity",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name TheFatRat’s chiptune hit. Its one-word title means coming together as one.",
+    "answer": "Unity",
+    "acceptedAnswers": [],
+    "explanation": "Unity · TheFatRat",
+    "sourceUrl": "https://www.newgrounds.com/audio/listen/621134",
+    "clueAudio": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/TheFatRat_-_Unity.flac/TheFatRat_-_Unity.flac.mp3",
+      "sourceUrl": "https://www.newgrounds.com/audio/listen/621134",
+      "credit": "TheFatRat · Newgrounds · audio via Wikimedia Commons",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "startSeconds": 37,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-discipline",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://coverartarchive.org/release/12b57d46-a192-499e-a91f-7da66790a1c1/front-500",
+      "alt": "Cover of The Slip by Nine Inch Nails",
+      "credit": "The Slip · Nine Inch Nails · Cover Art Archive",
+      "sourceUrl": "https://musicbrainz.org/release/12b57d46-a192-499e-a91f-7da66790a1c1/cover-art"
+    },
+    "prompt": "Name the Nine Inch Nails single from The Slip. Its title is a word for self-control.",
+    "answer": "Discipline",
+    "acceptedAnswers": [],
+    "explanation": "Discipline · Nine Inch Nails",
+    "sourceUrl": "https://freemusicarchive.org/music/Nine_Inch_Nails/The_Slip/",
+    "clueAudio": {
+      "url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Creative_Commons/Nine_Inch_Nails/The_Slip/Nine_Inch_Nails_-_04_-_Discipline.mp3",
+      "sourceUrl": "https://freemusicarchive.org/music/Nine_Inch_Nails/The_Slip/",
+      "credit": "Nine Inch Nails · Free Music Archive",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "startSeconds": 55,
+      "clipSeconds": 22,
+      "recording": true
+    }
+  },
+  {
+    "id": "audio-tune-code-monkey",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Name Jonathan Coulton’s Internet hit about a programmer stuck in a dull office job.",
+    "answer": "Code Monkey",
+    "acceptedAnswers": [],
+    "explanation": "Code Monkey · Jonathan Coulton",
+    "sourceUrl": "https://archive.org/details/ThingAWeekThree",
+    "clueAudio": {
+      "url": "https://archive.org/download/ThingAWeekThree/3-03CodeMonkey.mp3",
+      "sourceUrl": "https://archive.org/details/ThingAWeekThree",
+      "credit": "Jonathan Coulton",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/3.0/us/",
+      "startSeconds": 26,
+      "clipSeconds": 22,
+      "recording": true
+    }
   }
 ]

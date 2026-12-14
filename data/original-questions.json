@@ -107,11 +107,11 @@
     "explanation": "Van Gogh painted it during his stay in Saint-Rémy-de-Provence.",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
     "image": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/960px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Starry_Night.webp",
       "alt": "A blue night sky with bright swirls and stars over a village",
       "credit": "Vincent van Gogh · Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starry_Night.webp"
     }
   },
   {
@@ -11719,7 +11719,7 @@
     "difficulty": "easy",
     "prompt": "Which comedy-drama follows the online investors who helped drive up GameStop stock in 2021?",
     "answer": "Dumb Money",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Dumb_Money_(film)"
+    "sourceUrl": "https://www.sonypictures.com/movies/dumbmoney"
   },
   {
     "id": "family-trivia-movies-popular-tetris-film-tetris",

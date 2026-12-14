@@ -1055,5 +1055,547 @@
     "answer": "2 members",
     "target": 2,
     "unit": "members"
+  },
+  {
+    "id": "estimate-song-year-gangstas-paradise",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://v.monophonic.digital/content/QmWeqTrzvvWTodYRTqr1GpoVQnekWpUgkQA9ejqtinjBvg/480x480.jpg",
+      "alt": "Release artwork for Gangsta's Paradise",
+      "credit": "Coolio featuring L.V. · Audius",
+      "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363"
+    },
+    "prompt": "What year did Coolio featuring L.V. first release “Gangsta's Paradise”?",
+    "answer": "1995",
+    "target": 1995,
+    "unit": "year",
+    "explanation": "“Gangsta's Paradise” by Coolio featuring L.V. was first released in 1995.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gangsta%27s_Paradise",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/zKQNP/stream",
+      "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363",
+      "credit": "Coolio featuring L.V. · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 5,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-c-u-when-u-get-there",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-discovery-1.altego.net/content/QmW8RN3BaB4e4UYZVSmPHyYXgyxy9mzHFSE9dEBgKDcnYR/480x480.jpg",
+      "alt": "Release artwork for C U When U Get There",
+      "credit": "Coolio featuring 40 Thevz · Audius",
+      "sourceUrl": "https://audius.co/Coolio/c-u-when-u-get-there-feat.-40-thevz-219364"
+    },
+    "prompt": "What year did Coolio featuring 40 Thevz first release “C U When U Get There”?",
+    "answer": "1997",
+    "target": 1997,
+    "unit": "year",
+    "explanation": "“C U When U Get There” by Coolio featuring 40 Thevz was first released in 1997.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/C_U_When_U_Get_There",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/m74Vw/stream",
+      "sourceUrl": "https://audius.co/Coolio/c-u-when-u-get-there-feat.-40-thevz-219364",
+      "credit": "Coolio featuring 40 Thevz · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 57,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-a-moment-apart",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val014.open-audio-validator.com/content/QmWqUcZu6LVtxyKNHT4xNYyTzFCAgwRtYx4QgyzFnWoarb/480x480.jpg",
+      "alt": "Release artwork for A Moment Apart",
+      "credit": "ODESZA · Audius",
+      "sourceUrl": "https://audius.co/odesza/a-moment-apart-1"
+    },
+    "prompt": "What year did ODESZA first release “A Moment Apart”?",
+    "answer": "2017",
+    "target": 2017,
+    "unit": "year",
+    "explanation": "“A Moment Apart” by ODESZA was first released in 2017.",
+    "sourceUrl": "https://odesza.bandcamp.com/album/a-moment-apart",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/WYKav/stream",
+      "sourceUrl": "https://audius.co/odesza/a-moment-apart-1",
+      "credit": "ODESZA · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 31,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-say-my-name",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-16.theblueprint.xyz/content/QmeePgz51wLK53MNs7uKL1qHbrxhsxjTrW83k3WszYEpps/480x480.jpg",
+      "alt": "Release artwork for Say My Name",
+      "credit": "ODESZA featuring Zyra · Audius",
+      "sourceUrl": "https://audius.co/odesza/say-my-name-feat-zyra"
+    },
+    "prompt": "What year did ODESZA featuring Zyra first release “Say My Name”?",
+    "answer": "2014",
+    "target": 2014,
+    "unit": "year",
+    "explanation": "“Say My Name” by ODESZA featuring Zyra was first released in 2014.",
+    "sourceUrl": "https://odesza.bandcamp.com/album/In-return",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/K7vE9/stream",
+      "sourceUrl": "https://audius.co/odesza/say-my-name-feat-zyra",
+      "credit": "ODESZA featuring Zyra · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 40,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-line-of-sight",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val017.open-audio-validator.com/content/QmWqUcZu6LVtxyKNHT4xNYyTzFCAgwRtYx4QgyzFnWoarb/480x480.jpg",
+      "alt": "Release artwork for Line of Sight",
+      "credit": "ODESZA featuring WYNNE and Mansionair · Audius",
+      "sourceUrl": "https://audius.co/odesza/line-of-sight-feat-wynne-mansionair-1"
+    },
+    "prompt": "What year did ODESZA featuring WYNNE and Mansionair first release “Line of Sight”?",
+    "answer": "2017",
+    "target": 2017,
+    "unit": "year",
+    "explanation": "“Line of Sight” by ODESZA featuring WYNNE and Mansionair was first released in 2017.",
+    "sourceUrl": "https://musicbrainz.org/artist/2e222fce-02ae-4221-b1c6-3c3242b423b6/releases",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/9kl12/stream",
+      "sourceUrl": "https://audius.co/odesza/line-of-sight-feat-wynne-mansionair-1",
+      "credit": "ODESZA featuring WYNNE and Mansionair · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 54,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-higher-ground",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val014.open-audio-validator.com/content/QmWqUcZu6LVtxyKNHT4xNYyTzFCAgwRtYx4QgyzFnWoarb/480x480.jpg",
+      "alt": "Release artwork for Higher Ground",
+      "credit": "ODESZA featuring Naomi Wild · Audius",
+      "sourceUrl": "https://audius.co/odesza/higher-ground-feat-naomi-wild-1"
+    },
+    "prompt": "What year did ODESZA featuring Naomi Wild first release “Higher Ground”?",
+    "answer": "2017",
+    "target": 2017,
+    "unit": "year",
+    "explanation": "“Higher Ground” by ODESZA featuring Naomi Wild was first released in 2017.",
+    "sourceUrl": "https://odesza.bandcamp.com/album/a-moment-apart",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/Q0Ob4/stream",
+      "sourceUrl": "https://audius.co/odesza/higher-ground-feat-naomi-wild-1",
+      "credit": "ODESZA featuring Naomi Wild · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 49,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-sun-models",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-discovery-3.altego.net/content/QmeePgz51wLK53MNs7uKL1qHbrxhsxjTrW83k3WszYEpps/480x480.jpg",
+      "alt": "Release artwork for Sun Models",
+      "credit": "ODESZA featuring Madelyn Grant · Audius",
+      "sourceUrl": "https://audius.co/odesza/sun-models-feat-madelyn-grant"
+    },
+    "prompt": "What year did ODESZA featuring Madelyn Grant first release “Sun Models”?",
+    "answer": "2014",
+    "target": 2014,
+    "unit": "year",
+    "explanation": "“Sun Models” by ODESZA featuring Madelyn Grant was first released in 2014.",
+    "sourceUrl": "https://odesza.bandcamp.com/album/In-return",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/pRkj0/stream?app_name=GameNight",
+      "sourceUrl": "https://audius.co/odesza/sun-models-feat-madelyn-grant",
+      "credit": "ODESZA featuring Madelyn Grant · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 27,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-looking-for-love",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val011.open-audio-validator.com/content/01H5K06WT09VS25761Q5CEF86H/480x480.jpg",
+      "alt": "Release artwork for Looking for Love",
+      "credit": "Disclosure · Audius",
+      "sourceUrl": "https://audius.co/disclosure/looking-for-love-4"
+    },
+    "prompt": "What year did Disclosure first release “Looking for Love”?",
+    "answer": "2023",
+    "target": 2023,
+    "unit": "year",
+    "explanation": "“Looking for Love” by Disclosure was first released in 2023.",
+    "sourceUrl": "https://music.apple.com/us/song/1693457223",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/jY4AqVa/stream?app_name=GameNight",
+      "sourceUrl": "https://audius.co/disclosure/looking-for-love-4",
+      "credit": "Disclosure · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 38,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-waterfall",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-13.theblueprint.xyz/content/QmNSvkNLx5LNowf8BnESohRe741TNKhgbeZsjNr77D82Mc/480x480.jpg",
+      "alt": "Release artwork for Waterfall",
+      "credit": "Disclosure and RAYE · Audius",
+      "sourceUrl": "https://audius.co/disclosure/waterfall"
+    },
+    "prompt": "What year did Disclosure and RAYE first release “Waterfall”?",
+    "answer": "2022",
+    "target": 2022,
+    "unit": "year",
+    "explanation": "“Waterfall” by Disclosure and RAYE was first released in 2022.",
+    "sourceUrl": "https://www.officialcharts.com/songs/disclosure-raye-waterfall/",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/YaGMv/stream",
+      "sourceUrl": "https://audius.co/disclosure/waterfall",
+      "credit": "Disclosure and RAYE · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 45,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-kliptown-empyrean",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-4.theblueprint.xyz/content/QmSYdDTzSkFiVm9yWL7o9MfP4Qon4iSReDayK4KGQTPZDm/480x480.jpg",
+      "alt": "Release artwork for Kliptown Empyrean",
+      "credit": "Skrillex · Audius",
+      "sourceUrl": "https://audius.co/Skrillex/kliptown-empyrean-98562"
+    },
+    "prompt": "What year did Skrillex first release “Kliptown Empyrean”?",
+    "answer": "2020",
+    "target": 2020,
+    "unit": "year",
+    "explanation": "“Kliptown Empyrean” by Skrillex was first released in 2020.",
+    "sourceUrl": "https://pitchfork.com/news/skrillex-shares-new-song-kliptown-empyrean-listen/",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/G0wyE/stream",
+      "sourceUrl": "https://audius.co/Skrillex/kliptown-empyrean-98562",
+      "credit": "Skrillex · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 44,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-tokyo-machine-play",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-11.theblueprint.xyz/content/Qma1c4kWvS58HzzrrmxxkyWhaehnqnqbddhGFD7YeeQ44u/480x480.jpg",
+      "alt": "Release artwork for PLAY",
+      "credit": "Tokyo Machine · Audius",
+      "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-play-192110"
+    },
+    "prompt": "What year did Tokyo Machine first release “PLAY”?",
+    "answer": "2019",
+    "target": 2019,
+    "unit": "year",
+    "explanation": "“PLAY” by Tokyo Machine was first released in 2019.",
+    "sourceUrl": "https://www.monstercat.com/release/MCS803",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/NYvxQ/stream",
+      "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-play-192110",
+      "credit": "Tokyo Machine · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 34,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-rock-it",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://v.monophonic.digital/content/QmUbEsmpU9eivjyfJqwqmdH3P9SiwwboqsKERqrbBTuvAk/480x480.jpg",
+      "alt": "Release artwork for ROCK IT",
+      "credit": "Tokyo Machine · Audius",
+      "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-rock-it-189869"
+    },
+    "prompt": "What year did Tokyo Machine first release “ROCK IT”?",
+    "answer": "2017",
+    "target": 2017,
+    "unit": "year",
+    "explanation": "“ROCK IT” by Tokyo Machine was first released in 2017.",
+    "sourceUrl": "https://monstercatmedia.bandcamp.com/track/rock-it",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/7l2OA/stream",
+      "sourceUrl": "https://audius.co/tokyomachine/tokyo-machine-rock-it-189869",
+      "credit": "Tokyo Machine · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 45,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-sun-and-moon",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-content-11.figment.io/content/QmXuVJrq1CTZbnSPGyHmu6FsUTXnjAmJgBSYnAUYEHDqKD/480x480.jpg",
+      "alt": "Release artwork for Sun & Moon",
+      "credit": "Above & Beyond featuring Richard Bedford · Audius",
+      "sourceUrl": "https://audius.co/anjunabeats/above-beyond-feat.-richard-bedford-sun-moon-448525"
+    },
+    "prompt": "What year did Above & Beyond featuring Richard Bedford first release “Sun & Moon”?",
+    "answer": "2011",
+    "target": 2011,
+    "unit": "year",
+    "explanation": "“Sun & Moon” by Above & Beyond featuring Richard Bedford was first released in 2011.",
+    "sourceUrl": "https://musicbrainz.org/release/6d25b7c6-81d3-43da-b2f0-327f13f18faa/cover-art",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/7P0vr/stream",
+      "sourceUrl": "https://audius.co/anjunabeats/above-beyond-feat.-richard-bedford-sun-moon-448525",
+      "credit": "Above & Beyond featuring Richard Bedford · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 53,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-sunset-lover",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-content-14.figment.io/content/QmXajQyfNboCngTjYSct3XtNM6LBfE9zy1VMijDDzDUy8R/480x480.jpg",
+      "alt": "Release artwork for Sunset Lover",
+      "credit": "Petit Biscuit · Audius",
+      "sourceUrl": "https://audius.co/petitbiscuit/sunset-lover"
+    },
+    "prompt": "What year did Petit Biscuit first release “Sunset Lover”?",
+    "answer": "2015",
+    "target": 2015,
+    "unit": "year",
+    "explanation": "“Sunset Lover” by Petit Biscuit was first released in 2015.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sunset_Lover",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/AVQk5Aw/stream",
+      "sourceUrl": "https://audius.co/petitbiscuit/sunset-lover",
+      "credit": "Petit Biscuit · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 30,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-real-love",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "What year did Dillon Francis featuring Aleyna Tilki first release “Real Love”?",
+    "answer": "2021",
+    "target": 2021,
+    "unit": "year",
+    "explanation": "“Real Love” by Dillon Francis featuring Aleyna Tilki was first released in 2021.",
+    "sourceUrl": "https://music.apple.com/us/song/1581043509",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/7d1qA/stream",
+      "sourceUrl": "https://audius.co/DillonFrancis/dillon-francis-real-love-feat-aleyna-tilki",
+      "credit": "Dillon Francis featuring Aleyna Tilki · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 35,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-gold-stupid-love",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://audius-creator-8.theblueprint.xyz/content/QmeEhHwyzyzMV88XV8r4ozifmpRX1jiEHPdrEHbt2H7xqf/480x480.jpg",
+      "alt": "Release artwork for Gold (Stupid Love)",
+      "credit": "Excision and Illenium featuring Shallows · Audius",
+      "sourceUrl": "https://audius.co/Excision/excision-illenium-gold-stupid-love-ft-shallows-149391"
+    },
+    "prompt": "What year did Excision and Illenium featuring Shallows first release “Gold (Stupid Love)”?",
+    "answer": "2018",
+    "target": 2018,
+    "unit": "year",
+    "explanation": "“Gold (Stupid Love)” by Excision and Illenium featuring Shallows was first released in 2018.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gold_(Stupid_Love)",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/bpoKb/stream",
+      "sourceUrl": "https://audius.co/Excision/excision-illenium-gold-stupid-love-ft-shallows-149391",
+      "credit": "Excision and Illenium featuring Shallows · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 49,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-one-by-one",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://val012.open-audio-validator.com/content/QmXfbWoe14Kg89Qe5SQzwhBRz2DeaFaSBTrJQ5wxobtW5S/480x480.jpg",
+      "alt": "Release artwork for One By One",
+      "credit": "Diplo featuring Elderbrook and Andhim · Audius",
+      "sourceUrl": "https://audius.co/diplo/diplo-one-by-one-feat.-elderbrook-andhim-387962"
+    },
+    "prompt": "What year did Diplo featuring Elderbrook and Andhim first release “One By One”?",
+    "answer": "2021",
+    "target": 2021,
+    "unit": "year",
+    "explanation": "“One By One” by Diplo featuring Elderbrook and Andhim was first released in 2021.",
+    "sourceUrl": "https://www.cultr.com/news/diplo-taps-elderbrook-andhim-for-one-by-one/",
+    "clueAudio": {
+      "url": "https://api.audius.co/v1/tracks/GY4Bl/stream",
+      "sourceUrl": "https://audius.co/diplo/diplo-one-by-one-feat.-elderbrook-andhim-387962",
+      "credit": "Diplo featuring Elderbrook and Andhim · Audius",
+      "licenseUrl": "https://openaudiofoundation.org/open-music-license.pdf",
+      "startSeconds": 45,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-monkeys-spinning-monkeys",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "What year did Kevin MacLeod first release “Monkeys Spinning Monkeys”?",
+    "answer": "2014",
+    "target": 2014,
+    "unit": "year",
+    "explanation": "“Monkeys Spinning Monkeys” by Kevin MacLeod was first released in 2014.",
+    "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+    "clueAudio": {
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+      "credit": "Kevin MacLeod · Incompetech",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "startSeconds": 0,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-carefree",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "What year did Kevin MacLeod first release “Carefree”?",
+    "answer": "2014",
+    "target": 2014,
+    "unit": "year",
+    "explanation": "“Carefree” by Kevin MacLeod was first released in 2014.",
+    "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+    "clueAudio": {
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+      "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+      "credit": "Kevin MacLeod · Incompetech",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "startSeconds": 1,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-unity",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "What year did TheFatRat first release “Unity”?",
+    "answer": "2014",
+    "target": 2014,
+    "unit": "year",
+    "explanation": "“Unity” by TheFatRat was first released in 2014.",
+    "sourceUrl": "https://musicbrainz.org/release/9c8c937f-eda5-4aae-9f66-de46481e1e21",
+    "clueAudio": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/TheFatRat_-_Unity.flac/TheFatRat_-_Unity.flac.mp3",
+      "sourceUrl": "https://www.newgrounds.com/audio/listen/621134",
+      "credit": "TheFatRat · Newgrounds · audio via Wikimedia Commons",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "startSeconds": 37,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-discipline",
+    "theme": "music",
+    "difficulty": "medium",
+    "image": {
+      "url": "https://coverartarchive.org/release/12b57d46-a192-499e-a91f-7da66790a1c1/front-500",
+      "alt": "Cover of The Slip by Nine Inch Nails",
+      "credit": "The Slip · Nine Inch Nails · Cover Art Archive",
+      "sourceUrl": "https://musicbrainz.org/release/12b57d46-a192-499e-a91f-7da66790a1c1/cover-art"
+    },
+    "prompt": "What year did Nine Inch Nails first release “Discipline”?",
+    "answer": "2008",
+    "target": 2008,
+    "unit": "year",
+    "explanation": "“Discipline” by Nine Inch Nails was first released in 2008.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Discipline_(Nine_Inch_Nails_song)",
+    "clueAudio": {
+      "url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Creative_Commons/Nine_Inch_Nails/The_Slip/Nine_Inch_Nails_-_04_-_Discipline.mp3",
+      "sourceUrl": "https://freemusicarchive.org/music/Nine_Inch_Nails/The_Slip/",
+      "credit": "Nine Inch Nails · Free Music Archive",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "startSeconds": 55,
+      "clipSeconds": 17,
+      "recording": true
+    }
+  },
+  {
+    "id": "estimate-song-year-code-monkey",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "What year did Jonathan Coulton first release “Code Monkey”?",
+    "answer": "2006",
+    "target": 2006,
+    "unit": "year",
+    "explanation": "“Code Monkey” by Jonathan Coulton was first released in 2006.",
+    "sourceUrl": "https://www.jonathancoulton.com/2006/04/14/thing-a-week-29-code-monkey/",
+    "clueAudio": {
+      "url": "https://archive.org/download/ThingAWeekThree/3-03CodeMonkey.mp3",
+      "sourceUrl": "https://archive.org/details/ThingAWeekThree",
+      "credit": "Jonathan Coulton",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/3.0/us/",
+      "startSeconds": 26,
+      "clipSeconds": 17,
+      "recording": true
+    }
   }
 ]
