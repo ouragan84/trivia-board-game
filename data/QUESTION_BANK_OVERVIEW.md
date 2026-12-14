@@ -1,6 +1,6 @@
 # Question bank overview
 
-**6,765 unique playable cards** across 7 themes. The bundled question files contain 6,940 unique IDs. 175 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
+**7,240 unique playable cards** across 7 themes. The bundled question files contain 6,940 unique IDs. 175 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
 
 ## Playable questions by theme and format
 
@@ -12,12 +12,12 @@
 | History | 102 | 642 | 87 | 0 | 14 | 784 |
 | Science & nature | 103 | 643 | 135 | 0 | 23 | 847 |
 | Arts & culture | 161 | 654 | 301 | 0 | 15 | 1,065 |
-| Music | 221 | 310 | 0 | 24 | 38 | 593 |
-| **All themes** | 1,758 | 3,966 | 1,230 | 24 | 134 | 6,765 |
+| Music | 221 | 310 | 0 | 499 | 38 | 1,068 |
+| **All themes** | 1,758 | 3,966 | 1,230 | 499 | 134 | 7,240 |
 
 Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.
 
-Picture This includes still images and clips. Name That Tune counts recordings in the live draw, using audio for the clue.
+Picture This includes still images and clips. Name That Tune counts 475 Deezer lookup candidates. A candidate can play when Deezer returns a matching preview.
 
 ## Media collections
 
@@ -31,7 +31,7 @@ Picture This includes still images and clips. Name That Tune counts recordings i
 | Identify the object | 267 | Museum exports and open image datasets joined to a curated object list, then reviewed visually. |
 | New science pictures | 29 | NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts. |
 | New history pictures | 28 | NASA and Wikimedia Commons archive photos, portraits, and artifacts. |
-| Name That Tune | 24 | Recognizable song excerpts matched to track and artist, with album artwork on the reveal where available. |
+| Name That Tune | 499 | Recognizable song excerpts matched to track and artist, with album artwork on the reveal where available. |
 | Local Name That Tune clips | 0 | A private pack built from supplied audio files. Only available clips enter the draw. |
 | Song release year | 22 | Closest To questions on the first release year of the credited recording. Each answer links to its release source. |
 | Popular music Quick Picks | 310 | Curated artists and tracks with chart-matched watch pages and distractors from the catalog. |
@@ -51,7 +51,7 @@ Verified title-answer coverage combines Picture This with the new title-answer S
 | Shout Out | 0 | 3 |
 | Quick Picks | 0 | 0 |
 | Picture This | 0 | 0 |
-| Name That Tune | 24 | 17 |
+| Name That Tune | 499 | 17 |
 | Closest To | 22 | 17 |
 | Song release year (Closest To) | 22 | 17 |
 
@@ -99,7 +99,7 @@ Object photos come from open collection and image datasets. The spoken questions
 | History | 54 | 695 | 50 |
 | Science & nature | 90 | 715 | 48 |
 | Arts & culture | 217 | 773 | 87 |
-| Music | 354 | 236 | 3 |
+| Music | 354 | 711 | 3 |
 
 Difficulty labels are retained for editorial review. The game draws across the whole bank. OpenTriviaQA has no source difficulty ratings, so the importer labels those cards Medium.
 

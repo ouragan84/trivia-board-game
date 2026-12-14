@@ -4,8 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import type { QuestionAudio } from "@/lib/question-bank";
 import { useCopy } from "./language-controls";
 
-export function CluePlayer({ url, startSeconds = 0, clipSeconds, active }: Pick<QuestionAudio,
-  "url" | "startSeconds" | "clipSeconds"> & { active: boolean }) {
+export function CluePlayer({ url, startSeconds = 0, clipSeconds, active, volume = .32 }: Pick<QuestionAudio,
+  "url" | "startSeconds" | "clipSeconds"> & { active: boolean; volume?: number }) {
   const t = useCopy();
   const audio = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
@@ -13,12 +13,12 @@ export function CluePlayer({ url, startSeconds = 0, clipSeconds, active }: Pick<
   useEffect(() => {
     const element = audio.current;
     if (!element) return;
-    element.volume = .32;
+    element.volume = volume;
     if (!active) return;
     if (element.currentTime < startSeconds || element.ended) element.currentTime = startSeconds;
     void element.play().catch(() => {});
     return () => element.pause();
-  }, [url, active, startSeconds]);
+  }, [url, active, startSeconds, volume]);
 
   function toggle() {
     const element = audio.current;

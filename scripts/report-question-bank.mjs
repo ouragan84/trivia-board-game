@@ -75,6 +75,7 @@ try {
   const withClueAudio = (cards) => idsOf(cards.filter(({ clueAudio }) => !!clueAudio?.url)).size;
   const withRevealArt = (cards) => idsOf(cards.filter(({ image }) => !!image?.url)).size;
   const countPrefix = (cards, prefix) => idsOf(cards.filter(({ id }) => id.startsWith(prefix))).size;
+  const deezerTuneCount = countPrefix(tuneCards, "deezer-tune-");
   const normalizedTitle = (value) => value.normalize("NFKD").toLowerCase().replace(/\p{M}/gu, "")
     .replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/^(?:a|an|the) /, "");
   const knownTitleCounts = [["Movies", "movie", "movies"], ["TV shows", "tv", "tv"], ["Video games", "game", "games"]]
@@ -150,7 +151,7 @@ try {
     "## Playable questions by theme and format",
     tableOfFormats,
     "Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.",
-    "Picture This includes still images and clips. Name That Tune counts recordings in the live draw, using audio for the clue.",
+    `Picture This includes still images and clips. Name That Tune counts ${number.format(deezerTuneCount)} Deezer lookup candidates. A candidate can play when Deezer returns a matching preview.`,
     "## Media collections",
     subjectTable,
     "Verified title-answer coverage combines Picture This with the new title-answer Shout Out cards and collapses matching titles across both formats.",

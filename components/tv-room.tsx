@@ -328,6 +328,7 @@ export function TvDisplay({
                   {audio && (
                     <figure className="question-audio">
                       <CluePlayer key={audioCue} url={audio.url} active={!exposed}
+                        volume={theme?.id === "music" ? .192 : undefined}
                         startSeconds={audio.startSeconds} clipSeconds={audio.clipSeconds} />
                       {exposed && turn.key.audio?.credit && <figcaption>
                         <a href={turn.key.audio.sourceUrl} target="_blank" rel="noreferrer">{turn.key.audio.credit}</a>

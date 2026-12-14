@@ -228,7 +228,7 @@ Film and TV, video games, geography, history, science and nature, and arts and c
 
 For review, each card should have a clear prompt, expected answer, acceptable variants where useful, and a fact source. An image per card is a goal. Record its source, creator, license, and whether it is a clue or reveal. Those are editorial requirements for the bank. The file format and data model are open.
 
-Shout Out draws from the hand-authored deck and the reviewed Open Trivia DB adaptations. Picture This and Name That Tune draw from the media cards. Quick Picks uses the multiple-choice import, and Closest To uses a separate bank of sourced numbers and dates. A spoken card should make sense read aloud on its own, with enough context to pin down the intended answer. Add common answer variants to make judging easy.
+Shout Out draws from the hand-authored deck and the reviewed Open Trivia DB adaptations. Picture This draws from the media cards. Name That Tune looks up previews from the local song selection on Deezer. It tries up to three unused songs per draw, then draws another Music format if every lookup fails. If no other Music format is available, the roller sees a preview error and chooses from randomly offered categories with available questions outside Music. Quick Picks uses the multiple-choice import, and Closest To uses a separate bank of sourced numbers and dates. A spoken card should make sense read aloud on its own, with enough context to pin down the intended answer. Add common answer variants to make judging easy.
 
 ### Sources and curation
 

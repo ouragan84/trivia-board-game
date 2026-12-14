@@ -1,7 +1,7 @@
 import { randomBytes, randomInt } from "node:crypto";
 import { boardCoinPiles, boardExits, boardPath, chestReward, chestTiles, duelTiles, isShopTile, shopTiles, swapTiles, trapCost, trapTiles } from "./board";
 import {
-  dieFlightMs, maxCoins, nextPlayerColor, rollDuration, roundCountdownMs, trophyGoal,
+  dieFlightMs, maxCoins, nextPlayerColor, rollDuration, roundCountdownMs, themes, trophyGoal,
   type PlayerColor, type RoomSettings,
 } from "./game-options";
 import {
@@ -12,6 +12,7 @@ import { defaultPlayerPawn, type PlayerPawn } from "./player-pawns";
 import { isSpokenRound, roundRules, roundTypes, shoutCoins } from "./round-rules";
 import { auctionItems, boardItems, duelPrizes, itemLimit, openingBid, priceForTrophy, shopItemKinds, type ItemKind, type ShopItemKind } from "./board-items";
 import { acceptBid, auctionBidMs, closeBidding, dropAuctionItem, finishPurchase } from "./auction";
+import { fetchDeezerPreview, isDeezerTune } from "./deezer-tunes";
 
 type Room = {
   view: RoomView;
@@ -19,6 +20,8 @@ type Room = {
   tokens: Map<string, string>;
   connections: Map<string, { lastSeen: number; skipped: boolean }>;
   question: Question | null;
+  tunePreview?: Blob;
+  choosingTune?: boolean;
   used: Set<string>;
   guesses: Map<string, number>;
   shopStock: Map<number, ShopItemKind[]>;
@@ -516,21 +519,55 @@ function pickThemes(room: Room, onDuelTile: boolean) {
   room.view.turn = { stage: "theme", choices: sample(settings.themes.filter((theme) => available.has(theme)), 2) };
 }
 
-export function chooseQuestion(room: Room, player: PlayerView, theme: string) {
+export async function chooseQuestion(room: Room, player: PlayerView, theme: string) {
   const { turn, settings } = room.view;
-  if (turn?.stage !== "theme" || !turn.choices.some((choice) => choice === theme)
-      || !canActOnBoard(room, player)) return false;
+  const selected = turn?.stage === "theme" ? turn.choices.find((choice) => choice === theme) : undefined;
+  if (!selected || room.choosingTune || !canActOnBoard(room, player)) return false;
+  const drawSettings = { ...settings, themes: [selected] };
   const formats = room.view.duel ? ["closest-to" as const] : roundTypes;
   const pools = formats.map((type) => ({
-    type, cards: questionPool(type, settings, room.used).filter((item) => item.theme === theme),
+    type, cards: questionPool(type, drawSettings, room.used),
   })).filter(({ cards }) => cards.length > 0);
   const tune = pools.find(({ type }) => type === "name-that-tune");
-  const [pool] = sample(tune ? [...pools, tune] : pools, 1);
+  let [pool] = sample(tune ? [...pools, tune] : pools, 1);
   if (!pool) return false;
-  const [card] = sample(pool.cards, 1);
+  const deezerCards = pool.type === "name-that-tune" ? pool.cards.filter(isDeezerTune) : [];
+  let card: Question | undefined;
+  let tunePreview: Blob | undefined;
+  const previewErrors: string[] = [];
+  if (deezerCards.length) {
+    room.choosingTune = true;
+    try {
+      for (const candidate of sample(deezerCards, 3)) {
+        const preview = await fetchDeezerPreview(candidate);
+        if (room.view.turn !== turn || !canActOnBoard(room, player)) return false;
+        if ("error" in preview) {
+          previewErrors.push(preview.error);
+        } else if (candidate.clueAudio) {
+          card = { ...candidate, clueAudio: { ...candidate.clueAudio, sourceUrl: preview.sourceUrl, credit: "Deezer" } };
+          tunePreview = preview.audio;
+          break;
+        }
+      }
+    } finally {
+      delete room.choosingTune;
+    }
+    if (!card) [pool] = sample(pools.filter(({ type }) => type !== "name-that-tune"), 1);
+  }
+  if (!pool) {
+    const otherThemes = themes.flatMap(({ id }) => id === "music" ? [] : [id]);
+    const compatible = { ...settings, themes: otherThemes };
+    const available = [...new Set(roundTypes.flatMap((type) => questionThemes(type, compatible, room.used)))];
+    const enabled = available.filter((choice) => settings.themes.includes(choice));
+    room.view.selectedTheme = null;
+    room.view.turn = { stage: "theme", choices: sample(enabled.length ? enabled : available, 2) };
+    return { previewErrors };
+  }
+  card ??= sample(pool.cards, 1)[0];
   room.view.roundType = pool.type;
-  room.view.selectedTheme = turn.choices.find((choice) => choice === theme) ?? null;
+  room.view.selectedTheme = selected;
   room.question = card;
+  room.tunePreview = tunePreview;
   delete room.view.french;
   markQuestionUsed(room.used, card);
   room.guesses.clear();
@@ -538,7 +575,7 @@ export function chooseQuestion(room: Room, player: PlayerView, theme: string) {
     stage: "countdown", endsAt: Date.now() + roundCountdownMs,
     partHeading: answerPartHeading(card.answerParts),
   };
-  return true;
+  return { previewErrors };
 }
 
 function showQuestion(room: Room) {
@@ -691,6 +728,7 @@ export function advanceTurn(room: Room, player: PlayerView) {
   const exhaustedFinalTurn = finalRotation && turn?.stage === "theme" && !turn.choices.length;
   if ((turn?.stage !== "reveal" && !exhaustedFinalTurn) || !canActOnBoard(room, player)) return false;
   room.question = null;
+  delete room.tunePreview;
   room.guesses.clear();
   passDie(room);
   return true;
@@ -706,6 +744,7 @@ export function skipOfflineTurn(room: Room, moderator: PlayerView) {
   if (!connection) return false;
   connection.skipped = true;
   room.question = null;
+  delete room.tunePreview;
   room.guesses.clear();
   passDie(room);
   return true;

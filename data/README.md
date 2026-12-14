@@ -30,13 +30,15 @@ For family play, write one specific thing to name and give players a concrete cl
 
 For director and game-studio questions, the clip can identify the movie or game if the question only asks for its creator. For a two-part question, use a clue without the title or creator on screen. Skip title cards and production logos.
 
-Name That Tune plays 15–30 second audio excerpts on the TV. The current clips use verified artist or label uploads from [Audius](https://docs.audius.co/api/) and directly playable artist-licensed recordings. Album or single artwork uses the reveal-only `image` field. Original archive recordings remain in `media-questions.json` with their source credits.
+Name That Tune plays audio excerpts on the TV. When the round is drawn, the host searches [Deezer](https://developers.deezer.com/api/search) for an unused song from the [local song selection](local-tune-selection.csv), matching artist and title. The game streams the official 30-second preview to the TV and shows its Deezer track link at reveal. Deezer lookup needs internet access and no API key. The host holds the preview in memory for the current question. It tries up to three different songs, then draws a different Music question type if all attempts fail. When no other Music format is available, the player gets a random choice of playable categories for the turn. Preview failures appear on the chooser's phone.
+
+The existing question bank also contains verified artist or label uploads from [Audius](https://docs.audius.co/api/) and directly playable artist-licensed recordings. Album or single artwork uses the reveal-only `image` field. Original archive recordings remain in `media-questions.json` with their source credits.
 
 Use `node scripts/find-audius-tune-clips.mjs [catalog.csv]` to find exact matches on verified artist accounts. Review the uploader, version, cue point and any track-specific license before importing. Use `node scripts/import-tune-clips.mjs reviewed-cards.json` to verify playback and artwork URLs in a batch. Add `--write` to update the existing decks. The input is an array in the same format as `media-questions.json` and `estimate-questions.json`. The [song release-year shortlist](song-release-year-shortlist.csv) contains researched dates for additional cards that need matching audio. Run `node scripts/audit-question-media.mjs --online` to check media URLs. Add `--sources` to include cited source pages.
 
 ### Private Name That Tune pack
 
-The [local song selection](local-tune-selection.csv) lists 475 target recordings across genres and decades, including 47 Disney soundtrack songs. The selections are matched by artist and title. A target enters the game once its audio file has been imported.
+The optional private pack uses the same 475-song selection across genres and decades, including 47 Disney soundtrack songs. The existing tune decks remain available when the room runs out of unused Deezer selections.
 
 Run `node scripts/build-local-tunes.mjs "<music folder>"` with FFmpeg and FFprobe on your PATH. The script recognizes artist and title tags or an exact `Artist - Title` filename. A file already 15–30 seconds long can be imported directly. For longer files, it writes a list of matches that need a cue in `.private-tunes/cues-needed.json`. Set `startSeconds` to the start of a recognizable section and pass the reviewed JSON file as the second argument. Imported excerpts use 128 kbps MP3.
 

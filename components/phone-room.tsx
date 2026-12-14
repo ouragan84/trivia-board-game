@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { roadArrowAngle, roadName, roadPerks } from "@/lib/board";
 import { boardItems, duelPrizeName, itemLimit, priceForTrophy, type ShopItemKind } from "@/lib/board-items";
 import { ItemMiniature } from "./item-miniature";
@@ -40,6 +40,7 @@ export function PhoneController({
   const languageSelect = <LanguageSelect label={t("Language")} language={language} onChange={selectLanguage} />;
   const frenchLine = (original: string) => <FrenchLine original={original} translated={frenchQuestionText(room, original)} />;
   const [actionError, setActionError] = useState("");
+  const [previewToast, setPreviewToast] = useState<{ errors: string[]; pickTheme: boolean }>();
   const [busy, setBusy] = useState(false);
   const [choosingSwap, setChoosingSwap] = useState(false);
   const player = room?.players.find(({ id }) => id === seat?.playerId);
@@ -53,6 +54,12 @@ export function PhoneController({
   const skipTarget = moderating && !rolling && !room?.duel?.claimEndsAt && !active?.connected && canSkipTurn(turn ?? null) ? active : undefined;
   const reclaimed = !!player && !!recognizedSeats && !recognizedSeats.includes(player.id);
 
+  useEffect(() => {
+    if (!previewToast) return;
+    const timeout = setTimeout(() => setPreviewToast(undefined), 8_000);
+    return () => clearTimeout(timeout);
+  }, [previewToast]);
+
   async function perform(action: string, fields: Record<string, unknown> = {}) {
     if (!seat || busy) return;
     setBusy(true);
@@ -60,6 +67,9 @@ export function PhoneController({
     try {
       const next = await roomAction({ code, action, token: seat.token, ...fields });
       setRoom((previous) => previous?.code === next.room.code && previous.revision > next.room.revision ? previous : next.room);
+      if (next.previewErrors?.length) {
+        setPreviewToast({ errors: [...new Set(next.previewErrors)], pickTheme: next.room.turn?.stage === "theme" });
+      }
     } catch (failure) {
       setActionError(failure instanceof Error ? failure.message : t("Try again."));
     } finally {
@@ -333,6 +343,10 @@ export function PhoneController({
           {skipTarget && <button className="secondary-button skip-offline" disabled={busy}
             onClick={() => perform("skip-offline")}>{t("Skip {0}’s turn", skipTarget.name)}</button>}
           {(error || actionError) && <p className="error" role="alert">{t(actionError || error)}</p>}
+          {previewToast && <div className="tune-error-toast" role="alert">
+            <strong>{t(previewToast.pickTheme ? "Deezer preview failed. Pick another category." : "Deezer preview failed.")}</strong>
+            <div>{previewToast.errors.map((reason) => t(reason)).join(" · ")}</div>
+          </div>}
           {room.translationUnavailable && <p className="language-note" role="status">
             {t("Question translation is unavailable on the host screen.")}</p>}
         </>

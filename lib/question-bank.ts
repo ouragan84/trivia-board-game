@@ -11,6 +11,7 @@ import type { RoomSettings, Theme } from "./game-options";
 import type { RoundType } from "./round-rules";
 import { questionTitleCatalog, revealedQuestionTitles, visibleQuestionTitles } from "./question-titles";
 import { loadLocalTunes, tuneClipForRoom } from "./local-tunes";
+import { deezerTunes } from "./deezer-tunes";
 
 type QuestionMedia = {
   url: string;
@@ -58,7 +59,8 @@ const decks: Record<RoundType, Question[]> = {
   "picture-this": [...(media as Question[]).filter((card) =>
     card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects, ...(maps as Question[])],
   "name-that-tune": [...localTunes, ...(media as Question[]).filter((card) =>
-    card.theme === "music" && card.clueAudio?.recording && !card.clueVideo && !localTuneCredits.has(normalized(card.explanation ?? "")))],
+    card.theme === "music" && card.clueAudio?.recording && !card.clueVideo && !localTuneCredits.has(normalized(card.explanation ?? ""))),
+    ...deezerTunes],
   "quick-picks": [...choices, ...importedChoices, ...popularMusic],
   "closest-to": estimates,
 };

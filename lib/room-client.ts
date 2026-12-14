@@ -14,7 +14,7 @@ export async function roomAction(payload: Record<string, unknown>) {
   });
   const data = await response.json();
   if (!response.ok) throw new Error(data.error);
-  return data as { room: RoomView; seat?: Seat; hostToken?: string };
+  return data as { room: RoomView; seat?: Seat; hostToken?: string; previewErrors?: string[] };
 }
 
 export function rememberSeat(code: string, seat: Seat) {

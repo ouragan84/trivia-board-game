@@ -859,3 +859,20 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; }
 }
+.tune-error-toast {
+  position: fixed;
+  z-index: 30;
+  inset-inline: 1rem;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  width: fit-content;
+  max-width: min(30rem, calc(100% - 2rem));
+  margin-inline: auto;
+  padding: .75rem 1rem;
+  border: 1px solid #dd8790;
+  border-radius: .75rem;
+  background: #35191e;
+  color: #ffe4e7;
+  box-shadow: 0 .35rem 1.5rem #0006;
+  text-align: left;
+  overflow-wrap: anywhere;
+}

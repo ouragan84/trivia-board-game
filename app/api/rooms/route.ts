@@ -145,7 +145,10 @@ export async function POST(request: NextRequest) {
     else if (!rollForTrivia(room, player)) return error("The die is unavailable.", 409);
   } else if (action === "choose-theme") {
     const theme = "theme" in body && typeof body.theme === "string" ? body.theme : "";
-    if (!chooseQuestion(room, player, theme)) return error("That theme is unavailable.", 409);
+    const choice = await chooseQuestion(room, player, theme);
+    if (!choice) return error("That theme is unavailable.", 409);
+    room.view.revision++;
+    return NextResponse.json({ room: room.view, previewErrors: choice.previewErrors });
   } else if (action === "choose-road") {
     if (!("exit" in body) || typeof body.exit !== "number" || !chooseRoad(room, player, body.exit)) {
       return error("That road choice is unavailable.", 409);

@@ -6,6 +6,31 @@ import { getRoom } from "@/lib/rooms";
 
 export const runtime = "nodejs";
 
+function streamPreview(audio: Blob, range: string | null) {
+  const headers = new Headers({
+    "Content-Type": "audio/mpeg",
+    "Cache-Control": "private, no-store",
+    "Accept-Ranges": "bytes",
+  });
+  if (!range) {
+    headers.set("Content-Length", String(audio.size));
+    return new Response(audio.stream(), { headers });
+  }
+
+  const bytes = /^bytes=(\d*)-(\d*)$/.exec(range);
+  if (bytes && (bytes[1] || bytes[2])) {
+    const start = bytes[1] ? Number(bytes[1]) : Math.max(0, audio.size - Number(bytes[2]));
+    const end = bytes[1] && bytes[2] ? Math.min(audio.size - 1, Number(bytes[2])) : audio.size - 1;
+    if (start <= end) {
+      headers.set("Content-Range", `bytes ${start}-${end}/${audio.size}`);
+      headers.set("Content-Length", String(end - start + 1));
+      return new Response(audio.slice(start, end + 1).stream(), { status: 206, headers });
+    }
+  }
+  headers.set("Content-Range", `bytes */${audio.size}`);
+  return new Response(null, { status: 416, headers });
+}
+
 export async function GET(request: NextRequest, { params }: { params: Promise<{ asset: string }> }) {
   const { asset } = await params;
   const path = tuneClipFile(asset);
@@ -17,6 +42,8 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
   if (!room || room.view.roundType !== "name-that-tune" ||
       (stage !== "shout" && stage !== "award" && stage !== "reveal") ||
       room.question?.clueAudio?.url !== `/api/tune-clips/${asset}`) return new Response(null, { status: 404 });
+
+  if (room.tunePreview) return streamPreview(room.tunePreview, request.headers.get("range"));
 
   try {
     const audio = await readFile(path);
