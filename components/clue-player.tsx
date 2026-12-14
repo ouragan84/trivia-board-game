@@ -4,27 +4,17 @@ import { useEffect, useRef, useState } from "react";
 import type { QuestionAudio } from "@/lib/question-bank";
 import { useCopy } from "./language-controls";
 
-export function CluePlayer({ url, startSeconds = 0, clipSeconds, active, onPlaying }: Pick<QuestionAudio,
-  "url" | "startSeconds" | "clipSeconds"> & { active: boolean; onPlaying?: (playing: boolean) => void }) {
+export function CluePlayer({ url, startSeconds = 0, clipSeconds, active }: Pick<QuestionAudio,
+  "url" | "startSeconds" | "clipSeconds"> & { active: boolean }) {
   const t = useCopy();
   const audio = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
-  useEffect(() => () => onPlaying?.(false), [onPlaying, url]);
-
-  function reportPlaying(next: boolean) {
-    setPlaying(next);
-    onPlaying?.(next);
-  }
-
   useEffect(() => {
     const element = audio.current;
     if (!element) return;
     element.volume = .32;
-    if (!active) {
-      element.pause();
-      return;
-    }
+    if (!active) return;
     if (element.currentTime < startSeconds || element.ended) element.currentTime = startSeconds;
     void element.play().catch(() => {});
     return () => element.pause();
@@ -47,8 +37,10 @@ export function CluePlayer({ url, startSeconds = 0, clipSeconds, active, onPlayi
   return (
     <>
       <audio ref={audio} src={url} preload={active ? "auto" : "none"}
-        onPlay={() => reportPlaying(true)} onPause={() => reportPlaying(false)}
-        onEnded={() => reportPlaying(false)} onError={() => { setFailed(true); reportPlaying(false); }} onTimeUpdate={() => {
+        onPlay={(event) => { if (!event.currentTarget.paused) setPlaying(true); }}
+        onPause={(event) => { if (event.currentTarget.paused) setPlaying(false); }}
+        onEnded={(event) => { if (event.currentTarget.ended) setPlaying(false); }}
+        onError={() => { setFailed(true); setPlaying(false); }} onTimeUpdate={() => {
           const element = audio.current;
           if (element && clipSeconds && element.currentTime >= startSeconds + clipSeconds) element.pause();
         }} />

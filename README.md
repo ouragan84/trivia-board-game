@@ -17,7 +17,7 @@ Select **Media clues only** before creating a playtest room to draw from flags, 
 
 The named rounds' availability, coin awards, and buzzer windows live in [round-rules.ts](lib/round-rules.ts).
 
-Each phone and the TV can switch between English and French for the current browser session. On the casting screen, enable **Translate questions and answers** before starting for bilingual question cards. Use Google Chrome on an HTTPS address or on localhost. Chrome may download the French language pack the first time. The **Announcer** setting controls speech on the casting computer and has its own language choice.
+Each phone and the TV can switch between English and French for the current browser session. On the casting screen, enable **Translate questions and answers** before starting for bilingual question cards. Use Google Chrome on an HTTPS address or on localhost. Chrome may download the French language pack the first time. The game preserves recognized game, movie, and song titles in their original wording.
 
 For phones on the same network during development, open the app using the computer's network address on the TV browser so the QR points to an address phones can reach. Use `npm run dev -- --hostname 0.0.0.0` when you want other devices on the local network to connect.
 

@@ -46,7 +46,7 @@ The answer key stays hidden until the public reveal. Player self-checking is ret
 
 Each phone and the TV have their own English or French interface setting for the browser session. The casting host can enable French question translation in the room lobby. Chrome on the casting computer translates the question, choices, and revealed answer and explanation. The game continues in English while translations load, and French appears below the original as it becomes available. The host sees a message suggesting Chrome if translation is unavailable.
 
-The casting screen can turn on the announcer and choose its language separately. It defaults to English, reads the question and choices when they appear, and reads the answer at reveal. Speech pauses for audio and video clips. The browser prefers Google UK English Female and Google Français when available.
+Recognized game, movie, and song titles keep their original wording in French questions, choices, and reveals.
 
 After a phone has been offline for 30 seconds, the moderator can skip its player's turn. Later rotations skip that seat automatically while it stays offline. A skipped turn counts in the current rotation. An open question can still finish with the connected players. Returning players can resume from their existing seat, or choose their disconnected name on the join screen from another phone. Rejoining keeps their place, coins, and trophies. New players wait for the next game. If the moderator is offline, one connected player is picked at random to handle room controls until the moderator returns.
 

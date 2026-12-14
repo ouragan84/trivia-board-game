@@ -8,6 +8,7 @@ import maps from "../data/map-questions.json";
 import estimates from "../data/estimate-questions.json";
 import type { RoomSettings, Theme } from "./game-options";
 import type { RoundType } from "./round-rules";
+import { questionTitleCatalog, revealedQuestionTitles, visibleQuestionTitles } from "./question-titles";
 
 type QuestionMedia = {
   url: string;
@@ -32,6 +33,7 @@ export type AnswerKey = {
   audio?: QuestionAudio;
   video?: QuestionVideo;
   sourceUrl?: string;
+  protectedTitles?: string[];
 };
 
 export type Question = AnswerKey & {
@@ -56,6 +58,7 @@ const decks: Record<RoundType, Question[]> = {
   "quick-picks": [...choices, ...importedChoices],
   "closest-to": estimates,
 };
+const titles = questionTitleCatalog(Object.values(decks).flat());
 
 function normalized(text: string) {
   return text.normalize("NFKD").toLowerCase().replace(/\p{M}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
@@ -91,21 +94,24 @@ export function questionThemes(type: RoundType, settings: RoomSettings, used: Se
 
 export function getAnswer(question: Question): AnswerKey {
   const { answer, answerParts, acceptedAnswers, explanation, image, clueImage, clueAudio, clueVideo, sourceUrl } = question;
-  return { answer, answerParts, acceptedAnswers, explanation, image: image ?? clueImage, audio: clueAudio, video: clueVideo, sourceUrl };
+  return { answer, answerParts, acceptedAnswers, explanation, image: image ?? clueImage, audio: clueAudio, video: clueVideo,
+    sourceUrl, protectedTitles: revealedQuestionTitles(question, titles) };
 }
 
 export function answerPartHeading(parts?: AnswerKey["answerParts"]) {
   return parts?.map(({ label }) => label).join(" & ");
 }
 
-export function getClue(question: Question) {
+export function getClue(question: Question, showChoices: boolean) {
   const image = question.clueImage;
   const audio = question.clueAudio;
+  const choices = showChoices ? question.choices ?? [] : [];
   return {
     prompt: question.prompt,
     partHeading: answerPartHeading(question.answerParts),
     clueImage: image && { url: image.url, alt: image.alt },
     clueAudio: audio && { url: audio.url, startSeconds: audio.startSeconds, clipSeconds: audio.clipSeconds },
     clueVideo: question.clueVideo,
+    protectedTitles: visibleQuestionTitles(question, [question.prompt, ...choices], titles, choices),
   };
 }

@@ -62,6 +62,7 @@ export type RoomView = {
 
 type PublicClue = {
   prompt: string;
+  protectedTitles?: string[];
   partHeading?: string;
   clueImage?: Pick<QuestionImage, "url" | "alt">;
   clueAudio?: Pick<QuestionAudio, "url" | "startSeconds" | "clipSeconds">;

@@ -545,7 +545,7 @@ function showQuestion(room: Room) {
   const { roundType } = room.view;
   const { question } = room;
   if (!roundType || !question) return;
-  const clue = getClue(question);
+  const clue = getClue(question, roundType === "quick-picks");
   const endsAt = Date.now() + roundRules[roundType].durationMs;
   if (isSpokenRound(roundType)) {
     room.view.turn = { stage: "shout", ...clue, endsAt };

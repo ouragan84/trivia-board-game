@@ -6,8 +6,7 @@ import { useCopy } from "./language-controls";
 
 type Player = { destroy(): void; setVolume(value: number): void };
 type Youtube = { Player: new (target: HTMLElement, options: {
-  events: { onReady: (event: { target: Player }) => void; onError: () => void;
-    onStateChange: (event: { data: number }) => void };
+  events: { onReady: (event: { target: Player }) => void; onError: () => void };
 }) => Player };
 
 declare global {
@@ -37,9 +36,7 @@ function loadYoutube() {
   return load;
 }
 
-export function VideoClue({ videoId, startSeconds, clipSeconds, active, onPlaying }: QuestionVideo & {
-  active: boolean; onPlaying?: (playing: boolean) => void;
-}) {
+export function VideoClue({ videoId, startSeconds, clipSeconds, active }: QuestionVideo & { active: boolean }) {
   const t = useCopy();
   const frame = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
@@ -65,18 +62,16 @@ export function VideoClue({ videoId, startSeconds, clipSeconds, active, onPlayin
       player = new youtube.Player(target, {
         events: {
           onReady: ({ target: ready }) => ready.setVolume(30),
-          onError: () => { setFailed(true); onPlaying?.(false); },
-          onStateChange: ({ data }) => { if (!canceled) onPlaying?.(data === 1 || data === 3); },
+          onError: () => { if (!canceled) setFailed(true); },
         },
       });
     }).catch(() => { if (!canceled) setFailed(true); });
     return () => {
       canceled = true;
-      onPlaying?.(false);
       player?.destroy();
       target.remove();
     };
-  }, [videoId, startSeconds, clipSeconds, live, onPlaying]);
+  }, [videoId, startSeconds, clipSeconds, live]);
 
   return (
     <div className="video-clue">

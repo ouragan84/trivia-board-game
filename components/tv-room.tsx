@@ -20,10 +20,9 @@ import { boardItems, duelPrizeName, priceForTrophy } from "@/lib/board-items";
 import { ItemMiniature } from "./item-miniature";
 import { AuctionDisplay } from "./auction-display";
 import { FrenchLine, LanguageContext, LanguageSelect, useSessionLanguage } from "./language-controls";
-import { questionPartHeading, uiCopy, type Language } from "@/lib/ui-language";
+import { questionPartHeading, uiCopy } from "@/lib/ui-language";
 import { frenchQuestionText } from "@/lib/question-translation";
 import { useHostTranslation } from "./host-translation";
-import { GameAnnouncer } from "./game-announcer";
 
 const eventTitles = { chest: "Coin Chest", trap: "Coin Trap", steal: "Coin Steal", shield: "Coin Shield",
   "mirror-shield": "Mirror Shield", porcupocket: "Porcupocket", swap: "Swap", snare: "Snare Kit" };
@@ -46,11 +45,7 @@ export function TvDisplay({
 }) {
   const [language, selectLanguage] = useSessionLanguage("tv");
   const t = uiCopy(language);
-  const [announcer, setAnnouncer] = useState(false);
-  const [speechLanguage, setSpeechLanguage] = useState<Language>("en");
-  const [speechUnavailable, setSpeechUnavailable] = useState(false);
-  const [clipPlaying, setClipPlaying] = useState(false);
-  const translation = useHostTranslation(room, hostToken, announcer && speechLanguage === "fr");
+  const translation = useHostTranslation(room, hostToken);
   const frenchLine = (original: string) => <FrenchLine original={original} translated={frenchQuestionText(room, original)} />;
   const [qr, setQr] = useState("");
   const [trophy, setTrophy] = useState<string>();
@@ -64,6 +59,7 @@ export function TvDisplay({
   const image = exposed ? turn.key.image : turn && "clueImage" in turn ? turn.clueImage : undefined;
   const audio = exposed ? turn.key.audio : turn && "clueAudio" in turn ? turn.clueAudio : undefined;
   const video = exposed ? turn.key.video : turn && "clueVideo" in turn ? turn.clueVideo : undefined;
+  const audioCue = audio ? `${audio.url}:${turn && "endsAt" in turn ? turn.endsAt : turn?.stage}` : "";
   const partHeading = exposed ? turn.key.answerParts?.map(({ label }) => label).join(" & ") :
     turn && "partHeading" in turn ? turn.partHeading : undefined;
   const format = room?.duel && round ? t("Closest To Duel")
@@ -72,25 +68,9 @@ export function TvDisplay({
   const mapClue = image?.url.startsWith("/clues/maps/");
   const awards = turn?.stage === "reveal" ? turn.awards : undefined;
 
-  function toggleAnnouncer(enabled: boolean) {
-    const supported = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
-    setSpeechUnavailable(enabled && !supported);
-    setAnnouncer(enabled && supported);
-    if (enabled && supported) {
-      window.speechSynthesis.getVoices();
-      if (speechLanguage === "fr") translation.prepare();
-    }
-  }
-
   const settings = (
     <div className="tv-language-settings">
       <LanguageSelect label={t("TV language")} language={language} onChange={selectLanguage} />
-      {hostToken && <label className="game-setting-check">
-        <input type="checkbox" checked={announcer} onChange={(event) => toggleAnnouncer(event.target.checked)} />
-        {t("Announcer")}
-      </label>}
-      {hostToken && announcer && <LanguageSelect label={t("Announcer language")} language={speechLanguage}
-        onChange={(next) => { setSpeechLanguage(next); if (next === "fr") translation.prepare(); }} />}
     </div>
   );
 
@@ -151,15 +131,11 @@ export function TvDisplay({
         {settings}
         {!embedded && !waiting && <span className="room-tag">{code}</span>}
       </header>
-      {speechUnavailable && <p role="status" className="language-note">{t("Speech is unavailable in this browser.")}</p>}
       {missingTranslation && <p role="status" className="language-note">{t("Question translation is unavailable. Try Google Chrome over HTTPS or on localhost.")}</p>}
       {hostToken && translation.status === "loading" && <p role="status" className="language-note">{t("Loading French translation…")}</p>}
       {hostToken && room.settings.translateQuestions && canPrepare
         && <button type="button" className="secondary-button language-retry" onClick={translation.prepare}>{t("Prepare French translation")}</button>}
       <div className="tv-audio-frame">
-      {hostToken && <GameAnnouncer enabled={announcer} language={speechLanguage} turn={turn ?? null}
-        french={translation.lines} translating={translation.status === "loading" || translation.status === "ready"}
-        clipPlaying={clipPlaying} />}
       <GameAudio room={room} secondsLeft={secondsLeft} hasAudioClue={!!(audio || video)} playing={!waiting} spikeCue={spikeCue} />
       {waiting ? <TvLobby room={room} qr={qr} hostToken={hostToken} embedded={embedded}
         prepareTranslation={translation.prepare}
@@ -351,7 +327,7 @@ export function TvDisplay({
                   )}
                   {audio && (
                     <figure className="question-audio">
-                      <CluePlayer key={audio.url} url={audio.url} active={!exposed} onPlaying={setClipPlaying}
+                      <CluePlayer key={audioCue} url={audio.url} active={!exposed}
                         startSeconds={audio.startSeconds} clipSeconds={audio.clipSeconds} />
                       {exposed && turn.key.audio?.credit && <figcaption>
                         <a href={turn.key.audio.sourceUrl} target="_blank" rel="noreferrer">{turn.key.audio.credit}</a>
@@ -369,7 +345,7 @@ export function TvDisplay({
                     </figcaption>}
                   </figure>
                 )}
-                {video && <VideoClue key={`${video.videoId}-${exposed}`} {...video} active={!exposed} onPlaying={setClipPlaying} />}
+                {video && <VideoClue key={`${video.videoId}-${exposed}`} {...video} active={!exposed} />}
               </article>
             )}
           </section>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { questionText } from "@/lib/question-translation";
+import { questionProtectedTitles, questionText, translateQuestionLine } from "@/lib/question-translation";
 import { roomAction } from "@/lib/room-client";
 import type { RoomView } from "@/lib/room-view";
 
@@ -10,7 +10,7 @@ type ChromeTranslator = {
   create(options: { sourceLanguage: string; targetLanguage: string }): Promise<TranslatorInstance>;
 };
 
-export function useHostTranslation(room: RoomView | null, hostToken: string | undefined, frenchSpeech: boolean) {
+export function useHostTranslation(room: RoomView | null, hostToken: string | undefined) {
   const [translator, setTranslator] = useState<TranslatorInstance>();
   const [status, setStatus] = useState<"idle" | "loading" | "ready" | "unavailable">("idle");
   const [translation, setTranslation] = useState<RoomView["french"]>();
@@ -21,6 +21,7 @@ export function useHostTranslation(room: RoomView | null, hostToken: string | un
   const code = room?.code;
   const enabled = !!room?.settings.translateQuestions;
   const source = JSON.stringify(questionText(room?.turn));
+  const protectedTitles = JSON.stringify(questionProtectedTitles(room?.turn));
 
   useEffect(() => {
     mounted.current = true;
@@ -58,17 +59,19 @@ export function useHostTranslation(room: RoomView | null, hostToken: string | un
   }, [code, enabled, hostToken, status]);
 
   useEffect(() => {
-    if (!hostToken || !translator || (!enabled && !frenchSpeech) || source === "[]") return;
+    if (!hostToken || !translator || !enabled || source === "[]") return;
     let canceled = false;
     const originals: string[] = JSON.parse(source);
+    const titles: string[] = JSON.parse(protectedTitles);
     void (async () => {
       const lines = [];
       for (const original of originals) {
         if (canceled) return;
-        let line = cache.current.get(original);
+        const key = JSON.stringify([original, titles]);
+        let line = cache.current.get(key);
         if (line === undefined) {
-          line = (await translator.translate(original)).trim() || original;
-          cache.current.set(original, line);
+          line = await translateQuestionLine(original, titles, (text) => translator.translate(text));
+          cache.current.set(key, line);
         }
         lines.push(line);
       }
@@ -82,7 +85,7 @@ export function useHostTranslation(room: RoomView | null, hostToken: string | un
       }
     });
     return () => { canceled = true; };
-  }, [enabled, frenchSpeech, hostToken, source, translator]);
+  }, [enabled, hostToken, protectedTitles, source, translator]);
 
   const current = translation?.source === source ? translation : undefined;
   const published = room?.french?.source === source;
@@ -101,5 +104,5 @@ export function useHostTranslation(room: RoomView | null, hostToken: string | un
     return () => { canceled = true; clearTimeout(timer); };
   }, [code, current, enabled, hostToken, published]);
 
-  return { status, prepare, lines: current?.lines };
+  return { status, prepare };
 }
