@@ -7,6 +7,10 @@ import importedChoices from "../data/open-trivia-qa.json";
 import popularMusic from "../data/popular-music-questions.json";
 import maps from "../data/map-questions.json";
 import estimates from "../data/estimate-questions.json";
+import places from "../data/place-photo-questions.json";
+import filmmakers from "../data/filmmaker-questions.json";
+import paintings from "../data/paintings-questions.json";
+import fillBlank from "../data/fill-blank-questions.json";
 import type { RoomSettings, Theme } from "./game-options";
 import type { RoundType } from "./round-rules";
 import { questionTitleCatalog, revealedQuestionTitles, visibleQuestionTitles } from "./question-titles";
@@ -25,7 +29,6 @@ export type QuestionAudio = QuestionMedia & { recording?: boolean; startSeconds?
 export type QuestionVideo = { videoId: string; startSeconds: number; clipSeconds: number };
 
 export type AnswerPart = { label: string; answer: string; acceptedAnswers?: string[] };
-export type PartWinners = [string | null, string | null];
 
 export type AnswerKey = {
   answer: string;
@@ -54,15 +57,35 @@ export type Question = AnswerKey & {
 
 const localTunes = loadLocalTunes();
 const localTuneCredits = new Set(localTunes.map((card) => normalized(card.explanation ?? "")));
-const decks: Record<RoundType, Question[]> = {
+const tuneCards = [...localTunes, ...(media as Question[]).filter((card) =>
+  card.theme === "music" && card.clueAudio?.recording && !card.clueVideo && !localTuneCredits.has(normalized(card.explanation ?? ""))),
+  ...deezerTunes].flatMap((card) => {
+  const titlePrefix = `${card.answer} · `;
+  const artist = card.explanation?.startsWith(titlePrefix) ? card.explanation.slice(titlePrefix.length).trim() : "";
+  if (!artist) return [];
+  const leadArtist = artist.split(/\s+(?:featuring|feat\.?)\s+/i)[0];
+  return [{
+    ...card,
+    prompt: "Name the song and the artist. Either answer counts.",
+    answer: `${card.answer} · ${artist}`,
+    answerParts: [
+      { label: "Song", answer: card.answer, acceptedAnswers: card.acceptedAnswers },
+      { label: "Artist", answer: artist, ...(leadArtist !== artist ? { acceptedAnswers: [leadArtist] } : {}) },
+    ] as [AnswerPart, AnswerPart],
+    explanation: undefined,
+  }];
+});
+type DeckType = RoundType | "fill-blank";
+
+const decks: Record<DeckType, Question[]> = {
   "shout-out": [...original, ...reviewed],
   "picture-this": [...(media as Question[]).filter((card) =>
-    card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects, ...(maps as Question[])],
-  "name-that-tune": [...localTunes, ...(media as Question[]).filter((card) =>
-    card.theme === "music" && card.clueAudio?.recording && !card.clueVideo && !localTuneCredits.has(normalized(card.explanation ?? ""))),
-    ...deezerTunes],
+    card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects, ...(maps as Question[]),
+    ...places, ...(filmmakers as Question[]), ...(paintings as Question[])],
+  "name-that-tune": tuneCards,
   "quick-picks": [...choices, ...importedChoices, ...popularMusic],
   "closest-to": estimates,
+  "fill-blank": fillBlank,
 };
 const titles = questionTitleCatalog(Object.values(decks).flat());
 
@@ -71,7 +94,8 @@ function normalized(text: string) {
 }
 
 function questionKeys(card: Question) {
-  const parts = card.answerParts?.flatMap(({ answer, acceptedAnswers }) => [answer, ...(acceptedAnswers ?? [])]) ?? [];
+  const parts = card.answerParts?.filter(({ label }) => !["Artist", "Director"].includes(label))
+    .flatMap(({ answer, acceptedAnswers }) => [answer, ...(acceptedAnswers ?? [])]) ?? [];
   const answers = [card.answer, ...(card.acceptedAnswers ?? []), ...parts].map((answer) =>
     normalized(answer).replace(/^(?:the|a|an) /, ""));
   const namedAnswers = card.target === undefined
@@ -87,7 +111,7 @@ export function markQuestionUsed(used: Set<string>, card: Question) {
   for (const key of keys.get(card.id) ?? questionKeys(card)) used.add(key);
 }
 
-export function questionPool(type: RoundType, settings: RoomSettings, used: Set<string>) {
+export function questionPool(type: DeckType, settings: RoomSettings, used: Set<string>) {
   const enabled = new Set<string>(settings.themes);
   if (settings.questionSet === "media" && type !== "picture-this" && type !== "name-that-tune") return [];
   return decks[type].filter((card) => enabled.has(card.theme) && !keys.get(card.id)?.some((key) => used.has(key)));
@@ -96,6 +120,14 @@ export function questionPool(type: RoundType, settings: RoomSettings, used: Set<
 export function questionThemes(type: RoundType, settings: RoomSettings, used: Set<string>): Theme[] {
   const available = new Set(questionPool(type, settings, used).map(({ theme }) => theme));
   return settings.themes.filter((theme) => available.has(theme));
+}
+
+export function pictureCollection(card: Question) {
+  const subject = card.answerParts?.[0].label;
+  if (subject === "Painting") return "paired-art";
+  if (subject === "Movie") return "paired-film";
+  if (card.id.startsWith("visual-place-")) return "guess-the-place";
+  return "other";
 }
 
 export function getAnswer(question: Question, roomCode?: string): AnswerKey {

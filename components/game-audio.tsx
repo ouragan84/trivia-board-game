@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useCopy } from "./language-controls";
 import type { BoardEvent, RoomView } from "@/lib/room-view";
+import { boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
 
 type Tone = [frequency: number, offset: number, length: number, volume: number, wave?: OscillatorType];
 
@@ -31,6 +32,10 @@ const auctionOpen: Tone[] = [[392, 0, .14, .10], [587, .09, .17, .09], [784, .20
 const auctionBid: Tone[] = [[988, 0, .11, .07], [1319, .06, .14, .065]];
 const auctionClose: Tone[] = [[181, 0, .08, .11, "triangle"], [122, .11, .15, .07, "triangle"]];
 const auctionSold: Tone[] = [[587, .22, .16, .065], [880, .32, .30, .08], [1175, .39, .35, .058]];
+const purchase: Tone[] = [[880, 0, .11, .079], [1175, .07, .16, .07], [1568, .14, .26, .053]];
+const podium: Tone[] = [[262, 0, .34, .09], [392, .16, .28, .09], [523, .33, .28, .11],
+  [659, .47, .50, .10], [784, .6, .73, .087], [1047, .75, .75, .073], [523, .76, .8, .067]];
+const thinkNotes = [392, 0, 494, 440, 0, 294, 330, 0, 523, 494, 0, 392, 440, 0, 330, 0];
 
 function play(context: AudioContext | null, notes: Tone[]) {
   if (context?.state !== "running") return;
@@ -60,7 +65,7 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
   const context = useRef<AudioContext | null>(null);
   const track = useRef<HTMLAudioElement>(null);
   const stage = room.turn?.stage;
-  const auctionId = room.turn?.stage === "auction" ? room.turn.id : undefined;
+  const auctionId = room.turn?.stage === "auction" || room.turn?.stage === "auction-intro" ? room.turn.id : undefined;
   const nextBid = room.turn?.stage === "auction" ? room.turn.nextPrice : undefined;
   const auctionSoldNow = room.turn?.stage === "auction-result" && room.turn.sold;
   const previousAuction = useRef<{ id?: number; price?: number }>({});
@@ -73,13 +78,16 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
   const trophies = room.players.reduce((total, player) => total + player.trophies, 0);
   const lastTrophies = useRef(trophies);
   const lastRoll = useRef(rollSequence);
+  const lastMovement = useRef(room.roll?.sequence);
+  const lastPurchase = useRef(room.shopPurchases);
   const pickupCoins = room.boardPickup?.coins ?? 0;
   const pickupSequence = pickupCoins ? room.roll?.sequence : undefined;
   const lastPickup = useRef(pickupSequence);
   const boardCueKey = room.boardEvents.map(({ kind, playerId }) => `${kind}:${playerId}`).join(",");
   const lastBoardCueKey = useRef("");
   const lastSpike = useRef(spikeCue);
-  const shouldPlayMusic = playing && musicOn && !hasAudioClue;
+  const thinking = stage === "picks" || stage === "estimate";
+  const shouldPlayMusic = playing && musicOn && !hasAudioClue && !thinking;
 
   useEffect(() => {
     const audio = track.current;
@@ -111,6 +119,44 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
     lastRoll.current = rollSequence;
   }, [rollSequence]);
 
+  const roll = room.roll;
+  useEffect(() => {
+    if (!roll || roll.sequence === lastMovement.current) return;
+    lastMovement.current = roll.sequence;
+    const steps = roll.path.length - 1;
+    const flight = roll.showDice ? dieFlightMs : 0;
+    const first = roll.endsAt - rollDuration(steps, flight) + flight + boardStepMs;
+    const now = Date.now();
+    const footsteps: Tone[] = [];
+    for (let index = 0; index < steps; index++) {
+      const offset = (first + index * boardStepMs - now) / 1000;
+      if (offset >= -.08) footsteps.push([186 + index % 3 * 37, Math.max(0, offset), .065, .051, "triangle"]);
+    }
+    play(context.current, footsteps);
+  }, [roll]);
+
+  useEffect(() => {
+    if (!thinking || !musicOn) return;
+    let beat = 0;
+    const tick = () => {
+      const pitch = thinkNotes[beat++ % thinkNotes.length];
+      if (pitch) play(context.current, [[pitch, 0, .26, .043, "triangle"]]);
+      if (beat % 4 === 1) play(context.current, [[196, 0, .16, .03]]);
+    };
+    tick();
+    const timer = window.setInterval(tick, 310);
+    return () => window.clearInterval(timer);
+  }, [thinking, musicOn]);
+
+  useEffect(() => {
+    if ((room.shopPurchases ?? 0) > (lastPurchase.current ?? 0)) play(context.current, purchase);
+    lastPurchase.current = room.shopPurchases;
+  }, [room.shopPurchases]);
+
+  useEffect(() => {
+    if (stage === "finished") play(context.current, podium);
+  }, [stage]);
+
   useEffect(() => {
     if (countdown && countdown <= 3) {
       play(context.current, [[countdown === 1 ? 740 : 523, 0, .12, .09, "triangle"]]);
@@ -124,7 +170,7 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
   useEffect(() => {
     const previous = previousAuction.current;
     if (auctionId !== undefined && auctionId !== previous.id) play(context.current, auctionOpen);
-    else if (auctionId !== undefined && nextBid !== previous.price) play(context.current, auctionBid);
+    else if (auctionId !== undefined && nextBid !== undefined && nextBid !== previous.price) play(context.current, auctionBid);
     else if (previous.id !== undefined && auctionId === undefined) play(context.current, auctionClose);
     previousAuction.current = { id: auctionId, price: nextBid };
   }, [auctionId, nextBid]);
@@ -134,6 +180,7 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
   }, [auctionSoldNow]);
 
   useEffect(() => {
+    if (stage === "award") { play(context.current, reveal); return; }
     if (stage !== "reveal") return;
     play(context.current, winners ? victory : reveal);
     if (coinsEarned) {

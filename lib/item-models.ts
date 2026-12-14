@@ -86,24 +86,35 @@ function shield(group: THREE.Group, mirror = false) {
 }
 
 function porcupine(group: THREE.Group) {
-  const fur = paint(0x99694b);
-  const quill = paint(0x503b2e);
-  const muzzle = paint(0xe2ad76);
-  const dark = paint(0x291f21);
-  part(group, new THREE.SphereGeometry(.16, 20, 12), fur, 0, .174, -.038).scale.set(1, .85, 1.2);
-  part(group, new THREE.SphereGeometry(.112, 18, 12), muzzle, 0, .157, .112).scale.set(1, .86, 1.08);
-  part(group, new THREE.SphereGeometry(.032, 12, 8), dark, 0, .139, .222);
-  for (const x of [-.063, .063]) part(group, new THREE.SphereGeometry(.012, 12, 8), dark, x, .188, .195);
-  for (const x of [-.09, .09]) {
-    const foot = part(group, new THREE.SphereGeometry(.05, 12, 8), fur, x, .042, .075);
-    foot.scale.set(.85, .65, 1.34);
+  const belly = paint(0xb87951);
+  const cream = paint(0xeac798);
+  const dark = paint(0x241917, .12, .28);
+  const spines = [paint(0x503126), paint(0x714530), paint(0xa67147)];
+  const sphere = new THREE.SphereGeometry(1, 14, 10);
+  const rounded = (material: THREE.Material, x: number, y: number, z: number, sx: number, sy: number, sz: number) =>
+    part(group, sphere, material, x, y, z).scale.set(sx, sy, sz);
+  rounded(belly, 0, .16, -.035, .19, .14, .227);
+  rounded(spines[0], 0, .207, -.075, .182, .158, .198);
+  rounded(cream, 0, .166, .118, .142, .114, .136);
+  rounded(cream, 0, .141, .207, .082, .062, .080);
+  rounded(dark, 0, .157, .274, .032, .025, .023);
+  for (const side of [-1, 1]) {
+    rounded(belly, side * .123, .242, .109, .038, .043, .023);
+    rounded(cream, side * .126, .244, .128, .022, .028, .010);
+    rounded(dark, side * .088, .190, .207, .018, .020, .018);
+    rounded(cream, side * .085, .198, .222, .006, .006, .005);
+    rounded(belly, side * .098, .041, .12, .050, .033, .061);
+    rounded(belly, side * .107, .038, -.128, .050, .032, .055);
   }
-  const spike = new THREE.ConeGeometry(.032, .141, 7);
+  const spike = new THREE.ConeGeometry(.046, .103, 7);
   const up = new THREE.Vector3(0, 1, 0);
-  for (const z of [-.166, -.09, -.014, .062]) {
-    for (const angle of [-1.15, -.57, 0, .57, 1.15]) {
-      const outward = new THREE.Vector3(Math.sin(angle), Math.cos(angle), z * 2.8).normalize();
-      const tip = part(group, spike, quill, outward.x * .154, .178 + outward.y * .147, z);
+  for (let row = 0; row < 4; row++) {
+    for (let column = -2; column <= 2; column++) {
+      const angle = column * .48 + (row % 2) * .15;
+      const z = .026 - row * .065;
+      const outward = new THREE.Vector3(Math.sin(angle), Math.cos(angle), -.55).normalize();
+      const tip = part(group, spike, spines[(row + column + 3) % spines.length],
+        outward.x * .169, .184 + outward.y * (.153 - row * .012), z);
       tip.quaternion.setFromUnitVectors(up, outward);
     }
   }

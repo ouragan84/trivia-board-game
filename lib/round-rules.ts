@@ -20,3 +20,9 @@ export function formatCoinChange(delta: number) {
 export function shoutCoins(count: number) {
   return count === 1 ? 3 : count === 2 ? 2 : count > 2 ? 1 : 0;
 }
+
+export type PartCredit = { playerId: string; parts: 1 | 2 };
+
+export function splitCoins(parts: 1 | 2, total: number) {
+  return total > 2 ? parts : parts + 1;
+}

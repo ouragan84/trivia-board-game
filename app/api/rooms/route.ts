@@ -205,11 +205,9 @@ export async function POST(request: NextRequest) {
       return error("These coin awards are unavailable.", 409);
     }
   } else if (action === "award-parts") {
-    const parts = "parts" in body ? body.parts : undefined;
-    if (!Array.isArray(parts) || parts.length !== 2) return error("Choose a winner for each part.", 400);
-    const [first, second] = parts;
-    if ((first !== null && typeof first !== "string") || (second !== null && typeof second !== "string")
-        || !awardParts(room, player, [first, second])) {
+    const credits = "credits" in body ? body.credits : undefined;
+    if (!Array.isArray(credits) || !credits.every((credit) => credit && typeof credit.playerId === "string" &&
+      (credit.parts === 1 || credit.parts === 2)) || !awardParts(room, player, credits)) {
       return error("These coin awards are unavailable.", 409);
     }
   } else if (action === "answer") {

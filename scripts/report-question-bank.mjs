@@ -71,6 +71,7 @@ try {
   const pickCards = formats.find(({ type }) => type === "quick-picks").cards;
   const tuneCards = formats.find(({ type }) => type === "name-that-tune").cards;
   const estimateCards = formats.find(({ type }) => type === "closest-to").cards;
+  const fillCards = questionPool("fill-blank", defaultSettings, new Set());
   const releaseYearCards = estimateCards.filter(({ id }) => id.startsWith("estimate-song-year-"));
   const withClueAudio = (cards) => idsOf(cards.filter(({ clueAudio }) => !!clueAudio?.url)).size;
   const withRevealArt = (cards) => idsOf(cards.filter(({ image }) => !!image?.url)).size;
@@ -93,14 +94,21 @@ try {
   const musicCatalog = readFileSync(join(dataPath, "host-song-catalog.csv"), "utf8").trim().split(/\r?\n/).slice(1);
   const subjectTable = table(["Collection", "Cards", "Source and method"], [
     ["Name the movie", countPrefix(pictureCards, "visual-movie-title-"), "TMDB backdrops and studio publicity stills with a plot or character hint."],
+    ["Movie & Director", pictureCards.filter(({ answerParts }) => answerParts?.[0].label === "Movie").length,
+      "Still-image clues with a plot or character hint and a verified director byline."],
     ["Name the TV show", countPrefix(pictureCards, "visual-tv-title-"), "TMDB backdrops with a premise or character clue."],
     ["Name the actor", countPrefix(pictureCards, "visual-actor-"), "Wikimedia Commons portraits paired with a role or career clue."],
     ["Name the game", countPrefix(pictureCards, "visual-game-title-"), "Publisher-supplied Steam and Nintendo screenshots."],
-    ["Identify the art", idsOf(pictureCards.filter(({ id }) => /^visual-(?:art[s]?-|painting-)/.test(id))).size, "Museum open-access collections and Wikimedia Commons, with era, place, artist, or story hints for harder clues."],
+    ["Identify the art", idsOf(pictureCards.filter(({ id }) => /^visual-(?:art[s]?-|painting-|paired-painting-)/.test(id))).size, "Museum open-access collections and Wikimedia Commons, with era, place, artist, or story hints for harder clues."],
+    ["Painting & Artist", pictureCards.filter(({ answerParts }) => answerParts?.[0].label === "Painting").length,
+      "Museum and Wikimedia Commons images paired with titles and artists."],
+    ["Guess the place", countPrefix(pictureCards, "visual-place-"),
+      "Landmark, city, and landscape photos licensed through Wikimedia Commons. Players guess the country or territory with a region hint."],
     ["Identify the object", countPrefix(pictureCards, "family-object-"), "Museum exports and open image datasets joined to a curated object list, then reviewed visually."],
     ["New science pictures", countPrefix(pictureCards, "curated-picture-science-"), "NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts."],
     ["New history pictures", countPrefix(pictureCards, "curated-picture-history-"), "NASA and Wikimedia Commons archive photos, portraits, and artifacts."],
-    ["Name That Tune", idsOf(tuneCards).size, "Recognizable song excerpts matched to track and artist, with album artwork on the reveal where available."],
+    ["Name That Tune", idsOf(tuneCards).size, "Recognizable song excerpts with two-part credits for the song and artist, and album artwork on the reveal where available."],
+    ["Fill in the Blank draft", idsOf(fillCards).size, "Hand-authored short-answer statements across all seven themes, pending the scoring and round timing rules."],
     ["Local Name That Tune clips", localTuneIds.size, "A private pack built from supplied audio files. Only available clips enter the draw."],
     ["Song release year", idsOf(releaseYearCards).size, "Closest To questions on the first release year of the credited recording. Each answer links to its release source."],
     ["Popular music Quick Picks", countPrefix(pickCards, "popular-music-"), "Curated artists and tracks with chart-matched watch pages and distractors from the catalog."],
@@ -123,9 +131,9 @@ try {
     subjects.map(([id, label]) => [name, label, idsOf(cards.filter((card) => card.id.startsWith(prefix + id + "-"))).size]),
   ));
   const pairedCards = playable.filter((card) => card.answerParts);
-  const partLabels = ["Painting", "Movie", "Game", "State", "Country"];
+  const partLabels = ["Painting", "Movie", "Game", "State", "Country", "Song"];
   const pairedTable = table(
-    ["Theme", "Painting & Artist", "Movie & Director", "Game & Studio", "State & Capital", "Country & Capital"],
+    ["Theme", "Painting & Artist", "Movie & Director", "Game & Studio", "State & Capital", "Country & Capital", "Song & Artist"],
     themes.filter(({ id }) => pairedCards.some((card) => card.theme === id)).map(({ id, name }) =>
       [name, ...partLabels.map((label) =>
         pairedCards.filter((card) => card.theme === id && card.answerParts[0].label === label).length)]),
@@ -136,6 +144,7 @@ try {
       .find(({ id }) => id === "original-song-dancing-queen")],
     ["Painting & Artist in Picture This", pictureCards.find((card) => card.answerParts)],
     ["Movie & Director", pairedCards.find((card) => card.answerParts[0].label === "Movie")],
+    ["Guess the place", pictureCards.find(({ id }) => id.startsWith("visual-place-"))],
     ["Game & Studio", pairedCards.find((card) => card.answerParts[0].label === "Game")],
     ["Country map", pictureCards.find((card) => card.id.startsWith("map-ne-") && !card.answerParts)],
     ["Country & Capital", pictureCards.find((card) => card.id === "map-ne-fra")],

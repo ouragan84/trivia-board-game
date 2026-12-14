@@ -1,7 +1,8 @@
 import { boardItems, itemLimit, type AuctionItem } from "./board-items";
 import type { PlayerView } from "./room-view";
 
-export const auctionBidMs = 5_000;
+export const auctionIntroMs = 20_000;
+export const auctionBidMs = 10_000;
 export const auctionClaimMs = 20_000;
 export const auctionResultMs = 2_600;
 
@@ -14,6 +15,7 @@ type AuctionLot = {
 };
 
 export type AuctionTurn = AuctionLot & (
+  | { stage: "auction-intro"; nextPrice: number }
   | { stage: "auction"; nextPrice: number; skipped: string[] }
   | { stage: "auction-claim" }
   | { stage: "auction-result"; sold: boolean }

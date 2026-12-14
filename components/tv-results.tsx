@@ -1,0 +1,64 @@
+"use client";
+
+import type { CSSProperties } from "react";
+import { defaultPlayerPawn } from "@/lib/player-pawns";
+import { rankedPlayers, type PlayerView, type TriviaTurn } from "@/lib/room-view";
+import { TrophyMark } from "./coin-payoff";
+import { useCopy } from "./language-controls";
+import { PawnMiniature } from "./pawn-miniature";
+
+export function RoundResults({ result, players, showGuesses, duelWinner }: {
+  result: Extract<TriviaTurn, { stage: "reveal" }>;
+  players: PlayerView[];
+  showGuesses: boolean;
+  duelWinner?: string;
+}) {
+  const t = useCopy();
+  const entries = players.flatMap((player) => {
+    const award = result.awards.find(({ playerId }) => playerId === player.id);
+    if (!showGuesses && !award) return [];
+    const guess = result.guesses?.find(({ playerId }) => playerId === player.id);
+    const change = result.coinChanges.find(({ playerId }) => playerId === player.id);
+    return [{ player, award, guess, coins: change ? change.after - change.before : 0 }];
+  });
+  if (!entries.length) return <p className="no-winner">{t("No winner this round")}</p>;
+  return <ul className="tv-responses" aria-label={t("Round results")}>
+    {entries.map(({ player, award, guess, coins }) => <li key={player.id}
+      data-winner={!!award || player.id === duelWinner} style={{ "--player-color": player.color } as CSSProperties}>
+      <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size="var(--result-pawn, 36px)" />
+      <div><strong>{player.name}</strong>{showGuesses && <span>{guess?.answer ?? t("No answer")}
+        {guess?.detail && <small> · {guess.detail === "exact" ? t("exact") : guess.detail}</small>}</span>}</div>
+      <b>{player.id === duelWinner ? t("Winner") : award && coins === 0 ? t("At cap") : `+${coins}`}</b>
+    </li>)}
+  </ul>;
+}
+
+export function WinnerPodium({ players, trophy }: { players: PlayerView[]; trophy?: string }) {
+  const t = useCopy();
+  const places = rankedPlayers(players);
+  const top = places.slice(0, 3);
+  const positions = top.length === 3 ? [top[1], top[0], top[2]] : top;
+  return <article className="question-overlay winner-podium" aria-label={t("Final standings")}>
+    <div className="podium-confetti" aria-hidden="true">{Array.from({ length: 32 }, (_, index) => <i key={index}
+      style={{ "--x": `${(index * 67 % 97) + 1}%`, "--delay": `${index % 9 * .14}s`,
+        "--spin": `${240 + (index % 7) * 85}deg`, "--paper": ["#ffcc72", "#f28573", "#8ad7a8", "#8ca9ed"][index % 4] } as CSSProperties} />)}</div>
+    <h2>{t(places.filter(({ rank }) => rank === 1).length > 1 ? "Game winners" : "Game winner")}</h2>
+    <ol className="podium-steps" style={{ "--podium-columns": positions.length } as CSSProperties}>
+      {positions.map(({ player, rank }) => <li key={player.id} data-rank={rank}
+        style={{ "--player-color": player.color } as CSSProperties}>
+        <div className="podium-dance">
+          <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size="100%" />
+        </div>
+        <div className="podium-block">
+          <b>#{rank}</b><strong>{player.name}</strong>
+          <span className="rank-trophies"><TrophyMark image={trophy} /> {t(player.trophies === 1 ? "{0} trophy" : "{0} trophies", player.trophies)}</span>
+          {places.some(({ player: other }) => other.id !== player.id && other.trophies === player.trophies) &&
+            <small>{t(player.coins === 1 ? "{0} coin" : "{0} coins", player.coins)}</small>}
+        </div>
+      </li>)}
+    </ol>
+    {places.length > 3 && <ol className="podium-others">{places.slice(3).map(({ player, rank }) => <li key={player.id}>
+      #{rank} · {player.name} · {t(player.trophies === 1 ? "{0} trophy" : "{0} trophies", player.trophies)}
+    </li>)}</ol>}
+  </article>;
+}

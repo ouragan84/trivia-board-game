@@ -1,6 +1,16 @@
 export type Language = "en" | "fr";
 
 const french: Record<string, string> = {
+  "Surprise auction!": "Enchère surprise !",
+  "Opening bid · {0}": "Mise de départ · {0}",
+  "Tap for one part, again for both, again to clear.": "Touchez une fois pour une réponse, deux fois pour les deux, puis une troisième fois pour effacer.",
+  "Game winner": "Victoire !",
+  "Game winners": "Victoire partagée !",
+  "No answer": "Pas de réponse",
+  "At cap": "Maximum atteint",
+  "exact": "exact",
+  "{0} trophy": "{0} trophée",
+  "{0} coin": "{0} pièce",
   "Language": "Langue",
   "TV language": "Langue de la télé",
   "Translate questions and answers": "Traduire les questions et les réponses",

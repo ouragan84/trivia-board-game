@@ -1,0 +1,713 @@
+[
+  {
+    "id": "fill-blank-film-oz",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Dorothy follows the yellow brick road to the _____ City.",
+    "answer": "Emerald",
+    "acceptedAnswers": [
+      "Emerald City"
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/630-the-wizard-of-oz"
+  },
+  {
+    "id": "fill-blank-film-nemo",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In Finding Nemo, Dory is a blue tang and Nemo is a _____.",
+    "answer": "clownfish",
+    "acceptedAnswers": [
+      "clown fish"
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/12-finding-nemo"
+  },
+  {
+    "id": "fill-blank-film-ghostbusters",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "The Ghostbusters store captured ghosts in a device called the Containment _____.",
+    "answer": "Unit",
+    "sourceUrl": "https://www.themoviedb.org/movie/620-ghostbusters"
+  },
+  {
+    "id": "fill-blank-film-back-future",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Doc Brown builds his time machine out of a _____ car.",
+    "answer": "DeLorean",
+    "acceptedAnswers": [
+      "DMC DeLorean",
+      "DMC-12",
+      "DMC 12"
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/105-back-to-the-future"
+  },
+  {
+    "id": "fill-blank-film-toy-story",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Buzz Lightyear’s catchphrase begins ‘To infinity and _____.’",
+    "answer": "beyond",
+    "sourceUrl": "https://www.themoviedb.org/movie/862-toy-story"
+  },
+  {
+    "id": "fill-blank-film-coco",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In Coco, Miguel’s family has banned _____, the very thing he wants to play.",
+    "answer": "music",
+    "sourceUrl": "https://www.themoviedb.org/movie/354912-coco"
+  },
+  {
+    "id": "fill-blank-film-paddington",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Paddington usually keeps a _____ sandwich under his hat.",
+    "answer": "marmalade",
+    "sourceUrl": "https://www.paddington.com/"
+  },
+  {
+    "id": "fill-blank-film-beauty-beast",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In Beauty and the Beast, the enchanted _____ loses petals as the spell runs out.",
+    "answer": "rose",
+    "sourceUrl": "https://www.themoviedb.org/movie/10020-beauty-and-the-beast"
+  },
+  {
+    "id": "fill-blank-film-totoro",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "The big, grinning creature that carries passengers in My Neighbor Totoro is the _____.",
+    "answer": "Catbus",
+    "acceptedAnswers": [
+      "Cat Bus"
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/8392"
+  },
+  {
+    "id": "fill-blank-film-monsters",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Mike and Sulley work for a company that collects children’s screams in Monsters, _____.",
+    "answer": "Inc.",
+    "acceptedAnswers": [
+      "Inc",
+      "Incorporated"
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/585"
+  },
+  {
+    "id": "fill-blank-games-mario-brother",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Mario’s brother wears green and is named _____.",
+    "answer": "Luigi",
+    "sourceUrl": "https://mario.nintendo.com/characters/"
+  },
+  {
+    "id": "fill-blank-games-pacman",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In Pac-Man, eating a _____ Pellet briefly lets Pac-Man chase the ghosts.",
+    "answer": "Power",
+    "acceptedAnswers": [
+      "energizer"
+    ],
+    "sourceUrl": "https://pacman.com/en/history/"
+  },
+  {
+    "id": "fill-blank-games-sonic",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Sonic drops his golden _____ when he gets hit.",
+    "answer": "rings",
+    "acceptedAnswers": [
+      "ring"
+    ],
+    "sourceUrl": "https://sonicthehedgehog.com/"
+  },
+  {
+    "id": "fill-blank-games-zelda",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "The three virtues of the Triforce are Power, Courage, and _____.",
+    "answer": "Wisdom",
+    "sourceUrl": "https://zelda.nintendo.com/about/"
+  },
+  {
+    "id": "fill-blank-games-minecraft",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In Minecraft, water touching a lava source block turns it into _____.",
+    "answer": "obsidian",
+    "sourceUrl": "https://minecraft.wiki/w/Obsidian"
+  },
+  {
+    "id": "fill-blank-games-pokemon",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Pikachu evolves into _____ when given a Thunder Stone.",
+    "answer": "Raichu",
+    "sourceUrl": "https://www.pokemon.com/us/pokedex/pikachu"
+  },
+  {
+    "id": "fill-blank-games-portal",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In Portal, the player character’s name is _____.",
+    "answer": "Chell",
+    "sourceUrl": "https://store.steampowered.com/app/400/Portal/"
+  },
+  {
+    "id": "fill-blank-games-chess",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In chess, a _____ moves in an L-shape and can jump over other pieces.",
+    "answer": "knight",
+    "acceptedAnswers": [
+      "horse"
+    ],
+    "sourceUrl": "https://handbook.fide.com/chapter/E012023"
+  },
+  {
+    "id": "fill-blank-games-tetris",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Every standard Tetris piece is built from _____ squares.",
+    "answer": "four",
+    "acceptedAnswers": [
+      "4"
+    ],
+    "sourceUrl": "https://tetris.com/about-us"
+  },
+  {
+    "id": "fill-blank-games-animal-crossing",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "The raccoon who runs the island business in Animal Crossing is Tom _____.",
+    "answer": "Nook",
+    "sourceUrl": "https://animalcrossing.nintendo.com/"
+  },
+  {
+    "id": "fill-blank-geography-nile",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "The _____ flows through Cairo before reaching the Mediterranean.",
+    "answer": "Nile",
+    "acceptedAnswers": [
+      "Nile River",
+      "River Nile"
+    ],
+    "sourceUrl": "https://www.britannica.com/place/Nile-River"
+  },
+  {
+    "id": "fill-blank-geography-andes",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "The _____ mountain range runs down the western side of South America.",
+    "answer": "Andes",
+    "acceptedAnswers": [
+      "Andes Mountains"
+    ],
+    "sourceUrl": "https://www.britannica.com/place/Andes-Mountains"
+  },
+  {
+    "id": "fill-blank-geography-pacific",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "The _____ is the largest ocean on Earth.",
+    "answer": "Pacific",
+    "acceptedAnswers": [
+      "Pacific Ocean"
+    ],
+    "sourceUrl": "https://oceanservice.noaa.gov/facts/biggestocean.html"
+  },
+  {
+    "id": "fill-blank-geography-thames",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "London’s Tower Bridge crosses the River _____.",
+    "answer": "Thames",
+    "acceptedAnswers": [
+      "River Thames",
+      "Thames River"
+    ],
+    "sourceUrl": "https://www.towerbridge.org.uk/"
+  },
+  {
+    "id": "fill-blank-geography-amazon",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "The city of Manaus is in the _____ rainforest.",
+    "answer": "Amazon",
+    "acceptedAnswers": [
+      "Amazonian",
+      "Amazon Rainforest"
+    ],
+    "sourceUrl": "https://www.britannica.com/place/Manaus"
+  },
+  {
+    "id": "fill-blank-geography-sahara",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "The _____ is the vast hot desert that stretches across North Africa.",
+    "answer": "Sahara",
+    "acceptedAnswers": [
+      "Sahara Desert"
+    ],
+    "sourceUrl": "https://www.britannica.com/place/Sahara-desert-Africa"
+  },
+  {
+    "id": "fill-blank-geography-ottawa",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Canada’s capital city is _____.",
+    "answer": "Ottawa",
+    "sourceUrl": "https://www.britannica.com/place/Ottawa"
+  },
+  {
+    "id": "fill-blank-geography-reykjavik",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Iceland’s capital city is _____.",
+    "answer": "Reykjavík",
+    "acceptedAnswers": [
+      "Reykjavik"
+    ],
+    "sourceUrl": "https://www.britannica.com/place/Reykjavik"
+  },
+  {
+    "id": "fill-blank-geography-danube",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "The _____ River divides Buda from Pest.",
+    "answer": "Danube",
+    "acceptedAnswers": [
+      "Danube River"
+    ],
+    "sourceUrl": "https://www.britannica.com/place/Budapest"
+  },
+  {
+    "id": "fill-blank-geography-africa-equator",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "The imaginary line at 0 degrees latitude is called the _____.",
+    "answer": "equator",
+    "sourceUrl": "https://www.britannica.com/place/Equator"
+  },
+  {
+    "id": "fill-blank-history-armstrong",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "The first person to walk on the Moon was Neil _____.",
+    "answer": "Armstrong",
+    "acceptedAnswers": [
+      "Neil Armstrong"
+    ],
+    "sourceUrl": "https://www.nasa.gov/mission/apollo-11/"
+  },
+  {
+    "id": "fill-blank-history-wall",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "In 1989, crowds gathered as the _____ Wall opened.",
+    "answer": "Berlin",
+    "acceptedAnswers": [
+      "Berlin Wall"
+    ],
+    "sourceUrl": "https://www.britannica.com/topic/Berlin-Wall"
+  },
+  {
+    "id": "fill-blank-history-titanic",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "The passenger ship Titanic struck an _____ on its first voyage.",
+    "answer": "iceberg",
+    "acceptedAnswers": [
+      "ice berg"
+    ],
+    "sourceUrl": "https://www.britannica.com/topic/Titanic"
+  },
+  {
+    "id": "fill-blank-history-gutenberg",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "The movable-type printing press in Europe is associated with Johannes _____.",
+    "answer": "Gutenberg",
+    "sourceUrl": "https://www.britannica.com/biography/Johannes-Gutenberg"
+  },
+  {
+    "id": "fill-blank-history-nightingale",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Florence _____ became known as the Lady with the Lamp.",
+    "answer": "Nightingale",
+    "acceptedAnswers": [
+      "Florence Nightingale"
+    ],
+    "sourceUrl": "https://www.britannica.com/biography/Florence-Nightingale"
+  },
+  {
+    "id": "fill-blank-history-bastille",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Bastille Day commemorates the storming of the _____ in 1789.",
+    "answer": "Bastille",
+    "sourceUrl": "https://www.britannica.com/topic/Bastille-Day"
+  },
+  {
+    "id": "fill-blank-history-tubman",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Harriet _____ helped guide people to freedom on the Underground Railroad.",
+    "answer": "Tubman",
+    "acceptedAnswers": [
+      "Harriet Tubman"
+    ],
+    "sourceUrl": "https://www.nps.gov/hatu/learn/historyculture/harriet-tubman.htm"
+  },
+  {
+    "id": "fill-blank-history-caesar",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "The Roman leader assassinated on the Ides of March was Julius _____.",
+    "answer": "Caesar",
+    "acceptedAnswers": [
+      "Julius Caesar"
+    ],
+    "sourceUrl": "https://www.britannica.com/biography/Julius-Caesar-Roman-ruler"
+  },
+  {
+    "id": "fill-blank-history-pompeii",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "The eruption of Mount _____ buried Pompeii in 79 CE.",
+    "answer": "Vesuvius",
+    "acceptedAnswers": [
+      "Mount Vesuvius"
+    ],
+    "sourceUrl": "https://www.britannica.com/place/Pompeii"
+  },
+  {
+    "id": "fill-blank-history-rossetta",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "The _____ Stone helped scholars decipher Egyptian hieroglyphs.",
+    "answer": "Rosetta",
+    "acceptedAnswers": [
+      "Rosetta Stone"
+    ],
+    "sourceUrl": "https://www.britishmuseum.org/collection/object/Y_EA24"
+  },
+  {
+    "id": "fill-blank-science-one-oxygen",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "A water molecule contains two hydrogen atoms and one _____ atom.",
+    "answer": "oxygen",
+    "acceptedAnswers": [
+      "O"
+    ],
+    "sourceUrl": "https://www.britannica.com/science/water"
+  },
+  {
+    "id": "fill-blank-science-gravity",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "The force that keeps you on the ground is _____.",
+    "answer": "gravity",
+    "acceptedAnswers": [
+      "gravitation"
+    ],
+    "sourceUrl": "https://science.nasa.gov/universe/gravity/"
+  },
+  {
+    "id": "fill-blank-science-mars",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Mars is nicknamed the _____ Planet.",
+    "answer": "Red",
+    "acceptedAnswers": [
+      "Red Planet"
+    ],
+    "sourceUrl": "https://science.nasa.gov/mars/facts/"
+  },
+  {
+    "id": "fill-blank-science-pollen",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Bees move _____ between flowers, helping plants reproduce.",
+    "answer": "pollen",
+    "sourceUrl": "https://www.fs.usda.gov/wildflowers/pollinators/"
+  },
+  {
+    "id": "fill-blank-science-blue-whale",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "The _____ whale is the largest animal alive today.",
+    "answer": "blue",
+    "acceptedAnswers": [
+      "blue whale"
+    ],
+    "sourceUrl": "https://www.fisheries.noaa.gov/species/blue-whale"
+  },
+  {
+    "id": "fill-blank-science-photosynthesis",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Plants make sugars from light through a process called _____.",
+    "answer": "photosynthesis",
+    "sourceUrl": "https://www.britannica.com/science/photosynthesis"
+  },
+  {
+    "id": "fill-blank-science-carbon-dioxide",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "The gas in most fizzy drinks is carbon _____.",
+    "answer": "dioxide",
+    "acceptedAnswers": [
+      "carbon dioxide",
+      "CO2",
+      "CO₂"
+    ],
+    "sourceUrl": "https://www.britannica.com/science/carbon-dioxide"
+  },
+  {
+    "id": "fill-blank-science-saturn",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "The planet famously surrounded by several bright rings is _____.",
+    "answer": "Saturn",
+    "sourceUrl": "https://science.nasa.gov/saturn/facts/"
+  },
+  {
+    "id": "fill-blank-science-bats",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "The only mammals capable of sustained powered flight are _____.",
+    "answer": "bats",
+    "acceptedAnswers": [
+      "bat"
+    ],
+    "sourceUrl": "https://www.britannica.com/animal/bat-mammal"
+  },
+  {
+    "id": "fill-blank-science-metamorphosis",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "A caterpillar becomes a butterfly through _____.",
+    "answer": "metamorphosis",
+    "sourceUrl": "https://www.britannica.com/science/metamorphosis"
+  },
+  {
+    "id": "fill-blank-arts-mona",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "The famous portrait of the Mona Lisa was painted by Leonardo da _____.",
+    "answer": "Vinci",
+    "acceptedAnswers": [
+      "Leonardo da Vinci",
+      "Da Vinci"
+    ],
+    "sourceUrl": "https://collections.louvre.fr/en/ark:/53355/cl010062370"
+  },
+  {
+    "id": "fill-blank-arts-starry",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Vincent van Gogh painted The _____ Night in 1889.",
+    "answer": "Starry",
+    "acceptedAnswers": [
+      "The Starry Night",
+      "Starry Night"
+    ],
+    "sourceUrl": "https://www.moma.org/collection/works/79802"
+  },
+  {
+    "id": "fill-blank-arts-fuji",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "The small mountain visible beyond Hokusai’s Great Wave is Mount _____.",
+    "answer": "Fuji",
+    "acceptedAnswers": [
+      "Mount Fuji"
+    ],
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/45434"
+  },
+  {
+    "id": "fill-blank-arts-othello",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "In Shakespeare’s Othello, the scheming ensign is named _____.",
+    "answer": "Iago",
+    "sourceUrl": "https://www.folger.edu/explore/shakespeares-works/othello/"
+  },
+  {
+    "id": "fill-blank-arts-gatsby",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "F. Scott Fitzgerald wrote The Great _____.",
+    "answer": "Gatsby",
+    "acceptedAnswers": [
+      "The Great Gatsby"
+    ],
+    "sourceUrl": "https://www.britannica.com/topic/The-Great-Gatsby"
+  },
+  {
+    "id": "fill-blank-arts-rabbit",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Beatrix Potter wrote The Tale of Peter _____.",
+    "answer": "Rabbit",
+    "acceptedAnswers": [
+      "Peter Rabbit"
+    ],
+    "sourceUrl": "https://www.peterrabbit.com/"
+  },
+  {
+    "id": "fill-blank-arts-wonderland",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Lewis Carroll sent Alice down a rabbit hole into _____.",
+    "answer": "Wonderland",
+    "sourceUrl": "https://www.britannica.com/topic/Alices-Adventures-in-Wonderland"
+  },
+  {
+    "id": "fill-blank-arts-hamlet",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Prince Hamlet is the prince of _____.",
+    "answer": "Denmark",
+    "sourceUrl": "https://www.folger.edu/explore/shakespeares-works/hamlet/"
+  },
+  {
+    "id": "fill-blank-arts-scrooge",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "The miser in A Christmas Carol is Ebenezer _____.",
+    "answer": "Scrooge",
+    "acceptedAnswers": [
+      "Ebenezer Scrooge"
+    ],
+    "sourceUrl": "https://www.britannica.com/topic/A-Christmas-Carol-novel"
+  },
+  {
+    "id": "fill-blank-arts-venus",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Botticelli’s goddess arrives on a shell in The Birth of _____.",
+    "answer": "Venus",
+    "acceptedAnswers": [
+      "The Birth of Venus"
+    ],
+    "sourceUrl": "https://www.uffizi.it/en/artworks/birth-of-venus"
+  },
+  {
+    "id": "fill-blank-music-beatles",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "John, Paul, George, and _____ were The Beatles.",
+    "answer": "Ringo",
+    "acceptedAnswers": [
+      "Ringo Starr",
+      "Richard Starkey"
+    ],
+    "sourceUrl": "https://www.thebeatles.com/"
+  },
+  {
+    "id": "fill-blank-music-queen",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Queen’s original lead singer was Freddie _____.",
+    "answer": "Mercury",
+    "acceptedAnswers": [
+      "Freddie Mercury"
+    ],
+    "sourceUrl": "https://www.queenonline.com/freddie_mercury"
+  },
+  {
+    "id": "fill-blank-music-vivaldi",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Vivaldi’s four seasonal violin concertos are collectively titled The Four _____.",
+    "answer": "Seasons",
+    "acceptedAnswers": [
+      "The Four Seasons",
+      "Four Seasons"
+    ],
+    "sourceUrl": "https://www.britannica.com/topic/The-Four-Seasons-by-Vivaldi"
+  },
+  {
+    "id": "fill-blank-music-harp",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "A concert grand harp is usually plucked with the player’s _____.",
+    "answer": "fingers",
+    "acceptedAnswers": [
+      "hands",
+      "fingertips"
+    ],
+    "sourceUrl": "https://www.britannica.com/art/harp"
+  },
+  {
+    "id": "fill-blank-music-paul",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Simon & Garfunkel were Paul Simon and Art _____.",
+    "answer": "Garfunkel",
+    "acceptedAnswers": [
+      "Art Garfunkel"
+    ],
+    "sourceUrl": "https://www.britannica.com/topic/Simon-and-Garfunkel"
+  },
+  {
+    "id": "fill-blank-music-clarinet",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "The clarinet’s mouthpiece uses a single _____.",
+    "answer": "reed",
+    "sourceUrl": "https://www.britannica.com/art/clarinet"
+  },
+  {
+    "id": "fill-blank-music-thriller",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "The album Thriller was released by Michael _____.",
+    "answer": "Jackson",
+    "acceptedAnswers": [
+      "Michael Jackson"
+    ],
+    "sourceUrl": "https://www.britannica.com/biography/Michael-Jackson"
+  },
+  {
+    "id": "fill-blank-music-pianoforte",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "The name piano is short for _____.",
+    "answer": "pianoforte",
+    "sourceUrl": "https://www.britannica.com/art/piano"
+  },
+  {
+    "id": "fill-blank-music-violin",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "A standard violin has _____ strings.",
+    "answer": "four",
+    "acceptedAnswers": [
+      "4"
+    ],
+    "sourceUrl": "https://www.britannica.com/art/violin"
+  },
+  {
+    "id": "fill-blank-music-elvis",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "The singer nicknamed the King of Rock and Roll was Elvis _____.",
+    "answer": "Presley",
+    "acceptedAnswers": [
+      "Elvis Presley"
+    ],
+    "sourceUrl": "https://www.britannica.com/biography/Elvis-Presley"
+  }
+]

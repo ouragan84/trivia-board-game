@@ -1,19 +1,19 @@
 # Question bank overview
 
-**7,240 unique playable cards** across 7 themes. The bundled question files contain 6,940 unique IDs. 175 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
+**7,491 unique playable cards** across 7 themes. The bundled question files contain 7,261 unique IDs. 245 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
 
 ## Playable questions by theme and format
 
 | Theme | Shout Out | Quick Picks | Picture This | Name That Tune | Closest To | Unique cards |
 | --- | --- | --- | --- | --- | --- | --- |
-| Film & TV | 809 | 644 | 318 | 0 | 14 | 1,727 |
+| Film & TV | 809 | 644 | 402 | 0 | 14 | 1,811 |
 | Video games | 262 | 422 | 164 | 0 | 16 | 818 |
-| Geography | 100 | 651 | 225 | 0 | 14 | 931 |
+| Geography | 100 | 651 | 359 | 0 | 14 | 1,065 |
 | History | 102 | 642 | 87 | 0 | 14 | 784 |
 | Science & nature | 103 | 643 | 135 | 0 | 23 | 847 |
-| Arts & culture | 161 | 654 | 301 | 0 | 15 | 1,065 |
+| Arts & culture | 161 | 654 | 334 | 0 | 15 | 1,098 |
 | Music | 221 | 310 | 0 | 499 | 38 | 1,068 |
-| **All themes** | 1,758 | 3,966 | 1,230 | 499 | 134 | 7,240 |
+| **All themes** | 1,758 | 3,966 | 1,481 | 499 | 134 | 7,491 |
 
 Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.
 
@@ -24,14 +24,18 @@ Picture This includes still images and clips. Name That Tune counts 475 Deezer l
 | Collection | Cards | Source and method |
 | --- | --- | --- |
 | Name the movie | 138 | TMDB backdrops and studio publicity stills with a plot or character hint. |
+| Movie & Director | 84 | Still-image clues with a plot or character hint and a verified director byline. |
 | Name the TV show | 105 | TMDB backdrops with a premise or character clue. |
 | Name the actor | 61 | Wikimedia Commons portraits paired with a role or career clue. |
 | Name the game | 145 | Publisher-supplied Steam and Nintendo screenshots. |
-| Identify the art | 169 | Museum open-access collections and Wikimedia Commons, with era, place, artist, or story hints for harder clues. |
+| Identify the art | 202 | Museum open-access collections and Wikimedia Commons, with era, place, artist, or story hints for harder clues. |
+| Painting & Artist | 63 | Museum and Wikimedia Commons images paired with titles and artists. |
+| Guess the place | 134 | Landmark, city, and landscape photos licensed through Wikimedia Commons. Players guess the country or territory with a region hint. |
 | Identify the object | 267 | Museum exports and open image datasets joined to a curated object list, then reviewed visually. |
 | New science pictures | 29 | NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts. |
 | New history pictures | 28 | NASA and Wikimedia Commons archive photos, portraits, and artifacts. |
-| Name That Tune | 499 | Recognizable song excerpts matched to track and artist, with album artwork on the reveal where available. |
+| Name That Tune | 499 | Recognizable song excerpts with two-part credits for the song and artist, and album artwork on the reveal where available. |
+| Fill in the Blank draft | 70 | Hand-authored short-answer statements across all seven themes, pending the scoring and round timing rules. |
 | Local Name That Tune clips | 0 | A private pack built from supplied audio files. Only available clips enter the draw. |
 | Song release year | 22 | Closest To questions on the first release year of the credited recording. Each answer links to its release source. |
 | Popular music Quick Picks | 310 | Curated artists and tracks with chart-matched watch pages and distractors from the catalog. |
@@ -82,23 +86,24 @@ Object photos come from open collection and image datasets. The spoken questions
 
 ## Two-part questions
 
-| Theme | Painting & Artist | Movie & Director | Game & Studio | State & Capital | Country & Capital |
-| --- | --- | --- | --- | --- | --- |
-| Film & TV | 0 | 14 | 0 | 0 | 0 |
-| Video games | 0 | 0 | 14 | 0 | 0 |
-| Geography | 0 | 0 | 0 | 50 | 51 |
-| Arts & culture | 30 | 0 | 0 | 0 | 0 |
+| Theme | Painting & Artist | Movie & Director | Game & Studio | State & Capital | Country & Capital | Song & Artist |
+| --- | --- | --- | --- | --- | --- | --- |
+| Film & TV | 0 | 98 | 0 | 0 | 0 | 0 |
+| Video games | 0 | 0 | 14 | 0 | 0 | 0 |
+| Geography | 0 | 0 | 0 | 50 | 51 | 0 |
+| Arts & culture | 63 | 0 | 0 | 0 | 0 | 0 |
+| Music | 0 | 0 | 0 | 0 | 0 | 499 |
 
 ## Difficulty by theme
 
 | Theme | Easy | Medium | Hard |
 | --- | --- | --- | --- |
-| Film & TV | 782 | 919 | 35 |
+| Film & TV | 849 | 936 | 35 |
 | Video games | 257 | 512 | 60 |
-| Geography | 127 | 729 | 86 |
+| Geography | 127 | 863 | 86 |
 | History | 54 | 695 | 50 |
 | Science & nature | 90 | 715 | 48 |
-| Arts & culture | 217 | 773 | 87 |
+| Arts & culture | 223 | 790 | 97 |
 | Music | 354 | 711 | 3 |
 
 Difficulty labels are retained for editorial review. The game draws across the whole bank. OpenTriviaQA has no source difficulty ratings, so the importer labels those cards Medium.
@@ -187,13 +192,12 @@ Difficulty labels are retained for editorial review. The game draws across the w
     "credit": "Coolio featuring L.V. · Audius",
     "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363"
   },
-  "prompt": "Name Coolio’s hit that sampled Stevie Wonder’s Pastime Paradise.",
-  "answer": "Gangsta's Paradise",
+  "prompt": "Name the song and the artist. Either answer counts.",
+  "answer": "Gangsta's Paradise · Coolio featuring L.V.",
   "acceptedAnswers": [
     "Gangsta Paradise",
     "Gangstas Paradise"
   ],
-  "explanation": "Gangsta's Paradise · Coolio featuring L.V.",
   "sourceUrl": "https://audius.co/Coolio/gangstas-paradise-219363",
   "clueAudio": {
     "url": "https://api.audius.co/v1/tracks/zKQNP/stream",
@@ -203,7 +207,24 @@ Difficulty labels are retained for editorial review. The game draws across the w
     "startSeconds": 5,
     "clipSeconds": 22,
     "recording": true
-  }
+  },
+  "answerParts": [
+    {
+      "label": "Song",
+      "answer": "Gangsta's Paradise",
+      "acceptedAnswers": [
+        "Gangsta Paradise",
+        "Gangstas Paradise"
+      ]
+    },
+    {
+      "label": "Artist",
+      "answer": "Coolio featuring L.V.",
+      "acceptedAnswers": [
+        "Coolio"
+      ]
+    }
+  ]
 }
 ```
 
@@ -298,6 +319,27 @@ Difficulty labels are retained for editorial review. The game draws across the w
     }
   ],
   "sourceUrl": "https://movies.disney.com/ratatouille"
+}
+```
+
+### Guess the place
+
+```json
+{
+  "id": "visual-place-great-pyramid-of-giza",
+  "theme": "geography",
+  "difficulty": "medium",
+  "prompt": "Guess the place. Which country or territory in North Africa is shown?",
+  "answer": "Egypt",
+  "explanation": "The photo shows Great Pyramid of Giza in Giza.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+  "clueImage": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/960px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+    "alt": "Photograph of the mystery location.",
+    "credit": "Douwe C. van der Zee · Wikimedia Commons · CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGreat_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+  }
 }
 ```
 
@@ -461,12 +503,16 @@ Difficulty labels are retained for editorial review. The game draws across the w
 | File | Rows on disk |
 | --- | --- |
 | [estimate-questions.json](estimate-questions.json) | 134 |
+| [fill-blank-questions.json](fill-blank-questions.json) | 70 |
+| [filmmaker-questions.json](filmmaker-questions.json) | 84 |
 | [map-questions.json](map-questions.json) | 175 |
 | [media-questions.json](media-questions.json) | 987 |
 | [object-questions.json](object-questions.json) | 267 |
 | [open-trivia-db.json](open-trivia-db.json) | 660 |
 | [open-trivia-qa.json](open-trivia-qa.json) | 2,996 |
 | [original-questions.json](original-questions.json) | 1,412 |
+| [paintings-questions.json](paintings-questions.json) | 33 |
+| [place-photo-questions.json](place-photo-questions.json) | 134 |
 | [popular-music-questions.json](popular-music-questions.json) | 310 |
 | [spoken-questions.json](spoken-questions.json) | 346 |
 

@@ -1,0 +1,2203 @@
+[
+  {
+    "id": "visual-place-great-pyramid-of-giza",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North Africa is shown?",
+    "answer": "Egypt",
+    "explanation": "The photo shows Great Pyramid of Giza in Giza.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/960px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Douwe C. van der Zee · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGreat_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+    }
+  },
+  {
+    "id": "visual-place-abu-simbel",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North Africa is shown?",
+    "answer": "Egypt",
+    "explanation": "The photo shows Abu Simbel in Abu Simbel.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Abu_Simbel",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg/960px-Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "youssef_alam · Wikimedia Commons · CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARamsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg"
+    }
+  },
+  {
+    "id": "visual-place-ait-benhaddou",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North Africa is shown?",
+    "answer": "Morocco",
+    "explanation": "The photo shows Ait Benhaddou in near Ouarzazate.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ait_Benhaddou",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ksar_A%C3%AFt_Benhaddou%2C_Marocco_%28%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93%29.jpg/960px-Ksar_A%C3%AFt_Benhaddou%2C_Marocco_%28%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Petar Milošević · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKsar_A%C3%AFt_Benhaddou%2C_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg"
+    }
+  },
+  {
+    "id": "visual-place-djemila",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North Africa is shown?",
+    "answer": "Algeria",
+    "explanation": "The photo shows Djémila in Djémila.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dj%C3%A9mila",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Roman_Ruins_of_Djemila_in_S%C3%A9tif%2C_Algeria.jpg/960px-Roman_Ruins_of_Djemila_in_S%C3%A9tif%2C_Algeria.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Alioueche Mokhtar · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARoman_Ruins_of_Djemila_in_S%C3%A9tif%2C_Algeria.jpg"
+    }
+  },
+  {
+    "id": "visual-place-leptis-magna",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North Africa is shown?",
+    "answer": "Libya",
+    "explanation": "The photo shows Leptis Magna in near Khoms.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leptis_Magna",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Leptis_Magna_%2829%29_%288288918733%29.jpg/960px-Leptis_Magna_%2829%29_%288288918733%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "joepyrek from Richmond, Va, USA · Wikimedia Commons · CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALeptis_Magna_(29)_(8288918733).jpg"
+    }
+  },
+  {
+    "id": "visual-place-amphitheatre-of-el-jem",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North Africa is shown?",
+    "answer": "Tunisia",
+    "explanation": "The photo shows Amphitheatre of El Jem in El Jem.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Amphitheatre_of_El_Jem",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/The_Amphitheatre_of_El_Jem%2C_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis%2C_the_estimated_capacity_is_35%2C000%2C_Tunisia_-_52717762494.jpg/960px-The_Amphitheatre_of_El_Jem%2C_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis%2C_the_estimated_capacity_is_35%2C000%2C_Tunisia_-_52717762494.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Carole Raddato · Wikimedia Commons · CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Amphitheatre_of_El_Jem%2C_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis%2C_the_estimated_capacity_is_35%2C000%2C_Tunisia_-_52717762494.jpg"
+    }
+  },
+  {
+    "id": "visual-place-ngorongoro-conservation-area",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Africa is shown?",
+    "answer": "Tanzania",
+    "explanation": "The photo shows Ngorongoro Conservation Area in Ngorongoro.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ngorongoro-1001-2.jpg/960px-Ngorongoro-1001-2.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Grahampurse · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANgorongoro-1001-2.jpg"
+    }
+  },
+  {
+    "id": "visual-place-mount-kenya",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Africa is shown?",
+    "answer": "Kenya",
+    "explanation": "The photo shows Mount Kenya in central Kenya.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Kenya",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/MtKenya.jpg/960px-MtKenya.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Don Elvis Muraya · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMtKenya.jpg"
+    }
+  },
+  {
+    "id": "visual-place-lamu-old-town",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Africa is shown?",
+    "answer": "Kenya",
+    "explanation": "The photo shows Lamu Old Town in Lamu Island.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lamu_Old_Town",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Lamu_Old_Town.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Almaddy2022 · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALamu_Old_Town.jpg"
+    }
+  },
+  {
+    "id": "visual-place-rock-hewn-churches-lalibela",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Horn of Africa is shown?",
+    "answer": "Ethiopia",
+    "explanation": "The photo shows Rock-Hewn Churches, Lalibela in Lalibela.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rock-Hewn_Churches%2C_Lalibela",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lalibela%2C_san_giorgio%2C_esterno_24.jpg/960px-Lalibela%2C_san_giorgio%2C_esterno_24.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Sailko · Wikimedia Commons · CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALalibela%2C_san_giorgio%2C_esterno_24.jpg"
+    }
+  },
+  {
+    "id": "visual-place-table-mountain",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in southern Africa is shown?",
+    "answer": "South Africa",
+    "explanation": "The photo shows Table Mountain in Cape Town.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Table_Mountain",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/960px-Table_Mountain_DanieVDM.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Danie van der Merwe from Cape Town, South Africa · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATable_Mountain_DanieVDM.jpg"
+    }
+  },
+  {
+    "id": "visual-place-blyde-river-canyon",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in southern Africa is shown?",
+    "answer": "South Africa",
+    "explanation": "The photo shows Blyde River Canyon in Mpumalanga.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blyde_River_Canyon",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/20131119_162543b.jpg/960px-20131119_162543b.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Claudirene · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A20131119_162543b.jpg"
+    }
+  },
+  {
+    "id": "visual-place-fish-river-canyon",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in southern Africa is shown?",
+    "answer": "Namibia",
+    "explanation": "The photo shows Fish River Canyon in the far south.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fish_River_Canyon",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Fish_River_Canyon_from_Main_View_Point.jpg/960px-Fish_River_Canyon_from_Main_View_Point.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "RudiBosbouer · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFish_River_Canyon_from_Main_View_Point.jpg"
+    }
+  },
+  {
+    "id": "visual-place-avenue-of-the-baobabs",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Indian Ocean is shown?",
+    "answer": "Madagascar",
+    "explanation": "The photo shows Avenue of the Baobabs in near Morondava.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Avenue_of_the_Baobabs",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Adansonia_grandidieri_Pat_Hooper.jpg/960px-Adansonia_grandidieri_Pat_Hooper.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Pat Hooper from Chicago, IL, USA · Wikimedia Commons · CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAdansonia_grandidieri_Pat_Hooper.jpg"
+    }
+  },
+  {
+    "id": "visual-place-tsingy-de-bemaraha-national-park",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Indian Ocean is shown?",
+    "answer": "Madagascar",
+    "explanation": "The photo shows Tsingy de Bemaraha National Park in western Madagascar.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tsingy_de_Bemaraha_National_Park",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tsingy_de_Bemaraha.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "My father (who approves of its use) · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATsingy_de_Bemaraha.jpg"
+    }
+  },
+  {
+    "id": "visual-place-great-zimbabwe",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in southern Africa is shown?",
+    "answer": "Zimbabwe",
+    "explanation": "The photo shows Great Zimbabwe in near Masvingo.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Conical_Tower_-_Great_Enclosure_III_%2833736918448%29.jpg/960px-Conical_Tower_-_Great_Enclosure_III_%2833736918448%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Andrew Moore from Johannesburg, South Africa · Wikimedia Commons · CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AConical_Tower_-_Great_Enclosure_III_(33736918448).jpg"
+    }
+  },
+  {
+    "id": "visual-place-great-mosque-of-djenne",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in West Africa is shown?",
+    "answer": "Mali",
+    "explanation": "The photo shows Great Mosque of Djenné in Djenné.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Djenne_great_mud_mosque.jpg/960px-Djenne_great_mud_mosque.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Ruud Zwart · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADjenne_great_mud_mosque.jpg"
+    }
+  },
+  {
+    "id": "visual-place-goree",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in West Africa is shown?",
+    "answer": "Senegal",
+    "explanation": "The photo shows Gorée in off the coast of Dakar.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gor%C3%A9e",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ile-de-goree.jpg/960px-Ile-de-goree.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Gregor Rom · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIle-de-goree.jpg"
+    }
+  },
+  {
+    "id": "visual-place-cape-coast-castle",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in West Africa is shown?",
+    "answer": "Ghana",
+    "explanation": "The photo shows Cape Coast Castle in Cape Coast.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_Coast_Castle",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cape_Coast_Castle%2C_Cape_Coast%2C_Ghana.JPG/960px-Cape_Coast_Castle%2C_Cape_Coast%2C_Ghana.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Rjruiziii · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACape_Coast_Castle%2C_Cape_Coast%2C_Ghana.JPG"
+    }
+  },
+  {
+    "id": "visual-place-zuma-rock",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in West Africa is shown?",
+    "answer": "Nigeria",
+    "explanation": "The photo shows Zuma Rock in near Abuja.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zuma_Rock",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Zuma_Rock.jpg/960px-Zuma_Rock.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Jeff Attaway · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AZuma_Rock.jpg"
+    }
+  },
+  {
+    "id": "visual-place-pico-cao-grande",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Gulf of Guinea is shown?",
+    "answer": "São Tomé and Príncipe",
+    "acceptedAnswers": [
+      "Sao Tome and Principe"
+    ],
+    "explanation": "The photo shows Pico Cão Grande in São Tomé island.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pico_C%C3%A3o_Grande",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pico_C%C3%A3o_Grande.jpg/960px-Pico_C%C3%A3o_Grande.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Philippe Bourachot · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APico_C%C3%A3o_Grande.jpg"
+    }
+  },
+  {
+    "id": "visual-place-petra",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Middle East is shown?",
+    "answer": "Jordan",
+    "explanation": "The photo shows Petra in near Wadi Musa.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Petra",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/960px-Al_Deir_Petra.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Azurfrog · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAl_Deir_Petra.JPG"
+    }
+  },
+  {
+    "id": "visual-place-wadi-rum",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Middle East is shown?",
+    "answer": "Jordan",
+    "explanation": "The photo shows Wadi Rum in southern Jordan.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wadi_Rum",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mountain_in_Wadi_Rum%2C_Jordan.jpg/960px-Mountain_in_Wadi_Rum%2C_Jordan.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Daniel Case · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMountain_in_Wadi_Rum%2C_Jordan.jpg"
+    }
+  },
+  {
+    "id": "visual-place-burj-khalifa",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Arabian Peninsula is shown?",
+    "answer": "United Arab Emirates",
+    "acceptedAnswers": [
+      "UAE"
+    ],
+    "explanation": "The photo shows Burj Khalifa in Dubai.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/960px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "imran shahabuddin · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABurj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg"
+    }
+  },
+  {
+    "id": "visual-place-muttrah",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Arabian Peninsula is shown?",
+    "answer": "Oman",
+    "explanation": "The photo shows Muttrah in Muscat.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Muttrah",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Aerial_view_of_the_coastline_of_Muttrah.jpg/960px-Aerial_view_of_the_coastline_of_Muttrah.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Izeberg007 · Wikimedia Commons · CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAerial_view_of_the_coastline_of_Muttrah.jpg"
+    }
+  },
+  {
+    "id": "visual-place-al-zubarah-fort",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Arabian Peninsula is shown?",
+    "answer": "Qatar",
+    "explanation": "The photo shows Al Zubarah Fort in Al Zubarah.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Al_Zubarah_Fort",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Zubara_Fort.jpg/960px-Zubara_Fort.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Rafeek Qatar · Wikimedia Commons · CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AZubara_Fort.jpg"
+    }
+  },
+  {
+    "id": "visual-place-baalbek",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Middle East is shown?",
+    "answer": "Lebanon",
+    "explanation": "The photo shows Baalbek in Baalbek.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baalbek",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Temple_of_Bacchus%2C_Baalbek%2C_Lebanon_%2849890013476%29.jpg/960px-Temple_of_Bacchus%2C_Baalbek%2C_Lebanon_%2849890013476%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Lodo from Moscow, Russia · Wikimedia Commons · CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATemple_of_Bacchus%2C_Baalbek%2C_Lebanon_(49890013476).jpg"
+    }
+  },
+  {
+    "id": "visual-place-persepolis",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in West Asia is shown?",
+    "answer": "Iran",
+    "explanation": "The photo shows Persepolis in near Shiraz.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Persepolis",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2018-09-21_Iran%2C_Persepolis%2C_Tachara_%28from_the_southeast%29.jpg/960px-2018-09-21_Iran%2C_Persepolis%2C_Tachara_%28from_the_southeast%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Laurens R. Krol · Wikimedia Commons · CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2018-09-21_Iran%2C_Persepolis%2C_Tachara_(from_the_southeast).jpg"
+    }
+  },
+  {
+    "id": "visual-place-naqsh-e-jahan-square",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in West Asia is shown?",
+    "answer": "Iran",
+    "explanation": "The photo shows Naqsh-e Jahan Square in Isfahan.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naqsh-e_Jahan_Square",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Naqsh-i_Jahan_Square%2C_Jan._2018.jpg/960px-Naqsh-i_Jahan_Square%2C_Jan._2018.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "احمد جمالی مقدم · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANaqsh-i_Jahan_Square%2C_Jan._2018.jpg"
+    }
+  },
+  {
+    "id": "visual-place-registan",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Asia is shown?",
+    "answer": "Uzbekistan",
+    "explanation": "The photo shows Registan in Samarkand.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Registan",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/RegistanSquare_Samarkand.jpg/960px-RegistanSquare_Samarkand.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Registan_-_Gusjer.jpg: Gustavo Jeronimo from Aranjuez, Spain derivative work: MrPanyGoff · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARegistanSquare_Samarkand.jpg"
+    }
+  },
+  {
+    "id": "visual-place-itchan-kala",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Asia is shown?",
+    "answer": "Uzbekistan",
+    "explanation": "The photo shows Itchan Kala in Khiva.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Itchan_Kala",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Islam_Khodja_Madrasa_01.jpg/960px-Islam_Khodja_Madrasa_01.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Bgag · Wikimedia Commons · CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIslam_Khodja_Madrasa_01.jpg"
+    }
+  },
+  {
+    "id": "visual-place-charyn-canyon",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Asia is shown?",
+    "answer": "Kazakhstan",
+    "explanation": "The photo shows Charyn Canyon in near Almaty.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charyn_Canyon",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Charyn_Canyon%2C_Kazakhstan_03.jpg/960px-Charyn_Canyon%2C_Kazakhstan_03.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Bgag · Wikimedia Commons · CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACharyn_Canyon%2C_Kazakhstan_03.jpg"
+    }
+  },
+  {
+    "id": "visual-place-badshahi-mosque",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "Pakistan",
+    "explanation": "The photo shows Badshahi Mosque in Lahore.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Badshahi_Mosque",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Badshahi_Mosque_front_picture.jpg/960px-Badshahi_Mosque_front_picture.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Romero Maia · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABadshahi_Mosque_front_picture.jpg"
+    }
+  },
+  {
+    "id": "visual-place-baltit-fort",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "Pakistan",
+    "explanation": "The photo shows Baltit Fort in Hunza.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baltit_Fort",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Baltit_fort%2C_Hunza_Valley.jpg/960px-Baltit_fort%2C_Hunza_Valley.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "MuhammadUsama25 · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABaltit_fort%2C_Hunza_Valley.jpg"
+    }
+  },
+  {
+    "id": "visual-place-taj-mahal",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "India",
+    "explanation": "The photo shows Taj Mahal in Agra.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/960px-Taj_Mahal_%28Edited%29.jpeg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "This file is not in the public domain. Therefore you are requested to use the following next to the image if you reuse this file: © Yann Forget / Wikimedia Commons · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATaj_Mahal_(Edited).jpeg"
+    }
+  },
+  {
+    "id": "visual-place-hawa-mahal",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "India",
+    "explanation": "The photo shows Hawa Mahal in Jaipur.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hawa_Mahal",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/960px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Chainwit. · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEast_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg"
+    }
+  },
+  {
+    "id": "visual-place-meenakshi-temple",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "India",
+    "explanation": "The photo shows Meenakshi Temple in Madurai.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg/960px-An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "எஸ்ஸார் · Wikimedia Commons · CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAn_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg"
+    }
+  },
+  {
+    "id": "visual-place-sigiriya",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "Sri Lanka",
+    "explanation": "The photo shows Sigiriya in central Sri Lanka.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sigiriya",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sigiriya_%28141688197%29.jpeg/960px-Sigiriya_%28141688197%29.jpeg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Wrobell · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASigiriya_(141688197).jpeg"
+    }
+  },
+  {
+    "id": "visual-place-galle-fort",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "Sri Lanka",
+    "explanation": "The photo shows Galle Fort in Galle.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Galle_Fort",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Galle_Fort.jpg/960px-Galle_Fort.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Rovin Shanila · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGalle_Fort.jpg"
+    }
+  },
+  {
+    "id": "visual-place-boudhanath",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "Nepal",
+    "explanation": "The photo shows Boudhanath in Kathmandu.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Boudhanath",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Boudhanath_Stupa_%E2%80%93_A_Sacred_Buddhist_Monument_of_Kathmandu%2C_Nepal.jpg/960px-Boudhanath_Stupa_%E2%80%93_A_Sacred_Buddhist_Monument_of_Kathmandu%2C_Nepal.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Sunuwargr · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABoudhanath_Stupa_%E2%80%93_A_Sacred_Buddhist_Monument_of_Kathmandu%2C_Nepal.jpg"
+    }
+  },
+  {
+    "id": "visual-place-paro-taktsang",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "Bhutan",
+    "explanation": "The photo shows Paro Taktsang in the Paro Valley.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paro_Taktsang",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/960px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Original: Nina R from Africa Derivative work: UnpetitproleX · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AParo_Taktsang%2C_Bhutan_(edited).jpg"
+    }
+  },
+  {
+    "id": "visual-place-sixty-dome-mosque",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South Asia is shown?",
+    "answer": "Bangladesh",
+    "explanation": "The photo shows Sixty Dome Mosque in Bagerhat.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sixty_Dome_Mosque",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sixty_Dome_Mosque%2CBagerhat.jpg/960px-Sixty_Dome_Mosque%2CBagerhat.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "মোয়ায মাহমুদ · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASixty_Dome_Mosque%2CBagerhat.jpg"
+    }
+  },
+  {
+    "id": "visual-place-great-wall-of-china",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Asia is shown?",
+    "answer": "China",
+    "explanation": "The photo shows Great Wall of China in northern China.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Severin.stalder · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+    }
+  },
+  {
+    "id": "visual-place-zhangjiajie-national-forest-park",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Asia is shown?",
+    "answer": "China",
+    "explanation": "The photo shows Zhangjiajie National Forest Park in Hunan.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/960px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "chensiyuan · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+    }
+  },
+  {
+    "id": "visual-place-potala-palace",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Asia is shown?",
+    "answer": "China",
+    "explanation": "The photo shows Potala Palace in Lhasa, Tibet.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Potala_Palace",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Potala.jpg/960px-Potala.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "I, Ondřej Žváček · Wikimedia Commons · CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APotala.jpg"
+    }
+  },
+  {
+    "id": "visual-place-jigokudani-monkey-park",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Asia is shown?",
+    "answer": "Japan",
+    "explanation": "The photo shows Jigokudani Monkey Park in Nagano Prefecture.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jigokudani_Monkey_Park",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Jigokudani_Hotspring_Gorakuen.JPG/960px-Jigokudani_Hotspring_Gorakuen.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "User: (WT-shared) NY066 at wts wikivoyage · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJigokudani_Hotspring_Gorakuen.JPG"
+    }
+  },
+  {
+    "id": "visual-place-mount-fuji",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Asia is shown?",
+    "answer": "Japan",
+    "explanation": "The photo shows Mount Fuji in Honshu.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Fuji",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Suicasmo · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AView_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+    }
+  },
+  {
+    "id": "visual-place-kinkaku-ji",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Asia is shown?",
+    "answer": "Japan",
+    "explanation": "The photo shows Kinkaku-ji in Kyoto.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kinkaku-ji",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg/960px-Golden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Nacaru · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGolden_Pavilion_Kinkaku-ji_water_mirror_2024.jpg"
+    }
+  },
+  {
+    "id": "visual-place-seongsan-ilchulbong",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Asia is shown?",
+    "answer": "South Korea",
+    "acceptedAnswers": [
+      "Republic of Korea"
+    ],
+    "explanation": "The photo shows Seongsan Ilchulbong in Jeju Island.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Seongsan_Ilchulbong",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Seongsan_Ilchulbong_from_the_air.jpg/960px-Seongsan_Ilchulbong_from_the_air.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Korea.net / Korean Culture and Information Service (Photographer name) · Wikimedia Commons · CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASeongsan_Ilchulbong_from_the_air.jpg"
+    }
+  },
+  {
+    "id": "visual-place-genghis-khan-equestrian-statue",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in East Asia is shown?",
+    "answer": "Mongolia",
+    "explanation": "The photo shows Genghis Khan Equestrian Statue in near Ulaanbaatar.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Genghis_Khan_Equestrian_Statue",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Genghis_Khan_Equestrian_Statue%2C_photo_by_Vaiz_Ha.jpg/960px-Genghis_Khan_Equestrian_Statue%2C_photo_by_Vaiz_Ha.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Vaiz Ha · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGenghis_Khan_Equestrian_Statue%2C_photo_by_Vaiz_Ha.jpg"
+    }
+  },
+  {
+    "id": "visual-place-angkor-wat",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Cambodia",
+    "explanation": "The photo shows Angkor Wat in near Siem Reap.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Bjørn Christian Tørrissen · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAngkor_Wat.jpg"
+    }
+  },
+  {
+    "id": "visual-place-bagan",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Myanmar",
+    "acceptedAnswers": [
+      "Burma"
+    ],
+    "explanation": "The photo shows Bagan in central Myanmar.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bagan",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bagan%2C_Burma.jpg/960px-Bagan%2C_Burma.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Corto Maltese 1999 · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABagan%2C_Burma.jpg"
+    }
+  },
+  {
+    "id": "visual-place-ha-long-bay",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Vietnam",
+    "explanation": "The photo shows Ha Long Bay in Quảng Ninh.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ha_Long_Bay",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/960px-Ha_Long_Bay_in_2019.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Taewangkorea · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHa_Long_Bay_in_2019.jpg"
+    }
+  },
+  {
+    "id": "visual-place-wat-arun",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Thailand",
+    "explanation": "The photo shows Wat Arun in Bangkok.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wat_Arun",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Mastertongapollo · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg"
+    }
+  },
+  {
+    "id": "visual-place-pha-that-luang",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Laos",
+    "explanation": "The photo shows Pha That Luang in Vientiane.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pha_That_Luang",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Coalfruit1012 · Wikimedia Commons · CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APha_That_Luang%2C_July_2023.jpg"
+    }
+  },
+  {
+    "id": "visual-place-borobudur",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Indonesia",
+    "explanation": "The photo shows Borobudur in Central Java.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Borobudur",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pradaksina.jpg/960px-Pradaksina.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Heri nugroho · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APradaksina.jpg"
+    }
+  },
+  {
+    "id": "visual-place-prambanan",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Indonesia",
+    "explanation": "The photo shows Prambanan in near Yogyakarta.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prambanan",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Yogyakarta_Indonesia_Prambanan-temple-complex-02.jpg/960px-Yogyakarta_Indonesia_Prambanan-temple-complex-02.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AYogyakarta_Indonesia_Prambanan-temple-complex-02.jpg"
+    }
+  },
+  {
+    "id": "visual-place-batu-caves",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Malaysia",
+    "explanation": "The photo shows Batu Caves in near Kuala Lumpur.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Batu_Caves",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Chainwit. · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABatu_Caves_stairs_2022-05.jpg"
+    }
+  },
+  {
+    "id": "visual-place-gardens-by-the-bay",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Singapore",
+    "explanation": "The photo shows Gardens by the Bay in Marina Bay.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/960px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Shiny Things. · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASupertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg"
+    }
+  },
+  {
+    "id": "visual-place-chocolate-hills",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Philippines",
+    "explanation": "The photo shows Chocolate Hills in Bohol.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chocolate_Hills",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Chocolate_Hills_Bohol.JPG/960px-Chocolate_Hills_Bohol.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "P199 · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChocolate_Hills_Bohol.JPG"
+    }
+  },
+  {
+    "id": "visual-place-banaue-rice-terraces",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Philippines",
+    "explanation": "The photo shows Banaue Rice Terraces in Luzon.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Banaue_Rice_Terraces",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Banaue-terrace.JPG/960px-Banaue-terrace.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "User: (WT-shared) Roundtheworld at wts wikivoyage · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABanaue-terrace.JPG"
+    }
+  },
+  {
+    "id": "visual-place-omar-ali-saifuddien-mosque",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeast Asia is shown?",
+    "answer": "Brunei",
+    "explanation": "The photo shows Omar Ali Saifuddien Mosque in Bandar Seri Begawan.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Omar_Ali_Saifuddien_Mosque",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Sultan_Omar_Ali_Saifuddin_Mosque_with_the_ceremonial_ship.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Abdullah Geelah at English Wikipedia · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASultan_Omar_Ali_Saifuddin_Mosque_with_the_ceremonial_ship.jpg"
+    }
+  },
+  {
+    "id": "visual-place-sydney-opera-house",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Oceania is shown?",
+    "answer": "Australia",
+    "explanation": "The photo shows Sydney Opera House in Sydney.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/960px-Sydney_opera_house_side_view.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Mfield, Matthew Field, http://www.photography.mattfield.com · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASydney_opera_house_side_view.jpg"
+    }
+  },
+  {
+    "id": "visual-place-uluru",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Oceania is shown?",
+    "answer": "Australia",
+    "explanation": "The photo shows Uluru in Northern Territory.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Uluru",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ULURU.jpg/960px-ULURU.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Ek2030372672 · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AULURU.jpg"
+    }
+  },
+  {
+    "id": "visual-place-twelve-apostles-victoria",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Oceania is shown?",
+    "answer": "Australia",
+    "explanation": "The photo shows Twelve Apostles in Victoria.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twelve_Apostles_(Victoria)",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The_Twelve_Apostles_2011.jpg/960px-The_Twelve_Apostles_2011.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Michael J Fromholtz · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Twelve_Apostles_2011.jpg"
+    }
+  },
+  {
+    "id": "visual-place-milford-sound",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Oceania is shown?",
+    "answer": "New Zealand",
+    "explanation": "The photo shows Milford Sound in Fiordland.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Milford_Sound",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Milford_Sound_%28New_Zealand%29.JPG/960px-Milford_Sound_%28New_Zealand%29.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Maros M r a z (Maros) · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMilford_Sound_(New_Zealand).JPG"
+    }
+  },
+  {
+    "id": "visual-place-aoraki-mount-cook",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Oceania is shown?",
+    "answer": "New Zealand",
+    "explanation": "The photo shows Aoraki / Mount Cook in the Southern Alps.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Aoraki_%2F_Mount_Cook",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aoraki_Mount_Cook.JPG/960px-Aoraki_Mount_Cook.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "C.M. Lynch (talk · contribs) · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAoraki_Mount_Cook.JPG"
+    }
+  },
+  {
+    "id": "visual-place-nan-madol",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Oceania is shown?",
+    "answer": "Federated States of Micronesia",
+    "acceptedAnswers": [
+      "Micronesia",
+      "FSM"
+    ],
+    "explanation": "The photo shows Nan Madol in Pohnpei.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nan_Madol",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nan_madol.jpg/960px-Nan_madol.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "NOAA · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANan_madol.jpg"
+    }
+  },
+  {
+    "id": "visual-place-rock-islands",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Oceania is shown?",
+    "answer": "Palau",
+    "explanation": "The photo shows Rock Islands in the Rock Islands.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rock_Islands",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ngerukewid-2016-aerial-view-Luka-Peternel.jpg/960px-Ngerukewid-2016-aerial-view-Luka-Peternel.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Luka Peternel · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANgerukewid-2016-aerial-view-Luka-Peternel.jpg"
+    }
+  },
+  {
+    "id": "visual-place-bruges",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "Belgium",
+    "explanation": "The photo shows Bruges in Bruges.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bruges",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Br%C3%BCgge_Blick_vom_Belfried_4.jpg/960px-Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Zairon · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABr%C3%BCgge_Blick_vom_Belfried_4.jpg"
+    }
+  },
+  {
+    "id": "visual-place-grand-place",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "Belgium",
+    "explanation": "The photo shows Grand-Place in Brussels.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand-Place",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg/960px-Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Celuici · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGrand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg"
+    }
+  },
+  {
+    "id": "visual-place-kinderdijk",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "Netherlands",
+    "explanation": "The photo shows Kinderdijk in South Holland.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kinderdijk",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/KinderdijkMolens02.jpg/960px-KinderdijkMolens02.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Lucas Hirschegger · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKinderdijkMolens02.jpg"
+    }
+  },
+  {
+    "id": "visual-place-brandenburg-gate",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Europe is shown?",
+    "answer": "Germany",
+    "explanation": "The photo shows Brandenburg Gate in Berlin.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/960px-Brandenburger_Tor_abends.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Thomas Wolf, www.foto-tw.de · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABrandenburger_Tor_abends.jpg"
+    }
+  },
+  {
+    "id": "visual-place-neuschwanstein-castle",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Europe is shown?",
+    "answer": "Germany",
+    "explanation": "The photo shows Neuschwanstein Castle in Bavaria.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/960px-Schloss_Neuschwanstein_%2845_mm%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "AuHaidhausen · Wikimedia Commons · CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASchloss_Neuschwanstein_(45_mm).jpg"
+    }
+  },
+  {
+    "id": "visual-place-mont-saint-michel",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "France",
+    "explanation": "The photo shows Mont-Saint-Michel in Normandy.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mont-Saint-Michel",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/960px-Mont-Saint-Michel_vu_du_ciel.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Amaustan · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMont-Saint-Michel_vu_du_ciel.jpg"
+    }
+  },
+  {
+    "id": "visual-place-etretat",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "France",
+    "explanation": "The photo shows Étretat in Normandy.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/%C3%89tretat",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Vue_d%27%C3%89tretat.jpg/960px-Vue_d%27%C3%89tretat.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Jörg Braukmann · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVue_d'%C3%89tretat.jpg"
+    }
+  },
+  {
+    "id": "visual-place-chateau-de-chambord",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "France",
+    "explanation": "The photo shows Château de Chambord in the Loire Valley.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Aerial_image_of_Ch%C3%A2teau_de_Chambord_%28view_from_the_southeast%29.jpg/960px-Aerial_image_of_Ch%C3%A2teau_de_Chambord_%28view_from_the_southeast%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Carsten Steger · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAerial_image_of_Ch%C3%A2teau_de_Chambord_(view_from_the_southeast).jpg"
+    }
+  },
+  {
+    "id": "visual-place-sagrada-familia",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southern Europe is shown?",
+    "answer": "Spain",
+    "explanation": "The photo shows Sagrada Família in Barcelona.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/960px-SF_maig_2_cropped.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Canaan · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASF_maig_2_cropped.jpg"
+    }
+  },
+  {
+    "id": "visual-place-alhambra",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southern Europe is shown?",
+    "answer": "Spain",
+    "explanation": "The photo shows Alhambra in Granada.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alhambra",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/960px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Diego Delso · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGranada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg"
+    }
+  },
+  {
+    "id": "visual-place-plaza-de-espana-seville",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southern Europe is shown?",
+    "answer": "Spain",
+    "explanation": "The photo shows Plaza de España, Seville in Seville.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a%2C_Seville",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/960px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Carlos Delgado · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APlaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg"
+    }
+  },
+  {
+    "id": "visual-place-pena-palace",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southern Europe is shown?",
+    "answer": "Portugal",
+    "explanation": "The photo shows Pena Palace in Sintra.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pena_Palace",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sintra_-_Palacio_da_Pena_%2820332995770%29.jpg/960px-Sintra_-_Palacio_da_Pena_%2820332995770%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Singa Hitam · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASintra_-_Palacio_da_Pena_(20332995770).jpg"
+    }
+  },
+  {
+    "id": "visual-place-belem-tower",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southern Europe is shown?",
+    "answer": "Portugal",
+    "explanation": "The photo shows Belém Tower in Lisbon.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Torre_Bel%C3%A9m_April_2009-4a.jpg/960px-Torre_Bel%C3%A9m_April_2009-4a.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Alvesgaspar · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATorre_Bel%C3%A9m_April_2009-4a.jpg"
+    }
+  },
+  {
+    "id": "visual-place-colosseum",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southern Europe is shown?",
+    "answer": "Italy",
+    "explanation": "The photo shows Colosseum in Rome.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Colosseum",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "FeaturedPics · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AColosseo_2020.jpg"
+    }
+  },
+  {
+    "id": "visual-place-rialto-bridge",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southern Europe is shown?",
+    "answer": "Italy",
+    "explanation": "The photo shows Rialto Bridge in Venice.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rialto_Bridge",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rialto_2025_4.jpg/960px-Rialto_2025_4.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "kallerna · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARialto_2025_4.jpg"
+    }
+  },
+  {
+    "id": "visual-place-matterhorn",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Europe is shown?",
+    "answer": "Switzerland",
+    "explanation": "The photo shows Matterhorn in the Swiss–Italian border, pictured from the Swiss side.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Matterhorn",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg/960px-Matterhorn_from_Domh%C3%BCtte_-_2.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Photo: chil, on Camptocamp.org Derivative work:Zacharie Grossen · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMatterhorn_from_Domh%C3%BCtte_-_2.jpg"
+    },
+    "acceptedAnswers": [
+      "Italy"
+    ]
+  },
+  {
+    "id": "visual-place-chateau-de-chillon",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Europe is shown?",
+    "answer": "Switzerland",
+    "explanation": "The photo shows Château de Chillon in Lake Geneva.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chillon",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg/960px-001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "© Giles Laurent, gileslaurent.com, License CC BY-SA · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg"
+    }
+  },
+  {
+    "id": "visual-place-hallstatt",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Europe is shown?",
+    "answer": "Austria",
+    "explanation": "The photo shows Hallstatt in Salzkammergut.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hallstatt",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Hallstatt_-_Zentrum_.JPG/960px-Hallstatt_-_Zentrum_.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "C.Stadler/Bwag · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHallstatt_-_Zentrum_.JPG"
+    }
+  },
+  {
+    "id": "visual-place-schonbrunn-palace",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Europe is shown?",
+    "answer": "Austria",
+    "explanation": "The photo shows Schönbrunn Palace in Vienna.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sch%C3%B6nbrunn_Palace",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/960px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "C.Stadler/Bwag · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWien_-_Schloss_Sch%C3%B6nbrunn.JPG"
+    }
+  },
+  {
+    "id": "visual-place-orava-castle",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Europe is shown?",
+    "answer": "Slovakia",
+    "explanation": "The photo shows Orava Castle in Orava.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Orava_Castle",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Oravsk%C3%BD_hrad_%28celkov%C3%BD_pohled%29.jpg/960px-Oravsk%C3%BD_hrad_%28celkov%C3%BD_pohled%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Lynx1211 · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOravsk%C3%BD_hrad_(celkov%C3%BD_pohled).jpg"
+    }
+  },
+  {
+    "id": "visual-place-hungarian-parliament-building",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Europe is shown?",
+    "answer": "Hungary",
+    "explanation": "The photo shows Hungarian Parliament Building in Budapest.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Kilyann Le Hen · Wikimedia Commons · CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg"
+    }
+  },
+  {
+    "id": "visual-place-lake-bled",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central Europe is shown?",
+    "answer": "Slovenia",
+    "explanation": "The photo shows Lake Bled in Bled.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Bled",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Lake_Bled_from_the_Mountain.jpg/960px-Lake_Bled_from_the_Mountain.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Canadianhockey91 · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALake_Bled_from_the_Mountain.jpg"
+    }
+  },
+  {
+    "id": "visual-place-plitvice-lakes-national-park",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeastern Europe is shown?",
+    "answer": "Croatia",
+    "explanation": "The photo shows Plitvice Lakes National Park in central Croatia.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/View_in_Plitvice_Lakes_National_Park.jpg/960px-View_in_Plitvice_Lakes_National_Park.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Zysko serhii · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AView_in_Plitvice_Lakes_National_Park.jpg"
+    }
+  },
+  {
+    "id": "visual-place-stari-most",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeastern Europe is shown?",
+    "answer": "Bosnia and Herzegovina",
+    "explanation": "The photo shows Stari Most in Mostar.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stari_Most",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mostar_Old_Town_Panorama_2007.jpg/960px-Mostar_Old_Town_Panorama_2007.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Ramirez · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMostar_Old_Town_Panorama_2007.jpg"
+    }
+  },
+  {
+    "id": "visual-place-kotor",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeastern Europe is shown?",
+    "answer": "Montenegro",
+    "explanation": "The photo shows Kotor in the Bay of Kotor.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kotor",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/20090719_Crkva_Gospa_od_Zdravlja_Kotor_Bay_Montenegro.jpg/960px-20090719_Crkva_Gospa_od_Zdravlja_Kotor_Bay_Montenegro.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "User:Ggia · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A20090719_Crkva_Gospa_od_Zdravlja_Kotor_Bay_Montenegro.jpg"
+    }
+  },
+  {
+    "id": "visual-place-berat",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeastern Europe is shown?",
+    "answer": "Albania",
+    "explanation": "The photo shows Berat in Berat.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Berat",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Berat_57.jpg/960px-Berat_57.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Arianit · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABerat_57.jpg"
+    }
+  },
+  {
+    "id": "visual-place-meteora",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southern Europe is shown?",
+    "answer": "Greece",
+    "explanation": "The photo shows Meteora in Thessaly.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Meteora",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meteora%27s_monastery_2.jpg/960px-Meteora%27s_monastery_2.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Stathis floros · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMeteora's_monastery_2.jpg"
+    }
+  },
+  {
+    "id": "visual-place-parthenon",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southern Europe is shown?",
+    "answer": "Greece",
+    "explanation": "The photo shows Parthenon in Athens.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Parthenon",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_Parthenon_in_Athens.jpg/960px-The_Parthenon_in_Athens.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Steve Swayne · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Parthenon_in_Athens.jpg"
+    }
+  },
+  {
+    "id": "visual-place-rila-monastery",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Southeastern Europe is shown?",
+    "answer": "Bulgaria",
+    "explanation": "The photo shows Rila Monastery in the Rila Mountains.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rila_Monastery",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rila_Monastery%2C_August_2013.jpg/960px-Rila_Monastery%2C_August_2013.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Raggatt2000 · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARila_Monastery%2C_August_2013.jpg"
+    }
+  },
+  {
+    "id": "visual-place-hagia-sophia",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the eastern Mediterranean is shown?",
+    "answer": "Türkiye",
+    "acceptedAnswers": [
+      "Turkey"
+    ],
+    "explanation": "The photo shows Hagia Sophia in Istanbul.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/960px-Hagia_Sophia_%28228968325%29.jpeg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Adli Wahid · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHagia_Sophia_(228968325).jpeg"
+    }
+  },
+  {
+    "id": "visual-place-goreme",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in West Asia is shown?",
+    "answer": "Türkiye",
+    "acceptedAnswers": [
+      "Turkey"
+    ],
+    "explanation": "The photo shows Göreme in Cappadocia.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/G%C3%B6reme",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/G%C3%B6reme_town_and_valley_2015.JPG/960px-G%C3%B6reme_town_and_valley_2015.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "MusikAnimal · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AG%C3%B6reme_town_and_valley_2015.JPG"
+    }
+  },
+  {
+    "id": "visual-place-gergeti-trinity-church",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Caucasus is shown?",
+    "answer": "Georgia",
+    "explanation": "The photo shows Gergeti Trinity Church in near Stepantsminda.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gergeti_Trinity_Church",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gergeti_Trinity_Church_09.23.jpg/960px-Gergeti_Trinity_Church_09.23.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. · Wikimedia Commons · CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGergeti_Trinity_Church_09.23.jpg"
+    }
+  },
+  {
+    "id": "visual-place-geghard",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Caucasus is shown?",
+    "answer": "Armenia",
+    "explanation": "The photo shows Geghard in the Azat River gorge.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geghard",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Monasterio_de_Geghard%2C_Armenia%2C_2016-10-02%2C_DD_63.jpg/960px-Monasterio_de_Geghard%2C_Armenia%2C_2016-10-02%2C_DD_63.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Diego Delso · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMonasterio_de_Geghard%2C_Armenia%2C_2016-10-02%2C_DD_63.jpg"
+    }
+  },
+  {
+    "id": "visual-place-house-of-the-blackheads-riga",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Baltic region is shown?",
+    "answer": "Latvia",
+    "explanation": "The photo shows House of the Blackheads in Riga.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga)",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/House_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg/960px-House_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Diliff · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHouse_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg"
+    }
+  },
+  {
+    "id": "visual-place-trakai-island-castle",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Baltic region is shown?",
+    "answer": "Lithuania",
+    "explanation": "The photo shows Trakai Island Castle in Trakai.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Trakai_Island_Castle",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Traku_pilis_by_Augustas_Didzgalvis.jpg/960px-Traku_pilis_by_Augustas_Didzgalvis.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "BigHead · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATraku_pilis_by_Augustas_Didzgalvis.jpg"
+    }
+  },
+  {
+    "id": "visual-place-helsinki-cathedral",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Northern Europe is shown?",
+    "answer": "Finland",
+    "explanation": "The photo shows Helsinki Cathedral in Helsinki.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Helsinki_Cathedral",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kirkko3.png/960px-Kirkko3.png",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Manster323 · Wikimedia Commons · CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKirkko3.png"
+    }
+  },
+  {
+    "id": "visual-place-stockholm-city-hall",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Northern Europe is shown?",
+    "answer": "Sweden",
+    "explanation": "The photo shows Stockholm City Hall in Stockholm.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Stockholms_stadshus_February_2026_02.jpg/960px-Stockholms_stadshus_February_2026_02.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "ArildV · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AStockholms_stadshus_February_2026_02.jpg"
+    }
+  },
+  {
+    "id": "visual-place-nyhavn",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Northern Europe is shown?",
+    "answer": "Denmark",
+    "explanation": "The photo shows Nyhavn in Copenhagen.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nyhavn",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Nyhavn_Canal_3.jpg/960px-The_Nyhavn_Canal_3.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "© European Union, 2026 · Wikimedia Commons · CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Nyhavn_Canal_3.jpg"
+    }
+  },
+  {
+    "id": "visual-place-geirangerfjord",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Northern Europe is shown?",
+    "answer": "Norway",
+    "explanation": "The photo shows Geirangerfjord in Western Norway.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Geirangerfjord",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Geirangerfjord_.jpg/960px-Geirangerfjord_.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Andreas Trepte · Wikimedia Commons · CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGeirangerfjord_.jpg"
+    }
+  },
+  {
+    "id": "visual-place-seljalandsfoss",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the North Atlantic is shown?",
+    "answer": "Iceland",
+    "explanation": "The photo shows Seljalandsfoss in southern Iceland.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Seljalandsfoss",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Idyllic_landscape_with_a_waterfall_%28Unsplash%29.jpg/960px-Idyllic_landscape_with_a_waterfall_%28Unsplash%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Robert Lukeman robertlukeman · Wikimedia Commons · CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIdyllic_landscape_with_a_waterfall_(Unsplash).jpg"
+    }
+  },
+  {
+    "id": "visual-place-hallgrimskirkja",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the North Atlantic is shown?",
+    "answer": "Iceland",
+    "explanation": "The photo shows Hallgrímskirkja in Reykjavík.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hallgrimskirkja_mai_2026.jpg/960px-Hallgrimskirkja_mai_2026.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Steinninn · Wikimedia Commons · CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHallgrimskirkja_mai_2026.jpg"
+    }
+  },
+  {
+    "id": "visual-place-cliffs-of-moher",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "Ireland",
+    "explanation": "The photo shows Cliffs of Moher in County Clare.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cliffs_of_Moher",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cliffs-Of-Moher-OBriens-From-South.JPG/960px-Cliffs-Of-Moher-OBriens-From-South.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Bjørn Christian Tørrissen · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACliffs-Of-Moher-OBriens-From-South.JPG"
+    }
+  },
+  {
+    "id": "visual-place-kylemore-abbey",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "Ireland",
+    "explanation": "The photo shows Kylemore Abbey in Connemara.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kylemore_Abbey",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kylemore_October_2014-1a.jpg/960px-Kylemore_October_2014-1a.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Alvesgaspar · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKylemore_October_2014-1a.jpg"
+    }
+  },
+  {
+    "id": "visual-place-tower-bridge",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "United Kingdom",
+    "acceptedAnswers": [
+      "UK",
+      "England",
+      "Great Britain",
+      "Britain"
+    ],
+    "explanation": "The photo shows Tower Bridge in London.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tower_Bridge",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/960px-Tower_Bridge_at_Dawn.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Fuzzypiggy · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATower_Bridge_at_Dawn.jpg"
+    }
+  },
+  {
+    "id": "visual-place-edinburgh-castle",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "United Kingdom",
+    "acceptedAnswers": [
+      "UK",
+      "Scotland",
+      "Great Britain",
+      "Britain"
+    ],
+    "explanation": "The photo shows Edinburgh Castle in Edinburgh.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Edinburgh_Castle",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Edinburgh_Castle_from_Esplanade_20211019.jpg/960px-Edinburgh_Castle_from_Esplanade_20211019.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Daniel Kraft · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEdinburgh_Castle_from_Esplanade_20211019.jpg"
+    }
+  },
+  {
+    "id": "visual-place-giant-s-causeway",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Western Europe is shown?",
+    "answer": "United Kingdom",
+    "acceptedAnswers": [
+      "UK",
+      "Northern Ireland"
+    ],
+    "explanation": "The photo shows Giant's Causeway in County Antrim.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Giant's_Causeway",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/960px-Causeway-code_poet-4.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "code poet on flickr. · Wikimedia Commons · CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACauseway-code_poet-4.jpg"
+    }
+  },
+  {
+    "id": "visual-place-lake-louise-alberta",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North America is shown?",
+    "answer": "Canada",
+    "explanation": "The photo shows Lake Louise in Banff National Park.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Louise_(Alberta)",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1_lake_louise_pano_2019.jpg/960px-1_lake_louise_pano_2019.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Chensiyuan · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A1_lake_louise_pano_2019.jpg"
+    }
+  },
+  {
+    "id": "visual-place-chateau-frontenac",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North America is shown?",
+    "answer": "Canada",
+    "explanation": "The photo shows Château Frontenac in Québec City.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Frontenac",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_Frontenac_02.jpg/960px-Ch%C3%A2teau_Frontenac_02.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Bernard Gagnon · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_Frontenac_02.jpg"
+    }
+  },
+  {
+    "id": "visual-place-golden-gate-bridge",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North America is shown?",
+    "answer": "United States",
+    "acceptedAnswers": [
+      "US",
+      "USA",
+      "United States of America",
+      "America"
+    ],
+    "explanation": "The photo shows Golden Gate Bridge in San Francisco.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/960px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "© Frank Schulenburg · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGolden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+    }
+  },
+  {
+    "id": "visual-place-delicate-arch",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North America is shown?",
+    "answer": "United States",
+    "acceptedAnswers": [
+      "US",
+      "USA",
+      "United States of America",
+      "America"
+    ],
+    "explanation": "The photo shows Delicate Arch in Utah.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Delicate_Arch",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Delicate_arch_sunset.jpg/960px-Delicate_arch_sunset.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Palacemusic · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADelicate_arch_sunset.jpg"
+    }
+  },
+  {
+    "id": "visual-place-mount-rushmore",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North America is shown?",
+    "answer": "United States",
+    "acceptedAnswers": [
+      "US",
+      "USA",
+      "United States of America",
+      "America"
+    ],
+    "explanation": "The photo shows Mount Rushmore in South Dakota.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Rushmore",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mount_Rushmore_detail_view_%28100MP%29.jpg/960px-Mount_Rushmore_detail_view_%28100MP%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Thomas Wolf, www.foto-tw.de · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMount_Rushmore_detail_view_(100MP).jpg"
+    }
+  },
+  {
+    "id": "visual-place-chichen-itza",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in North America is shown?",
+    "answer": "Mexico",
+    "explanation": "The photo shows Chichen Itza in Yucatán.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chichen_Itza",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/960px-Chichen_Itza_3.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Daniel Schwen · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChichen_Itza_3.jpg"
+    }
+  },
+  {
+    "id": "visual-place-tikal",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central America is shown?",
+    "answer": "Guatemala",
+    "explanation": "The photo shows Tikal in Petén.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tikal",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Tikal_3.jpg/960px-Tikal_3.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Mundo Maya · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATikal_3.jpg"
+    }
+  },
+  {
+    "id": "visual-place-copan",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central America is shown?",
+    "answer": "Honduras",
+    "explanation": "The photo shows Copán in western Honduras.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cop%C3%A1n",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Copan_sculpture.jpg/960px-Copan_sculpture.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Adalberto Hernandez Vega from Copan Ruinas, Honduras · Wikimedia Commons · CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACopan_sculpture.jpg"
+    }
+  },
+  {
+    "id": "visual-place-arenal-volcano",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in Central America is shown?",
+    "answer": "Costa Rica",
+    "explanation": "The photo shows Arenal Volcano in near La Fortuna.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arenal_Volcano",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Arenal_volcano_%2870785p%29_%28cropped%29.jpg/960px-Arenal_volcano_%2870785p%29_%28cropped%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Rhododendrites · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AArenal_volcano_(70785p)_(cropped).jpg"
+    }
+  },
+  {
+    "id": "visual-place-old-san-juan",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Caribbean is shown?",
+    "answer": "Puerto Rico",
+    "explanation": "The photo shows Old San Juan in San Juan.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Old_San_Juan",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Castillo_San_Felipe_del_Morro_aerial%2C_May_2024_-_01.jpg/960px-Castillo_San_Felipe_del_Morro_aerial%2C_May_2024_-_01.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Nils Huenerfuerst · Wikimedia Commons · CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACastillo_San_Felipe_del_Morro_aerial%2C_May_2024_-_01.jpg"
+    }
+  },
+  {
+    "id": "visual-place-las-lajas-shrine",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South America is shown?",
+    "answer": "Colombia",
+    "explanation": "The photo shows Las Lajas Shrine in near Ipiales.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Las_Lajas_Shrine",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Santuario_de_Las_Lajas%2C_Ipiales%2C_Colombia%2C_2015-07-21%2C_DD_26-27_HDR.JPG/960px-Santuario_de_Las_Lajas%2C_Ipiales%2C_Colombia%2C_2015-07-21%2C_DD_26-27_HDR.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Diego Delso · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASantuario_de_Las_Lajas%2C_Ipiales%2C_Colombia%2C_2015-07-21%2C_DD_26-27_HDR.JPG"
+    }
+  },
+  {
+    "id": "visual-place-cotopaxi",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South America is shown?",
+    "answer": "Ecuador",
+    "explanation": "The photo shows Cotopaxi in the Andes.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cotopaxi",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Cotopaxi_volcano_2008-06-27T1322.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Gerard Prins · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACotopaxi_volcano_2008-06-27T1322.jpg"
+    }
+  },
+  {
+    "id": "visual-place-machu-picchu",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South America is shown?",
+    "answer": "Peru",
+    "explanation": "The photo shows Machu Picchu in the Andes.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/960px-Machu_Picchu%2C_2023_%28012%29.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Draceane · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMachu_Picchu%2C_2023_(012).jpg"
+    }
+  },
+  {
+    "id": "visual-place-huacachina",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South America is shown?",
+    "answer": "Peru",
+    "explanation": "The photo shows Huacachina in near Ica.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Huacachina",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Oasis_de_Huacachina%2C_Ica%2C_Per%C3%BA%2C_2015-07-29%2C_DD_18.JPG/960px-Oasis_de_Huacachina%2C_Ica%2C_Per%C3%BA%2C_2015-07-29%2C_DD_18.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Diego Delso · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOasis_de_Huacachina%2C_Ica%2C_Per%C3%BA%2C_2015-07-29%2C_DD_18.JPG"
+    }
+  },
+  {
+    "id": "visual-place-valle-de-la-luna-chile",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South America is shown?",
+    "answer": "Chile",
+    "explanation": "The photo shows Valle de la Luna in the Atacama Desert.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_la_Luna_(Chile)",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Valle_della_Luna_01.jpg/960px-Valle_della_Luna_01.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Davide guallini · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AValle_della_Luna_01.jpg"
+    }
+  },
+  {
+    "id": "visual-place-rapa-nui-national-park",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in the Pacific is shown?",
+    "answer": "Chile",
+    "explanation": "The photo shows Rapa Nui National Park in Easter Island.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rapa_Nui_National_Park",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Ahu-Akivi-1.JPG",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Ian Sewell · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAhu-Akivi-1.JPG"
+    }
+  },
+  {
+    "id": "visual-place-perito-moreno-glacier",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South America is shown?",
+    "answer": "Argentina",
+    "explanation": "The photo shows Perito Moreno Glacier in Patagonia.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Perito_Moreno_Glacier_2023.jpg/960px-Perito_Moreno_Glacier_2023.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Fernando · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APerito_Moreno_Glacier_2023.jpg"
+    }
+  },
+  {
+    "id": "visual-place-lencois-maranhenses-national-park",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South America is shown?",
+    "answer": "Brazil",
+    "explanation": "The photo shows Lençóis Maranhenses National Park in Maranhão.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Len%C3%A7%C3%B3is_Maranhenses_2018.jpg/960px-Len%C3%A7%C3%B3is_Maranhenses_2018.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Julius Dadalti · Wikimedia Commons · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALen%C3%A7%C3%B3is_Maranhenses_2018.jpg"
+    }
+  },
+  {
+    "id": "visual-place-kaieteur-falls",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Guess the place. Which country or territory in South America is shown?",
+    "answer": "Guyana",
+    "explanation": "The photo shows Kaieteur Falls in the Potaro River.",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kaieteur_Falls",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/GuyanaKaieteurFalls2004.jpg/960px-GuyanaKaieteurFalls2004.jpg",
+      "alt": "Photograph of the mystery location.",
+      "credit": "Sorenriise at English Wikipedia · Wikimedia Commons · CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGuyanaKaieteurFalls2004.jpg"
+    }
+  }
+]

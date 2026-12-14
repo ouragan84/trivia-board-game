@@ -7,8 +7,8 @@ import { boardItems, duelPrizeName, itemLimit, priceForTrophy, type ShopItemKind
 import { ItemMiniature } from "./item-miniature";
 import { PawnMiniature } from "./pawn-miniature";
 import { themes, trophyGoal } from "@/lib/game-options";
-import type { AnswerPart, PartWinners } from "@/lib/question-bank";
-import { roundRules, shoutCoins } from "@/lib/round-rules";
+import type { AnswerPart } from "@/lib/question-bank";
+import { roundRules, shoutCoins, splitCoins, type PartCredit } from "@/lib/round-rules";
 import { useRoom, useSeat, roomAction } from "@/lib/room-client";
 import { canSkipTurn, type PlayerView, type Seat } from "@/lib/room-view";
 import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
@@ -106,6 +106,10 @@ export function PhoneController({
   function triviaControl() {
     if (!turn || !player || !room) return null;
     if (rolling || turn.stage === "roll") return rollControl();
+    if (turn.stage === "auction-intro") return <><h1>{t("Surprise auction!")}</h1>{timer}
+      <div className="phone-auction-item"><ItemMiniature kind={turn.item} /><strong>{t(boardItems[turn.item].name)}</strong></div>
+      <p>{t(boardItems[turn.item].detail)}</p>
+      <p className="muted">{t("Opening bid · {0}", turn.nextPrice)}</p></>;
     if (turn.stage === "auction") {
       const reserved = turn.bids.find(({ playerId }) => playerId === player.id)?.coins ?? 0;
       const leading = turn.leaderId === player.id;
@@ -247,7 +251,7 @@ export function PhoneController({
       if (!moderating) return <h1><span lang="en">{turn.key.answer}</span>{frenchLine(turn.key.answer)}</h1>;
       return turn.key.answerParts
         ? <AwardAnswerParts parts={turn.key.answerParts} players={room.players} busy={busy} frenchLine={frenchLine}
-          onSubmit={(parts) => perform("award-parts", { parts })} />
+          onSubmit={(credits) => perform("award-parts", { credits })} />
         : <AwardCoins answer={turn.key.answer} variants={turn.key.acceptedAnswers} players={room.players} frenchLine={frenchLine}
           busy={busy} onSubmit={(ids) => perform("award", { ids })} />;
     }
@@ -257,13 +261,8 @@ export function PhoneController({
         <><h1>{room.duel ? t("Closest To Duel") : t(round?.name ?? "")}</h1>{timer}
           <p className="phone-question"><span lang="en">{turn.prompt}</span>{frenchLine(turn.prompt)}</p>
           {turn.stage === "picks"
-            ? <div className="pick-grid">{turn.choices.map((choice, index) => (
-                <button className="pick-button" key={index} disabled={busy}
-                  onClick={() => perform("answer", { value: index })}>
-                  <span aria-hidden="true">{"ABCD"[index]}</span>
-                  <span className="choice-copy"><span lang="en">{choice}</span>{frenchLine(choice)}</span>
-                </button>
-              ))}</div>
+            ? <PickInput key={turn.endsAt} choices={turn.choices} frenchLine={frenchLine} busy={busy}
+                onSubmit={(value) => perform("answer", { value })} />
             : <EstimateInput unit={turn.unit} frenchUnit={frenchQuestionText(room, turn.unit)}
                 busy={busy} onSubmit={(value) => perform("answer", { value })} />}
         </>
@@ -320,13 +319,7 @@ export function PhoneController({
             </span>}
               {moderating && <small>{player.id === room.assignedModeratorId ? t("Moderator") : t("Acting moderator")}</small>}
           </div>
-          {!!player.items.length && <ul className="item-bag" aria-label={t("Your items")}>
-            {player.items.map(({ kind, uses }, index) => (
-              <li key={`${kind}-${index}`} aria-label={t("{0}, {1} uses left", t(boardItems[kind].name), uses)} title={t(boardItems[kind].name)}>
-                <ItemMiniature kind={kind} /><b>{uses}</b>
-              </li>
-            ))}
-          </ul>}
+          {!!player.items.length && <PhoneInventory player={player} />}
           {turn ? triviaControl() : room.previewStarted ? rollControl() : (
             <>
               <h1>{t("You’re in.")}</h1>
@@ -406,41 +399,75 @@ function ReplaceItemButtons({ player, busy, onReplace }: { player: PlayerView; b
   ));
 }
 
+function PhoneInventory({ player }: { player: PlayerView }) {
+  const t = useCopy();
+  const [selected, setSelected] = useState<number>();
+  const item = selected === undefined ? undefined : player.items[selected];
+  return <section className="phone-inventory" aria-label={t("Your items")}>
+    <ul className="item-bag">{player.items.map(({ kind, uses }, index) => <li key={`${kind}-${index}`}>
+      <button type="button" className="secondary-button" aria-expanded={selected === index}
+        aria-label={t("{0}, {1} uses left", t(boardItems[kind].name), uses)}
+        onClick={() => setSelected(selected === index ? undefined : index)}>
+        <ItemMiniature kind={kind} /><b>{uses}</b>
+      </button>
+    </li>)}</ul>
+    {item && <p><strong>{t(boardItems[item.kind].name)}</strong> · {t(boardItems[item.kind].detail)}</p>}
+  </section>;
+}
+
+function PickInput({ choices, frenchLine, busy, onSubmit }: {
+  choices: string[]; frenchLine: (original: string) => ReactNode; busy: boolean; onSubmit: (value: number) => void;
+}) {
+  const t = useCopy();
+  const [choice, setChoice] = useState<number>();
+  return <div className="turn-buttons">
+    <div className="pick-grid">{choices.map((text, index) => <button type="button" className="pick-button"
+      key={index} aria-pressed={choice === index} disabled={busy} onClick={() => setChoice(index)}>
+      <span aria-hidden="true">{"ABCD"[index]}</span>
+      <span className="choice-copy"><span lang="en">{text}</span>{frenchLine(text)}</span>
+    </button>)}</div>
+    <button className="primary-button" disabled={busy || choice === undefined}
+      onClick={() => { if (choice !== undefined) onSubmit(choice); }}>{t("Lock in")}</button>
+  </div>;
+}
+
 function AwardAnswerParts({ parts, players, busy, onSubmit, frenchLine }: {
   parts: [AnswerPart, AnswerPart];
   players: PlayerView[];
   busy: boolean;
-  onSubmit: (winners: PartWinners) => void;
+  onSubmit: (credits: PartCredit[]) => void;
   frenchLine: (original: string) => ReactNode;
 }) {
   const t = useCopy();
-  const [first, setFirst] = useState("");
-  const [second, setSecond] = useState("");
-  const fields = [
-    { part: parts[0], winner: first, select: setFirst },
-    { part: parts[1], winner: second, select: setSecond },
-  ];
+  const [credits, setCredits] = useState<PartCredit[]>([]);
+  const total = credits.reduce((sum, credit) => sum + credit.parts, 0);
   return (
     <form className="part-awards" onSubmit={(event) => {
       event.preventDefault();
-      onSubmit([first || null, second || null]);
+      onSubmit(credits);
     }}>
       <h1>{t("Award coins")}</h1>
-      {fields.map(({ part, winner, select }) => (
-        <label key={part.label}>
+      {parts.map((part) => (
+        <div className="award-part-key" key={part.label}>
           <span>{t(part.label)}</span>
           <strong lang="en">{part.answer}</strong>{frenchLine(part.answer)}
           {!!part.acceptedAnswers?.length && <small>{t("Also accept {0}", part.acceptedAnswers.join(", "))}</small>}
-          <select value={winner} onChange={(event) => select(event.target.value)} disabled={busy}>
-            <option value="">{t("Nobody")}</option>
-            {players.map(({ id, name }) => <option key={id} value={id}>{name}</option>)}
-          </select>
-        </label>
+        </div>
       ))}
-      <button className="primary-button" disabled={busy}>
-        {first && second ? first === second ? t("Award 3 coins") : t("Award 2 coins each") :
-          first || second ? t("Award 2 coins") : t("Finish with no award")}
-      </button>
+      <p className="muted">{t("Tap for one part, again for both, again to clear.")}</p>
+      <div className="award-options">{players.map(({ id, name, color }) => {
+        const count = credits.find(({ playerId }) => playerId === id)?.parts;
+        return <button type="button" className="secondary-button" disabled={busy} aria-pressed={!!count} key={id}
+          onClick={() => setCredits((current) => {
+            const previous = current.find(({ playerId }) => playerId === id)?.parts;
+            const rest = current.filter(({ playerId }) => playerId !== id);
+            return previous === 2 ? rest : [...rest, { playerId: id, parts: previous === 1 ? 2 : 1 }];
+          })}>
+          <i style={{ background: color }} aria-hidden="true" />{name}
+          {count && <strong>{count}/2 · +{splitCoins(count, total)}</strong>}
+        </button>;
+      })}</div>
+      <button className="primary-button" disabled={busy}>{total ? t("Award coins") : t("Finish with no award")}</button>
     </form>
   );
 }

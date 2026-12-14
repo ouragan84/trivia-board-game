@@ -1,0 +1,923 @@
+[
+  {
+    "id": "visual-paired-painting-nighthawks",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Nighthawks · Edward Hopper",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Nighthawks"
+      },
+      {
+        "label": "Artist",
+        "answer": "Edward Hopper",
+        "acceptedAnswers": [
+          "Hopper"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nighthawks_by_Edward_Hopper_1942.jpg/1280px-Nighthawks_by_Edward_Hopper_1942.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-night-cafe",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Night Café · Vincent van Gogh",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Night Café"
+      },
+      {
+        "label": "Artist",
+        "answer": "Vincent van Gogh",
+        "acceptedAnswers": [
+          "Van Gogh"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg/1280px-Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-potato-eaters",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Potato Eaters · Vincent van Gogh",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Potato Eaters"
+      },
+      {
+        "label": "Artist",
+        "answer": "Vincent van Gogh",
+        "acceptedAnswers": [
+          "Van Gogh"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg/1280px-De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-cafe-terrace-at-night",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Café Terrace at Night · Vincent van Gogh",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Café Terrace at Night"
+      },
+      {
+        "label": "Artist",
+        "answer": "Vincent van Gogh",
+        "acceptedAnswers": [
+          "Van Gogh"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg/1280px-Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-irises",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Irises · Vincent van Gogh",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Irises"
+      },
+      {
+        "label": "Artist",
+        "answer": "Vincent van Gogh",
+        "acceptedAnswers": [
+          "Van Gogh"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irises-Vincent_van_Gogh.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Irises-Vincent_van_Gogh.jpg/1280px-Irises-Vincent_van_Gogh.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irises-Vincent_van_Gogh.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-wheatfield-with-crows",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Wheatfield with Crows · Vincent van Gogh",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Wheatfield with Crows"
+      },
+      {
+        "label": "Artist",
+        "answer": "Vincent van Gogh",
+        "acceptedAnswers": [
+          "Van Gogh"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg/1280px-Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-ambassadors",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Ambassadors · Hans Holbein the Younger",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Ambassadors"
+      },
+      {
+        "label": "Artist",
+        "answer": "Hans Holbein the Younger",
+        "acceptedAnswers": [
+          "Hans Holbein",
+          "Holbein"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-lady-of-shalott",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Lady of Shalott · John William Waterhouse",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Lady of Shalott"
+      },
+      {
+        "label": "Artist",
+        "answer": "John William Waterhouse",
+        "acceptedAnswers": [
+          "Waterhouse"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elizabeth_Siddal_-_The_Lady_of_Shalott.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Elizabeth_Siddal_-_The_Lady_of_Shalott.jpg/1280px-Elizabeth_Siddal_-_The_Lady_of_Shalott.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elizabeth_Siddal_-_The_Lady_of_Shalott.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-raft-of-the-medusa",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Raft of the Medusa · Théodore Géricault",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Raft of the Medusa"
+      },
+      {
+        "label": "Artist",
+        "answer": "Théodore Géricault",
+        "acceptedAnswers": [
+          "Géricault"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1280px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-wanderer-above-the-sea-of-fog",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Wanderer above the Sea of Fog · Caspar David Friedrich",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Wanderer above the Sea of Fog",
+        "acceptedAnswers": [
+          "Wanderer Above a Sea of Fog"
+        ]
+      },
+      {
+        "label": "Artist",
+        "answer": "Caspar David Friedrich",
+        "acceptedAnswers": [
+          "Friedrich"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg/960px-Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-third-of-may-1808",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Third of May 1808 · Francisco de Goya",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Third of May 1808",
+        "acceptedAnswers": [
+          "The Third of May",
+          "3 May 1808"
+        ]
+      },
+      {
+        "label": "Artist",
+        "answer": "Francisco de Goya",
+        "acceptedAnswers": [
+          "Goya"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/1280px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg : Francisco de Goya derivative work: Papa Lima Whiskey 2 · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-coronation-of-napoleon",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Coronation of Napoleon · Jacques-Louis David",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Coronation of Napoleon"
+      },
+      {
+        "label": "Artist",
+        "answer": "Jacques-Louis David",
+        "acceptedAnswers": [
+          "Jacques Louis David"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg/1280px-Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-death-of-marat",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Death of Marat · Jacques-Louis David",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Death of Marat"
+      },
+      {
+        "label": "Artist",
+        "answer": "Jacques-Louis David",
+        "acceptedAnswers": [
+          "Jacques Louis David"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Death_of_Marat_by_David.jpg/960px-Death_of_Marat_by_David.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-oath-of-the-horatii",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Oath of the Horatii · Jacques-Louis David",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Oath of the Horatii"
+      },
+      {
+        "label": "Artist",
+        "answer": "Jacques-Louis David",
+        "acceptedAnswers": [
+          "Jacques Louis David"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg/1280px-Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_%3B_MR_1432.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-death-of-socrates",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Death of Socrates · Jacques-Louis David",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Death of Socrates"
+      },
+      {
+        "label": "Artist",
+        "answer": "Jacques-Louis David",
+        "acceptedAnswers": [
+          "Jacques Louis David"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/David_-_The_Death_of_Socrates.jpg/1280px-David_-_The_Death_of_Socrates.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-horse-fair",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Horse Fair · Rosa Bonheur",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Horse Fair"
+      },
+      {
+        "label": "Artist",
+        "answer": "Rosa Bonheur",
+        "acceptedAnswers": [
+          "Bonheur"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg/1280px-Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-gross-clinic",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Gross Clinic · Thomas Eakins",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Gross Clinic"
+      },
+      {
+        "label": "Artist",
+        "answer": "Thomas Eakins",
+        "acceptedAnswers": [
+          "Eakins"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Eakins%2C_American_-_Portrait_of_Dr._Samuel_D._Gross_%28The_Gross_Clinic%29_-_Google_Art_Project.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Thomas_Eakins%2C_American_-_Portrait_of_Dr._Samuel_D._Gross_%28The_Gross_Clinic%29_-_Google_Art_Project.jpg/1280px-Thomas_Eakins%2C_American_-_Portrait_of_Dr._Samuel_D._Gross_%28The_Gross_Clinic%29_-_Google_Art_Project.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Thomas Eakins, American, 1844 - 1916 (1844 - 1916) – Artist/Maker (American) Born in Philadelphia, Pennsylvania, United States. Died in Philadelphia, Pennsylvania, United States. Details on Google Art Project · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Eakins%2C_American_-_Portrait_of_Dr._Samuel_D._Gross_%28The_Gross_Clinic%29_-_Google_Art_Project.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-washington-crossing-the-delaware",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Washington Crossing the Delaware · Emanuel Leutze",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Washington Crossing the Delaware"
+      },
+      {
+        "label": "Artist",
+        "answer": "Emanuel Leutze",
+        "acceptedAnswers": [
+          "Leutze"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg/1280px-Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze%2C_MMA-NYC%2C_1851.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-blue-boy",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Blue Boy · Thomas Gainsborough",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Blue Boy"
+      },
+      {
+        "label": "Artist",
+        "answer": "Thomas Gainsborough",
+        "acceptedAnswers": [
+          "Gainsborough"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Blue_Boy.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Blue_Boy.jpg/500px-The_Blue_Boy.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Blue_Boy.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-a-bar-at-the-folies-bergere",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "A Bar at the Folies-Bergère · Édouard Manet",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "A Bar at the Folies-Bergère"
+      },
+      {
+        "label": "Artist",
+        "answer": "Édouard Manet",
+        "acceptedAnswers": [
+          "Manet"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg/1280px-%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-luncheon-of-the-boating-party",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Luncheon of the Boating Party · Pierre-Auguste Renoir",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Luncheon of the Boating Party"
+      },
+      {
+        "label": "Artist",
+        "answer": "Pierre-Auguste Renoir",
+        "acceptedAnswers": [
+          "Renoir",
+          "Auguste Renoir"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg/1280px-Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-bal-du-moulin-de-la-galette",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Bal du moulin de la Galette · Pierre-Auguste Renoir",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Bal du moulin de la Galette",
+        "acceptedAnswers": [
+          "Dance at Le Moulin de la Galette"
+        ]
+      },
+      {
+        "label": "Artist",
+        "answer": "Pierre-Auguste Renoir",
+        "acceptedAnswers": [
+          "Renoir",
+          "Auguste Renoir"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg/1280px-Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-impression-sunrise",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Impression, Sunrise · Claude Monet",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Impression, Sunrise"
+      },
+      {
+        "label": "Artist",
+        "answer": "Claude Monet",
+        "acceptedAnswers": [
+          "Monet"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/1280px-Monet_-_Impression%2C_Sunrise.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-oxbow",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Oxbow · Thomas Cole",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Oxbow"
+      },
+      {
+        "label": "Artist",
+        "answer": "Thomas Cole",
+        "acceptedAnswers": [
+          "Cole"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Oxbow_%28The_Connecticut_River_near_Northampton_1836%29.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cole_Thomas_The_Oxbow_%28The_Connecticut_River_near_Northampton_1836%29.jpg/1280px-Cole_Thomas_The_Oxbow_%28The_Connecticut_River_near_Northampton_1836%29.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Oxbow_%28The_Connecticut_River_near_Northampton_1836%29.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-dream",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Dream · Henri Rousseau",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Dream"
+      },
+      {
+        "label": "Artist",
+        "answer": "Henri Rousseau",
+        "acceptedAnswers": [
+          "Rousseau"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg/1280px-Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-sleeping-gypsy",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Sleeping Gypsy · Henri Rousseau",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Sleeping Gypsy"
+      },
+      {
+        "label": "Artist",
+        "answer": "Henri Rousseau",
+        "acceptedAnswers": [
+          "Rousseau"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/La_Boh%C3%A9mienne_endormie.jpg/1280px-La_Boh%C3%A9mienne_endormie.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-primavera",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Primavera · Sandro Botticelli",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Primavera",
+        "acceptedAnswers": [
+          "Spring"
+        ]
+      },
+      {
+        "label": "Artist",
+        "answer": "Sandro Botticelli",
+        "acceptedAnswers": [
+          "Botticelli"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Botticelli-primavera.jpg/1280px-Botticelli-primavera.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-tempest",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Tempest · Giorgione",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Tempest"
+      },
+      {
+        "label": "Artist",
+        "answer": "Giorgione"
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Das_Gewitter.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Giorgione_-_Das_Gewitter.jpg/1280px-Giorgione_-_Das_Gewitter.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Das_Gewitter.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-hunters-in-the-snow",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "Hunters in the Snow · Pieter Bruegel the Elder",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "Hunters in the Snow",
+        "acceptedAnswers": [
+          "The Return of the Hunters"
+        ]
+      },
+      {
+        "label": "Artist",
+        "answer": "Pieter Bruegel the Elder",
+        "acceptedAnswers": [
+          "Pieter Bruegel",
+          "Pieter Brueghel",
+          "Bruegel",
+          "Brueghel"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-peasant-wedding",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Peasant Wedding · Pieter Bruegel the Elder",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Peasant Wedding"
+      },
+      {
+        "label": "Artist",
+        "answer": "Pieter Bruegel the Elder",
+        "acceptedAnswers": [
+          "Pieter Bruegel",
+          "Pieter Brueghel",
+          "Bruegel",
+          "Brueghel"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg/1280px-Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-tower-of-babel",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Tower of Babel · Pieter Bruegel the Elder",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Tower of Babel"
+      },
+      {
+        "label": "Artist",
+        "answer": "Pieter Bruegel the Elder",
+        "acceptedAnswers": [
+          "Pieter Bruegel",
+          "Pieter Brueghel",
+          "Bruegel",
+          "Brueghel"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg/1280px-Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-triumph-of-death",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Triumph of Death · Pieter Bruegel the Elder",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Triumph of Death"
+      },
+      {
+        "label": "Artist",
+        "answer": "Pieter Bruegel the Elder",
+        "acceptedAnswers": [
+          "Pieter Bruegel",
+          "Pieter Brueghel",
+          "Bruegel",
+          "Brueghel"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triumph_of_Death_Brueghel.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Triumph_of_Death_Brueghel.jpg/1280px-Triumph_of_Death_Brueghel.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Pieter Brueghel · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triumph_of_Death_Brueghel.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "visual-paired-painting-the-gulf-stream",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Can you name this painting, the artist, or both?",
+    "answer": "The Gulf Stream · Winslow Homer",
+    "answerParts": [
+      {
+        "label": "Painting",
+        "answer": "The Gulf Stream"
+      },
+      {
+        "label": "Artist",
+        "answer": "Winslow Homer",
+        "acceptedAnswers": [
+          "Homer"
+        ]
+      }
+    ],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg/1280px-Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
+      "alt": "Image of the painting to identify.",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg"
+    }
+  }
+]

@@ -5,7 +5,8 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import QRCode from "qrcode";
 import { BoardScene } from "./board-scene";
 import { Brand } from "./brand";
-import { PlayerPiles, TrophyMark } from "./coin-payoff";
+import { PlayerPiles } from "./coin-payoff";
+import { RoundResults, WinnerPodium } from "./tv-results";
 import { GameAudio } from "./game-audio";
 import { TvLobby } from "./tv-lobby";
 import { CluePlayer } from "./clue-player";
@@ -13,7 +14,7 @@ import { VideoClue } from "./video-clue";
 import { QuestionTimer } from "./question-timer";
 import { roadArrowAngle, roadColor, roadName, roadPerks } from "@/lib/board";
 import { useRoom, useTvHost } from "@/lib/room-client";
-import { canSkipTurn, rankedPlayers } from "@/lib/room-view";
+import { canSkipTurn } from "@/lib/room-view";
 import { roundRules } from "@/lib/round-rules";
 import { themes, trophyGoal } from "@/lib/game-options";
 import { boardItems, duelPrizeName, priceForTrophy } from "@/lib/board-items";
@@ -101,7 +102,7 @@ export function TvDisplay({
   const waiting = !turn && !room.previewStarted;
 
   const theme = themes.find(({ id }) => id === room.selectedTheme);
-  const auction = turn?.stage === "auction" || turn?.stage === "auction-claim" || turn?.stage === "auction-result" ? turn : null;
+  const auction = turn?.stage === "auction-intro" || turn?.stage === "auction" || turn?.stage === "auction-claim" || turn?.stage === "auction-result" ? turn : null;
   const duel = room.duel;
   const duelWinner = duel?.winnerId ? room.players.find(({ id }) => id === duel.winnerId) : undefined;
   const phoneCue = auction?.stage === "auction" ? t("Everyone · use your phone")
@@ -140,7 +141,7 @@ export function TvDisplay({
       {waiting ? <TvLobby room={room} qr={qr} hostToken={hostToken} embedded={embedded}
         prepareTranslation={translation.prepare}
         onRoom={(next) => setRoom((previous) => previous && previous.revision > next.revision ? previous : next)} /> : (
-      <div className="tv-layout">
+      <div className="tv-layout" data-finished={turn?.stage === "finished"}>
         <div className="tv-content">
           <section className="tv-stage" ref={stageRef}>
             <div className="tv-heading">
@@ -151,7 +152,7 @@ export function TvDisplay({
               ].filter(Boolean).join(" · ") || (room.previewStarted ? t("Board preview") : t("First to {0} trophies", room.settings.trophyGoal ?? trophyGoal))}</span>
               <h1 aria-live="polite">{heading}</h1>
               {turn?.stage === "shop" && active && <p className="tv-turn-owner">{t("{0}’s turn", active.name)}</p>}
-              {phoneCue && <p className="tv-phone-cue">{phoneCue}</p>}
+              {phoneCue && !(turn && "prompt" in turn) && <p className="tv-phone-cue">{phoneCue}</p>}
               {turn?.stage === "fork" && !rolling && active && (
                 <><p className="fork-moves">{t(turn.steps === 1 ? "{0} move left" : "{0} moves left", turn.steps)}</p>
                 <div className="tv-road-options" aria-label={t("Road choices")}>
@@ -242,26 +243,11 @@ export function TvDisplay({
                 <strong role="timer" key={secondsLeft}>{secondsLeft || 1}</strong>
               </article>
             )}
-            {turn?.stage === "finished" && (
-              <article className="question-overlay final-standings">
-                <ol aria-label={t("Final standings")}>
-                  {rankedPlayers(room.players).map(({ player, rank }) => (
-                    <li key={player.id}>
-                      <strong>{rank}</strong>
-                      <i style={{ background: player.color }} aria-hidden="true" />
-                      <span className="tv-seat-name">{player.name}</span>
-                      <span className="rank-trophies" aria-label={t("{0} trophies", player.trophies)}>
-                        <TrophyMark image={trophy} /> {player.trophies}
-                      </span>
-                      <span>{player.coins} {t("coins")}</span>
-                    </li>
-                  ))}
-                </ol>
-              </article>
-            )}
+            {turn?.stage === "finished" && <WinnerPodium players={room.players} trophy={trophy} />}
             {turn && "prompt" in turn && (
-              <article className={`question-overlay ${image || video ? "has-image" : ""} ${mapClue ? "map-clue" : ""}`}
+              <article className={`question-overlay tv-question-card ${image || video ? "has-image" : ""} ${mapClue ? "map-clue" : ""}`}
                 data-long={(exposed ? turn.key.answer : turn.prompt).length > 95}
+                data-dense={turn.stage === "picks" && turn.choices.some((choice) => choice.length > 92)}
                 key={turn.stage === "reveal" ? "result" : "clue"}>
                 <div>
                   <div className="question-status">
@@ -285,26 +271,12 @@ export function TvDisplay({
                       {secondsLeft !== null && timeFraction !== null && <QuestionTimer seconds={secondsLeft} fraction={timeFraction} />}
                     </>}
                   </div>}
-                  {awards && !room.duel && <div className="round-winners" aria-label={t("Round results")}>
-                    {awards.length === 0 && <span className="no-winner">{t("No winner this round")}</span>}
-                    {awards.map(({ playerId, placement, coins }) => {
-                      const player = room.players.find(({ id }) => id === playerId);
-                      if (!player) return null;
-                      const change = turn.stage === "reveal" ? turn.coinChanges.find((item) => item.playerId === playerId) : undefined;
-                      return (
-                        <span className="winner-chip" key={playerId} data-place={placement}
-                          style={{ "--player-color": player.color } as CSSProperties}>
-                          <i aria-hidden="true" />
-                          <strong>{placement === 2 ? t("Second") : room.roundType === "closest-to" ? t("Closest") : t("Winner")}</strong>
-                          {player.name}
-                          {change && change.before === change.after ? t(" · At cap") : ` · +${change ? change.after - change.before : coins}`}
-                        </span>
-                      );
-                    })}
-                  </div>}
-                  {exposed && turn.key.explanation && <p><span lang="en">{turn.key.explanation}</span>
+                  {turn.stage === "reveal" && (!duel || !!turn.guesses?.length) &&
+                    <RoundResults result={turn} players={room.players} duelWinner={duel?.winnerId ?? undefined}
+                      showGuesses={room.roundType === "closest-to" || room.roundType === "quick-picks"} />}
+                  {exposed && !("guesses" in turn && turn.guesses?.length) && turn.key.explanation && <p><span lang="en">{turn.key.explanation}</span>
                     {frenchLine(turn.key.explanation)}</p>}
-                  {exposed && turn.key.sourceUrl && <p className="clue-source">
+                  {exposed && !("guesses" in turn && turn.guesses?.length) && turn.key.sourceUrl && <p className="clue-source">
                     <a href={turn.key.sourceUrl} target="_blank" rel="noreferrer">{t("Question source")}</a>
                   </p>}
                   {turn.stage === "picks" && <ol className="pick-tv-grid" aria-label={t("Answer choices")}>
@@ -314,17 +286,6 @@ export function TvDisplay({
                   {(turn.stage === "picks" || turn.stage === "estimate") && <p className="lock-count">
                     {t("{0} / {1} locked in", turn.submitted.length, room.players.length)}
                   </p>}
-                  {turn.stage === "reveal" && !!turn.guesses?.length && (
-                    <ul className="guess-list" aria-label={t("Player answers")}>
-                      {turn.guesses.map(({ playerId, answer, detail }) => (
-                        <li key={playerId}>
-                          <b style={{ color: room.players.find(({ id }) => id === playerId)?.color }}>
-                            {room.players.find(({ id }) => id === playerId)?.name}
-                          </b> {answer}{detail && ` · ${detail}`}
-                        </li>
-                      ))}
-                    </ul>
-                  )}
                   {audio && (
                     <figure className="question-audio">
                       <CluePlayer key={audioCue} url={audio.url} active={!exposed}
@@ -338,7 +299,7 @@ export function TvDisplay({
                   )}
                 </div>
                 {image && (
-                  <figure>
+                  <figure className="tv-clue-image">
                     <img src={image.url} alt={image.alt} />
                     {exposed && turn.key.image?.credit && <figcaption>
                       <a href={turn.key.image.sourceUrl} target="_blank" rel="noreferrer">{turn.key.image.credit}</a>

@@ -8,6 +8,8 @@ import { maxCoins } from "@/lib/game-options";
 import type { PlayerView, RoundAward } from "@/lib/room-view";
 import { boardItems } from "@/lib/board-items";
 import { ItemMiniature } from "./item-miniature";
+import { PawnMiniature } from "./pawn-miniature";
+import { defaultPlayerPawn } from "@/lib/player-pawns";
 
 const coinsPerStack = 7;
 const stackPitch = 22;
@@ -55,9 +57,7 @@ export function PlayerPiles({ players, activeId, awards, source, trophy, isAucti
             data-winner={award?.placement === 1}
             style={{ "--player-color": player.color } as CSSProperties}>
             <div className="pile-name">
-              <i className="pile-avatar" aria-hidden="true" style={{ background: player.color }}>
-                {player.name.slice(0, 1).toUpperCase()}
-              </i>
+              <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size="var(--score-pawn, 28px)" />
               <strong>{player.name}</strong>
             </div>
             <div className="pile-totals">

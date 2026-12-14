@@ -22,7 +22,7 @@ function createRig() {
 
 let rig: ReturnType<typeof createRig> | undefined;
 
-export function PawnMiniature({ pawn, color, size = 64 }: { pawn: PlayerPawn; color: string; size?: number }) {
+export function PawnMiniature({ pawn, color, size = 64 }: { pawn: PlayerPawn; color: string; size?: number | string }) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const [rendered, setRendered] = useState(false);
 

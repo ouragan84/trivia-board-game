@@ -1,0 +1,2331 @@
+[
+  {
+    "id": "visual-movie-director-the-wizard-of-oz",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. A girl from Kansas follows a yellow road with three unlikely companions.",
+    "answer": "The Wizard of Oz · Victor Fleming",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Wizard of Oz"
+      },
+      {
+        "label": "Director",
+        "answer": "Victor Fleming",
+        "acceptedAnswers": [
+          "Fleming"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/630-the-wizard-of-oz",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/630-the-wizard-of-oz"
+    }
+  },
+  {
+    "id": "visual-movie-director-casablanca",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. In wartime Morocco, a nightclub owner has to decide who gets two exit visas.",
+    "answer": "Casablanca · Michael Curtiz",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Casablanca"
+      },
+      {
+        "label": "Director",
+        "answer": "Michael Curtiz",
+        "acceptedAnswers": [
+          "Curtiz"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/289-casablanca",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/289-casablanca"
+    }
+  },
+  {
+    "id": "visual-movie-director-singin-in-the-rain",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, one of its directors, or both. A silent-film star has to learn how to make talking pictures.",
+    "answer": "Singin' in the Rain · Gene Kelly & Stanley Donen",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Singin' in the Rain"
+      },
+      {
+        "label": "Director",
+        "answer": "Gene Kelly & Stanley Donen",
+        "acceptedAnswers": [
+          "Gene Kelly",
+          "Stanley Donen",
+          "Kelly",
+          "Donen"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/872-singin-in-the-rain",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/6qOyw4yfzbzTp5YsCX26C28Do0S.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/872-singin-in-the-rain"
+    }
+  },
+  {
+    "id": "visual-movie-director-rear-window",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A photographer recovering from a broken leg spies on his neighbors.",
+    "answer": "Rear Window · Alfred Hitchcock",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Rear Window"
+      },
+      {
+        "label": "Director",
+        "answer": "Alfred Hitchcock",
+        "acceptedAnswers": [
+          "Hitchcock"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/567-rear-window",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/567-rear-window"
+    }
+  },
+  {
+    "id": "visual-movie-director-12-angry-men",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. One juror challenges the rest of a jury to reconsider its verdict.",
+    "answer": "12 Angry Men · Sidney Lumet",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "12 Angry Men"
+      },
+      {
+        "label": "Director",
+        "answer": "Sidney Lumet",
+        "acceptedAnswers": [
+          "Lumet"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/389-12-angry-men",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/389-12-angry-men"
+    }
+  },
+  {
+    "id": "visual-movie-director-some-like-it-hot",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. Two musicians join an all-women band to escape the mob.",
+    "answer": "Some Like It Hot · Billy Wilder",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Some Like It Hot"
+      },
+      {
+        "label": "Director",
+        "answer": "Billy Wilder",
+        "acceptedAnswers": [
+          "Wilder"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/239-some-like-it-hot",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/sv2VnbZmgy2rkrtkA2nz7rzH0VK.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/239-some-like-it-hot"
+    }
+  },
+  {
+    "id": "visual-movie-director-north-by-northwest",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A man mistaken for a spy is chased by a crop duster.",
+    "answer": "North by Northwest · Alfred Hitchcock",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "North by Northwest"
+      },
+      {
+        "label": "Director",
+        "answer": "Alfred Hitchcock",
+        "acceptedAnswers": [
+          "Hitchcock"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/213-north-by-northwest",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/OR8oloCZ3klJtB7Y0i8pSqWw5a.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/213-north-by-northwest"
+    }
+  },
+  {
+    "id": "visual-movie-director-psycho",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A traveler stops at a motel run by Norman Bates.",
+    "answer": "Psycho · Alfred Hitchcock",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Psycho"
+      },
+      {
+        "label": "Director",
+        "answer": "Alfred Hitchcock",
+        "acceptedAnswers": [
+          "Hitchcock"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/539-psycho",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/539-psycho"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-sound-of-music",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A governess teaches seven children to sing in Austria.",
+    "answer": "The Sound of Music · Robert Wise",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Sound of Music"
+      },
+      {
+        "label": "Director",
+        "answer": "Robert Wise",
+        "acceptedAnswers": [
+          "Wise"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/15121-the-sound-of-music",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/15121-the-sound-of-music"
+    }
+  },
+  {
+    "id": "visual-movie-director-mary-poppins",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A nanny arrives on the wind with a carpetbag and an umbrella.",
+    "answer": "Mary Poppins · Robert Stevenson",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Mary Poppins"
+      },
+      {
+        "label": "Director",
+        "answer": "Robert Stevenson",
+        "acceptedAnswers": [
+          "Stevenson"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/433-mary-poppins",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/nMXLizoHhVTeh3GjFyUOfNx3b7i.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/433-mary-poppins"
+    }
+  },
+  {
+    "id": "visual-movie-director-2001-a-space-odyssey",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. An AI named HAL controls a spacecraft headed toward Jupiter.",
+    "answer": "2001: A Space Odyssey · Stanley Kubrick",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "2001: A Space Odyssey"
+      },
+      {
+        "label": "Director",
+        "answer": "Stanley Kubrick",
+        "acceptedAnswers": [
+          "Kubrick"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/62-2001-a-space-odyssey",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/62-2001-a-space-odyssey"
+    }
+  },
+  {
+    "id": "visual-movie-director-planet-of-the-apes",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. An astronaut finds a society where apes rule over humans.",
+    "answer": "Planet of the Apes · Franklin J. Schaffner",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Planet of the Apes",
+        "acceptedAnswers": [
+          "Planet of the Apes (1968)"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "Franklin J. Schaffner",
+        "acceptedAnswers": [
+          "Schaffner"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/871-planet-of-the-apes",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/5t6ImiTApy90YJ2QgYOCkjeav58.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/871-planet-of-the-apes"
+    }
+  },
+  {
+    "id": "visual-movie-director-willy-wonka-and-the-chocolate-factory",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Golden tickets send five children on a tour of a mysterious candy factory.",
+    "answer": "Willy Wonka & the Chocolate Factory · Mel Stuart",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Willy Wonka & the Chocolate Factory"
+      },
+      {
+        "label": "Director",
+        "answer": "Mel Stuart",
+        "acceptedAnswers": [
+          "Stuart"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/252-willy-wonka-the-chocolate-factory",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/ko7hMSCtXoJFfpYAIbrowwgH0eq.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/252-willy-wonka-the-chocolate-factory"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-godfather",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Michael Corleone is drawn into his family's criminal business.",
+    "answer": "The Godfather · Francis Ford Coppola",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Godfather"
+      },
+      {
+        "label": "Director",
+        "answer": "Francis Ford Coppola",
+        "acceptedAnswers": [
+          "Coppola"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/238-the-godfather",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/238-the-godfather"
+    }
+  },
+  {
+    "id": "visual-movie-director-jaws",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. A police chief, a marine biologist, and a shark hunter head out on the Orca.",
+    "answer": "Jaws · Steven Spielberg",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Jaws"
+      },
+      {
+        "label": "Director",
+        "answer": "Steven Spielberg",
+        "acceptedAnswers": [
+          "Spielberg"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/578-jaws",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/i1yf91svRHX45l9BXL8rVFzLoPH.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/578-jaws"
+    }
+  },
+  {
+    "id": "visual-movie-director-rocky",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. An underdog boxer from Philadelphia gets a shot at Apollo Creed.",
+    "answer": "Rocky · John G. Avildsen",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Rocky"
+      },
+      {
+        "label": "Director",
+        "answer": "John G. Avildsen",
+        "acceptedAnswers": [
+          "Avildsen"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/1366-rocky",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/bacOuUnRBoAO1NjMfsAGX2EKRrS.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/1366-rocky"
+    }
+  },
+  {
+    "id": "visual-movie-director-star-wars",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A farm boy buys two droids and gets pulled into a rebellion.",
+    "answer": "Star Wars · George Lucas",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Star Wars",
+        "acceptedAnswers": [
+          "Star Wars: Episode IV – A New Hope",
+          "A New Hope"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "George Lucas",
+        "acceptedAnswers": [
+          "Lucas"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/11-star-wars",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/11-star-wars"
+    }
+  },
+  {
+    "id": "visual-movie-director-close-encounters-of-the-third-kind",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Mysterious lights and a five-note melody lead people to Devils Tower.",
+    "answer": "Close Encounters of the Third Kind · Steven Spielberg",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Close Encounters of the Third Kind"
+      },
+      {
+        "label": "Director",
+        "answer": "Steven Spielberg",
+        "acceptedAnswers": [
+          "Spielberg"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/840-close-encounters-of-the-third-kind",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/yBCekmb7vK70xUhtsRQBcTu65sB.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/840-close-encounters-of-the-third-kind"
+    }
+  },
+  {
+    "id": "visual-movie-director-alien",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. The crew of the Nostromo answers a distress signal.",
+    "answer": "Alien · Ridley Scott",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Alien"
+      },
+      {
+        "label": "Director",
+        "answer": "Ridley Scott",
+        "acceptedAnswers": [
+          "Scott"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/348-alien",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/348-alien"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-empire-strikes-back",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. The Rebels flee an ice planet, and Luke trains with Yoda.",
+    "answer": "The Empire Strikes Back · Irvin Kershner",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Empire Strikes Back"
+      },
+      {
+        "label": "Director",
+        "answer": "Irvin Kershner",
+        "acceptedAnswers": [
+          "Kershner"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/1891-the-empire-strikes-back",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/k9pshruhCpJAdH9RaGJO6jaWQ4X.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/1891-the-empire-strikes-back"
+    }
+  },
+  {
+    "id": "visual-movie-director-raiders-of-the-lost-ark",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. An archaeologist races to find the Ark of the Covenant.",
+    "answer": "Raiders of the Lost Ark · Steven Spielberg",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Raiders of the Lost Ark"
+      },
+      {
+        "label": "Director",
+        "answer": "Steven Spielberg",
+        "acceptedAnswers": [
+          "Spielberg"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/85-raiders-of-the-lost-ark",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/85-raiders-of-the-lost-ark"
+    }
+  },
+  {
+    "id": "visual-movie-director-e-t-the-extra-terrestrial",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A boy hides a stranded visitor who wants to phone home.",
+    "answer": "E.T. the Extra-Terrestrial · Steven Spielberg",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "E.T. the Extra-Terrestrial"
+      },
+      {
+        "label": "Director",
+        "answer": "Steven Spielberg",
+        "acceptedAnswers": [
+          "Spielberg"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/601-e-t-the-extra-terrestrial",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/601-e-t-the-extra-terrestrial"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-princess-bride",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. A masked man pursues a princess's kidnappers across the cliffs.",
+    "answer": "The Princess Bride · Rob Reiner",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Princess Bride"
+      },
+      {
+        "label": "Director",
+        "answer": "Rob Reiner",
+        "acceptedAnswers": [
+          "Reiner"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/2493-the-princess-bride",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/onACwa3TjpeaY7EVHSZZbeNkd2q.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/2493-the-princess-bride"
+    }
+  },
+  {
+    "id": "visual-movie-director-ghostbusters",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Paranormal investigators set up shop in a New York firehouse.",
+    "answer": "Ghostbusters · Ivan Reitman",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Ghostbusters",
+        "acceptedAnswers": [
+          "Ghostbusters (1984)"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "Ivan Reitman",
+        "acceptedAnswers": [
+          "Reitman"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/620-ghostbusters",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/c6yfABGVKuB5cjoOwdX4AJMlzUz.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/620-ghostbusters"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-karate-kid",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A handyman teaches a teenager karate through household chores.",
+    "answer": "The Karate Kid · John G. Avildsen",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Karate Kid",
+        "acceptedAnswers": [
+          "The Karate Kid (1984)"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "John G. Avildsen",
+        "acceptedAnswers": [
+          "Avildsen"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/1885-the-karate-kid",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/j1xaeJZOEOiVBD1rk3dg4YaAk23.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/1885-the-karate-kid"
+    }
+  },
+  {
+    "id": "visual-movie-director-back-to-the-future",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A teenager accidentally takes a DeLorean from 1985 to 1955.",
+    "answer": "Back to the Future · Robert Zemeckis",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Back to the Future"
+      },
+      {
+        "label": "Director",
+        "answer": "Robert Zemeckis",
+        "acceptedAnswers": [
+          "Zemeckis"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/105-back-to-the-future",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/105-back-to-the-future"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-breakfast-club",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. Five very different students spend a Saturday in detention.",
+    "answer": "The Breakfast Club · John Hughes",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Breakfast Club"
+      },
+      {
+        "label": "Director",
+        "answer": "John Hughes",
+        "acceptedAnswers": [
+          "Hughes"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/2108-the-breakfast-club",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/s5HDOmFZaPVQFjk9BxxDrLu1T0g.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/2108-the-breakfast-club"
+    }
+  },
+  {
+    "id": "visual-movie-director-top-gun",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A Navy pilot nicknamed Maverick competes at an elite flight school.",
+    "answer": "Top Gun · Tony Scott",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Top Gun"
+      },
+      {
+        "label": "Director",
+        "answer": "Tony Scott",
+        "acceptedAnswers": [
+          "Scott"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/744-top-gun",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/dBgxEkWe17R0AJDAvAhpeVELQx2.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/744-top-gun"
+    }
+  },
+  {
+    "id": "visual-movie-director-labyrinth",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A teenage girl must solve a maze to rescue her baby brother.",
+    "answer": "Labyrinth · Jim Henson",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Labyrinth"
+      },
+      {
+        "label": "Director",
+        "answer": "Jim Henson",
+        "acceptedAnswers": [
+          "Henson"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/13597-labyrinth",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/mGkleIuPO2flRyvP8yBcUykSQsp.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/13597-labyrinth"
+    }
+  },
+  {
+    "id": "visual-movie-director-my-neighbor-totoro",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Two sisters in rural Japan meet a giant, furry forest spirit.",
+    "answer": "My Neighbor Totoro · Hayao Miyazaki",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "My Neighbor Totoro"
+      },
+      {
+        "label": "Director",
+        "answer": "Hayao Miyazaki",
+        "acceptedAnswers": [
+          "Miyazaki"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/8392",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/8392"
+    }
+  },
+  {
+    "id": "visual-movie-director-die-hard",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A New York cop gets stuck in a Los Angeles skyscraper during a holiday party.",
+    "answer": "Die Hard · John McTiernan",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Die Hard"
+      },
+      {
+        "label": "Director",
+        "answer": "John McTiernan",
+        "acceptedAnswers": [
+          "McTiernan"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/562-die-hard",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/562-die-hard"
+    }
+  },
+  {
+    "id": "visual-movie-director-who-framed-roger-rabbit",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. A private detective investigates a case involving animated stars and real people.",
+    "answer": "Who Framed Roger Rabbit · Robert Zemeckis",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Who Framed Roger Rabbit"
+      },
+      {
+        "label": "Director",
+        "answer": "Robert Zemeckis",
+        "acceptedAnswers": [
+          "Zemeckis"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/856-who-framed-roger-rabbit",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/udIE8Cdon9wnYmVIOFYrBPfA2Mq.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/856-who-framed-roger-rabbit"
+    }
+  },
+  {
+    "id": "visual-movie-director-do-the-right-thing",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. An argument at a Brooklyn pizzeria escalates on a scorching summer day.",
+    "answer": "Do the Right Thing · Spike Lee",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Do the Right Thing"
+      },
+      {
+        "label": "Director",
+        "answer": "Spike Lee",
+        "acceptedAnswers": [
+          "Lee"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/925-do-the-right-thing",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/xnLh9CNRxkpkSNikVhi5qLwcfUG.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/925-do-the-right-thing"
+    }
+  },
+  {
+    "id": "visual-movie-director-edward-scissorhands",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A suburban family takes in a young man with blades for fingers.",
+    "answer": "Edward Scissorhands · Tim Burton",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Edward Scissorhands"
+      },
+      {
+        "label": "Director",
+        "answer": "Tim Burton",
+        "acceptedAnswers": [
+          "Burton"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/162-edward-scissorhands",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/uNLIMPxknsV4n3IAEDpS1iqF5dm.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/162-edward-scissorhands"
+    }
+  },
+  {
+    "id": "visual-movie-director-home-alone",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A child uses household traps to fend off two burglars at Christmas.",
+    "answer": "Home Alone · Chris Columbus",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Home Alone"
+      },
+      {
+        "label": "Director",
+        "answer": "Chris Columbus",
+        "acceptedAnswers": [
+          "Columbus"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/771-home-alone",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/771-home-alone"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-silence-of-the-lambs",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. An FBI trainee seeks help from a prisoner named Hannibal Lecter.",
+    "answer": "The Silence of the Lambs · Jonathan Demme",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Silence of the Lambs"
+      },
+      {
+        "label": "Director",
+        "answer": "Jonathan Demme",
+        "acceptedAnswers": [
+          "Demme"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/274-the-silence-of-the-lambs",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/274-the-silence-of-the-lambs"
+    }
+  },
+  {
+    "id": "visual-movie-director-terminator-2-judgment-day",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. A reprogrammed cyborg protects young John Connor from the T-1000.",
+    "answer": "Terminator 2: Judgment Day · James Cameron",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Terminator 2: Judgment Day",
+        "acceptedAnswers": [
+          "Terminator 2",
+          "T2"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "James Cameron",
+        "acceptedAnswers": [
+          "Cameron"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/280-terminator-2-judgment-day",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/280-terminator-2-judgment-day"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-nightmare-before-christmas",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. The Pumpkin King discovers a town devoted to a different holiday.",
+    "answer": "The Nightmare Before Christmas · Henry Selick",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Nightmare Before Christmas"
+      },
+      {
+        "label": "Director",
+        "answer": "Henry Selick",
+        "acceptedAnswers": [
+          "Selick"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/9479-the-nightmare-before-christmas",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/9479-the-nightmare-before-christmas"
+    }
+  },
+  {
+    "id": "visual-movie-director-groundhog-day",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A weatherman keeps waking up to the same morning in Punxsutawney.",
+    "answer": "Groundhog Day · Harold Ramis",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Groundhog Day"
+      },
+      {
+        "label": "Director",
+        "answer": "Harold Ramis",
+        "acceptedAnswers": [
+          "Ramis"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/137-groundhog-day",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/4W6RYDNe4OByNryOCvJprrutm9h.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/137-groundhog-day"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-lion-king",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, one of its directors, or both. A young lion flees after his uncle takes over the Pride Lands.",
+    "answer": "The Lion King · Roger Allers & Rob Minkoff",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Lion King",
+        "acceptedAnswers": [
+          "The Lion King (1994)"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "Roger Allers & Rob Minkoff",
+        "acceptedAnswers": [
+          "Roger Allers",
+          "Rob Minkoff",
+          "Allers",
+          "Minkoff"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/8587-the-lion-king",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/8587-the-lion-king"
+    }
+  },
+  {
+    "id": "visual-movie-director-forrest-gump",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A man on a bench recounts a life that intersects with decades of American history.",
+    "answer": "Forrest Gump · Robert Zemeckis",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Forrest Gump"
+      },
+      {
+        "label": "Director",
+        "answer": "Robert Zemeckis",
+        "acceptedAnswers": [
+          "Zemeckis"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/13-forrest-gump",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/13-forrest-gump"
+    }
+  },
+  {
+    "id": "visual-movie-director-pulp-fiction",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. A mysterious briefcase connects stories about hitmen, a boxer, and a robbery.",
+    "answer": "Pulp Fiction · Quentin Tarantino",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Pulp Fiction"
+      },
+      {
+        "label": "Director",
+        "answer": "Quentin Tarantino",
+        "acceptedAnswers": [
+          "Tarantino"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/680-pulp-fiction",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/680-pulp-fiction"
+    }
+  },
+  {
+    "id": "visual-movie-director-toy-story",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A pull-string cowboy fears he'll be replaced by a new space ranger.",
+    "answer": "Toy Story · John Lasseter",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Toy Story"
+      },
+      {
+        "label": "Director",
+        "answer": "John Lasseter",
+        "acceptedAnswers": [
+          "Lasseter"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/862-toy-story",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/862-toy-story"
+    }
+  },
+  {
+    "id": "visual-movie-director-clueless",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A Beverly Hills teenager decides to make over a new student.",
+    "answer": "Clueless · Amy Heckerling",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Clueless"
+      },
+      {
+        "label": "Director",
+        "answer": "Amy Heckerling",
+        "acceptedAnswers": [
+          "Heckerling"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/9603-clueless",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/65d0MccsiRSPTVicregKQL8owoo.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/9603-clueless"
+    }
+  },
+  {
+    "id": "visual-movie-director-titanic",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A sketch artist and a first-class passenger meet aboard an ocean liner in 1912.",
+    "answer": "Titanic · James Cameron",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Titanic"
+      },
+      {
+        "label": "Director",
+        "answer": "James Cameron",
+        "acceptedAnswers": [
+          "Cameron"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/597-titanic",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/597-titanic"
+    }
+  },
+  {
+    "id": "visual-movie-director-men-in-black",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. Two agents in dark suits police Earth's extraterrestrial population.",
+    "answer": "Men in Black · Barry Sonnenfeld",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Men in Black"
+      },
+      {
+        "label": "Director",
+        "answer": "Barry Sonnenfeld",
+        "acceptedAnswers": [
+          "Sonnenfeld"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/607-men-in-black",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/aJMhYOP80cVBtq5ku3uyqASF3Ol.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/607-men-in-black"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-matrix",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, one of its directors, or both. A hacker is offered a red pill and a blue pill.",
+    "answer": "The Matrix · Lana Wachowski & Lilly Wachowski",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Matrix"
+      },
+      {
+        "label": "Director",
+        "answer": "Lana Wachowski & Lilly Wachowski",
+        "acceptedAnswers": [
+          "Lana Wachowski",
+          "Lilly Wachowski",
+          "Wachowski",
+          "The Wachowskis",
+          "Wachowski sisters"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/603-the-matrix",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/603-the-matrix"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-sixth-sense",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A child psychologist tries to help a boy who says he sees dead people.",
+    "answer": "The Sixth Sense · M. Night Shyamalan",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Sixth Sense"
+      },
+      {
+        "label": "Director",
+        "answer": "M. Night Shyamalan",
+        "acceptedAnswers": [
+          "Shyamalan"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/745-the-sixth-sense",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/745-the-sixth-sense"
+    }
+  },
+  {
+    "id": "visual-movie-director-shrek",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, one of its directors, or both. An ogre and a talking donkey are sent to rescue Princess Fiona.",
+    "answer": "Shrek · Andrew Adamson & Vicky Jenson",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Shrek"
+      },
+      {
+        "label": "Director",
+        "answer": "Andrew Adamson & Vicky Jenson",
+        "acceptedAnswers": [
+          "Andrew Adamson",
+          "Vicky Jenson",
+          "Adamson",
+          "Jenson"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/808-shrek",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/808-shrek"
+    }
+  },
+  {
+    "id": "visual-movie-director-harry-potter-and-the-philosophers-stone",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. An orphan learns that he can attend a school for witches and wizards.",
+    "answer": "Harry Potter and the Philosopher's Stone · Chris Columbus",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Harry Potter and the Philosopher's Stone",
+        "acceptedAnswers": [
+          "Harry Potter and the Sorcerer's Stone",
+          "Harry Potter 1"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "Chris Columbus",
+        "acceptedAnswers": [
+          "Columbus"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/671-harry-potter-and-the-philosopher-s-stone",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/671-harry-potter-and-the-philosopher-s-stone"
+    }
+  },
+  {
+    "id": "visual-movie-director-school-of-rock",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A guitarist posing as a substitute teacher forms a band with his class.",
+    "answer": "School of Rock · Richard Linklater",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "School of Rock"
+      },
+      {
+        "label": "Director",
+        "answer": "Richard Linklater",
+        "acceptedAnswers": [
+          "Linklater"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/1584-the-school-of-rock",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/k5MTAtE9CCi5TWA84qaFMYv3ajB.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/1584-the-school-of-rock"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-incredibles",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A family of superheroes comes out of retirement to face Syndrome.",
+    "answer": "The Incredibles · Brad Bird",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Incredibles"
+      },
+      {
+        "label": "Director",
+        "answer": "Brad Bird",
+        "acceptedAnswers": [
+          "Bird"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/9806-the-incredibles",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/9806-the-incredibles"
+    }
+  },
+  {
+    "id": "visual-movie-director-brokeback-mountain",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Two ranch hands develop a relationship after herding sheep together in Wyoming.",
+    "answer": "Brokeback Mountain · Ang Lee",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Brokeback Mountain"
+      },
+      {
+        "label": "Director",
+        "answer": "Ang Lee",
+        "acceptedAnswers": [
+          "Lee"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/142-brokeback-mountain",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/vXzqV2RtJlT9WhNEM4NYWCEC6ZI.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/142-brokeback-mountain"
+    }
+  },
+  {
+    "id": "visual-movie-director-pans-labyrinth",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A girl in Franco-era Spain is given three tasks by a faun.",
+    "answer": "Pan's Labyrinth · Guillermo del Toro",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Pan's Labyrinth",
+        "acceptedAnswers": [
+          "El laberinto del fauno"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "Guillermo del Toro",
+        "acceptedAnswers": [
+          "Toro"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/1417-el-laberinto-del-fauno",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/6G6nqSW9S7EHA9HrYl0Z8uo2H7f.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/1417-el-laberinto-del-fauno"
+    }
+  },
+  {
+    "id": "visual-movie-director-ratatouille",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A rat secretly helps a young kitchen worker cook in Paris.",
+    "answer": "Ratatouille · Brad Bird",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Ratatouille"
+      },
+      {
+        "label": "Director",
+        "answer": "Brad Bird",
+        "acceptedAnswers": [
+          "Bird"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/2062-ratatouille",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/2062-ratatouille"
+    }
+  },
+  {
+    "id": "visual-movie-director-wall-e",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A small trash-compacting robot follows a probe named EVE into space.",
+    "answer": "WALL·E · Andrew Stanton",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "WALL·E"
+      },
+      {
+        "label": "Director",
+        "answer": "Andrew Stanton",
+        "acceptedAnswers": [
+          "Stanton"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/10681-wall-e",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/10681-wall-e"
+    }
+  },
+  {
+    "id": "visual-movie-director-avatar",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A human operative travels among the Na'vi on Pandora.",
+    "answer": "Avatar · James Cameron",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Avatar"
+      },
+      {
+        "label": "Director",
+        "answer": "James Cameron",
+        "acceptedAnswers": [
+          "Cameron"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/19995-avatar",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/19995-avatar"
+    }
+  },
+  {
+    "id": "visual-movie-director-fantastic-mr-fox",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A fox's raids on three farms put his whole community at risk.",
+    "answer": "Fantastic Mr. Fox · Wes Anderson",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Fantastic Mr. Fox"
+      },
+      {
+        "label": "Director",
+        "answer": "Wes Anderson",
+        "acceptedAnswers": [
+          "Anderson"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/10315-fantastic-mr-fox",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/xRxSLhhjPG2D8l0BXi0KdN4IvPt.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/10315-fantastic-mr-fox"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-social-network",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. A Harvard student builds a site that leads to a fight over Facebook's origins.",
+    "answer": "The Social Network · David Fincher",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Social Network"
+      },
+      {
+        "label": "Director",
+        "answer": "David Fincher",
+        "acceptedAnswers": [
+          "Fincher"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/37799-the-social-network",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/37799-the-social-network"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-grand-budapest-hotel",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A lobby boy helps a concierge after a wealthy guest leaves him a painting.",
+    "answer": "The Grand Budapest Hotel · Wes Anderson",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Grand Budapest Hotel"
+      },
+      {
+        "label": "Director",
+        "answer": "Wes Anderson",
+        "acceptedAnswers": [
+          "Anderson"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/120467-the-grand-budapest-hotel",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/120467-the-grand-budapest-hotel"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-martian",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. An astronaut stranded on Mars grows potatoes to stay alive.",
+    "answer": "The Martian · Ridley Scott",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Martian"
+      },
+      {
+        "label": "Director",
+        "answer": "Ridley Scott",
+        "acceptedAnswers": [
+          "Scott"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/286217-the-martian",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/286217-the-martian"
+    }
+  },
+  {
+    "id": "visual-movie-director-arrival",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A linguist tries to interpret circular messages from visitors called heptapods.",
+    "answer": "Arrival · Denis Villeneuve",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Arrival"
+      },
+      {
+        "label": "Director",
+        "answer": "Denis Villeneuve",
+        "acceptedAnswers": [
+          "Villeneuve"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/329865-arrival",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/329865-arrival"
+    }
+  },
+  {
+    "id": "visual-movie-director-parasite",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. Members of a struggling family find ways to work in one wealthy household.",
+    "answer": "Parasite · Bong Joon Ho",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Parasite"
+      },
+      {
+        "label": "Director",
+        "answer": "Bong Joon Ho",
+        "acceptedAnswers": [
+          "Ho"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/48311-parasite",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/5qVLF9WTdBDA08fsZ9H5clJ6umI.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/48311-parasite"
+    }
+  },
+  {
+    "id": "visual-movie-director-knives-out",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A detective investigates the death of a mystery novelist.",
+    "answer": "Knives Out · Rian Johnson",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Knives Out"
+      },
+      {
+        "label": "Director",
+        "answer": "Rian Johnson",
+        "acceptedAnswers": [
+          "Johnson"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/546554-knives-out",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/546554-knives-out"
+    }
+  },
+  {
+    "id": "visual-movie-director-oppenheimer",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A physicist organizes a wartime research facility at Los Alamos.",
+    "answer": "Oppenheimer · Christopher Nolan",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Oppenheimer"
+      },
+      {
+        "label": "Director",
+        "answer": "Christopher Nolan",
+        "acceptedAnswers": [
+          "Nolan"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/872585-oppenheimer",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/872585-oppenheimer"
+    }
+  },
+  {
+    "id": "visual-movie-director-wicked",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Two students at Shiz University become unlikely friends.",
+    "answer": "Wicked · Jon M. Chu",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Wicked",
+        "acceptedAnswers": [
+          "Wicked: Part One"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "Jon M. Chu",
+        "acceptedAnswers": [
+          "Chu"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/402431-wicked",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/w22GVYotTIVC1dUd58mRhwPqiS.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/402431-wicked"
+    }
+  },
+  {
+    "id": "visual-movie-director-crouching-tiger-hidden-dragon",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. The theft of the Green Destiny sword sets several warriors on a collision course.",
+    "answer": "Crouching Tiger, Hidden Dragon · Ang Lee",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Crouching Tiger, Hidden Dragon"
+      },
+      {
+        "label": "Director",
+        "answer": "Ang Lee",
+        "acceptedAnswers": [
+          "Lee"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/146",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/nSm9cij9VRrGDoZoS16CPnX0FqK.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/146"
+    }
+  },
+  {
+    "id": "visual-movie-director-seven-samurai",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. A farming village hires masterless warriors to fend off bandits.",
+    "answer": "Seven Samurai · Akira Kurosawa",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Seven Samurai"
+      },
+      {
+        "label": "Director",
+        "answer": "Akira Kurosawa",
+        "acceptedAnswers": [
+          "Kurosawa"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/346",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/346"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-iron-giant",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A boy shelters a giant metal visitor in 1950s Maine.",
+    "answer": "The Iron Giant · Brad Bird",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Iron Giant"
+      },
+      {
+        "label": "Director",
+        "answer": "Brad Bird",
+        "acceptedAnswers": [
+          "Bird"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/10386-the-iron-giant",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/10386-the-iron-giant"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-good-the-bad-and-the-ugly",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. Three gunmen search for a cache of buried Confederate gold.",
+    "answer": "The Good, the Bad and the Ugly · Sergio Leone",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Good, the Bad and the Ugly"
+      },
+      {
+        "label": "Director",
+        "answer": "Sergio Leone",
+        "acceptedAnswers": [
+          "Leone"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/429",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/429"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-truman-show",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A man slowly realizes that his hometown is a television set.",
+    "answer": "The Truman Show · Peter Weir",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Truman Show"
+      },
+      {
+        "label": "Director",
+        "answer": "Peter Weir",
+        "acceptedAnswers": [
+          "Weir"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/37165",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/37165"
+    }
+  },
+  {
+    "id": "visual-movie-director-amelie",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A shy Parisian waitress secretly intervenes in the lives of her neighbors.",
+    "answer": "Amélie · Jean-Pierre Jeunet",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Amélie",
+        "acceptedAnswers": [
+          "Le Fabuleux Destin d'Amélie Poulain"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "Jean-Pierre Jeunet",
+        "acceptedAnswers": [
+          "Jeunet"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/194",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/194"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-lord-of-the-rings-the-fellowship-of-the-ring",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. Nine companions leave Rivendell to escort a hobbit with a dangerous burden.",
+    "answer": "The Lord of the Rings: The Fellowship of the Ring · Peter Jackson",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Lord of the Rings: The Fellowship of the Ring",
+        "acceptedAnswers": [
+          "The Fellowship of the Ring",
+          "Fellowship of the Ring"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "Peter Jackson",
+        "acceptedAnswers": [
+          "Jackson"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/120",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/120"
+    }
+  },
+  {
+    "id": "visual-movie-director-pride-and-prejudice",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Elizabeth Bennet clashes with the wealthy Mr. Darcy.",
+    "answer": "Pride & Prejudice · Joe Wright",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Pride & Prejudice",
+        "acceptedAnswers": [
+          "Pride and Prejudice (2005)"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "Joe Wright",
+        "acceptedAnswers": [
+          "Wright"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/4348",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/4348"
+    }
+  },
+  {
+    "id": "visual-movie-director-coraline",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A girl finds a small door leading to an alternate home with button-eyed parents.",
+    "answer": "Coraline · Henry Selick",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Coraline"
+      },
+      {
+        "label": "Director",
+        "answer": "Henry Selick",
+        "acceptedAnswers": [
+          "Selick"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/14836",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/hofnlIyF6bePkgQOpcuRWLvzf15.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/14836"
+    }
+  },
+  {
+    "id": "visual-movie-director-interstellar",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A former pilot leaves his children behind to look for a habitable planet.",
+    "answer": "Interstellar · Christopher Nolan",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Interstellar"
+      },
+      {
+        "label": "Director",
+        "answer": "Christopher Nolan",
+        "acceptedAnswers": [
+          "Nolan"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/157336",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/157336"
+    }
+  },
+  {
+    "id": "visual-movie-director-mad-max-fury-road",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A war-rig driver and a drifter flee a desert tyrant with his captive wives.",
+    "answer": "Mad Max: Fury Road · George Miller",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Mad Max: Fury Road",
+        "acceptedAnswers": [
+          "Fury Road"
+        ]
+      },
+      {
+        "label": "Director",
+        "answer": "George Miller",
+        "acceptedAnswers": [
+          "Miller"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/76341",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/76341"
+    }
+  },
+  {
+    "id": "visual-movie-director-get-out",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A photographer visits his girlfriend's family and learns about the Sunken Place.",
+    "answer": "Get Out · Jordan Peele",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Get Out"
+      },
+      {
+        "label": "Director",
+        "answer": "Jordan Peele",
+        "acceptedAnswers": [
+          "Peele"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/419430",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/419430"
+    }
+  },
+  {
+    "id": "visual-movie-director-black-panther",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A newly crowned king faces a challenger in the hidden nation of Wakanda.",
+    "answer": "Black Panther · Ryan Coogler",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Black Panther"
+      },
+      {
+        "label": "Director",
+        "answer": "Ryan Coogler",
+        "acceptedAnswers": [
+          "Coogler"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/284054",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/284054"
+    }
+  },
+  {
+    "id": "visual-movie-director-everything-everywhere-all-at-once",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, one of its directors, or both. A laundromat owner gets pulled into a multiverse during a tax audit.",
+    "answer": "Everything Everywhere All at Once · Daniel Kwan & Daniel Scheinert",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Everything Everywhere All at Once"
+      },
+      {
+        "label": "Director",
+        "answer": "Daniel Kwan & Daniel Scheinert",
+        "acceptedAnswers": [
+          "Daniel Kwan",
+          "Daniel Scheinert",
+          "Kwan",
+          "Scheinert",
+          "Daniels",
+          "The Daniels"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/545611",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/545611"
+    }
+  },
+  {
+    "id": "visual-movie-director-kikis-delivery-service",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. A young witch opens a delivery business in a seaside town.",
+    "answer": "Kiki's Delivery Service · Hayao Miyazaki",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Kiki's Delivery Service"
+      },
+      {
+        "label": "Director",
+        "answer": "Hayao Miyazaki",
+        "acceptedAnswers": [
+          "Miyazaki"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/16859",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/ooGaNXI2OYszAajCFdIXLr73E1S.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/16859"
+    }
+  },
+  {
+    "id": "visual-movie-director-akira",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "Name the movie, its director, or both. A biker gang member develops terrifying powers in Neo-Tokyo.",
+    "answer": "Akira · Katsuhiro Otomo",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Akira"
+      },
+      {
+        "label": "Director",
+        "answer": "Katsuhiro Otomo",
+        "acceptedAnswers": [
+          "Otomo"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/149",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/fK40VGYIm7hmKrLJ26fgPQU0qRG.jpg",
+      "alt": "Still from the mystery movie.",
+      "credit": "Film and television still via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/149"
+    }
+  },
+  {
+    "id": "visual-movie-director-turning-red",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Which Pixar movie follows a teenager in Toronto who turns into a red panda when her emotions run high?",
+    "answer": "Turning Red · Domee Shi",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "Turning Red"
+      },
+      {
+        "label": "Director",
+        "answer": "Domee Shi",
+        "acceptedAnswers": [
+          "Shi"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/508947-turning-red",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/b8Ma7TkasTDpMIkoIngzHVcgANa.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/508947-turning-red"
+    }
+  },
+  {
+    "id": "visual-movie-director-the-boy-and-the-heron",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Name the movie, its director, or both. Which Studio Ghibli film sends a boy named Mahito into a mysterious tower after a gray bird speaks to him?",
+    "answer": "The Boy and the Heron · Hayao Miyazaki",
+    "answerParts": [
+      {
+        "label": "Movie",
+        "answer": "The Boy and the Heron"
+      },
+      {
+        "label": "Director",
+        "answer": "Hayao Miyazaki",
+        "acceptedAnswers": [
+          "Miyazaki"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.themoviedb.org/movie/508883",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/iun1MpN1LxqxYgpIMh09IePHZ6Y.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/508883"
+    }
+  }
+]

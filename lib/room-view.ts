@@ -56,6 +56,7 @@ export type RoomView = {
   snares?: { tile: number; ownerId: string }[];
   duel?: { prize: ItemKind; winnerId?: string | null; tiebreak?: boolean; claimEndsAt?: number; declined?: boolean };
   finalRotation: boolean;
+  shopPurchases?: number;
   french?: { source: string; lines: string[] };
   translationUnavailable?: boolean;
 };

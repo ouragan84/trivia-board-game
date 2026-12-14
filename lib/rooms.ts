@@ -5,13 +5,13 @@ import {
   type PlayerColor, type RoomSettings,
 } from "./game-options";
 import {
-  answerPartHeading, getAnswer, getClue, markQuestionUsed, questionPool, questionThemes, type PartWinners, type Question,
+  answerPartHeading, getAnswer, getClue, markQuestionUsed, pictureCollection, questionPool, questionThemes, type Question,
 } from "./question-bank";
 import { canSkipTurn, type GuessResult, type PlayerView, type RoomView, type Seat, type TriviaTurn } from "./room-view";
 import { defaultPlayerPawn, type PlayerPawn } from "./player-pawns";
-import { isSpokenRound, roundRules, roundTypes, shoutCoins } from "./round-rules";
+import { isSpokenRound, roundRules, roundTypes, shoutCoins, splitCoins, type PartCredit } from "./round-rules";
 import { auctionItems, boardItems, duelPrizes, itemLimit, openingBid, priceForTrophy, shopItemKinds, type ItemKind, type ShopItemKind } from "./board-items";
-import { acceptBid, auctionBidMs, closeBidding, dropAuctionItem, finishPurchase } from "./auction";
+import { acceptBid, auctionBidMs, auctionIntroMs, closeBidding, dropAuctionItem, finishPurchase } from "./auction";
 import { fetchDeezerPreview, isDeezerTune } from "./deezer-tunes";
 
 type Room = {
@@ -93,12 +93,13 @@ export function getRoom(code: string, tokens: string[] = []) {
     showQuestion(room);
     room.view.revision++;
   }
-  if ((turn?.stage === "picks" || turn?.stage === "estimate") && now >= turn.endsAt) {
+  if ((turn?.stage === "picks" || turn?.stage === "estimate") &&
+      (now >= turn.endsAt || allGuessesLocked(room))) {
     scorePhoneRound(room);
     room.view.revision++;
   }
   if (turn?.stage === "shout" && now >= turn.endsAt) {
-    settle(room, new Map());
+    showAward(room);
     room.view.revision++;
   }
   return room;
@@ -112,8 +113,10 @@ function updateAuction(room: Room, now: number) {
     if (view.boardPickup || view.boardEvents.length) return;
     room.auctionResume = turn;
     const [item] = sample(auctionItems, 1);
-    view.turn = { stage: "auction", id: view.revision, item, nextPrice: openingBid(item), leaderId: null,
-      bids: [], skipped: [], endsAt: now + auctionBidMs };
+    view.turn = { stage: "auction-intro", id: view.revision, item, nextPrice: openingBid(item), leaderId: null,
+      bids: [], endsAt: now + auctionIntroMs };
+  } else if (turn?.stage === "auction-intro" && turn.endsAt <= now) {
+    view.turn = { ...turn, stage: "auction", skipped: [], endsAt: now + auctionBidMs };
   } else if (turn?.stage === "auction" && turn.endsAt <= now) {
     view.turn = closeBidding(turn, view.players, now);
   } else if (turn?.stage === "auction-claim") {
@@ -486,6 +489,7 @@ export function visitShop(room: Room, player: PlayerView, selection: "trophy" | 
     }
     player.coins -= item.price;
     player.items.push({ kind: selection, uses: item.uses });
+    room.view.shopPurchases = (room.view.shopPurchases ?? 0) + 1;
   }
   if (turn.beforeRoll) {
     room.view.turn = { stage: "roll" };
@@ -552,7 +556,10 @@ export async function chooseQuestion(room: Room, player: PlayerView, theme: stri
     } finally {
       delete room.choosingTune;
     }
-    if (!card) [pool] = sample(pools.filter(({ type }) => type !== "name-that-tune"), 1);
+    if (!card) {
+      [card] = sample(pool.cards.filter((candidate) => !isDeezerTune(candidate)), 1);
+      if (!card) [pool] = sample(pools.filter(({ type }) => type !== "name-that-tune"), 1);
+    }
   }
   if (!pool) {
     const otherThemes = themes.flatMap(({ id }) => id === "music" ? [] : [id]);
@@ -562,6 +569,17 @@ export async function chooseQuestion(room: Room, player: PlayerView, theme: stri
     room.view.selectedTheme = null;
     room.view.turn = { stage: "theme", choices: sample(enabled.length ? enabled : available, 2) };
     return { previewErrors };
+  }
+  if (!card && pool.type === "picture-this" && randomInt(2) === 0) {
+    const collections = new Map<string, Question[]>();
+    for (const card of pool.cards) {
+      const name = pictureCollection(card);
+      const collection = collections.get(name);
+      if (collection) collection.push(card);
+      else collections.set(name, [card]);
+    }
+    const [collection] = sample([...collections.values()], 1);
+    card = sample(collection, 1)[0];
   }
   card ??= sample(pool.cards, 1)[0];
   room.view.roundType = pool.type;
@@ -602,10 +620,12 @@ export function revealShout(room: Room, player: PlayerView, skip = false) {
   if (skip) {
     if (roundType !== "shout-out") return false;
     settle(room, new Map());
-  } else {
-    room.view.turn = { stage: "award", prompt: room.question.prompt, key: getAnswer(room.question, room.view.code) };
-  }
+  } else showAward(room);
   return true;
+}
+
+function showAward(room: Room) {
+  if (room.question) room.view.turn = { stage: "award", prompt: room.question.prompt, key: getAnswer(room.question, room.view.code) };
 }
 
 export function awardShout(room: Room, player: PlayerView, ids: string[]) {
@@ -617,16 +637,13 @@ export function awardShout(room: Room, player: PlayerView, ids: string[]) {
   return true;
 }
 
-export function awardParts(room: Room, player: PlayerView, winners: PartWinners) {
+export function awardParts(room: Room, player: PlayerView, credits: PartCredit[]) {
   const { turn, moderatorId, players } = room.view;
   if (moderatorId !== player.id || turn?.stage !== "award" || !turn.key.answerParts) return false;
-  const awards = new Map<string, number>();
-  for (const id of winners) {
-    if (id === null) continue;
-    if (!players.some((seat) => seat.id === id)) return false;
-    awards.set(id, awards.has(id) ? 3 : 2);
-  }
-  settle(room, awards);
+  if (new Set(credits.map(({ playerId }) => playerId)).size !== credits.length ||
+      credits.some(({ playerId }) => !players.some((seat) => seat.id === playerId))) return false;
+  const total = credits.reduce((sum, credit) => sum + credit.parts, 0);
+  settle(room, new Map(credits.map(({ playerId, parts }) => [playerId, splitCoins(parts, total)])));
   return true;
 }
 
@@ -637,8 +654,13 @@ export function submitGuess(room: Room, player: PlayerView, value: number) {
       || value >= (turn.stage === "picks" ? turn.choices.length : 1e12)) return false;
   room.guesses.set(player.id, value);
   turn.submitted = [...room.guesses.keys()];
-  if (!room.view.duel && room.view.players.every(({ id, connected }) => !connected || room.guesses.has(id))) scorePhoneRound(room);
+  if (allGuessesLocked(room)) scorePhoneRound(room);
   return true;
+}
+
+function allGuessesLocked(room: Room) {
+  return !room.view.duel && room.guesses.size > 0 &&
+    room.view.players.every(({ id, connected }) => !connected || room.guesses.has(id));
 }
 
 function scorePhoneRound(room: Room) {
