@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import type { RoomView, Seat } from "./room-view";
 import { roundCountdownMs } from "./game-options";
 import { roundRules } from "./round-rules";
+import { auctionBidMs, auctionClaimMs, auctionResultMs } from "./auction";
 
 export async function roomAction(payload: Record<string, unknown>) {
   const response = await fetch("/api/rooms", {
@@ -94,10 +95,12 @@ export function useRoom(code: string, seatTokens = "") {
   }, [code, seatTokens]);
 
   const turn = room?.turn;
-  const duration = turn?.stage === "countdown" ? roundCountdownMs
+  const duration = turn?.stage === "auction" ? auctionBidMs : turn?.stage === "auction-claim" ? auctionClaimMs
+    : turn?.stage === "auction-result" ? auctionResultMs : turn?.stage === "countdown" ? roundCountdownMs
     : room?.roundType ? roundRules[room.roundType].durationMs : 0;
-  const millisecondsLeft = turn && "endsAt" in turn && duration > 0
-    ? Math.max(0, Math.min(duration, turn.endsAt - (time || Date.now()))) : null;
+  const deadline = turn && "endsAt" in turn ? turn.endsAt : room?.duel?.claimEndsAt;
+  const millisecondsLeft = deadline !== undefined && duration > 0
+    ? Math.max(0, Math.min(duration, deadline - (time || Date.now()))) : null;
   const secondsLeft = millisecondsLeft === null ? null : Math.ceil(millisecondsLeft / 1000);
   const timeFraction = millisecondsLeft === null ? null : millisecondsLeft / duration;
   return { room, error, setRoom, recognizedSeats, rolling: !!room?.roll && room.roll.endsAt > time, secondsLeft, timeFraction };

@@ -3,8 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "npm run questions:report",
     "dev": "next dev",
+    "prebuild": "npm run questions:report",
     "build": "next build",
+    "questions:report": "node scripts/report-question-bank.mjs",
+    "questions:objects": "node scripts/build-object-questions.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit"
   },

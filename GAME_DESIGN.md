@@ -1,52 +1,100 @@
 # Family Trivia Game
 
-Living design notes. Updated December 12, 2026.
+Living design notes. Updated December 13, 2026.
 
 ## Direction
 
 - A browser game for family nights. The TV is the shared stage for the board, prompts, pictures, reveals, and results. Phones are private controls for the board and selected question formats. The game runs on a Node server with rooms in memory.
 - The virtual die passes between players. Each roll moves the current player's token, and the landing space starts a question, event, or special action. Offer different boards over time, with trivia as the main activity on each.
-- Trivia earns coins. Players bank them between turns and pass a shop to buy trophies. Crossroads let the active player choose their direction. Power-ups and a board action that can boot another player are ideas for later.
+- Trivia earns coins. Players bank them between turns and pass a shop to buy trophies and items. Crossroads let the active player choose their direction.
 - Use the [Aariz lobby](https://play.aariz.app/) as a reference for the moderator and player join flow. The moderator is always in the player lineup and also handles room controls.
 - Players can choose an available token color when creating or joining a room. Auto assigns a free color. Taken colors are shown as unavailable.
 - Each player can choose Classic, Meeple, Sailboat, or Racer. Classic is the default. Players can share a pawn shape, and color distinguishes them. Phones show the player's colored pawn while waiting to start. The TV lobby shows each player's name, colored pawn, and connection status.
 - Spoken questions use the players' own words and a human ruling. Some spaces can use multiple choice. All-play spaces give the whole room an opportunity to answer, with the format determining how answers are checked.
 - Start with English. French is a later pass, with AI-assisted translation and review of clues, accepted answers, film titles, and wordplay.
 - Theme labels help players choose the sort of question they feel like answering. Use a flexible theme for each card. The overall deck can pull from many sources and subjects without inheriting their category lists.
-- Maintain a bank of more than 500 questions in the project, aiming for about 100 per broad theme. A question must never come up twice in the same game. Use one room-wide difficulty picker. Start with every theme enabled and let the moderator turn off themes during setup.
+- Maintain a bank of more than 500 questions in the project, aiming for about 100 per broad theme. A question must never come up twice in the same game. Draw across the whole difficulty range. Start with every theme enabled and let the moderator turn off themes during setup.
 
 ## How it should feel
 
 - Keep it light, easy to learn, and easy to operate. The TV shows whose turn it is and how the next question works. The phone shows the action a player can take now.
 - Keep the fun in the room. Let people answer out loud in spoken rounds and react to the reveal together.
 - Give everyone regular chances to contribute. Quick Picks and Closest To give players the full window to think and pay by accuracy.
-- Make hosting feel like playing along. The moderator should follow the conversation and have their own turn. Aim for one obvious ruling when a human decision is needed. Give slower players time to think on their own turns and chances to earn rewards in accuracy-based events. Use the same difficulty setting for everyone in a room.
+- Make hosting feel like playing along. The moderator should follow the conversation and have their own turn. Aim for one obvious ruling when a human decision is needed. Give slower players time to think on their own turns and chances to earn rewards in accuracy-based events.
 ## Current playtest
 
-1. The casting computer opens the room and shows the large join QR. The first phone to join becomes the moderator. The TV host can choose a different moderator, select difficulty and themes, edit the trophy target, and start. The moderator plays in the same turn order. The active player rolls two dice, and the TV camera follows their token. At forks, the token pauses for a road choice and resumes with the remaining steps.
-2. The Orchard and Lakeside routes have separate shops. Passing through or landing on a shop tile pauses movement for a purchase. Buying a trophy for 10 coins or skipping resumes any remaining movement, followed by trivia.
-3. On landing, offer up to two random themes with fresh questions in the room's chosen difficulty. The roller picks the theme, then the game draws an available format for it. Picture This can come up in Film & TV, Video games, Geography, History, Science & nature, or Arts & culture. Music mixes spoken questions, Quick Picks, and media. The TV keeps the chosen theme and turn owner visible. The TV tells players when to use their phones, and phones direct the table to look up for shared clues. The format and instructions appear during a **3, 2, 1** countdown.
+1. The casting computer opens the room and shows the large join QR. The first phone to join becomes the moderator. The TV host can choose a different moderator, select themes, edit the trophy target, and start. The moderator plays in the same turn order. The active player rolls two dice, and the TV camera follows their token. At forks, the token pauses for a road choice and resumes with the remaining steps.
+2. The Orchard and Lakeside forks offer a short road with fewer coins or a longer scenic route with chest and trap tiles. Both the TV and phones show how many moves remain when a pawn reaches a fork. The forks are farther apart than a single roll. Orchard has a shop farther into the detour, and all roads pass the other shop immediately before Start. Passing or landing pauses movement for a purchase. Each shop carries a trophy and two items, refreshed each rotation. Buying one thing or skipping resumes movement and then trivia.
+3. On landing, offer up to two random themes with fresh questions. The roller picks the theme, then the game draws an available format for it. Picture This can come up in Film & TV, Video games, Geography, History, Science & nature, or Arts & culture. Music mixes spoken questions, Quick Picks, and audio clues. The TV keeps the chosen theme and turn owner visible. The TV tells players when to use their phones, and phones direct the table to look up for shared clues. The format and instructions appear during a **3, 2, 1** countdown.
 4. The TV reveals the answer and identifies the winners in their token colors. Scores, coin piles, and trophies stay visible as coins fly into or out of the same piles. Balances stay between zero and 20. The roller passes the dice after the payoff.
 5. The first purchase that meets the room's trophy target triggers the end of the current rotation. Finish that rotation and rank everyone by trophies, then remaining coins. Equal scores share a place.
+
+Some tiles start with a visible pile of one or two coins. Both detours carry more coins in pickups than their shortcuts. Landing takes the pile off the board and adds the coins, up to the room's 20-coin limit. Passing over it leaves it for another player. The purple Swap tiles on Lakeside and the outer road let the roller exchange positions with any other player or stay put. A roller who swaps to a shop can shop. A swap activates only the destination's shop. Trivia follows on the same turn.
 
 | Round | Play | Coins |
 | --- | --- | --- |
 | **Shout Out** | Everyone guesses aloud, including the moderator. The moderator can reveal and award an answer, or skip. Guessing closes after 20 seconds. | One winner earns 3. Two earn 2 each. Three or more earn 1 each. No deduction for misses. |
 | **Picture This** | Shout Out with a picture on the TV, such as a country map, flag, film still, artwork, landmark, or space photo. Guessing closes after 30 seconds. | Same as Shout Out. |
-| **Music clip** | Listen to a recording or watch an official video. Shout the requested title, performer, or another detail. Video questions avoid answers displayed in the player title. Guessing closes after 30 seconds. | Same as Shout Out. |
+| **Painting & Artist** | A Picture This card asks for the painting’s title, its artist, or both. The moderator assigns credit for each answer after the reveal. | One part earns 2 coins. Two people who get one part each earn 2 each. One player who gets both earns 3. |
+| **Movie & Director / Game & Studio** | Name either the work or the creator, or both. A short plot clue can stand in for a movie scene. Gameplay images keep names and logos off the clue. | Same as Painting & Artist. |
+| **State & Capital / Country & Capital** | A Picture This map highlights the state or country and marks the capital with an unlabeled dot. Players can name either or both. | Same as Painting & Artist. |
+| **Name That Tune** | Listen to an audio-only recording. Shout the requested title or performer. Guessing closes after 30 seconds. When an unused clip is available, it has twice the draw weight of each other available Music format. | Same as Shout Out. |
 | **Quick Picks** | Everyone taps one answer on their phone. Reveal when everyone locks in or after 20 seconds. | A sole correct player earns 3. Multiple correct players earn 2 each. Wrong or missing guesses earn zero. |
 | **Closest To** | Everyone locks in a whole number or year using the phone's number pad. Reveal when everyone locks in or after 20 seconds. | A sole closest player earns 3 and everyone tied for second earns 1 each. If first is tied, split first like Shout Out and skip second-place awards. |
 
-The answer key stays hidden until the public reveal. Player self-checking is retired after the family playtest showed that it spoiled answers. Every question has a shrinking timer bar. An unanswered spoken question reveals without an award so the roller can pass the dice. Use **Media clues only** in split-screen playtest to sample visual and audio clues. Audio clues have a Play control on the TV. The TV has a sound toggle for game cues and the original background loop, which pauses during audio clues.
+The answer key stays hidden until the public reveal. Player self-checking is retired after the family playtest showed that it spoiled answers. Every question has a shrinking timer bar. An unanswered spoken question reveals without an award so the roller can pass the dice. Use **Media clues only** in split-screen playtest to sample visual and audio clues. Audio clues have a Play control on the TV. Background music defaults to on and pauses during audio clues. The TV music toggle controls the background track. Dice, events, and result sounds stay enabled after the browser allows audio.
 
 After a phone has been offline for 30 seconds, the moderator can skip its player's turn. Later rotations skip that seat automatically while it stays offline. A skipped turn counts in the current rotation. An open question can still finish with the connected players. Returning players can resume from their existing seat, or choose their disconnected name on the join screen from another phone. Rejoining keeps their place, coins, and trophies. New players wait for the next game. If the moderator is offline, one connected player is picked at random to handle room controls until the moderator returns.
 
-### Event and shop ideas for the branching board
+### Board events and shops
 
-- **Trophy Duel.** Compete for a coupon that makes the next trophy cheaper. Put it on a detour so players who are saving for a trophy have a reason to leave the outer road.
+Coin Traps cost up to two coins each time a player lands. Coin Chests start with three coins and stay open after their first pickup. Trophies usually cost 10 coins. Once someone reaches four trophies, every player with fewer than three can buy trophies for 8 coins each.
+
+A player who lands on an occupied space takes one coin from each occupant with a coin, up to the roller’s coin cap. **Porcupocket** costs 2 coins and breaks when it takes up to three coins from the player landing on its owner. When several occupants can use one, the first eligible owner in turn order uses theirs and is protected from the roller’s steal. Other occupants still pay one coin if they can. Players can carry three items and must choose one to discard before buying a fourth.
+
+| Item | Price | Uses | Effect |
+| --- | ---: | ---: | --- |
+| Lucky Boots | 3 | 3 | Stop one space early after seeing your dice. |
+| Spare Die | 5 | 3 | Reroll one die before moving, once per turn. |
+| Coin Shield | 1 | 1 | Block a coin trap that would take your coins. |
+| Porcupocket | 2 | 1 | Take up to three coins when someone lands on you. |
+| Snare Kit | 2 | 1 | Before rolling, leave a one-use trap on your tile. The next other player to land there can pay you up to two coins. |
+
+The shop and inventory use miniature Three.js models for the pieces. The TV rotates the shop models, and the trophy uses the same connected model on the board and score display.
+
+### Duel and future tiles
+
+Each detour has a repeatable Closest To Duel tile, and the outer road has two. The roller picks from up to two random eligible themes. The TV announces the prize with spotlights and a short sound cue before the prompt. Everyone gets the full 20-second timer even when the whole room locks in early. The closest player wins the item or a voucher that prices a trophy at 5 coins. A tie for closest uses a random draw from the tied players. With zero guesses, the prize stays unclaimed. The Duel is the trivia for that turn.
+
+The prize pool includes all five shop items and three Duel exclusives. The TV shows every player’s bag. A winner with a full bag has 20 seconds to choose an item to replace or drop the prize. On timeout or disconnect, the game drops the prize and the roller can pass the dice.
+
+| Duel exclusive | Uses | Effect |
+| --- | ---: | --- |
+| Half-price Trophy Voucher | 1 | One trophy costs 5 coins. Each voucher occupies one bag slot, and players can hold multiple vouchers. |
+| Mirror Shield | 3 | Block traps or reflect a steal. A normal collision pays the shield owner one coin. Porcupocket can reverse for up to three coins. |
+| Switcheroo | 1 | Before rolling, trade places with another player. A swap into a shop offers a shop stop before the roll. |
+
+The roughly 4:3 tabletop has 78 spaces, including 50 on the main lap. A grass border separates the road from the frame. The landscape has pine groves, fruit trees by the Orchard, a broader lake and stream, a lakeside dock and sailboat, and a stone lookout on the ridge. Spike traps have a 4 × 4 grid of metal cones that sink below the plate while a pawn is on it. The camera shows the full layout before the first roll and follows the active pawn afterward. The stars shift more slowly than the board during camera movement. Texture and model credits are in [the board asset attribution](public/board/ATTRIBUTION.md) and [the model inventory](public/board/models/README.md).
+
+- **Spotlight Pass.** Change the two offered themes after seeing them. Give it to a player at a special fairground tile.
+- **Express Ticket.** Jump ahead to the next fork, choose a road, and roll from there. It would make reaching a shop a planned move.
+- **Second Chance Bell.** Try an optional Closest To question on landing. The roller earns an extra coin on a correct or near guess. Define “near” on each card so the TV can show the target clearly.
+- **Forecast Tiles.** The TV previews where each branch would end for the current roll and shows the landing reward or risk. It could help route choices feel intentional.
+- **Night Market.** Announce one shop item at a discount for the next lap. Give it a distinct display over the shops so players can change their route.
+
+### Auction event
+
+After an uneventful landing on a normal space, there is a 1-in-10 chance of a Quick Auction before trivia. Shop stops, Duels, traps, treasures, coin pickups, and other board actions keep their regular flow. The prize pool includes all five shop items plus Mirror Shield and Switcheroo. The opening bid is half the item's reference price, rounded up. Mirror Shield opens at 3 coins and Switcheroo at 2.
+
+The server accepts the first tap for the displayed price. The next bid rises by one coin, and the shared clock resets to five seconds. Skip sits out the current price. Everyone can bid again after a raise. Each player's latest bid is held, and their coins fly to the center of the TV. Losing bids return when the auction closes. A winner with a full bag has 20 seconds to replace an item or drop the purchase. The winner pays even if they drop it or time runs out. Trivia resumes after the result.
+- **Picture Duel.** Everyone locks in a choice. A sole correct guess wins. A second picture could break a tie among the correct players.
+- **Price Is Right Duel.** Closest without going over takes the prize. A room that all guesses high leaves the prize unclaimed.
 - **Coin Cache.** A trivia question awards a coin bonus. Put it on a longer route with a nearby shop so an accurate answer can improve the value of the detour.
 - **Shortcut Challenge.** Win a question to unlock a shortcut. Make the ordinary route clear so players can judge the risk before choosing.
-- **Rotating shop shelf.** Both shops carry trophies and two other offers drawn from a small inventory. Item effects, prices, rotation schedule, and event scoring are design choices being discussed.
+- **Fork Race.** At a special tile, the whole room plays one short trivia question. The winner earns a route token good for one shortcut on their next turn.
+- **Team-Up Tile.** The roller picks a partner and they get one joint guess at the next question. Give each a small prize for getting it together. Test whether this helps quieter players get a chance to talk.
+- **Market Day.** A board event refreshes both stores. Announce the new items on the TV so players can decide which road to take.
+
 
 ## Earlier prototypes and ideas
 
@@ -150,18 +198,16 @@ For a shout round, a moderator can let the table talk, open the reveal when read
 
 The earlier board ideas stay here for reference. The current direction uses dice and landing spaces, with trivia as the main activity.
 
-| Saved idea | Example | What to revisit |
-| --- | --- | --- |
-| **Risk-and-reward question fork** | Choose a theme you like or a shortcut with a surprise question and a bigger advance. | A branch with different question stakes is separate from the current direction choices for routes and shops. |
-| **Pick a partner** | Choose someone to help on the next question. Both earn a small bonus if they get it. | Encourages conversation across the table. Watch whether the same person is always asked. |
-| **Pick a rival** | Challenge one player to a single quick question for a small bonus. | A bit of rivalry without a long diversion. Keep it brief so the rest of the table gets back to play soon. |
-| **Board surprise** | Open a detour or give a small forward boost, shown immediately on the TV. | Adds surprise without a scoring discussion. Large random swings could make correct answers feel less important. |
-| **Score as board position** | Use score itself to move a token and trigger events at milestones. | Keep it as an alternative to rolling for movement. |
-| **Turn-only power-up trivia** | Give the turn player a question with a power-up attached. | Keep for reference. The current direction favors shops and an occasional whole-room power-up event. |
 
-For a first playtest, run a short rotation with spoken trivia, one all-play event, and a crossroad with a shop branch. Watch whether younger players recognize when to buzz or speak, whether a player can tell how to reach the shop, and how often the moderator reaches for their phone.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          For a first playtest, run a short rotation with spoken trivia, one all-play event, and a crossroad with a shop branch. Watch whether younger players recognize when to buzz or speak, whether a player can tell how to reach the shop, and how often the moderator reaches for their phone.
 
 ## Question bank
+
+The [question bank overview](data/QUESTION_BANK_OVERVIEW.md) shows current playable counts, a theme-by-format breakdown, the stored fields, and real cards.
+
+### Audio round under discussion
+
+Play an audio excerpt and ask for the song, the artist, or both. For a song-and-artist card, the moderator assigns 2 coins for one correct part, 3 for both from one player, or 2 each when separate players get the two parts. Resolve overlapping answers and which audio cards use the two-part rule before enabling it. Quick Picks can use a dedicated track while players choose once a recording is available.
 
 ### Themes and formats
 

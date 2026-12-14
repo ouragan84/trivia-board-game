@@ -39,19 +39,6 @@
     ]
   },
   {
-    "id": "otqa-00182649fcba5333",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "In the satirical animated series King of the Hill, who killed Mr. Stricklands mistress, Debbie?",
-    "answer": "None of the these",
-    "choices": [
-      "None of the these",
-      "Ms. Liz",
-      "Hank",
-      "Mr. Strickland"
-    ]
-  },
-  {
     "id": "otqa-0018f5ae2e096cfa",
     "theme": "film",
     "difficulty": "medium",
@@ -62,19 +49,6 @@
       "6",
       "7",
       "5"
-    ]
-  },
-  {
-    "id": "otqa-001feb79ea293594",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "How do Maj. Frank Burns and Maj. Margaret Houlihan feel about Radars news in Abyssinia, Henry?",
-    "answer": "happy, because they think Frank will become the camps permanent commander",
-    "choices": [
-      "sad, because they will genuinely miss Col. Blake",
-      "happy, because they think Frank will become the camps permanent commander",
-      "scared, because they think the new commander will be tough",
-      "uncertain, because they dont know what will happen"
     ]
   },
   {
@@ -114,19 +88,6 @@
       "Zahn",
       "Max",
       "Kavar"
-    ]
-  },
-  {
-    "id": "otqa-007070578738a6cc",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "What is the MALP in the Stargate universe?",
-    "answer": "An unmanned probe",
-    "choices": [
-      "An unmanned probe",
-      "A space ship capable of intergalactic travel",
-      "A machine which can change a persons DNA",
-      "A space ship capable of interstellar travel but not intergalactic travel"
     ]
   },
   {
@@ -244,19 +205,6 @@
       "Do Not Adjust Your Set",
       "Twice a Fortnight",
       "The Complete and Utter History of Britain"
-    ]
-  },
-  {
-    "id": "otqa-0113e9595ca2b740",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Where do Kath and Kel go on their honeymoon at the end of the first season of the Kath Kim show?",
-    "answer": "None of the these",
-    "choices": [
-      "None of the these",
-      "Thailand",
-      "Kyenton",
-      "Bali"
     ]
   },
   {
@@ -637,19 +585,6 @@
     ]
   },
   {
-    "id": "otqa-029a8b5c27a64f5c",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "What did Jesse do on his wedding day, in season 4 of Full House?",
-    "answer": "Jumpped out of a plane",
-    "choices": [
-      "Went paragliding",
-      "Ran away from the church and got on a plane for Africa",
-      "Ran away and went skiing",
-      "Jumpped out of a plane"
-    ]
-  },
-  {
     "id": "otqa-02ab4992d4a28b3d",
     "theme": "film",
     "difficulty": "medium",
@@ -871,19 +806,6 @@
     ]
   },
   {
-    "id": "otqa-0360946fa18e59e5",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "What song is playing during the infamous pool scene with actress Phoebe Cates, in the movie Fast Times at Ridgemont High?",
-    "answer": "Moving In Stereo by The Cars",
-    "choices": [
-      "The Look in Your Eyes by Gerald McMahon  Kid Lightning",
-      "Somebodys Baby by Jackson Browne",
-      "Fast Times by Billy Squier",
-      "Moving In Stereo by The Cars"
-    ]
-  },
-  {
     "id": "otqa-0362269d958905d0",
     "theme": "film",
     "difficulty": "medium",
@@ -1092,19 +1014,6 @@
     ]
   },
   {
-    "id": "otqa-04266025a2b8ad76",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Which statement regarding Butterfly McQueens death is true?",
-    "answer": "She died at the age of 84 in Augusta, Georgia.",
-    "choices": [
-      "She died at the age of 94 in Los Angeles, California.",
-      "She died of pneumonia at 77 in her home in Bramwell, South Carolina.",
-      "She died at the age of 84 in Augusta, Georgia.",
-      "She died poverty stricken at the age of 74, in New York City."
-    ]
-  },
-  {
     "id": "otqa-0433a91d97336adf",
     "theme": "film",
     "difficulty": "medium",
@@ -1248,19 +1157,6 @@
     ]
   },
   {
-    "id": "otqa-04ba4b9b47fbb077",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "What is Mary Magdalenes reply to Marys question Why is this night different than other nights? in the movie The Passion Of The Christ?",
-    "answer": "Because once we were slaves and we are slaves no longer.",
-    "choices": [
-      "Because the Lord is merciful even if we prove unworthy.",
-      "Because once we were slaves and we are slaves no longer.",
-      "Because your son shall see His Father soon in all His glory.",
-      "Because we are celebrating the victory of life over death."
-    ]
-  },
-  {
     "id": "otqa-04bbe68b02f666ec",
     "theme": "film",
     "difficulty": "medium",
@@ -1300,19 +1196,6 @@
     ]
   },
   {
-    "id": "otqa-04ca1e9535d446e9",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "In Curb Your Enthusiasm, what distracting preoccupation does Larry enjoy at Wanda Sykess backyard engagement party?",
-    "answer": "Making noise by stomping on bubble wrap",
-    "choices": [
-      "Clipping his toenails",
-      "Snapping gum loudly enough to disrupt normal conversation",
-      "Making noise by stomping on bubble wrap",
-      "Yodeling"
-    ]
-  },
-  {
     "id": "otqa-04cf8499b1f4616f",
     "theme": "film",
     "difficulty": "medium",
@@ -1349,19 +1232,6 @@
       "Patrol",
       "Affair",
       "Raid"
-    ]
-  },
-  {
-    "id": "otqa-04dbcbc9774d38bb",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Why does Peter get beaten up by a bar owner in the movie Forgetting Sarah Marshall?",
-    "answer": "He took a picture off the wall in the restroom.",
-    "choices": [
-      "He threw a glass at the bar owner.",
-      "He tried to pick up one of the girls that worked at the bar",
-      "He took a picture off the wall in the restroom.",
-      "He puked all over the bar owner."
     ]
   },
   {
@@ -2262,19 +2132,6 @@
     ]
   },
   {
-    "id": "otqa-08115acfffc23b58",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "What is the main course Boss J.D. Hogg always eats in the Dukes of Hazzard?",
-    "answer": "Raw beef liver",
-    "choices": [
-      "Salad",
-      "Chicken, salad, liver, pizza, and beer from the Boars Nest",
-      "Big beefy piles of chicken",
-      "Raw beef liver"
-    ]
-  },
-  {
     "id": "otqa-0833d1fbea8cf186",
     "theme": "film",
     "difficulty": "medium",
@@ -2285,19 +2142,6 @@
       "a Shopping mall",
       "an Underground bunker",
       "a House"
-    ]
-  },
-  {
-    "id": "otqa-0848efcf4b33cab5",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Why didnt Jada Pinkett get the role of Lisa on the show The Fresh Prince of Bel-Air?",
-    "answer": "because she was too short",
-    "choices": [
-      "because she was too short",
-      "because Will Smith didnt want to give her the role",
-      "because she was engaged to Will Smith",
-      "because she was pregnant with the couples first child"
     ]
   },
   {
@@ -2558,19 +2402,6 @@
       "Doing impressions",
       "Getting hurt",
       "Jumping in elephant poo"
-    ]
-  },
-  {
-    "id": "otqa-09259856466fecb8",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "How did Brandon become president of CU?",
-    "answer": "Josh was killed in a car wreck minutes after winning the election.",
-    "choices": [
-      "Brandon defeated Josh in the election.",
-      "Josh dropped out of running and backed Brandon.",
-      "Josh Richland moved to Brazil.",
-      "Josh was killed in a car wreck minutes after winning the election."
     ]
   },
   {
@@ -2857,19 +2688,6 @@
       "Michael Kelso",
       "Eric Forman",
       "Fez"
-    ]
-  },
-  {
-    "id": "otqa-0a3e25146a2bc9a1",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Near the end of the movie 2001 Maniacs, Anderson and Joey jump on Malcolms motorcycle and speed off. They alert the police and find out what?",
-    "answer": "Pleasant Valley is a cemetery.",
-    "choices": [
-      "They have traveled back in time to the year 1854.",
-      "Pleasant Valleys mayor is the local sheriff.",
-      "Their friends are waiting for them at the police station.",
-      "Pleasant Valley is a cemetery."
     ]
   },
   {
@@ -3302,19 +3120,6 @@
     ]
   },
   {
-    "id": "otqa-0bed5ece1f84f50d",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "What was the tagline for the 1994 action comedy movie True Lies, directed by James Cameron?",
-    "answer": "When he said I do, he never said what he did.",
-    "choices": [
-      "He lied about lying, and then he lied again.",
-      "He was so good at lying that he got confused.",
-      "When he said I do, he never said what he did.",
-      "Dont simply hide the truth. Lie about it!"
-    ]
-  },
-  {
     "id": "otqa-0bfa2a1c4a3058f7",
     "theme": "film",
     "difficulty": "medium",
@@ -3442,19 +3247,6 @@
       "Hannigan",
       "Charleston",
       "King"
-    ]
-  },
-  {
-    "id": "otqa-0c69d897c701ab4e",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "In what two South Park episodes was the C word uttered uncensored?",
-    "answer": "Something You Can Do With Your Finger and Raisins",
-    "choices": [
-      "Something You Can Do With Your Finger and It Hits the Fan",
-      "Raisins and It Hits the Fan",
-      "Something You Can Do With Your Finger and Raisins",
-      "It Hits the Fan and Clubhouses"
     ]
   },
   {
@@ -3819,19 +3611,6 @@
       "Alfred Hitchcock",
       "Stanley Kubrick",
       "Martin Scorsese"
-    ]
-  },
-  {
-    "id": "otqa-0d85ec3150b26ac6",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Mae Questel was one of the voice actors in the movie about Roger Rabbit. What is untrue about her?",
-    "answer": "She was the voice of Red Riding Hood in 1943s Red Hot Riding Hood.",
-    "choices": [
-      "She was the voice of Red Riding Hood in 1943s Red Hot Riding Hood.",
-      "She was the voice of Popeye.",
-      "She was the voice of Betty Boop.",
-      "She was the voice of Olive Oyl."
     ]
   },
   {
@@ -5447,19 +5226,6 @@
     ]
   },
   {
-    "id": "otqa-1237a492a21212f7",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Which of the following actresses and actors appeared on the show The Beverly Hillbillies?",
-    "answer": "John Wayne, Sharon Tate, Pat Boone, Gloria Swanson",
-    "choices": [
-      "Johnny Carson, Lester Flatt , Earl Scruggs, Bea Benaderet",
-      "John Wayne, Sharon Tate, Pat Boone, Gloria Swanson",
-      "Frank Sinatra, Pat Boone, Joey Bishop, Rock Hudson",
-      "Phil Silvers, Gloria Swanson, Jimmy Stewart, Billy Graham"
-    ]
-  },
-  {
     "id": "otqa-12388b6c934c8787",
     "theme": "film",
     "difficulty": "medium",
@@ -6357,19 +6123,6 @@
     ]
   },
   {
-    "id": "otqa-154f1714bcdb8922",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "In Curb Your Enthusiasm,” what apparently intractable problem derails Larry’s plan to develop a new sitcom starring Jason Alexander?",
-    "answer": "Jason refuses to meet at Larrys office.",
-    "choices": [
-      "Jason refuses to play any character like George in Seinfeld.",
-      "Jason refuses to wear a Friday- style goalie mask.",
-      "Jason refuses to meet at Larrys office.",
-      "Jason had a better offer from the Argonauts."
-    ]
-  },
-  {
     "id": "otqa-1559466819500ccd",
     "theme": "film",
     "difficulty": "medium",
@@ -6734,19 +6487,6 @@
     ]
   },
   {
-    "id": "otqa-1752b31058f58321",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "Bender, a character from Futurama, has to fly the dark matter tank within three feet of Pluto for what reason?",
-    "answer": "To avoid the toll booth",
-    "choices": [
-      "To endanger the penguins",
-      "To keep as far away from the Neptunians as possible",
-      "To avoid the toll booth",
-      "To prove to Leela that the dark matter is not harmful"
-    ]
-  },
-  {
     "id": "otqa-1765ab2ad77f6a63",
     "theme": "film",
     "difficulty": "medium",
@@ -6861,19 +6601,6 @@
       "Arcola",
       "DeMartino",
       "Cappiacola"
-    ]
-  },
-  {
-    "id": "otqa-17c5ad556a891e3b",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "What was the tagline for the 1987 movie Wall Street directed by Oliver Stone?",
-    "answer": "Every dream has a price.",
-    "choices": [
-      "Every dream has a price.",
-      "Poor is the man who does not realize what he possesses.",
-      "You can never be too wealthy.",
-      "The more you get, the more you want."
     ]
   },
   {
@@ -7020,19 +6747,6 @@
     ]
   },
   {
-    "id": "otqa-18010257c929704f",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "When Marlena was first introduced, what was everyone afraid Mickey would do to his new shrink?",
-    "answer": "Try to kill her, he was attacking blonde women.",
-    "choices": [
-      "Totally ignore her, he didnt think he needed a shrink.",
-      "Try to kill her, he was attacking blonde women.",
-      "Totally ignore her, she looked too much like Laura.",
-      "Try to fix her up with his best friend, Don Craig."
-    ]
-  },
-  {
     "id": "otqa-18032cb8057386b6",
     "theme": "film",
     "difficulty": "medium",
@@ -7176,19 +6890,6 @@
     ]
   },
   {
-    "id": "otqa-189ecbe342a137cf",
-    "theme": "film",
-    "difficulty": "medium",
-    "prompt": "How does Paulinas grandson describe Paulinas house to Darrin in the 2003 comedy The Fighting Temptations?",
-    "answer": "As a no-point-of-living-at-all house",
-    "choices": [
-      "As the-paradise-on-earth house",
-      "As a nice place which can use some grandma cleaning",
-      "As the house of the Devil herself",
-      "As a no-point-of-living-at-all house"
-    ]
-  },
-  {
     "id": "otqa-189fad924bf2c703",
     "theme": "film",
     "difficulty": "medium",
@@ -7290,19 +6991,6 @@
       "Mewtwo",
       "Roy",
       "Captain Falcon"
-    ]
-  },
-  {
-    "id": "otqa-027cf05a2bf6ff0e",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "In the 2007 RuneScape Easter special, what item or items do you earn by helping the Easter bunny?",
-    "answer": "A chicken suit",
-    "choices": [
-      "An egg that you eat that brings you up one level",
-      "A chicken suit",
-      "A bunny suit",
-      "A ring that transforms you into an egg"
     ]
   },
   {
@@ -7485,19 +7173,6 @@
       "Falco",
       "Link",
       "Ike"
-    ]
-  },
-  {
-    "id": "otqa-099464958047fc7f",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "What is the main difference between LFD1 and LFD2 in regard to use of weapons?",
-    "answer": "In LFD1 there are no melee weapons like the ax or the machete.",
-    "choices": [
-      "In LFD2 you can use a flame thrower.",
-      "In LFD1 there are no melee weapons like the ax or the machete.",
-      "In LFD1 there are no pipe bombs.",
-      "In LFD2 you can throw hand grenades."
     ]
   },
   {
@@ -7969,19 +7644,6 @@
     ]
   },
   {
-    "id": "otqa-259515684f491258",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "What was the reward in RuneScapes 2008 Easter Seasonal Event?",
-    "answer": "a chocatrice cape that turns you into a wrapped egg",
-    "choices": [
-      "a chocolate sword that you can eat off of 3 times a day healing 10hp",
-      "a chocatrice cape that turns you into a wrapped egg",
-      "Easter bunny ears that make your speed increase",
-      "a giant cookie"
-    ]
-  },
-  {
     "id": "otqa-25aad4a3b3d66fd9",
     "theme": "games",
     "difficulty": "medium",
@@ -8060,19 +7722,6 @@
     ]
   },
   {
-    "id": "otqa-2a4b99f2ec2d6bdf",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "What did anime character Sasuke say when he received the cursed seal?",
-    "answer": "Im an avenger.",
-    "choices": [
-      "Ill destroy your whole clan.",
-      "Im an avenger.",
-      "With this power Ill brake every bone in your body.",
-      "You are dead."
-    ]
-  },
-  {
     "id": "otqa-2ba5c5b5c0b18f48",
     "theme": "games",
     "difficulty": "medium",
@@ -8125,19 +7774,6 @@
     ]
   },
   {
-    "id": "otqa-2f92acc451ba43c0",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "What are the bosses in the first Metroid game?",
-    "answer": "Ridley, Kraid, Mother Brain",
-    "choices": [
-      "Alpha Metroid, Gamma Metroid, Zeta Metroid, Omega Metroid, Queen Metroid",
-      "Ridley, Mother Brain, Queen Metroid",
-      "Ridley, Kraid, Mother Brain",
-      "Ridley, Kraid, Queen Metroid"
-    ]
-  },
-  {
     "id": "otqa-317c8acd6dd49019",
     "theme": "games",
     "difficulty": "medium",
@@ -8161,19 +7797,6 @@
       "white",
       "yellow",
       "red"
-    ]
-  },
-  {
-    "id": "otqa-34413bb972538c5d",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "Why is Phatoons eye his weak point in the Metroid series?",
-    "answer": "His eye is the only thing that connects him to the material world.",
-    "choices": [
-      "He will run away if blinded.",
-      "His eye is the only thing that connects him to the material world.",
-      "His eye is his only weapon.",
-      "It is unknown."
     ]
   },
   {
@@ -8723,19 +8346,6 @@
     ]
   },
   {
-    "id": "otqa-571d8268f14234ec",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "What did Squall say to the torturer in D-District Prison about SEED in Final Fantasy VIII?",
-    "answer": "They want to plant flowers and then invade the countries.",
-    "choices": [
-      "They want to kill as many Galbadians as possible.",
-      "They want to nuke the planet and fly to a sanctuary.",
-      "They want to plant flowers and then invade the countries.",
-      "They want to master as many GFs as possible."
-    ]
-  },
-  {
     "id": "otqa-576c2d5e5ac3ecff",
     "theme": "games",
     "difficulty": "medium",
@@ -8798,19 +8408,6 @@
       "Daryl",
       "Rinoa Heartilly",
       "Cid Highwind"
-    ]
-  },
-  {
-    "id": "otqa-5c9c30010852c430",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "What two special benefits do RuneScape members get?",
-    "answer": "special tree logs and special locations",
-    "choices": [
-      "rainbow boots and fighting boots",
-      "special money and no extra lands",
-      "special tree logs and special locations",
-      "you can kill demons and go to the barbarian village"
     ]
   },
   {
@@ -9074,19 +8671,6 @@
     ]
   },
   {
-    "id": "otqa-67cda78006ac2797",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "In LFD2 the achievement known as the CHAIN OF COMMAND is awarded for which of the following?",
-    "answer": "Killing 100 Common Infected with the chainsaw",
-    "choices": [
-      "Tying up one of the special infected with some chain",
-      "Using a chainsaw to cut through some dense brush",
-      "Killing 100 Common Infected with the chainsaw",
-      "Whipping one of the zombies with a piece of chain"
-    ]
-  },
-  {
     "id": "otqa-68ab97cf168ac332",
     "theme": "games",
     "difficulty": "medium",
@@ -9227,19 +8811,6 @@
       "Bulls On Parade",
       "Anarchy in the U.K.",
       "The Metal"
-    ]
-  },
-  {
-    "id": "otqa-6fb66837e277e906",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "In the computer game Warnings at Waverly Academy, what was pictured on Nancy Drews cabin door?",
-    "answer": "Mr. Mingles, the cat",
-    "choices": [
-      "Mr. Mingles, the cat",
-      "A butterfly with you and your roommates names in it",
-      "it was blank",
-      "The Waverly Academy crow"
     ]
   },
   {
@@ -10179,19 +9750,6 @@
     ]
   },
   {
-    "id": "otqa-a56a78a97f81e6fe",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "What is the official version for the death of Alexei Stukov?",
-    "answer": "He dies during the final assault on planet Char",
-    "choices": [
-      "He commits suicide after his fleet is destroyed",
-      "He is killed by Samir Duran, because he was a traitor",
-      "His spaceship is blown up by Prottos forces",
-      "He dies during the final assault on planet Char"
-    ]
-  },
-  {
     "id": "otqa-a66ec54e60f8a1d7",
     "theme": "games",
     "difficulty": "medium",
@@ -10478,19 +10036,6 @@
     ]
   },
   {
-    "id": "otqa-b37ed8dd31ebd0d0",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "Who made the fictional Mother Brain and for what purpose?",
-    "answer": "The Chozo built her to be a organic Supercomputer.",
-    "choices": [
-      "The Galactic Federation built her as a next generation Aurora Unit.",
-      "It is unknown who made her but she was made to control Zebes.",
-      "The Space Pirates built her to be one of their generals.",
-      "The Chozo built her to be a organic Supercomputer."
-    ]
-  },
-  {
     "id": "otqa-b48fb6b7f655eeaf",
     "theme": "games",
     "difficulty": "medium",
@@ -10621,19 +10166,6 @@
     ]
   },
   {
-    "id": "otqa-bfe2e51ad63642c5",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "What is the function of the the Astral Amulet in the computer game Chrono Cross?",
-    "answer": "Serves as a key to open  dimension ports to other worlds",
-    "choices": [
-      "Serves as a key to open  dimension ports to other worlds",
-      "To see the future",
-      "Makes you invisible",
-      "Upgrades your weapons"
-    ]
-  },
-  {
     "id": "otqa-c0d8341bf26734e3",
     "theme": "games",
     "difficulty": "medium",
@@ -10725,19 +10257,6 @@
     ]
   },
   {
-    "id": "otqa-c3eb07856ef3cf5f",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "What is the Typhoons Rate of Fire in the Crysis games?",
-    "answer": "500 Rounds Per second",
-    "choices": [
-      "500 Rounds per minute",
-      "720 Rounds per second",
-      "None, the Typhoon fires a beam that you must focus on the target",
-      "500 Rounds Per second"
-    ]
-  },
-  {
     "id": "otqa-c43dfec7daca15af",
     "theme": "games",
     "difficulty": "medium",
@@ -10761,19 +10280,6 @@
       "Dialga",
       "Cresselia",
       "Arceus"
-    ]
-  },
-  {
-    "id": "otqa-c87421401fe78528",
-    "theme": "games",
-    "difficulty": "medium",
-    "prompt": "Why does Mario wear a red cap in the Mario series of games?",
-    "answer": "The creators didnt have the technology to animate his hair.",
-    "choices": [
-      "The creators didnt have the technology to animate his hair.",
-      "He is bald.",
-      "He cant make his hair neat.",
-      "He likes his cap."
     ]
   },
   {
@@ -11765,19 +11271,6 @@
     ]
   },
   {
-    "id": "otqa-006ee7623ca7cff9",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "Which statement about the emu and the kangaroo is not true?",
-    "answer": "Both are indigenous only to Australia.",
-    "choices": [
-      "Both are indigenous only to Australia.",
-      "Both are on the national emblem of Australia.",
-      "Both are incapable of flying.",
-      "Both are incapable of  walking backwards."
-    ]
-  },
-  {
     "id": "otqa-0075bc7840115ec3",
     "theme": "geography",
     "difficulty": "medium",
@@ -12168,19 +11661,6 @@
     ]
   },
   {
-    "id": "otqa-03409ab925f383c9",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "What tragic event occurred in Atlanta on December 7, 1946?",
-    "answer": "The Winecoff Hotel Fire",
-    "choices": [
-      "Assassination of Governor Stanton",
-      "The Winecoff Hotel Fire",
-      "The death of Margaret Mitchell",
-      "A mid-air collision of two planes during an air show"
-    ]
-  },
-  {
     "id": "otqa-0375311581d7be01",
     "theme": "geography",
     "difficulty": "medium",
@@ -12454,19 +11934,6 @@
     ]
   },
   {
-    "id": "otqa-05821fc432a084eb",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "Rooms in Japanese houses and apartments are typically measured by which of the following?",
-    "answer": "The number of tatami mats in the room",
-    "choices": [
-      "The number of tatami mats in the room",
-      "The number of futons that will fit in the room",
-      "Square feet",
-      "Square meters"
-    ]
-  },
-  {
     "id": "otqa-05c7d436d5a3ee6b",
     "theme": "geography",
     "difficulty": "medium",
@@ -12711,19 +12178,6 @@
       "A ptarmigan in winter",
       "A person who lives in Alaska in summer only",
       "A spruce hen"
-    ]
-  },
-  {
-    "id": "otqa-06ec3950ec5650b8",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "The Black Sea reaches the maximum depth of 2,210 m. Its neighbor, the Sea of Azov, is unique in terms of sea depth for what reason?",
-    "answer": "It is the shallowest sea in the world.",
-    "choices": [
-      "Its floor sinks constantly because it is located on a large basalt plate.",
-      "It is the shallowest sea in the world.",
-      "It has almost perfectly flat sea floor with a depth of 1370 m.",
-      "It has no established sea floor, it changes constantly with currents."
     ]
   },
   {
@@ -13166,19 +12620,6 @@
       "Bangor",
       "Los Angeles",
       "Miami"
-    ]
-  },
-  {
-    "id": "otqa-09e6bbc0e034b743",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "Which of the Titanics officers is rumored to have killed himself?",
-    "answer": "Murdoch",
-    "choices": [
-      "Wilde",
-      "Murdoch",
-      "Lowe",
-      "Lightoller"
     ]
   },
   {
@@ -13832,19 +13273,6 @@
     ]
   },
   {
-    "id": "otqa-0dc6d3369b19e98a",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "What did ATT announce in December, 2007?",
-    "answer": "It would eliminate all of its payphones by the end of 2008.",
-    "choices": [
-      "It would accept  credit cards at payphones.",
-      "It would be called  US SouthWestern Bell.",
-      "It would raise payphones rates to $1 for the first minute.",
-      "It would eliminate all of its payphones by the end of 2008."
-    ]
-  },
-  {
     "id": "otqa-0dd6b2848e540b1f",
     "theme": "geography",
     "difficulty": "medium",
@@ -14167,19 +13595,6 @@
       "German and Danish",
       "German and Austrian",
       "German"
-    ]
-  },
-  {
-    "id": "otqa-10247bea1c4b806d",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "How did the political life in England, Spain and France change as a result of the geographical discoveries?",
-    "answer": "They turned into strong monarchies with rich and autocratic monarchs",
-    "choices": [
-      "Peasants rebelled and took over",
-      "The political life did not change significantly",
-      "They were weakened because their armies were spread thin on other continents",
-      "They turned into strong monarchies with rich and autocratic monarchs"
     ]
   },
   {
@@ -15314,19 +14729,6 @@
     ]
   },
   {
-    "id": "otqa-18bab45913e8135b",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "Why is it difficult to find ones way around Tokyo?",
-    "answer": "Only main streets have names.",
-    "choices": [
-      "Only Japanese is allowed on direction signs and place names.",
-      "There are no accurate maps of Tokyo.",
-      "Most Japanese are rather rude to outsiders and dislike giving directions.",
-      "Only main streets have names."
-    ]
-  },
-  {
     "id": "otqa-1912e01259b3bb4f",
     "theme": "geography",
     "difficulty": "medium",
@@ -15363,19 +14765,6 @@
       "The number of years to achieve freedom",
       "They dont represent anything",
       "The number of states"
-    ]
-  },
-  {
-    "id": "otqa-1930fcf8db33f113",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "According to the Shinsengumi rules, if the leader of a unit is mortally wounded in a fight, what should the rest of the group do?",
-    "answer": "All members of the unit must fight and die on the spot.",
-    "choices": [
-      "Run away",
-      "Take the body and run away",
-      "Commit Seppuku",
-      "All members of the unit must fight and die on the spot."
     ]
   },
   {
@@ -15519,19 +14908,6 @@
       "Portugal",
       "France",
       "Italy"
-    ]
-  },
-  {
-    "id": "otqa-19e8507d777779ea",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "All Nordic countries have a Scandinavian cross on their flags. Which statement is true about these flags?",
-    "answer": "The Swedish flag is the only one without any white.",
-    "choices": [
-      "The Swedish flag is the only one without any white.",
-      "The Finnish flag has the cross upside down.",
-      "Norway and Iceland have exactly the same flags.",
-      "Yellow is the dominant color of Scandinavian flags."
     ]
   },
   {
@@ -15782,19 +15158,6 @@
     ]
   },
   {
-    "id": "otqa-1c204a4d490639e3",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "On November 18 in 1820, US navigator Nathaniel Palmer became the first American to land on Antarctica. Why did he go there?",
-    "answer": "He wanted to hunt for seals.",
-    "choices": [
-      "There was no more meat on his ship and he was going after whale meat.",
-      "It was a total mistake - he was trying to get to Patagonia in Argentina.",
-      "His rudder was broken and his ship, the Hero, just sailed due South.",
-      "He wanted to hunt for seals."
-    ]
-  },
-  {
     "id": "otqa-1c638f5e22642adc",
     "theme": "geography",
     "difficulty": "medium",
@@ -15805,19 +15168,6 @@
       "Adobes",
       "Terreanija",
       "Tuleg"
-    ]
-  },
-  {
-    "id": "otqa-1c6f5413db9396d4",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "What measures, related to Native American tribes, did the National Collegiate Athletic Association take in 2005?",
-    "answer": "They banned the abusive Native American imagery and nicknames in athletics.",
-    "choices": [
-      "They founded a scholarship for Native American athletes.",
-      "They banned the abusive Native American imagery and nicknames in athletics.",
-      "They allowed Native American teams to take part in tournaments.",
-      "They created the Native American Soccer League."
     ]
   },
   {
@@ -15909,19 +15259,6 @@
       "Helios",
       "Hermes",
       "Zeus"
-    ]
-  },
-  {
-    "id": "otqa-1d6ae1ad7b4dbed9",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "Slovakia and Slovenia joined the European Union on the same day (May 1, 2004). Which of them was first to accept the euro currency?",
-    "answer": "Slovenia",
-    "choices": [
-      "None of them has accepted the EURO currency.",
-      "Both did on the day of their accession to the EU.",
-      "Slovakia",
-      "Slovenia"
     ]
   },
   {
@@ -16263,19 +15600,6 @@
     ]
   },
   {
-    "id": "otqa-204355257be25c8f",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "How does Luxembourg, which is a member of NATO, contribute to NATO?",
-    "answer": "by maintaining a small army",
-    "choices": [
-      "by maintaining the sixth largest NATO air force",
-      "by maintaining a small army",
-      "by allowing extensive US and British military installations on its territory",
-      "by financially supporting a navy even though is has no coastline"
-    ]
-  },
-  {
     "id": "otqa-206297f25af7186b",
     "theme": "geography",
     "difficulty": "medium",
@@ -16455,19 +15779,6 @@
       "The equator",
       "A river",
       "A discoverer"
-    ]
-  },
-  {
-    "id": "otqa-21cd3e7abb3cc577",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "What does the greeting Kowtow used traditionally in China consist of?",
-    "answer": "Kneeling and bowing so low that the head is touching the ground",
-    "choices": [
-      "Touching of the palms of the two people",
-      "Taking off ones hat and pressing it to the stomach while bowing",
-      "Kneeling and bowing so low that the head is touching the ground",
-      "Clapping ones hands twice and then touching the shoulders"
     ]
   },
   {
@@ -16988,19 +16299,6 @@
       "Horse",
       "Otter",
       "Bear"
-    ]
-  },
-  {
-    "id": "otqa-2572a3c1dadc058b",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "At which Massachusetts facility was the birth control pill first developed?",
-    "answer": "Worcester Foundation for Experimental Biology (Shrewsbury)",
-    "choices": [
-      "Harvard Medical School (Boston)",
-      "Bay State Medical Center (Springfield)",
-      "Astra Pharmaceuticals (Westborough)",
-      "Worcester Foundation for Experimental Biology (Shrewsbury)"
     ]
   },
   {
@@ -18044,19 +17342,6 @@
     ]
   },
   {
-    "id": "otqa-2bde493e23410683",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "Where is New Guinea ranked in terms of size, among the islands of the world?",
-    "answer": "New Guinea is the second largest island in the world.",
-    "choices": [
-      "New Guinea is the third largest island in the world.",
-      "New Guinea is the fourth largest island in the world.",
-      "New Guinea is the second largest island in the world.",
-      "New Guinea is the largest island in the world."
-    ]
-  },
-  {
     "id": "otqa-2be34754fd0150b9",
     "theme": "geography",
     "difficulty": "medium",
@@ -18382,19 +17667,6 @@
     ]
   },
   {
-    "id": "otqa-2d01dbb583b9d26c",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "What is the original meaning of the term Slip Opinion as applied to the U.S. Supreme Court?",
-    "answer": "Opinions sent to the printer on the same day they are made",
-    "choices": [
-      "An opinion that has later been overturned after careful review",
-      "Opinions sent to the printer on the same day they are made",
-      "Opinions made by the justices for their own private records",
-      "The overall opinion of the garments that the justices wear under their robes"
-    ]
-  },
-  {
     "id": "otqa-2d22d7150dc91e10",
     "theme": "geography",
     "difficulty": "medium",
@@ -18509,19 +17781,6 @@
       "Matchless Mine",
       "Matchbook Mine",
       "Broken Women Mine"
-    ]
-  },
-  {
-    "id": "otqa-2def06158466c85d",
-    "theme": "geography",
-    "difficulty": "medium",
-    "prompt": "The case of Epperson v. State of Arkansas in 1968 dealt primarily with what?",
-    "answer": "Whether U.S. states could not forbid the teaching of evolution",
-    "choices": [
-      "Whether U.S.  state tests may be given to home school children",
-      "Whether literacy tests are required for advancement into junior high school",
-      "Whether U.S. states must require a balance of creationism and evolution",
-      "Whether U.S. states could not forbid the teaching of evolution"
     ]
   },
   {
@@ -18980,19 +18239,6 @@
     ]
   },
   {
-    "id": "otqa-007fcffc909e080f",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "What was Tsarskoye Selo?",
-    "answer": "The residence of the imperial family south of St. Petersburg",
-    "choices": [
-      "The Tsarist legislature",
-      "The residence of the imperial family south of St. Petersburg",
-      "The site of a famous Russian battle",
-      "The true last name of the members of the Romanov dynasty"
-    ]
-  },
-  {
     "id": "otqa-010b2598fe55c67e",
     "theme": "history",
     "difficulty": "medium",
@@ -19094,19 +18340,6 @@
       "A cone of scented grease",
       "A jewel made of serpents skin",
       "A golden pendant"
-    ]
-  },
-  {
-    "id": "otqa-03a827c56b24267a",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "The date November 11, 1918 is famous with what event?",
-    "answer": "World War I ended",
-    "choices": [
-      "The first case of Asian flu was reported in the USA",
-      "Marie Curie discovered Radium",
-      "World War I ended",
-      "Adolf  Hitler was born"
     ]
   },
   {
@@ -19448,19 +18681,6 @@
     ]
   },
   {
-    "id": "otqa-0ef8821c745de49f",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "What was the main purpose of the Truman Doctrine, that was first announced in 1947?",
-    "answer": "containment of communism",
-    "choices": [
-      "containment of communism",
-      "US support for the United Nations Organization for maintaining world peace",
-      "keeping the US isolated from conflicts in Europe and Asia",
-      "economic aid to European allies and Japan"
-    ]
-  },
-  {
     "id": "otqa-0f5dcbecc75f64b8",
     "theme": "history",
     "difficulty": "medium",
@@ -19695,19 +18915,6 @@
     ]
   },
   {
-    "id": "otqa-12e98d60db9c4e85",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "During WWII, besides money, what else did you need in order to buy a scarce product such as gasoline in the US?",
-    "answer": "A ration coupon for the product",
-    "choices": [
-      "A certificate from the national rationing bureau",
-      "A ration coupon for the product",
-      "A sworn statement that the product was essential to you",
-      "A US citizens ID card"
-    ]
-  },
-  {
     "id": "otqa-12fff68e83f6f9de",
     "theme": "history",
     "difficulty": "medium",
@@ -19890,19 +19097,6 @@
     ]
   },
   {
-    "id": "otqa-16635ba9f8040a18",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which event did not occur in the 1950s?",
-    "answer": "Bobby Fisher becomes the World Champion in chess.",
-    "choices": [
-      "TANG breakfast drink is introduced.",
-      "Bobby Fisher becomes the World Champion in chess.",
-      "The Frisbee is successfully marketed in the USA.",
-      "The first successful test of a hydrogen bomb was done at Enewetak"
-    ]
-  },
-  {
     "id": "otqa-16a8e2d1697caead",
     "theme": "history",
     "difficulty": "medium",
@@ -20056,19 +19250,6 @@
       "1693",
       "1724",
       "1637"
-    ]
-  },
-  {
-    "id": "otqa-1d7f02a61339cf6c",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "The date July 2, 1937 is remembered with what event?",
-    "answer": "Amelia Earhart and her co-pilot disappeared flying across the Pacific Ocean",
-    "choices": [
-      "Japan bombed Shanghai, off the coast of China, killing over 2,000",
-      "Amelia Earhart and her co-pilot disappeared flying across the Pacific Ocean",
-      "The Spanish Civil War ended",
-      "Charles Lindbergh crossed the Atlantic"
     ]
   },
   {
@@ -20485,19 +19666,6 @@
       "September",
       "December",
       "February"
-    ]
-  },
-  {
-    "id": "otqa-27f323cb35a86d3b",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "What historical event took place on October 14, 1066 AD?",
-    "answer": "England was conquered by the Normans in the Battle of Hastings",
-    "choices": [
-      "The Vikings landed in America",
-      "The Muslims retook Jerusalem",
-      "The Chinese first used fireworks in battle",
-      "England was conquered by the Normans in the Battle of Hastings"
     ]
   },
   {
@@ -20969,19 +20137,6 @@
     ]
   },
   {
-    "id": "otqa-3322a2266582bcb1",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which statement about year 2009 is not true?",
-    "answer": "It is a leap year",
-    "choices": [
-      "It is year 1430 in Islamic calendar",
-      "It is the year of the ox in Chinese calendar",
-      "Hebrew year 5770 starts on 18 September 2009",
-      "It is a leap year"
-    ]
-  },
-  {
     "id": "otqa-3446ec892069e011",
     "theme": "history",
     "difficulty": "medium",
@@ -21161,19 +20316,6 @@
       "Empire State Building",
       "Woolworth Building",
       "New York Stock Exchange"
-    ]
-  },
-  {
-    "id": "otqa-38c466aa9279911d",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which temperature scale came first, Fahrenheit or Celsius?",
-    "answer": "Fahrenheit",
-    "choices": [
-      "They were developed at  the same time",
-      "They were developed so close together that no one knows",
-      "Fahrenheit",
-      "Celsius"
     ]
   },
   {
@@ -21606,19 +20748,6 @@
     ]
   },
   {
-    "id": "otqa-4406bf0c5bbe5202",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which of the following combinations (astronaut - spacecraft - launch date - landing site) correctly presents the voyage of the first man to travel in space?",
-    "answer": "Yuri Gagarin - Vostok 1 - 1961 - Kazakhstan",
-    "choices": [
-      "Yuri Gagarin - Vostok 6 - 1961 - Karaganda region",
-      "Gherman Titov - Vostok 1 - 1962 - Karaganda region",
-      "Yuri Gagarin - Vostok 1 - 1961 - Kazakhstan",
-      "Gherman Titov - Vostok 6 - 1962 - Kazakhstan"
-    ]
-  },
-  {
     "id": "otqa-448756e061cdbec9",
     "theme": "history",
     "difficulty": "medium",
@@ -21759,19 +20888,6 @@
       "Mad Max",
       "Lethal Weapon 3",
       "Lethal Weapon 2"
-    ]
-  },
-  {
-    "id": "otqa-496f8aee19d534cd",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "What is the etymology of the month August?",
-    "answer": "It was named to honor Roman Emperor Octavian August",
-    "choices": [
-      "Augustus means 6th in Latin and the month was 6th in the Roman calendar",
-      "Augustus means horrific in Latin. August was the month when Rome burnt",
-      "It was named to honor Roman Emperor Octavian August",
-      "Auguste was a ship that sank in August 1761"
     ]
   },
   {
@@ -22399,19 +21515,6 @@
     ]
   },
   {
-    "id": "otqa-5ce25e84fcc14fd1",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "What is meant by Brandschatzung (translated as Firemoney)?",
-    "answer": "Demanding supplies under threat of torching or pillaging",
-    "choices": [
-      "Pillaging occupied territory in order to obtain supplies for the army",
-      "Supplying an army under the threat of being accused as heretics",
-      "Hiring mercenary armies as protection against pillaging",
-      "Demanding supplies under threat of torching or pillaging"
-    ]
-  },
-  {
     "id": "otqa-5d436cbf3909959c",
     "theme": "history",
     "difficulty": "medium",
@@ -22737,19 +21840,6 @@
     ]
   },
   {
-    "id": "otqa-6542fe9067a5c0f2",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which one of these events did not happen in the same year as the others?",
-    "answer": "Barry Gordy, Jr. invested $700 in founding Motown Records",
-    "choices": [
-      "The novel Peyton Place was published",
-      "Barry Gordy, Jr. invested $700 in founding Motown Records",
-      "Allen Ginsberg publishes the book Howl and Other Poems",
-      "Elvis Presley recorded the song Hound Dog"
-    ]
-  },
-  {
     "id": "otqa-667eb6e224bcd449",
     "theme": "history",
     "difficulty": "medium",
@@ -23049,19 +22139,6 @@
     ]
   },
   {
-    "id": "otqa-71258db3f1968f02",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "What precipitated the 1969 six-day war between El Salvador and Honduras?",
-    "answer": "A soccer game",
-    "choices": [
-      "Import tariffs on Honduran goods exported into El Salvador",
-      "Import tariffs on Salvadoran goods exported into Honduras",
-      "A soccer game",
-      "Control over the oil reserves in the Gulf of Fonseca"
-    ]
-  },
-  {
     "id": "otqa-72238756ebdf73ce",
     "theme": "history",
     "difficulty": "medium",
@@ -23335,19 +22412,6 @@
     ]
   },
   {
-    "id": "otqa-7c12c01474a9acc5",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which of the following was NOT a result of the failed attempt to rescue American hostages during the Iran hostage crisis of 1980?",
-    "answer": "The relocation of the US Embassy in Iran",
-    "choices": [
-      "The formation of U.S. Army’s 160th Special Operations Aviation Regiment",
-      "The relocation of the US Embassy in Iran",
-      "The creation of  US Special Operations Command (USSOCOM)",
-      "The plan for a second rescue mission, Operation Credible Sport"
-    ]
-  },
-  {
     "id": "otqa-7c6c152940c105ec",
     "theme": "history",
     "difficulty": "medium",
@@ -23449,19 +22513,6 @@
       "The elite corps of the Roman army",
       "The Muses",
       "The Roman counterpart of the Greek Furies"
-    ]
-  },
-  {
-    "id": "otqa-7e35280813168616",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which statement is true about the Regency?",
-    "answer": "It was the first transistor radio.",
-    "choices": [
-      "It was the first auto with an automatic transmission.",
-      "It was the first cell phone.",
-      "It was the first auto with a moon roof.",
-      "It was the first transistor radio."
     ]
   },
   {
@@ -23985,19 +23036,6 @@
     ]
   },
   {
-    "id": "otqa-8fc59eb13cc393a4",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which list contains only countries which formed the European Economic Community?",
-    "answer": "France, West Germany, Italy, The Netherlands, Belgium, and Luxembourg",
-    "choices": [
-      "Spain, France, Austria, West Germany, Finland, and Portugal",
-      "Denmark, Sweden, The Netherlands, England, Belgium, and Luxembourg",
-      "Sweden, France, Italy, Austria, West Germany, and Spain",
-      "France, West Germany, Italy, The Netherlands, Belgium, and Luxembourg"
-    ]
-  },
-  {
     "id": "otqa-902fce225bf9b6bc",
     "theme": "history",
     "difficulty": "medium",
@@ -24258,19 +23296,6 @@
     ]
   },
   {
-    "id": "otqa-96d8196916c37606",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which great journey was funded by an English king?",
-    "answer": "Giovanni Cabotos to Newfoundland (1497)",
-    "choices": [
-      "Giovanni da Verrazzanos to Manhattan (1524)",
-      "Ferdinand Magellans round trip around the world (1519-1521)",
-      "Giovanni Cabotos to Newfoundland (1497)",
-      "Christopher Columbuss to the West Indies (1492)"
-    ]
-  },
-  {
     "id": "otqa-96e8131b82d62d75",
     "theme": "history",
     "difficulty": "medium",
@@ -24349,19 +23374,6 @@
     ]
   },
   {
-    "id": "otqa-995c5cec8136fdc7",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "From what is the English word Friday derived?",
-    "answer": "Old English day of Frige",
-    "choices": [
-      "Free, as Friday used to be the day of rest",
-      "Anglo-Saxon the fifth day",
-      "Friesland, a region in the Netherlands",
-      "Old English day of Frige"
-    ]
-  },
-  {
     "id": "otqa-997d13a197e1c9b3",
     "theme": "history",
     "difficulty": "medium",
@@ -24372,19 +23384,6 @@
       "Peloponnesian and Spartan",
       "Spartan and Punic",
       "Persian and Peloponnesian"
-    ]
-  },
-  {
-    "id": "otqa-998bbe6862eccb45",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "The first cloned mammal, Dolly, was named after country singer Dolly Parton. Why?",
-    "answer": "Dolly Parton is famously busty",
-    "choices": [
-      "Dolly Parton had just released a single named Dolly",
-      "Dolly Parton is famously busty",
-      "Dolly Parton was an outspoken supporter of  stem cell research",
-      "Dolly Parton was the embryologists favorite singer"
     ]
   },
   {
@@ -24476,19 +23475,6 @@
       "Macedonia and Egypt",
       "Greece and Persia",
       "Rome and Carthage"
-    ]
-  },
-  {
-    "id": "otqa-9c3374bcf2ffcab0",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "The Edsel was a terrible dud for Ford Motor Co. How was the name derived?",
-    "answer": "It was the name of one of Henry Fords sons",
-    "choices": [
-      "It was the name of  Henry Fords first grandchild.",
-      "It was the maiden name of Henry Fords first wife.",
-      "It was the name of one of Henry Fords sons",
-      "It was the maiden name of Henry Fords second wife."
     ]
   },
   {
@@ -24869,19 +23855,6 @@
     ]
   },
   {
-    "id": "otqa-a628f12c9ea9794b",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "What statement is true about John Paul Jones who fought in the American Revolutionary War?",
-    "answer": "He was successful in naval warfare against the British.",
-    "choices": [
-      "He used guerrilla warfare against the British.",
-      "He was able to get several Indian tribes to fight against the British.",
-      "He was successful in naval warfare against the British.",
-      "He captured several British forts in Canada."
-    ]
-  },
-  {
     "id": "otqa-a64d5bd62a12d7c4",
     "theme": "history",
     "difficulty": "medium",
@@ -25129,19 +24102,6 @@
     ]
   },
   {
-    "id": "otqa-ac86f26f5964a128",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "How did General Santa Anna escape during the battle with Sam Houston (only to be caught the next day)?",
-    "answer": "He was dressed as a peasant.",
-    "choices": [
-      "He pretended to be dead in the grass.",
-      "He jumped in his Buick and headed to the river.",
-      "He switched uniforms with someone else.",
-      "He was dressed as a peasant."
-    ]
-  },
-  {
     "id": "otqa-ad17ffd63ba7d33a",
     "theme": "history",
     "difficulty": "medium",
@@ -25191,19 +24151,6 @@
       "144,000,000.00",
       "$125,000,000.00",
       "134,000,000.00"
-    ]
-  },
-  {
-    "id": "otqa-ae0c56f5ba569504",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "What historical event occurred on March 15, 44 BC?",
-    "answer": "Julius Caesar was assassinated by members of the Roman senate",
-    "choices": [
-      "Julius Caesar was assassinated by members of the Roman senate",
-      "The first calendar was started by the Mayans in Central America",
-      "Korea gained independence from Japan",
-      "Mark Antony married Cleopatra"
     ]
   },
   {
@@ -25389,19 +24336,6 @@
     ]
   },
   {
-    "id": "otqa-b5281f3ce2ffa0ff",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "What was the original meaning of the term samurai in Japanese language?",
-    "answer": "Those who serve in close attendance to nobility",
-    "choices": [
-      "Those who are sons of the warrior dragon",
-      "Those who listen to the wind whispering in the trees",
-      "Those who follow the way of the sword",
-      "Those who serve in close attendance to nobility"
-    ]
-  },
-  {
     "id": "otqa-b5661d54077bab06",
     "theme": "history",
     "difficulty": "medium",
@@ -25584,19 +24518,6 @@
     ]
   },
   {
-    "id": "otqa-b99b256a133f8faf",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Soviet cosmonaut Yuri Gagarin, who in 1961 became the first human to enter outer space, died in 1968. What was the cause of his death?",
-    "answer": "He was killed in a plane crash.",
-    "choices": [
-      "He developed AIDS and was not treated.",
-      "He was killed in an car accident.",
-      "He was killed in a plane crash.",
-      "A plane he was piloting was shot down by Chechen rebels."
-    ]
-  },
-  {
     "id": "otqa-bab2b391c3e74aff",
     "theme": "history",
     "difficulty": "medium",
@@ -25737,19 +24658,6 @@
       "Bob Crippen",
       "John Glen",
       "John Young"
-    ]
-  },
-  {
-    "id": "otqa-be33297ae8af3465",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "In what battle did the Highlanders have their last successful charge?",
-    "answer": "Heights of Abraham in 1759",
-    "choices": [
-      "Bonnie Prince Charlie at  Falkirk in 1745-46 campaign",
-      "Heights of Abraham in 1759",
-      "Marquis of Motnrose  Alastair MacColla at Kilsyth in 1644-45 campaign",
-      "Claverhouse at Killiecrankie in 1689"
     ]
   },
   {
@@ -26156,19 +25064,6 @@
     ]
   },
   {
-    "id": "otqa-cb27f6de6f4b6720",
-    "theme": "history",
-    "difficulty": "medium",
-    "prompt": "Which animals were better for medieval farming?",
-    "answer": "None is better than the other, both oxen and horses were used",
-    "choices": [
-      "Oxen, as they are stronger than horses",
-      "Horses, as they are faster than oxen",
-      "People in the Middle Ages did not know how to use animals in farming.",
-      "None is better than the other, both oxen and horses were used"
-    ]
-  },
-  {
     "id": "otqa-cb3d2951c229ec1c",
     "theme": "history",
     "difficulty": "medium",
@@ -26231,19 +25126,6 @@
       "318",
       "206",
       "354"
-    ]
-  },
-  {
-    "id": "otqa-0057f094aed3165e",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Why was the letter e” chosen to denote the important mathematical constant e?",
-    "answer": "It stands for exponential.",
-    "choices": [
-      "It was arbitrarily chosen by Latin scholars.",
-      "Its the first letter of a mathematicians name.",
-      "It stands for exponential.",
-      "The first 4 letters of the alphabet were already taken."
     ]
   },
   {
@@ -26780,19 +25662,6 @@
     ]
   },
   {
-    "id": "otqa-06525b117a46934f",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "If the nurse writes NKDA on your chart, what does it mean?",
-    "answer": "You told the nurse you are not allergic to any medications.",
-    "choices": [
-      "Your vital signs are WNL (within normal limits).",
-      "You told the nurse you are not allergic to any medications.",
-      "You did not pay your bill.",
-      "You missed an appointment."
-    ]
-  },
-  {
     "id": "otqa-067ad934455d36cc",
     "theme": "science",
     "difficulty": "medium",
@@ -26907,19 +25776,6 @@
       "Neon",
       "Carbon Dioxide",
       "Helium"
-    ]
-  },
-  {
-    "id": "otqa-0764874f0b57ce62",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "What does the scientific term virga mean?",
-    "answer": "Rain that never hits Earth",
-    "choices": [
-      "The effect on Mars that makes it appear as if water was on Mars",
-      "Rain that never hits Earth",
-      "The salt that remains after sea water has been desalinated",
-      "Water that has undergone desalination"
     ]
   },
   {
@@ -27219,19 +26075,6 @@
       "Hypertext transfer protocols",
       "Web browsers",
       "Search engines"
-    ]
-  },
-  {
-    "id": "otqa-0ac7dedb542c6dd5",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "What prevents scientists from fulfilling one of science fiction writers dreams - to clone a dinosaur?",
-    "answer": "The need for a mother from a closely related species",
-    "choices": [
-      "The lack of knowledge about their embryonal development",
-      "The need for a mother from a closely related species",
-      "The difference in environmental conditions now and then",
-      "Lack of live dinosaur tissue"
     ]
   },
   {
@@ -28314,19 +27157,6 @@
     ]
   },
   {
-    "id": "otqa-164dbd2cd67dda6c",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Pi is an issue of interest for mathematicians and math lovers from all over the world. In Japanese, what does the expression En syu ritsu refer to?",
-    "answer": "The Japanese term for pi",
-    "choices": [
-      "Mitsubishis motto for the quest for finding better values of pi",
-      "The largest computer in Japan used for finding even greater values for pi",
-      "The Japanese term for an infinite number",
-      "The Japanese term for pi"
-    ]
-  },
-  {
     "id": "otqa-16616d1bee5a916d",
     "theme": "science",
     "difficulty": "medium",
@@ -28493,19 +27323,6 @@
       "Full Moon",
       "Waxing Crescent",
       "Waxing Gibbous"
-    ]
-  },
-  {
-    "id": "otqa-17e5b64a187a880b",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Which statement is not true about functions?",
-    "answer": "A function is always written as a polynomial.",
-    "choices": [
-      "For some functions we can not find a maximal value.",
-      "A function is always written as a polynomial.",
-      "A function is a type of relationship between two sets.",
-      "A one-to-one relationship is a type of function."
     ]
   },
   {
@@ -28795,19 +27612,6 @@
     ]
   },
   {
-    "id": "otqa-1c9d232d74a760cb",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "In virology, what does the term vector refer to?",
-    "answer": "An organism that carries a virus but is not infected by it",
-    "choices": [
-      "An organism that carries a virus but is not infected by it",
-      "An organism infected by a virus",
-      "A virus that does not parasite on cells but lives independently",
-      "A virus that spreads through the air"
-    ]
-  },
-  {
     "id": "otqa-1cacd8b231c873bd",
     "theme": "science",
     "difficulty": "medium",
@@ -28857,19 +27661,6 @@
       "110",
       "100",
       "135"
-    ]
-  },
-  {
-    "id": "otqa-1ce537ea305f3c8e",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "If the doctor writes, CNs 2-12 intact, which of the following would be true?",
-    "answer": "The patient is able to close and open the eyes.",
-    "choices": [
-      "The patient is a man.",
-      "The cervical nerves are all functioning normally.",
-      "The patient is able to close and open the eyes.",
-      "All of the lymph nodes in the cervical chain are normal."
     ]
   },
   {
@@ -28948,32 +27739,6 @@
       "The weather",
       "The moon",
       "The storms"
-    ]
-  },
-  {
-    "id": "otqa-1dc2097490d5a74c",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Which of the following 4 people is most likely to be eligible for the US health program Medicaid?",
-    "answer": "A 25-year-old single woman who is pregnant and unemployed",
-    "choices": [
-      "A 25-year-old single man who is unemployed",
-      "A 25-year-old self-employed woman with 5 children",
-      "A 25-year-old self-employed married man with 5 children",
-      "A 25-year-old single woman who is pregnant and unemployed"
-    ]
-  },
-  {
-    "id": "otqa-1e41b5a9ba4ae66a",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "What do the beetles from the genus Nicrophorus do after finding a carcass?",
-    "answer": "They bury it.",
-    "choices": [
-      "They remain right next to it and protect it violently.",
-      "They bury it.",
-      "They wait for it to decompose.",
-      "They tear it into small pieces."
     ]
   },
   {
@@ -29575,19 +28340,6 @@
     ]
   },
   {
-    "id": "otqa-25641f48d48ffe93",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "What king of habitat do Tomato Frogs live in?",
-    "answer": "in marshes, shallow pools, flooded meadows, and wetlands",
-    "choices": [
-      "in the snowy mountain tops",
-      "in marshes, shallow pools, flooded meadows, and wetlands",
-      "in dessert areas that are very arid and dry",
-      "in the salty ocean"
-    ]
-  },
-  {
     "id": "otqa-256fbfac7a352da0",
     "theme": "science",
     "difficulty": "medium",
@@ -29819,19 +28571,6 @@
       "Kangaroo",
       "Emu",
       "Tasmanian devil"
-    ]
-  },
-  {
-    "id": "otqa-28385b30c3f39cbd",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Why do flamingos often stand on one leg?",
-    "answer": "Noone knows for sure.",
-    "choices": [
-      "To keep their feet from becoming waterlogged.",
-      "To keep feet from getting tired.",
-      "To stir up as little silt from bottom as possible.",
-      "Noone knows for sure."
     ]
   },
   {
@@ -30186,19 +28925,6 @@
     ]
   },
   {
-    "id": "otqa-2d274ea7e0719700",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "An object in free fall towards the Earth experiences acceleration in velocity due to gravity. This acceleration has what approximate value?",
-    "answer": "9.8 meters per a second squared (32 feet per a second squared)",
-    "choices": [
-      "8.1 meters per a second squared (26.6 feet per a second squared)",
-      "9.8 meters per a second squared (32 feet per a second squared)",
-      "32 meters per a second squared (9.8 meters per a second squared)",
-      "26.6 meters per a second squared (8.1 feet per a second squared)"
-    ]
-  },
-  {
     "id": "otqa-2d2ecbe5af787be8",
     "theme": "science",
     "difficulty": "medium",
@@ -30300,19 +29026,6 @@
       "Brouwers Fixed point theorem",
       "Hairy ball theorem",
       "Black holes have no hair"
-    ]
-  },
-  {
-    "id": "otqa-2e7e81c72d38a51b",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Why are pigeon nests or eggs rarely seen?",
-    "answer": "Pigeons are cliff dwellers and build their nests in high places.",
-    "choices": [
-      "Pigeons are cliff dwellers and build their nests in high places.",
-      "Pigeons do their best to conceal nests.",
-      "Pigeons are picky and only build nests high up in certain types of trees.",
-      "Pigeons dont build nests."
     ]
   },
   {
@@ -30758,19 +29471,6 @@
     ]
   },
   {
-    "id": "otqa-344d933bacfc4cbf",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "What kind of animal causes the parasitic Dracunculiasis disease that is endemic to Sub-Saharan Africa?",
-    "answer": "A worm whose eggs are ingested when drinking contaminated water",
-    "choices": [
-      "An insect that injects a plasmodium through its bite",
-      "A mite that is carried by poultry",
-      "A lizard that carries dangerous unicellular parasites",
-      "A worm whose eggs are ingested when drinking contaminated water"
-    ]
-  },
-  {
     "id": "otqa-345d7978726cb106",
     "theme": "science",
     "difficulty": "medium",
@@ -30846,19 +29546,6 @@
       "Eclipse",
       "Equinox",
       "Comet"
-    ]
-  },
-  {
-    "id": "otqa-3583470fc0a0661f",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Diarthrosis joints permit a variety of movement and can be divided into six classes. The femur and hip connection would be considered which joint class?",
-    "answer": "Ball-and-socket joint (enarthrosis, spheroidal joint)",
-    "choices": [
-      "Ball-and-socket joint (enarthrosis, spheroidal joint)",
-      "Hinge joint (ginglymus)",
-      "Pivot joint (trochoid joint, rotary joint)",
-      "Condyloid joint (condyloid articulation, ellipsoidal joint)"
     ]
   },
   {
@@ -31252,19 +29939,6 @@
     ]
   },
   {
-    "id": "otqa-3bcf79911cf3f5a1",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Synesthesia is a special condition of the brain which is characterized by which of the following unusual events?",
-    "answer": "Seeing colors when listening to music or reading letters/numbers",
-    "choices": [
-      "Seeing colors when in stress",
-      "Seeing colors generated by the brain not based on reality",
-      "Seeing colors when listening to music or reading letters/numbers",
-      "Seeing colors when sleeping"
-    ]
-  },
-  {
     "id": "otqa-3bd3c180785d2d4d",
     "theme": "science",
     "difficulty": "medium",
@@ -31408,19 +30082,6 @@
     ]
   },
   {
-    "id": "otqa-3d48a12ad1c7cdb1",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "What capabilities are indicated when the specifications read DVD±RW/CD-RW?",
-    "answer": "The computer is able to read and rewrite to CDs and DVDs.",
-    "choices": [
-      "No capabilities are indicated. This is a programming language.",
-      "There are two disc drives, one for DVD and one for CD.",
-      "The computer is able to read and rewrite to CDs and DVDs.",
-      "The DVD and CD drive is removable"
-    ]
-  },
-  {
     "id": "otqa-3da3201b3d8c106d",
     "theme": "science",
     "difficulty": "medium",
@@ -31499,19 +30160,6 @@
     ]
   },
   {
-    "id": "otqa-3e579bff799c5df1",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Which of the following happens three days after the moment of death?",
-    "answer": "The body starts to swell",
-    "choices": [
-      "The body starts to shrink",
-      "The body starts to emit smell",
-      "The body starts to swell",
-      "The nails are so loose that they can be pulled off"
-    ]
-  },
-  {
     "id": "otqa-3e67afb2836068a1",
     "theme": "science",
     "difficulty": "medium",
@@ -31561,19 +30209,6 @@
       "Small fish, such as minnows and guppies",
       "Vitamin-dusted crickets and mealworms.",
       "The same food they would eat in the wild"
-    ]
-  },
-  {
-    "id": "otqa-3e9bb4879aef083e",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "What is the exact meaning of the term epiparasite?",
-    "answer": "A parasite whose host is another parasite",
-    "choices": [
-      "A specific type of parasite that lives in the human skin",
-      "A parasite that is actually beneficial for its host",
-      "An external parasite that lives on the outside of its hosts body",
-      "A parasite whose host is another parasite"
     ]
   },
   {
@@ -31928,19 +30563,6 @@
     ]
   },
   {
-    "id": "otqa-42687e4c16e4a007",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Which statement about elephants is untrue?",
-    "answer": "Elephants do not have great memories",
-    "choices": [
-      "Elephants sleep standing up",
-      "Elephants cry",
-      "There are some pink elephants in India",
-      "Elephants do not have great memories"
-    ]
-  },
-  {
     "id": "otqa-42834e5529e93730",
     "theme": "science",
     "difficulty": "medium",
@@ -32107,19 +30729,6 @@
       "Summer Hex",
       "Summer Triangle",
       "Summer Pyramid"
-    ]
-  },
-  {
-    "id": "otqa-44b6388274955abd",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "Geckos have immovable eyelids and cant blink. How do they keep their eyes clean?",
-    "answer": "They lick their own eyes.",
-    "choices": [
-      "A tiny insect lives under their eyelids and cleans their eyes.",
-      "They lick their own eyes.",
-      "They dip their eyes in water.",
-      "They cover their eyes with their toes."
     ]
   },
   {
@@ -32357,19 +30966,6 @@
     ]
   },
   {
-    "id": "otqa-46f29872a022fab6",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "The constant e is present in countless fields of mathematics but its most significant function is related to its use in what?",
-    "answer": "The base of natural logarithms",
-    "choices": [
-      "The characteristics of unitary matrices",
-      "The base of natural logarithms",
-      "The mantissa of common logarithms",
-      "The limiting value of the sum of the squares of the odd numbers"
-    ]
-  },
-  {
     "id": "otqa-46f83cdb95766064",
     "theme": "science",
     "difficulty": "medium",
@@ -32406,19 +31002,6 @@
       "Around 28°C",
       "Between 35°C and 37°C",
       "About 32°C"
-    ]
-  },
-  {
-    "id": "otqa-47c2c51e9bba3d91",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "How would you write 236,598 out in words?",
-    "answer": "Two hundred, thirty-six thousand, five hundred ninety-eight",
-    "choices": [
-      "Two million, thirty-six thousand, five hundred ninety-eight",
-      "Two hundred, thirty-six thousand, five hundred ninety-eight",
-      "Three hundred, thirty-six thousand, six hundred ninety-eight",
-      "Two hundred, three thousand, five hundred ninety-seven"
     ]
   },
   {
@@ -32812,19 +31395,6 @@
     ]
   },
   {
-    "id": "otqa-4c8e15bfe498335e",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "What is the reason for Hummingbirds short life-span?",
-    "answer": "Their fast metabolic rate",
-    "choices": [
-      "Their fast metabolic rate",
-      "They have many predators.",
-      "They often get poisoned when feeding on nectar or insects.",
-      "Their small size"
-    ]
-  },
-  {
     "id": "otqa-4cb67f27f746bec0",
     "theme": "science",
     "difficulty": "medium",
@@ -33163,19 +31733,6 @@
     ]
   },
   {
-    "id": "otqa-4fbe24da7ad46114",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "How did Edwin Eugene Buzz Aldrin, Jr. get his nickname Buzz?",
-    "answer": "His sister gave it to him.",
-    "choices": [
-      "He was given that nickname because he was an engineer.",
-      "His sister gave it to him.",
-      "He was extremely talkative as a child, to the point of being annoying.",
-      "His beloved grandfather called him Buzz."
-    ]
-  },
-  {
     "id": "otqa-4fc70735f9225500",
     "theme": "science",
     "difficulty": "medium",
@@ -33394,19 +31951,6 @@
       "450",
       "250",
       "850"
-    ]
-  },
-  {
-    "id": "otqa-519358b0c8098104",
-    "theme": "science",
-    "difficulty": "medium",
-    "prompt": "When infected by a virus, the bodies of animals and humans start producing a special hormone - interferon. How does interferon help the organism fight virus infections?",
-    "answer": "By killing the infected cells and their neighbouring cells",
-    "choices": [
-      "By releasing in the body acids fatal for the viruses",
-      "By stimulating it to produce antibodies",
-      "By boosting the production of white blood cells",
-      "By killing the infected cells and their neighbouring cells"
     ]
   },
   {
@@ -33732,19 +32276,6 @@
       "The Oscar Theater",
       "The Courtyard",
       "The Globe Theater"
-    ]
-  },
-  {
-    "id": "otqa-030c803976972766",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "Why does the group of eco-terrorists, featured in the book Ark Angel, call themselves Force Three?",
-    "answer": "The Earth is the third nearest planet to the sun.",
-    "choices": [
-      "It does not say.",
-      "The Earth is the third nearest planet to the sun.",
-      "The group has three main goals.",
-      "When the group was created, there were three members in it."
     ]
   },
   {
@@ -34229,19 +32760,6 @@
     ]
   },
   {
-    "id": "otqa-0b9947e2daee9940",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "The Chinese term Kowtow refers to an act of deep respect. How is it performed?",
-    "answer": "By kneeling and bowing so low as to touch the head to the ground",
-    "choices": [
-      "By kissing hand",
-      "By kissing cheek",
-      "By bowing",
-      "By kneeling and bowing so low as to touch the head to the ground"
-    ]
-  },
-  {
     "id": "otqa-0bea5d0f0fed112c",
     "theme": "arts",
     "difficulty": "medium",
@@ -34343,32 +32861,6 @@
       "oxen",
       "bull",
       "hen"
-    ]
-  },
-  {
-    "id": "otqa-0d7a87f9b0009730",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "In Wicked Elfaba puts a spell on the monkeys enabling them to fly. Why did she cast the spell which earned her the loyalty of the monkeys?",
-    "answer": "To save them from the clutches of the Wizard",
-    "choices": [
-      "To save them from the approaching tornado",
-      "To save them from the lions",
-      "To save them from the clutches of the Wizard",
-      "To save them from Glenda who had them caged as pets"
-    ]
-  },
-  {
-    "id": "otqa-0d922b456f9503bb",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "What was unusual about Luther Billiss performance of Honey Bun in South Pacific?",
-    "answer": "He performed it in drag.",
-    "choices": [
-      "He performed it in drag.",
-      "He performed it in both Act 1 and Act 2.",
-      "He performed it in the shower.",
-      "He performed it off stage."
     ]
   },
   {
@@ -34746,19 +33238,6 @@
       "The Ritsons",
       "The Blacks",
       "The Whites"
-    ]
-  },
-  {
-    "id": "otqa-130bd2a123b33efa",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "Binding books with human hide was a common practice once. Why?",
-    "answer": "Because the narrative in the book was about the story of the hides owner",
-    "choices": [
-      "Because of lack of any other proper material",
-      "Because this sold the books more quickly than anything",
-      "Because the narrative in the book was about the story of the hides owner",
-      "Because it was fashionable at the time"
     ]
   },
   {
@@ -35646,19 +34125,6 @@
     ]
   },
   {
-    "id": "otqa-1ea679b004f5a908",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "In Homestar Runner, what power does the blue diamond on Strong Bads mask give him?",
-    "answer": "He can mentally open Cold Ones.",
-    "choices": [
-      "He can hover about three inches off the ground.",
-      "He can make a black dot appear on walls.",
-      "He can mentally open Cold Ones.",
-      "He can change the color of his mask at any time."
-    ]
-  },
-  {
     "id": "otqa-1ec1250402c8e57e",
     "theme": "arts",
     "difficulty": "medium",
@@ -36020,19 +34486,6 @@
       "Elaine Anderson Scott Steinbeck",
       "Gwyndolyn Conger Steinbeck",
       "Mary Steinbeck Dekker"
-    ]
-  },
-  {
-    "id": "otqa-22d9a3c9a928aaed",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "In the novel The Glorious Pool by Thorne Smith, what happens to the middle-aged man, his wife, and his mistress?",
-    "answer": "They become young again.",
-    "choices": [
-      "They are made invisible by an alien.",
-      "They are turned into a lion, a monkey and a donkey.",
-      "They become young again.",
-      "They die and become spirits."
     ]
   },
   {
@@ -36725,19 +35178,6 @@
     ]
   },
   {
-    "id": "otqa-2e2100c66bfc3482",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "What was the first roller coaster to reach a height of 100 ft?",
-    "answer": "Cyclone, Revere Beach, Revere, Massachusetts, United States",
-    "choices": [
-      "Cyclone, Revere Beach, Revere, Massachusetts, United States",
-      "Drop-The-Dips, Coney Island",
-      "Centrifugal Railway, Frascati Garden, Paris",
-      "Gravity Pleasure, Coney Island, Brooklyn, New York"
-    ]
-  },
-  {
     "id": "otqa-2e4c884cfecc5822",
     "theme": "arts",
     "difficulty": "medium",
@@ -36933,19 +35373,6 @@
     ]
   },
   {
-    "id": "otqa-2f51a1e3b40834d0",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "What does the term wench refer to?",
-    "answer": "A young peasant girl",
-    "choices": [
-      "A medieval tool used for drilling holes in wood",
-      "A wrench used in medieval times",
-      "A slab or piece of wood used in constructing a house",
-      "A young peasant girl"
-    ]
-  },
-  {
     "id": "otqa-2f58e68a3591b821",
     "theme": "arts",
     "difficulty": "medium",
@@ -36995,19 +35422,6 @@
       "Maggie",
       "Mildred",
       "Maria"
-    ]
-  },
-  {
-    "id": "otqa-3044db9b7e28a60f",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "The dinosaurs, featured in Michael Crichtons novel Jurassic Park, were supposedly not able to breed inside the park for what reason?",
-    "answer": "They were all female",
-    "choices": [
-      "They were all neutered at birth",
-      "They were all female",
-      "They were all male",
-      "They were fed a special drug to keep them from breeding"
     ]
   },
   {
@@ -37411,19 +35825,6 @@
       "The Dead Zone",
       "The Tommyknockers",
       "Graveyard Shift"
-    ]
-  },
-  {
-    "id": "otqa-34f87d56de6aba93",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "What is grammaticalization?",
-    "answer": "The conversion of a substantive word into an auxiliary word",
-    "choices": [
-      "The conversion of a pidgin language into a creole language",
-      "The gradual addition of grammar rules to a language",
-      "The process of learning the grammar of a language",
-      "The conversion of a substantive word into an auxiliary word"
     ]
   },
   {
@@ -38038,19 +36439,6 @@
     ]
   },
   {
-    "id": "otqa-3d49c9f15ba630ee",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "What prize did John Steinbeck receive in 1962?",
-    "answer": "Nobel Prize for Literature",
-    "choices": [
-      "New York Drama Critics Circle Award",
-      "Nobel Prize for Literature",
-      "Commonwealth Club of California Gold Medal for Best Novel by a Californian",
-      "Pulitzer Prize Fiction Award"
-    ]
-  },
-  {
     "id": "otqa-3d5affbe2bb79ce3",
     "theme": "arts",
     "difficulty": "medium",
@@ -38126,19 +36514,6 @@
       "Three feet of ice",
       "An ice palace",
       "Winter"
-    ]
-  },
-  {
-    "id": "otqa-3e7e1d4914488104",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "What is the meaning of the world kalling?",
-    "answer": "fortunetelling based on what variety of cabbage a blindfolded person picks",
-    "choices": [
-      "a headache which covers the entire head",
-      "the use of foul or abusive language to relieve stress or ease pain",
-      "living under rocks",
-      "fortunetelling based on what variety of cabbage a blindfolded person picks"
     ]
   },
   {
@@ -39065,19 +37440,6 @@
     ]
   },
   {
-    "id": "otqa-4d61e1b2f10c60e0",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "What is the meaning of the popular saying, One good turn deserves another?",
-    "answer": "Always return a favor.",
-    "choices": [
-      "If youve started something good its very hard to stop.",
-      "If youve been lucky, try your luck once again.",
-      "If you enjoy something, dont stop doing it.",
-      "Always return a favor."
-    ]
-  },
-  {
     "id": "otqa-4d9d3f00a0bdfc20",
     "theme": "arts",
     "difficulty": "medium",
@@ -39101,19 +37463,6 @@
       "Archie Goodwin",
       "Theodore Horstmann",
       "Fritz Brenner"
-    ]
-  },
-  {
-    "id": "otqa-4e2b1c1f1709dea1",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "How did Bilbo Baggins come across the One Ring in the novel The Fellowship of the Ring?",
-    "answer": "When he gets lost in the goblins cave, he finds it in the dirt.",
-    "choices": [
-      "Gollum gives it to him after their riddles.",
-      "When he gets lost in the goblins cave, he finds it in the dirt.",
-      "Thorin Oakenshield gave it to him as a gift after the Battle of Five Armies.",
-      "He found it in the dragons lair during his journey."
     ]
   },
   {
@@ -40144,19 +38493,6 @@
     ]
   },
   {
-    "id": "otqa-5c9aae0d5c7b84cc",
-    "theme": "arts",
-    "difficulty": "medium",
-    "prompt": "When he was twelve, Jules Verne crept onto a ship that was bound for India, and was caught and whipped by his father. What famous phrase did Jules Verne say after that?",
-    "answer": "I shall from now on only travel in my imagination.",
-    "choices": [
-      "This shall not stop me, for it is pain that makes man grow stronger.",
-      "You shall be sorry for this one day, father.",
-      "Being curious really, really hurts.",
-      "I shall from now on only travel in my imagination."
-    ]
-  },
-  {
     "id": "otqa-5ca3f9307bc1ed32",
     "theme": "arts",
     "difficulty": "medium",
@@ -40843,19 +39179,6 @@
       "Frank Zappa",
       "Elvis Costello",
       "Luciano Pavarotti"
-    ]
-  },
-  {
-    "id": "otqa-00fa04ac646f467e",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Which statement about American actress and choreographer Paula Abdul is not true?",
-    "answer": "Paula choreographed Michael Jacksons Beat It! video.",
-    "choices": [
-      "Paula choreographed for Dolly Parton.",
-      "Paula has done choreography for ZZ Top.",
-      "Paula has a star on Hollywood’s Walk of fame.",
-      "Paula choreographed Michael Jacksons Beat It! video."
     ]
   },
   {
@@ -41756,19 +40079,6 @@
     ]
   },
   {
-    "id": "otqa-07a437fa5a68ce2d",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Little Richard was born on December 5th. Which statement concerning his birth is true?",
-    "answer": "He was born Richard Wayne Penniman in Macon, Georgia in 1932.",
-    "choices": [
-      "He was born Richard  Wagner Penniman in Macon, Georgia in 1932.",
-      "He was born Richard Wagner Penniman in Atlanta in 1931.",
-      "He was born Richard Wagner Penniman in New York City in 1935.",
-      "He was born Richard Wayne Penniman in Macon, Georgia in 1932."
-    ]
-  },
-  {
     "id": "otqa-07b3245888e023c5",
     "theme": "music",
     "difficulty": "medium",
@@ -42120,19 +40430,6 @@
     ]
   },
   {
-    "id": "otqa-0a722e26ef1661c1",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "What did Shakira claim to be her favorite part of her own body in a personal 2008 interview?",
-    "answer": "Her brains",
-    "choices": [
-      "Her brains",
-      "Her hands",
-      "Her eyes",
-      "Her hips"
-    ]
-  },
-  {
     "id": "otqa-0a77f362d092e2b1",
     "theme": "music",
     "difficulty": "medium",
@@ -42367,19 +40664,6 @@
     ]
   },
   {
-    "id": "otqa-0c842a0bbfb5be6a",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Rob Pilatus of Milli Vanilli was widely ridiculed in the Press, after comparing himself to which of the following artists?",
-    "answer": "Paul McCartney, Elvis Presley, Mick Jagger, Paul Simon and Bob Dylan",
-    "choices": [
-      "Elvis Costello, Luther Vandross, Peabo Bryson, and Ray Charles",
-      "Paul McCartney, Elvis Presley, Mick Jagger, Paul Simon and Bob Dylan",
-      "Michael Jackson, Boy George ODowd, Barry White and Murray Head",
-      "Joe Jackson, Leonard Cohen, Eminem, Bill Withers, and Big Bird"
-    ]
-  },
-  {
     "id": "otqa-0c982e0cf740dd58",
     "theme": "music",
     "difficulty": "medium",
@@ -42575,19 +40859,6 @@
     ]
   },
   {
-    "id": "otqa-0e355b5d4ef26eca",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Eric Clapton wrote Wonderful Tonight in a matter of fifteen minutes while doing what?",
-    "answer": "Waiting for his wife to get ready.",
-    "choices": [
-      "Waiting for a bus.",
-      "Waiting for his son to be born.",
-      "Waiting for his wife to get ready.",
-      "Waiting for the rest of his band to arrive for a gig."
-    ]
-  },
-  {
     "id": "otqa-0e946688c619043f",
     "theme": "music",
     "difficulty": "medium",
@@ -42689,19 +40960,6 @@
       "Jimi Hendrix",
       "The Doors",
       "Pink Floyd"
-    ]
-  },
-  {
-    "id": "otqa-0f11b96a996ff3ed",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Which statement best describes J.S.Bachs family life?",
-    "answer": "He had 2 wives and 10 children who survived infancy",
-    "choices": [
-      "He had 2 wives and 20 children who survived infancy",
-      "He had 2 wives and 10 children who survived infancy",
-      "He had 3 wives and 20 children who survived infancy",
-      "He had 1 wife and 20 children who survived infancy"
     ]
   },
   {
@@ -43053,19 +41311,6 @@
       "Def Leppard",
       "REM",
       "Bon Jovi"
-    ]
-  },
-  {
-    "id": "otqa-121fe54bc6687b98",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Approximately how much, in terms of American dollars, was Verdi paid for Aida?",
-    "answer": "$20,000",
-    "choices": [
-      "Nothing - he was only paid a percentage of the gate.",
-      "$1,000",
-      "$150",
-      "$20,000"
     ]
   },
   {
@@ -43589,32 +41834,6 @@
     ]
   },
   {
-    "id": "otqa-1678a45ffb11508d",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Which statement is untrue about the main character of the opera Aida?",
-    "answer": "In the opera, Aida is a Roman Empress.",
-    "choices": [
-      "In the opera, Aida is a Roman Empress.",
-      "In the opera, Aida has royal blood.",
-      "The 1987 movie version of Aida is performed topless.",
-      "In the opera, Aida is a slave girl."
-    ]
-  },
-  {
-    "id": "otqa-167a063d0dc4d295",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "The song Faint from Linkin Parks album Meteora is which band members favorite song to play live?",
-    "answer": "Mike Shinoda",
-    "choices": [
-      "Rob Bourdon",
-      "Joe Hahn",
-      "Chester Bennington",
-      "Mike Shinoda"
-    ]
-  },
-  {
     "id": "otqa-1698a2d8163e222c",
     "theme": "music",
     "difficulty": "medium",
@@ -44132,19 +42351,6 @@
       "Ekaterina von Meck",
       "Tzarina Alexandra I",
       "Nadezhda von Meck"
-    ]
-  },
-  {
-    "id": "otqa-1a36e48c29d25593",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Which statement about Marni Nixons birth is true?",
-    "answer": "She was born Marni McEasthron in February 1930.",
-    "choices": [
-      "She was born Margaret Buxtehude in February 1947.",
-      "She was born Margaret McEasthron in February 1950.",
-      "She was born Marni McEasthron in February 1930.",
-      "She was born Marni Nixon in February 1940."
     ]
   },
   {
@@ -44746,19 +42952,6 @@
     ]
   },
   {
-    "id": "otqa-1dff759b4cba63c1",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "What bands provided the inspiration for Billy Talent?",
-    "answer": "The band claim there were no particular groups that inspired them.",
-    "choices": [
-      "Metallica, Slayer, Iron Maiden, Led Zeppelin",
-      "The band claim there were no particular groups that inspired them.",
-      "Green Day, Sum 41, Simple Plan, Fall Out Boy",
-      "The Ramones, The Buzzcocks, The Sex Pistols, The Clash"
-    ]
-  },
-  {
     "id": "otqa-1e134ca432df6963",
     "theme": "music",
     "difficulty": "medium",
@@ -44850,19 +43043,6 @@
     ]
   },
   {
-    "id": "otqa-1ecf96dcb99a34d2",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "What is the favorite sport of singer Chris Brown?",
-    "answer": "Basketball",
-    "choices": [
-      "baseball",
-      "soccer",
-      "football",
-      "Basketball"
-    ]
-  },
-  {
     "id": "otqa-1ee1d9d2314819bb",
     "theme": "music",
     "difficulty": "medium",
@@ -44938,19 +43118,6 @@
       "Judas Priest",
       "Dokken",
       "Iron Maiden"
-    ]
-  },
-  {
-    "id": "otqa-1f37f7d4523c4499",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Why did Marvin Gaye move to Europe?",
-    "answer": "He had tax problems as an indirect result of his divorce.",
-    "choices": [
-      "He had tax problems as an indirect result of his divorce.",
-      "He wanted to get away from Motown.",
-      "He wanted to be alone with Tammi Terrell.",
-      "He admired the music sound from Europe in the early 1970s."
     ]
   },
   {
@@ -45445,19 +43612,6 @@
       "Cancer",
       "Overdose",
       "Cardiomyopathy"
-    ]
-  },
-  {
-    "id": "otqa-22ec0249254cf415",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Who were the original members of Deep Purple?",
-    "answer": "Rod Evans, Ritchie Blackmore, Nick Simper, Ian Paice, Jon Lord",
-    "choices": [
-      "Rod Evans, Ritchie Blackmore, Roger Glover, Ian Paice, Jon Lord",
-      "Ian Gillan, Ritchie Blackmore, Nick Simper, Ian Paice, Jon Lord",
-      "Rod Evans, Ritchie Blackmore, Nick Simper, Ian Paice, Jon Lord",
-      "Ian Gillan, Tommy Bollin, Nick Simper, Ian Paice, Don Airey"
     ]
   },
   {
@@ -47125,19 +45279,6 @@
     ]
   },
   {
-    "id": "otqa-31ca84815b9bf43e",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "What song received the Academy Award for Best Original Song for 1975?",
-    "answer": "Im Easy from Nashville",
-    "choices": [
-      "How Lucky Can You Get from Funny Lady",
-      "Im Easy from Nashville",
-      "Theme from Mahogany (Do You Know Where Youre Going To)",
-      "Richards Window from The Other Side of the Mountain"
-    ]
-  },
-  {
     "id": "otqa-31dc74893d3575c1",
     "theme": "music",
     "difficulty": "medium",
@@ -47629,19 +45770,6 @@
       "The Police",
       "Metallica",
       "Kiss"
-    ]
-  },
-  {
-    "id": "otqa-351ce76ef1e8ebeb",
-    "theme": "music",
-    "difficulty": "medium",
-    "prompt": "Where does the title of The Beatles song Polythene Pam come from?",
-    "answer": "It came form the nickname of a Beatles fan.",
-    "choices": [
-      "It was never revealed.",
-      "One of the members was married to a woman named Pamela.",
-      "It came form the nickname of a Beatles fan.",
-      "One of the members had a daughter named Pamela."
     ]
   },
   {

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { difficulties, themes, trophyGoal, type Difficulty, type Theme } from "@/lib/game-options";
+import { themes, trophyGoal, type Theme } from "@/lib/game-options";
 import { roomAction } from "@/lib/room-client";
 import type { RoomView } from "@/lib/room-view";
 import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
@@ -14,7 +14,6 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom }: {
   embedded: boolean;
   onRoom: (room: RoomView) => void;
 }) {
-  const [difficulty, setDifficulty] = useState(room.settings.difficulty);
   const [selected, setSelected] = useState(room.settings.themes);
   const [goal, setGoal] = useState(String(room.settings.trophyGoal ?? trophyGoal));
   const [busy, setBusy] = useState(false);
@@ -51,7 +50,7 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom }: {
         {hostToken ? (
           <form onSubmit={(event) => {
             event.preventDefault();
-            void manage("start-trivia", { settings: { ...room.settings, difficulty, trophyGoal: Number(goal), themes: selected } });
+            void manage("start-trivia", { settings: { ...room.settings, trophyGoal: Number(goal), themes: selected } });
           }}>
             <div className="tv-lobby-fields">
               <label className="field">Moderator
@@ -59,11 +58,6 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom }: {
                   onChange={(event) => void manage("assign-moderator", { playerId: event.target.value })}>
                   <option value="" disabled>Waiting for players</option>
                   {room.players.map(({ id, name, connected: online }) => <option key={id} value={id} disabled={!online}>{name}</option>)}
-                </select>
-              </label>
-              <label className="field">Difficulty
-                <select value={difficulty} onChange={(event) => setDifficulty(event.target.value as Difficulty)}>
-                  {difficulties.map((level) => <option key={level}>{level}</option>)}
                 </select>
               </label>
               <label className="field">Trophies to win

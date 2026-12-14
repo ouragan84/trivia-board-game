@@ -1,10 +1,11 @@
-import original from "@/data/original-questions.json";
-import reviewed from "@/data/spoken-questions.json";
-import media from "@/data/media-questions.json";
-import choices from "@/data/open-trivia-db.json";
-import importedChoices from "@/data/open-trivia-qa.json";
-import maps from "@/data/map-questions.json";
-import estimates from "@/data/estimate-questions.json";
+import original from "../data/original-questions.json";
+import reviewed from "../data/spoken-questions.json";
+import media from "../data/media-questions.json";
+import objects from "../data/object-questions.json";
+import choices from "../data/open-trivia-db.json";
+import importedChoices from "../data/open-trivia-qa.json";
+import maps from "../data/map-questions.json";
+import estimates from "../data/estimate-questions.json";
 import type { RoomSettings, Theme } from "./game-options";
 import type { RoundType } from "./round-rules";
 
@@ -19,8 +20,12 @@ export type QuestionImage = QuestionMedia & { alt: string };
 export type QuestionAudio = QuestionMedia & { recording?: boolean; startSeconds?: number; clipSeconds?: number };
 export type QuestionVideo = { videoId: string; startSeconds: number; clipSeconds: number };
 
+export type AnswerPart = { label: string; answer: string; acceptedAnswers?: string[] };
+export type PartWinners = [string | null, string | null];
+
 export type AnswerKey = {
   answer: string;
+  answerParts?: [AnswerPart, AnswerPart];
   acceptedAnswers?: string[];
   explanation?: string;
   image?: QuestionImage;
@@ -44,8 +49,10 @@ export type Question = AnswerKey & {
 
 const decks: Record<RoundType, Question[]> = {
   "shout-out": [...original, ...reviewed],
-  "picture-this": [...(media as Question[]).filter((card) => card.clueImage || (card.theme === "film" && card.clueVideo)), ...maps],
-  "name-that-tune": (media as Question[]).filter((card) => card.theme === "music" && (card.clueAudio?.recording || card.clueVideo)),
+  "picture-this": [...(media as Question[]).filter((card) =>
+    card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects, ...(maps as Question[])],
+  "name-that-tune": (media as Question[]).filter((card) =>
+    card.theme === "music" && card.clueAudio?.recording && !card.clueVideo),
   "quick-picks": [...choices, ...importedChoices],
   "closest-to": estimates,
 };
@@ -55,7 +62,8 @@ function normalized(text: string) {
 }
 
 function questionKeys(card: Question) {
-  const answers = [card.answer, ...(card.acceptedAnswers ?? [])].map((answer) =>
+  const parts = card.answerParts?.flatMap(({ answer, acceptedAnswers }) => [answer, ...(acceptedAnswers ?? [])]) ?? [];
+  const answers = [card.answer, ...(card.acceptedAnswers ?? []), ...parts].map((answer) =>
     normalized(answer).replace(/^(?:the|a|an) /, ""));
   const namedAnswers = card.target === undefined
     ? answers.filter((value) => value.length >= 3 && !/^(?:true|false|yes|no|\d+)$/.test(value))
@@ -72,10 +80,8 @@ export function markQuestionUsed(used: Set<string>, card: Question) {
 
 export function questionPool(type: RoundType, settings: RoomSettings, used: Set<string>) {
   const enabled = new Set<string>(settings.themes);
-  const difficulty = settings.difficulty.toLowerCase();
   if (settings.questionSet === "media" && type !== "picture-this" && type !== "name-that-tune") return [];
-  return decks[type].filter((card) => enabled.has(card.theme) && !keys.get(card.id)?.some((key) => used.has(key))
-    && (difficulty === "mixed" || card.difficulty === difficulty));
+  return decks[type].filter((card) => enabled.has(card.theme) && !keys.get(card.id)?.some((key) => used.has(key)));
 }
 
 export function questionThemes(type: RoundType, settings: RoomSettings, used: Set<string>): Theme[] {
@@ -84,8 +90,12 @@ export function questionThemes(type: RoundType, settings: RoomSettings, used: Se
 }
 
 export function getAnswer(question: Question): AnswerKey {
-  const { answer, acceptedAnswers, explanation, image, clueImage, clueAudio, clueVideo, sourceUrl } = question;
-  return { answer, acceptedAnswers, explanation, image: image ?? clueImage, audio: clueAudio, video: clueVideo, sourceUrl };
+  const { answer, answerParts, acceptedAnswers, explanation, image, clueImage, clueAudio, clueVideo, sourceUrl } = question;
+  return { answer, answerParts, acceptedAnswers, explanation, image: image ?? clueImage, audio: clueAudio, video: clueVideo, sourceUrl };
+}
+
+export function answerPartHeading(parts?: AnswerKey["answerParts"]) {
+  return parts?.map(({ label }) => label).join(" & ");
 }
 
 export function getClue(question: Question) {
@@ -93,6 +103,7 @@ export function getClue(question: Question) {
   const audio = question.clueAudio;
   return {
     prompt: question.prompt,
+    partHeading: answerPartHeading(question.answerParts),
     clueImage: image && { url: image.url, alt: image.alt },
     clueAudio: audio && { url: audio.url, startSeconds: audio.startSeconds, clipSeconds: audio.clipSeconds },
     clueVideo: question.clueVideo,

@@ -250,5 +250,810 @@
     "unit": "year",
     "explanation": "The official opening date was August 15.",
     "sourceUrl": "https://pancanal.com/en/end-of-the-construction/"
+  },
+  {
+    "id": "estimate-giant-pizza-2023",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "To the nearest square metre, how much floor space did the giant pizza made in Los Angeles in 2023 cover?",
+    "answer": "1,297 square metres",
+    "target": 1297,
+    "unit": "square metres",
+    "explanation": "Guinness World Records measured the pizza at 1,296.72 square metres. It took over 6,000 kilograms of dough.",
+    "sourceUrl": "https://www.guinnessworldrecords.com/world-records/largest-pizza"
+  },
+  {
+    "id": "estimate-antarctic-blue-whale",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "About how many feet long can an Antarctic blue whale grow?",
+    "answer": "About 110 feet",
+    "target": 110,
+    "unit": "feet",
+    "explanation": "NOAA puts the upper length of an Antarctic blue whale at about 110 feet, roughly the length of three school buses.",
+    "sourceUrl": "https://www.fisheries.noaa.gov/species/blue-whale"
+  },
+  {
+    "id": "estimate-jaws",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year did Jaws first reach theaters?",
+    "answer": "1975",
+    "target": 1975,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-et",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year was E.T. the Extra-Terrestrial released?",
+    "answer": "1982",
+    "target": 1982,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-back-to-the-future",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year did the first Back to the Future hit theaters?",
+    "answer": "1985",
+    "target": 1985,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-lion-king",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year did Disney release its original animated Lion King?",
+    "answer": "1994",
+    "target": 1994,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-toy-story",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year was the original Toy Story released?",
+    "answer": "1995",
+    "target": 1995,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-titanic",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year did James Cameron’s Titanic first reach theaters?",
+    "answer": "1997",
+    "target": 1997,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-shrek",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year did the first Shrek film come out?",
+    "answer": "2001",
+    "target": 2001,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-frozen",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year did the original Frozen hit theaters?",
+    "answer": "2013",
+    "target": 2013,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-barbie",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In what year was Greta Gerwig’s Barbie released?",
+    "answer": "2023",
+    "target": 2023,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-rings",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "How many rings were given to the Dwarf-lords in The Lord of the Rings?",
+    "answer": "7 rings",
+    "target": 7,
+    "unit": "rings"
+  },
+  {
+    "id": "estimate-nes",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In what year was the Nintendo Entertainment System first released in North America?",
+    "answer": "1985",
+    "target": 1985,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-n64",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In what year did Nintendo launch the Nintendo 64 in Japan?",
+    "answer": "1996",
+    "target": 1996,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-wii",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In what year did the original Nintendo Wii first launch?",
+    "answer": "2006",
+    "target": 2006,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-switch",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In what year did the first Nintendo Switch launch?",
+    "answer": "2017",
+    "target": 2017,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-playstation",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In what year did the original PlayStation launch in Japan?",
+    "answer": "1994",
+    "target": 1994,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-xbox",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In what year did the original Xbox launch in North America?",
+    "answer": "2001",
+    "target": 2001,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-pokemon-151",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "How many Pokémon were in the original Red and Blue Pokédex?",
+    "answer": "151 Pokémon",
+    "target": 151,
+    "unit": "Pokémon"
+  },
+  {
+    "id": "estimate-chess-pieces",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "How many pieces are on a chessboard before the first move, counting both players?",
+    "answer": "32 pieces",
+    "target": 32,
+    "unit": "pieces"
+  },
+  {
+    "id": "estimate-tetris-block",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "How many squares make up each falling piece in classic Tetris?",
+    "answer": "4 squares",
+    "target": 4,
+    "unit": "squares"
+  },
+  {
+    "id": "estimate-minecraft-stack",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "How many cobblestone blocks fit in one standard inventory stack in Minecraft?",
+    "answer": "64 blocks",
+    "target": 64,
+    "unit": "blocks"
+  },
+  {
+    "id": "estimate-monopoly-board",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "How many spaces are on the outside edge of a standard Monopoly board?",
+    "answer": "40 spaces",
+    "target": 40,
+    "unit": "spaces"
+  },
+  {
+    "id": "estimate-connect-four",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "How many slots are in a standard Connect Four grid?",
+    "answer": "42 slots",
+    "target": 42,
+    "unit": "slots"
+  },
+  {
+    "id": "estimate-sudoku",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In a regular 9 by 9 Sudoku, how many cells are there?",
+    "answer": "81 cells",
+    "target": 81,
+    "unit": "cells"
+  },
+  {
+    "id": "estimate-states",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many states are in the United States?",
+    "answer": "50 states",
+    "target": 50,
+    "unit": "states"
+  },
+  {
+    "id": "estimate-canada-provinces",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many provinces does Canada have, excluding territories?",
+    "answer": "10 provinces",
+    "target": 10,
+    "unit": "provinces"
+  },
+  {
+    "id": "estimate-canada-territories",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many territories does Canada have, excluding provinces?",
+    "answer": "3 territories",
+    "target": 3,
+    "unit": "territories"
+  },
+  {
+    "id": "estimate-australia-states",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many states does Australia have, excluding territories?",
+    "answer": "6 states",
+    "target": 6,
+    "unit": "states"
+  },
+  {
+    "id": "estimate-un-members",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many member states are in the United Nations, excluding observer states?",
+    "answer": "193 member states",
+    "target": 193,
+    "unit": "member states"
+  },
+  {
+    "id": "estimate-africa-equator",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many degrees of latitude marks the Equator?",
+    "answer": "0 degrees",
+    "target": 0,
+    "unit": "degrees"
+  },
+  {
+    "id": "estimate-us-borders",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many countries share a land border with the United States?",
+    "answer": "2 countries",
+    "target": 2,
+    "unit": "countries"
+  },
+  {
+    "id": "estimate-mexico-borders",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many countries share a land border with Mexico?",
+    "answer": "3 countries",
+    "target": 3,
+    "unit": "countries"
+  },
+  {
+    "id": "estimate-island-ireland",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many counties are on the island of Ireland, including Northern Ireland’s six historic counties?",
+    "answer": "32 counties",
+    "target": 32,
+    "unit": "counties"
+  },
+  {
+    "id": "estimate-germany-states",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many federal states make up Germany?",
+    "answer": "16 states",
+    "target": 16,
+    "unit": "states"
+  },
+  {
+    "id": "estimate-japan-prefectures",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many prefectures does Japan have?",
+    "answer": "47 prefectures",
+    "target": 47,
+    "unit": "prefectures"
+  },
+  {
+    "id": "estimate-switzerland-cantons",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "How many cantons make up Switzerland?",
+    "answer": "26 cantons",
+    "target": 26,
+    "unit": "cantons"
+  },
+  {
+    "id": "estimate-berlin-wall",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did the Berlin Wall fall?",
+    "answer": "1989",
+    "target": 1989,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-revolution",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year was the Bastille stormed in Paris?",
+    "answer": "1789",
+    "target": 1789,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-great-fire",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did the Great Fire of London take place?",
+    "answer": "1666",
+    "target": 1666,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-magna-carta",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year was the Magna Carta first sealed?",
+    "answer": "1215",
+    "target": 1215,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-first-olympics",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did Athens host the first modern Olympic Games?",
+    "answer": "1896",
+    "target": 1896,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-independence",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did the Second Continental Congress adopt the U.S. Declaration of Independence?",
+    "answer": "1776",
+    "target": 1776,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-ww1-armistice",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year was the November armistice that ended fighting on the Western Front in World War I?",
+    "answer": "1918",
+    "target": 1918,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-un-founded",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did the United Nations officially come into existence?",
+    "answer": "1945",
+    "target": 1945,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-canada-confederation",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did Canada become a federation?",
+    "answer": "1867",
+    "target": 1867,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-euro",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did euro banknotes and coins first go into circulation?",
+    "answer": "2002",
+    "target": 2002,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-first-flight",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what year did the Wright brothers make their first powered flight at Kitty Hawk?",
+    "answer": "1903",
+    "target": 1903,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-adult-teeth",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "How many teeth are in a full set for an adult human, including all four wisdom teeth?",
+    "answer": "32 teeth",
+    "target": 32,
+    "unit": "teeth"
+  },
+  {
+    "id": "estimate-adult-bones",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "How many bones does a typical adult human skeleton have?",
+    "answer": "206 bones",
+    "target": 206,
+    "unit": "bones"
+  },
+  {
+    "id": "estimate-heart-chambers",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "How many chambers does a human heart have?",
+    "answer": "4 chambers",
+    "target": 4,
+    "unit": "chambers"
+  },
+  {
+    "id": "estimate-chromosomes",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "How many chromosomes are in a typical human body cell?",
+    "answer": "46 chromosomes",
+    "target": 46,
+    "unit": "chromosomes"
+  },
+  {
+    "id": "estimate-plant-oxygen",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the atomic number of oxygen?",
+    "answer": "8 protons",
+    "target": 8,
+    "unit": "protons"
+  },
+  {
+    "id": "estimate-gold",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the atomic number of gold?",
+    "answer": "79 protons",
+    "target": 79,
+    "unit": "protons"
+  },
+  {
+    "id": "estimate-carbon",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the atomic number of carbon?",
+    "answer": "6 protons",
+    "target": 6,
+    "unit": "protons"
+  },
+  {
+    "id": "estimate-water-f",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "At standard atmospheric pressure, at what temperature in Fahrenheit does pure water freeze?",
+    "answer": "32 °F",
+    "target": 32,
+    "unit": "°F"
+  },
+  {
+    "id": "estimate-celsius-boiling",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "At standard atmospheric pressure, at what temperature in Celsius does pure water boil?",
+    "answer": "100 °C",
+    "target": 100,
+    "unit": "°C"
+  },
+  {
+    "id": "estimate-moon-gravity",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "The Moon’s surface gravity is approximately what percentage of Earth’s?",
+    "answer": "About 17%",
+    "target": 17,
+    "unit": "%"
+  },
+  {
+    "id": "estimate-saturn-order",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Counting outward from the Sun, what number planet is Saturn?",
+    "answer": "6 planet number",
+    "target": 6,
+    "unit": "planet number"
+  },
+  {
+    "id": "estimate-honeybee-legs",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "How many legs does an adult honeybee have?",
+    "answer": "6 legs",
+    "target": 6,
+    "unit": "legs"
+  },
+  {
+    "id": "estimate-octopus-hearts",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "How many hearts does an octopus have?",
+    "answer": "3 hearts",
+    "target": 3,
+    "unit": "hearts"
+  },
+  {
+    "id": "estimate-hardest-mohs",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What number is diamond on the traditional Mohs hardness scale?",
+    "answer": "10 Mohs scale",
+    "target": 10,
+    "unit": "Mohs scale"
+  },
+  {
+    "id": "estimate-painting-impression",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In what year was the first Impressionist exhibition held in Paris?",
+    "answer": "1874",
+    "target": 1874,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-book-hobbit",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In what year was The Hobbit first published?",
+    "answer": "1937",
+    "target": 1937,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-book-harry",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In what year was the first Harry Potter novel published in the UK?",
+    "answer": "1997",
+    "target": 1997,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-book-prince",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In what year was The Little Prince first published, in French and English editions in New York?",
+    "answer": "1943",
+    "target": 1943,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-book-orwell",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In what year was George Orwell’s novel Nineteen Eighty-Four first published?",
+    "answer": "1949",
+    "target": 1949,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-sistine-ceiling",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In what year did Michelangelo finish painting the Sistine Chapel ceiling?",
+    "answer": "1512",
+    "target": 1512,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-liberty-dedication",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In what year was the Statue of Liberty dedicated in New York Harbor?",
+    "answer": "1886",
+    "target": 1886,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-play-act",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "How many acts are in the standard text of Shakespeare’s Romeo and Juliet?",
+    "answer": "5 acts",
+    "target": 5,
+    "unit": "acts"
+  },
+  {
+    "id": "estimate-greek-muses",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "How many Muses are there in the traditional Greek list?",
+    "answer": "9 Muses",
+    "target": 9,
+    "unit": "Muses"
+  },
+  {
+    "id": "estimate-dalmatians-title",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "In the title of the original Disney animated film, how many Dalmatians are there?",
+    "answer": "101 Dalmatians",
+    "target": 101,
+    "unit": "Dalmatians"
+  },
+  {
+    "id": "estimate-baker-dozen",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "How many items are in a baker’s dozen?",
+    "answer": "13 items",
+    "target": 13,
+    "unit": "items"
+  },
+  {
+    "id": "estimate-beatles-sgt-pepper",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year did the Beatles first release Sgt. Pepper’s Lonely Hearts Club Band?",
+    "answer": "1967",
+    "target": 1967,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-abbey-road",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year was the Beatles’ Abbey Road released?",
+    "answer": "1969",
+    "target": 1969,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-woodstock",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year did the original Woodstock festival take place?",
+    "answer": "1969",
+    "target": 1969,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-queen-rhapsody",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year was Queen’s Bohemian Rhapsody first released as a single?",
+    "answer": "1975",
+    "target": 1975,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-thriller",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year did Michael Jackson release the album Thriller?",
+    "answer": "1982",
+    "target": 1982,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-nirvana-nevermind",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year did Nirvana release Nevermind?",
+    "answer": "1991",
+    "target": 1991,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-spice-wannabe",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year was the Spice Girls’ Wannabe first released in the UK?",
+    "answer": "1996",
+    "target": 1996,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-daft-punk-discovery",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year did Daft Punk release their album Discovery?",
+    "answer": "2001",
+    "target": 2001,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-adele-21",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year did Adele release 21?",
+    "answer": "2011",
+    "target": 2011,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-taylor-midnights",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year did Taylor Swift release Midnights?",
+    "answer": "2022",
+    "target": 2022,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-beyonce-cowboy",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "In what year did Beyoncé release Cowboy Carter?",
+    "answer": "2024",
+    "target": 2024,
+    "unit": "year"
+  },
+  {
+    "id": "estimate-piano-keys",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "How many keys are on a modern full-size piano?",
+    "answer": "88 keys",
+    "target": 88,
+    "unit": "keys"
+  },
+  {
+    "id": "estimate-violin-strings",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "How many strings does a standard violin have?",
+    "answer": "4 strings",
+    "target": 4,
+    "unit": "strings"
+  },
+  {
+    "id": "estimate-beethoven-symphonies",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "How many numbered symphonies did Beethoven complete?",
+    "answer": "9 symphonies",
+    "target": 9,
+    "unit": "symphonies"
+  },
+  {
+    "id": "estimate-vivaldi-seasons",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "How many violin concertos make up Vivaldi’s The Four Seasons?",
+    "answer": "4 concertos",
+    "target": 4,
+    "unit": "concertos"
+  },
+  {
+    "id": "estimate-daft-punk-members",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "How many members were in Daft Punk?",
+    "answer": "2 members",
+    "target": 2,
+    "unit": "members"
   }
 ]

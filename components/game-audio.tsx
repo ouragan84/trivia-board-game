@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import type { RoomView } from "@/lib/room-view";
+import type { BoardEvent, RoomView } from "@/lib/room-view";
 
 type Tone = [frequency: number, offset: number, length: number, volume: number, wave?: OscillatorType];
 
@@ -11,6 +11,25 @@ const victory: Tone[] = [[523, 0, .14, .11], [659, .09, .18, .12], [784, .18, .2
 const reveal: Tone[] = [[392, 0, .16, .09], [523, .12, .28, .10]];
 const trophy: Tone[] = [[392, 0, .16, .1], [523, .08, .2, .1], [659, .16, .2, .1],
   [784, .24, .24, .09], [1047, .32, .30, .07]];
+const spike: Tone[] = [[190, 0, .07, .078, "triangle"], [310, .045, .08, .06, "triangle"], [760, .075, .11, .03]];
+const boardCues: Record<BoardEvent["kind"], Tone[]> = {
+  trap: [[196, 0, .14, .12, "triangle"], [110, .095, .22, .08, "triangle"], [740, .18, .14, .05]],
+  chest: [[523, 0, .18, .075], [784, .1, .22, .08], [1175, .23, .32, .075]],
+  shield: [[294, 0, .13, .082, "triangle"], [661, .018, .25, .07]],
+  "mirror-shield": [[880, 0, .14, .073], [1320, .065, .21, .062], [1760, .13, .25, .043]],
+  porcupocket: [[320, 0, .071, .10, "triangle"], [247, .052, .16, .065], [940, .15, .13, .05]],
+  steal: [[1047, 0, .14, .068], [784, .08, .15, .055]],
+  swap: [[440, 0, .115, .07], [659, .055, .14, .064], [440, .16, .18, .064]],
+  snare: [[160, 0, .05, .1, "triangle"], [390, .044, .10, .08, "triangle"], [1030, .14, .13, .056]],
+};
+const duelFanfare: Tone[] = [
+  [147, 0, .24, .075, "triangle"], [220, .13, .30, .06, "triangle"], [349, .28, .24, .07],
+  [523, .42, .34, .075], [698, .58, .58, .06], [880, .58, .54, .05],
+];
+const auctionOpen: Tone[] = [[392, 0, .14, .10], [587, .09, .17, .09], [784, .20, .29, .10, "triangle"]];
+const auctionBid: Tone[] = [[988, 0, .11, .07], [1319, .06, .14, .065]];
+const auctionClose: Tone[] = [[181, 0, .08, .11, "triangle"], [122, .11, .15, .07, "triangle"]];
+const auctionSold: Tone[] = [[587, .22, .16, .065], [880, .32, .30, .08], [1175, .39, .35, .058]];
 
 function play(context: AudioContext | null, notes: Tone[]) {
   if (context?.state !== "running") return;
@@ -29,77 +48,127 @@ function play(context: AudioContext | null, notes: Tone[]) {
   }
 }
 
-export function GameAudio({ room, secondsLeft, hasAudioClue }: {
+export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }: {
   room: RoomView;
   secondsLeft: number | null;
   hasAudioClue: boolean;
+  playing: boolean;
+  spikeCue: number;
 }) {
-  const [enabled, setEnabled] = useState(false);
+  const [musicOn, setMusicOn] = useState(true);
   const context = useRef<AudioContext | null>(null);
   const track = useRef<HTMLAudioElement>(null);
   const stage = room.turn?.stage;
-  const countdown = stage === "countdown" ? secondsLeft : null;
+  const auctionId = room.turn?.stage === "auction" ? room.turn.id : undefined;
+  const nextBid = room.turn?.stage === "auction" ? room.turn.nextPrice : undefined;
+  const auctionSoldNow = room.turn?.stage === "auction-result" && room.turn.sold;
+  const previousAuction = useRef<{ id?: number; price?: number }>({});
+  const duelIntro = stage === "countdown" && !!room.duel;
+  const countdown = stage === "countdown" && !duelIntro ? secondsLeft : null;
   const rollSequence = room.roll?.showDice ? room.roll.sequence : null;
-  const winners = room.turn?.stage === "reveal" ? room.turn.awards.length : 0;
+  const winners = room.turn?.stage === "reveal" ? room.turn.awards.length + Number(!!room.duel?.winnerId) : 0;
   const coinsEarned = room.turn?.stage === "reveal"
     ? Math.max(0, ...room.turn.coinChanges.map(({ before, after }) => after - before)) : 0;
   const trophies = room.players.reduce((total, player) => total + player.trophies, 0);
   const lastTrophies = useRef(trophies);
   const lastRoll = useRef(rollSequence);
-
-  function toggleSound() {
-    if (enabled) {
-      track.current?.pause();
-      void context.current?.suspend().catch(() => {});
-      setEnabled(false);
-      return;
-    }
-    try {
-      context.current ??= new AudioContext();
-      void context.current.resume().then(() => play(context.current, [[523, 0, .16, .09]])).catch(() => {});
-    } catch { /* The background track can still play without synthesized cues. */ }
-    if (track.current && !hasAudioClue) {
-      track.current.volume = .19;
-      void track.current.play().catch(() => {});
-    }
-    setEnabled(true);
-  }
+  const pickupCoins = room.boardPickup?.coins ?? 0;
+  const pickupSequence = pickupCoins ? room.roll?.sequence : undefined;
+  const lastPickup = useRef(pickupSequence);
+  const boardCueKey = room.boardEvents.map(({ kind, playerId }) => `${kind}:${playerId}`).join(",");
+  const lastBoardCueKey = useRef("");
+  const lastSpike = useRef(spikeCue);
+  const shouldPlayMusic = playing && musicOn && !hasAudioClue;
 
   useEffect(() => {
     const audio = track.current;
-    if (enabled && !hasAudioClue) {
-      if (audio) {
-        audio.volume = .19;
-        void audio.play().catch(() => {});
-      }
-    } else {
-      audio?.pause();
+    function startMusic() {
+      if (!audio || !shouldPlayMusic || !audio.paused) return;
+      audio.volume = .16;
+      void audio.play().catch(() => {});
     }
-  }, [enabled, hasAudioClue]);
+    function unlock() {
+      try {
+        context.current ??= new AudioContext();
+        if (context.current.state !== "running") void context.current.resume().catch(() => {});
+      } catch { /* Music can still play if Web Audio is unavailable. */ }
+      startMusic();
+    }
+    if (shouldPlayMusic) startMusic();
+    else audio?.pause();
+    if (navigator.userActivation?.hasBeenActive) unlock();
+    window.addEventListener("click", unlock, true);
+    window.addEventListener("keydown", unlock, true);
+    return () => {
+      window.removeEventListener("click", unlock, true);
+      window.removeEventListener("keydown", unlock, true);
+    };
+  }, [shouldPlayMusic]);
 
   useEffect(() => {
-    if (enabled && rollSequence !== null && rollSequence !== lastRoll.current) play(context.current, dice);
+    if (rollSequence !== null && rollSequence !== lastRoll.current) play(context.current, dice);
     lastRoll.current = rollSequence;
-  }, [enabled, rollSequence]);
+  }, [rollSequence]);
 
   useEffect(() => {
-    if (enabled && countdown && countdown <= 3) {
+    if (countdown && countdown <= 3) {
       play(context.current, [[countdown === 1 ? 740 : 523, 0, .12, .09, "triangle"]]);
     }
-  }, [enabled, countdown]);
+  }, [countdown]);
 
   useEffect(() => {
-    if (!enabled || stage !== "reveal") return;
+    if (duelIntro) play(context.current, duelFanfare);
+  }, [duelIntro]);
+
+  useEffect(() => {
+    const previous = previousAuction.current;
+    if (auctionId !== undefined && auctionId !== previous.id) play(context.current, auctionOpen);
+    else if (auctionId !== undefined && nextBid !== previous.price) play(context.current, auctionBid);
+    else if (previous.id !== undefined && auctionId === undefined) play(context.current, auctionClose);
+    previousAuction.current = { id: auctionId, price: nextBid };
+  }, [auctionId, nextBid]);
+
+  useEffect(() => {
+    if (auctionSoldNow) play(context.current, auctionSold);
+  }, [auctionSoldNow]);
+
+  useEffect(() => {
+    if (stage !== "reveal") return;
     play(context.current, winners ? victory : reveal);
     if (coinsEarned) {
       play(context.current, Array.from({ length: coinsEarned }, (_, index) => [1070 + index * 105, .56 + index * .122, .11, .07]));
     }
-  }, [enabled, stage, winners, coinsEarned]);
+  }, [stage, winners, coinsEarned]);
 
   useEffect(() => {
-    if (enabled && trophies > lastTrophies.current) play(context.current, trophy);
+    if (trophies > lastTrophies.current) play(context.current, trophy);
     lastTrophies.current = trophies;
-  }, [enabled, trophies]);
+  }, [trophies]);
+
+  useEffect(() => {
+    if (pickupSequence !== undefined && pickupSequence !== lastPickup.current) {
+      play(context.current, Array.from({ length: pickupCoins }, (_, index) => [1070 + index * 175, index * .12, .14, .08]));
+    }
+    lastPickup.current = pickupSequence;
+  }, [pickupCoins, pickupSequence]);
+
+  useEffect(() => {
+    const previous = lastBoardCueKey.current;
+    if (boardCueKey === previous) return;
+    const events = previous && boardCueKey.startsWith(`${previous},`)
+      ? boardCueKey.slice(previous.length + 1) : boardCueKey;
+    for (const [index, cue] of events.split(",").filter(Boolean).entries()) {
+      const kind = cue.split(":")[0] as BoardEvent["kind"];
+      play(context.current, boardCues[kind].map(([frequency, offset, length, volume, wave]) =>
+        [frequency, offset + index * .16, length, volume, wave]));
+    }
+    lastBoardCueKey.current = boardCueKey;
+  }, [boardCueKey]);
+
+  useEffect(() => {
+    if (spikeCue !== lastSpike.current) play(context.current, spike);
+    lastSpike.current = spikeCue;
+  }, [spikeCue]);
 
   useEffect(() => () => {
     void context.current?.close().catch(() => {});
@@ -108,9 +177,10 @@ export function GameAudio({ room, secondsLeft, hasAudioClue }: {
 
   return (
     <div className="game-audio">
-      <button className="secondary-button audio-toggle" aria-pressed={enabled} onClick={toggleSound}>
-        <span aria-hidden="true">{enabled ? "♪" : "♩"}</span> Sound {enabled ? "on" : "off"}
-      </button>
+      {playing && <button className="secondary-button audio-toggle" aria-pressed={musicOn}
+        onClick={() => setMusicOn(!musicOn)}>
+        <span aria-hidden="true">{musicOn ? "♪" : "♩"}</span> Music {musicOn ? "on" : "off"}
+      </button>}
       <audio ref={track} loop preload="none" src="/audio/board-loop.mp3" />
     </div>
   );

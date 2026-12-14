@@ -1,0 +1,429 @@
+group	name	reference	clue	aliases
+food	Dragon fruit	Pitaya	Its scaly skin hides pale or red flesh full of tiny dark seeds.	Pitaya;Pitahaya
+food	Rambutan	Rambutan	Under the hairy red peel is a pale fruit with a single large seed.
+food	Star fruit	Carambola	Slice crosswise and the pieces have five points.	Carambola
+food	Pomegranate	Pomegranate	Break the rind open to find juicy jewel-like seeds.
+food	Kiwano	Horned melon	A spiky orange shell holds green pulp.	Horned melon
+food	Passion fruit	Passion fruit (fruit)	Scoop tangy pulp and black seeds out of a tough round shell.	Passionfruit
+food	Mangosteen	Mangosteen	Peel the thick purple shell to reveal white segments.
+food	Lychee	Lychee	The rough red peel covers white fruit with a glossy brown seed.	Litchi
+food	Jackfruit	Jackfruit	This massive tropical fruit has yellow pods and can be cooked young as a meat substitute.
+food	Durian	Durian	Its spiky husk holds custardy fruit famous for a strong smell.
+food	Plantain	Cooking banana	These banana relatives are often fried or boiled.	Cooking banana
+food	Tamarind	Tamarind	The brittle pods have tangy pulp used in chutney and drinks.
+food	Pomelo	Pomelo	The huge citrus fruit has a particularly thick layer of white pith.	Pummelo
+food	Buddha's hand	Buddha's hand	This fragrant citron splits into long yellow fingers.	Fingered citron
+food	Quince	Quince	This hard relative of the pear often gets cooked into a firm fruit paste.
+food	Persimmon	Persimmon	This smooth orange fruit often has a leafy cap at the stem.
+food	Romanesco	Romanesco broccoli	The green pointed florets form spirals inside bigger spirals.	Romanesco broccoli;Romanesco cauliflower
+food	Globe artichoke	Artichoke	Scrape the soft base of the leaves with your teeth until you reach the heart.	Artichoke
+food	Fennel	Florence fennel	The white bulb and airy green leaves have an anise-like flavor.	Fennel bulb;Florence fennel
+food	Taro	Taro	Cook and pound this starchy corm to make Hawaiian poi.
+food	Cassava	Cassava	The long starchy roots are used to make tapioca.	Manioc;Yuca
+food	Daikon	Daikon	This large white radish is often served grated or pickled in Japan.	White radish;Daikon radish
+food	Kohlrabi	Kohlrabi	Its round, swollen stem has leafy stalks growing out of the sides.
+food	Lotus root	Nelumbo nucifera	Slices from this water plant's stem show a ring of large holes.	Lotus rhizome
+food	Bok choy	Bok choy	The Chinese cabbage forms spoon-shaped leaves on thick white stalks.	Pak choi;Bok choi
+food	Napa cabbage	Napa cabbage	This crinkled pale cabbage is a common ingredient in kimchi.	Chinese cabbage;Chinese leaf
+food	Rhubarb	Rhubarb	The tart pink stalks often go into pies and crumbles.
+food	Okra	Okra	Cut this ridged pod across and the pieces look like little stars.	Lady's fingers
+food	Brussels sprouts	Brussels sprout	Miniature cabbage-like heads grow up a thick central stalk.	Brussels sprout
+food	Snow peas	Snow pea	The whole flat pod is eaten along with the tiny peas inside.	Snow pea;Mangetout
+food	Enoki	Enoki	These mushrooms form clusters of pale stems with tiny caps.	Enokitake;Enoki mushrooms
+food	Shiitake	Shiitake	This East Asian mushroom has firm brown caps and grows on wood.	Shiitake mushrooms
+food	Oyster mushroom	Pleurotus ostreatus	The pale fan-shaped caps resemble seashells.	Oyster mushrooms
+food	Nori	Nori	These thin sheets of dried seaweed often wrap sushi rolls.
+food	Tofu	Tofu	Soy milk is curdled and pressed into these pale blocks.	Bean curd
+food	Tempeh	Tempeh	Fermentation holds whole soybeans together in a sliceable cake.	Tempe
+food	Miso	Miso	This savory Japanese paste made with koji often flavors soup.	Miso paste
+food	Kimchi	Kimchi	Vegetables such as napa cabbage are seasoned and fermented for this Korean side dish.
+food	Sauerkraut	Sauerkraut	Finely shredded cabbage ferments into this sour topping or side dish.
+food	Saffron	Saffron	The red threads are dried parts of crocus flowers.
+food	Cinnamon sticks	Cinnamon	Strips of inner tree bark dry into these rolls of spice.	Cinnamon;Cinnamon quills
+food	Star anise	Illicium verum	Its pointed pods smell like liquorice.	Chinese star anise
+food	Vanilla pods	Vanilla	These fragrant orchid pods contain hundreds of tiny dark seeds.	Vanilla beans
+food	Cardamom	Cardamom	Crack open these small green pods to get to the aromatic seeds.	Green cardamom
+food	Cloves	Clove	These dried spice buds look like small nails.	Clove
+food	Pistachios	Pistachio	The creamy greenish nuts sit in pale shells that split open.	Pistachio nuts
+food	Cashews	Cashew	These curved nuts grow below the fleshy part of a tropical fruit.	Cashew nuts
+food	Sesame seeds	Sesame	These seeds appear on buns and can be ground into tahini.	Sesame
+food	Pine nuts	Pine nut	These seeds come from pine cones and often go into pesto.	Pignoli;Pine nut
+food	Chickpeas	Chickpea	These round beans are blended with tahini to make hummus.	Garbanzo beans
+food	Edamame	Edamame	These young soybeans are often steamed in their pods.	Young soybeans
+food	Quinoa	Quinoa	These little seeds from an Andean crop are cooked like grain.
+food	Couscous	Couscous	Tiny granules of semolina are steamed for this North African staple.
+food	Gnocchi	Gnocchi	These Italian dumplings are often made from potato and marked with fork ridges.	Potato gnocchi
+food	Farfalle	Farfalle	The middle of this pasta is pinched to make it look like a bow tie.	Bow-tie pasta
+food	Penne	Penne	These pasta tubes have slanted ends like quill nibs.	Penne pasta
+food	Tortellini	Tortellini	The filled pieces are bent until the ends join and form little rings.
+food	Ravioli	Ravioli	Sheets of pasta seal a filling inside squares or rounds.
+food	Udon	Udon	These Japanese noodles are thick and made of wheat flour.	Udon noodles
+food	Soba	Soba	Buckwheat gives these Japanese noodles a nutty flavor.	Soba noodles
+food	Samosa	Samosa	A triangular pastry often holds a spiced potato filling.	Samosas
+food	Onigiri	Onigiri	These Japanese rice balls are often triangular and partly wrapped in seaweed.	Rice ball;Omusubi
+food	Baozi	Baozi	Fluffy Chinese steamed buns hold a filling in the middle.	Bao;Steamed buns
+food	Pierogi	Pierogi	These filled dumplings are especially associated with Poland.	Pieróg;Polish dumplings
+food	Empanada	Empanada	Dough folds over the filling to make a sealed half-moon pastry.	Empanadas
+food	Tamale	Tamale	Masa and a filling are steamed inside a corn husk or leaf.	Tamal;Tamales
+food	Arepa	Arepa	This round corn cake is a staple in Colombia and Venezuela.	Arepas
+food	Injera	Injera	This spongy flatbread scoops up stews in Ethiopia and Eritrea.
+food	Naan	Naan	This soft flatbread is traditionally baked against the wall of a tandoor.	Naan bread
+food	Pretzel	Pretzel	This snack is famous for its twisted knot.
+food	Churros	Churro	These ridged sticks of fried dough are often rolled in sugar.	Churro
+food	Macarons	Macaron	Two colorful almond-meringue cookies sandwich a soft filling.	Macaron;French macarons
+food	Madeleine	Madeleine (cake)	This little French sponge cake bakes in a shell-shaped mold.	Madeleine cake
+food	Cannoli	Cannoli	Crunchy pastry tubes are filled with sweet ricotta.	Cannolo
+food	Mochi	Mochi	Pounded glutinous rice gives this Japanese food its stretchy chew.	Rice cake
+food	Baklava	Baklava	Thin pastry, chopped nuts and syrup make this rich sweet.
+food	Mooncake	Mooncake	These patterned pastries are shared at the Mid-Autumn Festival.	Mooncakes
+food	Fortune cookie	Fortune cookie	A printed message is tucked into this crisp cookie.
+food	Brioche	Brioche	This fluffy French bread is rich in eggs and butter.
+food	Baguette	Baguette	This crisp French loaf is long and narrow.
+food	Ciabatta	Ciabatta	The name of this airy Italian bread means slipper.
+food	Bagel	Bagel	The ring of dough is briefly boiled before baking.
+food	Croissant	Croissant	Layers of buttery dough form this crescent-shaped pastry.
+food	Focaccia	Focaccia	Thumbprint-sized dimples on this Italian flatbread catch olive oil.
+kitchen	Cherry pitter	Cherry pitter	Its lever pushes a stone out of a small fruit.	Cherry stoner
+kitchen	Garlic press	Garlic press	Squeeze the handles to push a clove through small holes.	Garlic crusher
+kitchen	Potato masher	Potato masher	This broad end crushes soft boiled potatoes.	Masher
+kitchen	Potato ricer	Potato ricer	Squeeze cooked potato through holes to make grains that look like rice.	Ricer
+kitchen	Colander	Colander	Water drains through this bowl while the pasta stays inside.	Pasta strainer
+kitchen	Sieve	Sieve	The fine mesh separates lumps from flour.	Sifter;Strainer
+kitchen	Rolling pin	Rolling pin	This cylinder flattens dough when rolled back and forth.
+kitchen	Pastry brush	Pastry brush	The bristles spread egg wash or melted butter over baked goods.	Basting brush
+kitchen	Whisk	Whisk	The wire loops mix eggs and beat air into cream.	Wire whisk
+kitchen	Pastry blender	Pastry blender	Its curved blades cut cold butter into flour.	Pastry cutter
+kitchen	Piping bag	Pastry bag	Squeeze frosting out of the narrow tip to decorate a cake.	Pastry bag;Icing bag
+kitchen	Cookie cutter	Cookie cutter	Press the outline into dough to make pieces of the same shape.	Biscuit cutter
+kitchen	Pizza cutter	Pizza cutter	The wheel rolls through a pizza crust.	Pizza wheel
+kitchen	Melon baller	Melon baller	Twist this little scoop through fruit to make a small sphere.
+kitchen	Ice cream scoop	Ice cream scoop	Its deep bowl shapes a ball of frozen dessert for a cone.
+kitchen	Apple corer	Apple corer	Push the hollow tube through a fruit to remove the seeds together.	Corer
+kitchen	Egg slicer	Egg slicer	The thin wires cut even slices from a hard-boiled egg.
+kitchen	Egg cup	Egg cup	It holds a soft-boiled egg upright while you tap the shell.
+kitchen	Grater	Grater	Rub cheese over the raised holes to make shreds.	Cheese grater;Box grater
+kitchen	Mandoline	Mandoline	Slide vegetables across its fixed blade to make thin, even slices.	Mandolin slicer
+kitchen	Vegetable peeler	Peeler	Use the swiveling blade to remove a thin strip of skin from a carrot.	Peeler;Potato peeler
+kitchen	Zester	Zester	The sharp holes shave the colorful outside of a lemon.	Citrus zester
+kitchen	Mortar and pestle	Mortar and pestle	Press and twist the heavy stick in the bowl to crush spices.	Pestle and mortar
+kitchen	Pepper mill	Pepper grinder	Twist this tool to crush the whole peppercorns inside.	Pepper grinder
+kitchen	Nutcracker	Nutcracker	The lever helps crack shells open without breaking your teeth.
+kitchen	Can opener	Can opener	The cutting wheel moves around the rim of a tin.	Tin opener
+kitchen	Bottle opener	Bottle opener	Its lip lifts a crimped metal cap.
+kitchen	Corkscrew	Corkscrew	Twist the metal spiral in, then pull a cork out of a bottle.
+kitchen	Funnel	Funnel	The cone guides liquid through a narrow opening.
+kitchen	Measuring spoons	Measuring spoon	The little bowls measure amounts like half a teaspoon.	Measuring spoon
+kitchen	Measuring cup	Measuring cup	Use the marks on the side to measure flour or water by volume.	Measuring jug
+kitchen	Kitchen scale	Kitchen scale	Zero the display with an empty bowl on it before weighing the flour.	Food scale;Weighing scale
+kitchen	Tongs	Tongs	The two springy arms grip and lift hot food.	Kitchen tongs
+kitchen	Ladle	Ladle	This deep spoon moves soup from the pot to a bowl.	Soup ladle
+kitchen	Slotted spoon	Slotted spoon	Liquid runs through the holes while food stays on the spoon.
+kitchen	Skimmer	Skimmer (utensil)	The shallow perforated head lifts foam or little pieces from hot liquid.	Skimming spoon;Spider
+kitchen	Fish slice	Fish slice (kitchen utensil)	Its thin blade slides under a delicate fillet.	Fish spatula;Fish turner
+kitchen	Bench scraper	Dough scraper	Bakers use the straight edge to divide dough and clean the worktop.	Dough scraper;Pastry scraper
+kitchen	Trivet	Trivet	Put a hot pot on this stand to protect the table.	Pot stand;Hot pad
+kitchen	Oven mitt	Oven glove	Its thick lining protects the hand from a hot pan.	Oven glove
+kitchen	Teapot	Teapot	The handle and spout make it easy to pour a brewed drink.	Tea pot
+kitchen	Tea infuser	Tea infuser	Loose leaves sit inside its mesh while they steep in water.	Tea ball;Tea strainer
+kitchen	French press	French press	Push the plunger down to separate grounds from brewed coffee.	Cafetiere;Coffee press
+kitchen	Moka pot	Moka pot	Heat drives water up through ground coffee into the top chamber.	Stovetop espresso maker
+kitchen	Coffee grinder	Burr mill	This tool crushes whole coffee beans before brewing.	Coffee mill;Burr grinder
+kitchen	Coffee percolator	Coffee percolator	Water rises up a tube and runs back down through the coffee grounds.	Percolator
+kitchen	Waffle iron	Waffle iron	Two plates cook batter into a grid of squares.	Waffle maker
+kitchen	Dutch oven	Dutch oven	The heavy pot and fitted lid work well for stews and baking bread.	Cast-iron casserole
+kitchen	Pressure cooker	Pressure cooking	A sealed lid traps steam so food cooks at a higher temperature.
+kitchen	Slow cooker	Slow cooker	An electric base heats the pot gently for several hours.	Crockpot;Crock-Pot
+kitchen	Rice cooker	Rice cooker	The appliance cooks grains in measured water and can keep them warm.
+kitchen	Bamboo steamer	Bamboo steamer	Steam rises through the stacked baskets to cook dumplings.
+kitchen	Wok	Wok	High sloping sides help keep food inside while tossing it over a hot burner.
+kitchen	Tagine	Tajine	The cone-shaped lid lets moisture drip back into a North African stew.	Tajine;Tagine pot
+kitchen	Tortilla press	Tortilla press	Two flat plates squeeze a ball of masa into a thin round.
+kitchen	Pasta machine	Pasta maker	Turn a handle to roll dough into a thin sheet.	Pasta roller;Pasta maker
+kitchen	Meat thermometer	Meat thermometer	Use the probe to see how hot the center of a roast is.	Food thermometer;Cooking thermometer
+kitchen	Lemon reamer	Lemon reamer	Twist the ridged cone into half a lemon to extract juice.	Citrus reamer;Hand juicer
+kitchen	Baster	Baster	Squeeze the bulb to draw up drippings and pour them over a roast.	Turkey baster
+kitchen	Butter churn	Butter churn	Moving cream around in this container separates butter from liquid.
+tech	Floppy disk	Floppy disk	A magnetic disk inside this thin case once stored computer files.	Diskette
+tech	Punched card	Punched card	Machines read the patterns of holes as instructions or data.	Punch card
+tech	Cassette tape	Cassette tape	Two reels inside the plastic shell wind magnetic tape for music or voices.	Cassette;Compact cassette
+tech	VHS cassette	VHS	This tape went into a VCR to show a movie on the television.	VHS;VHS tape;Videotape
+tech	Film reel	Reel	Movie film winds around this central hub before and after projection.	Movie reel;Film spool
+tech	Slide projector	Slide projector	This machine shines light through mounted photographs to show them on a screen.
+tech	Overhead projector	Overhead projector	Teachers wrote on clear sheets and placed them on the lighted surface to show the class.	OHP
+tech	Phonograph cylinder	Phonograph cylinder	On this early recording medium, a sound groove wraps around a tube.	Wax cylinder;Cylinder record
+tech	Vinyl record	Phonograph record	A needle rides in a long spiral groove to play music from this disc.	Record;LP;Vinyl
+tech	Record player	Turntable	The platter spins while a needle traces the grooves of a record.	Turntable;Phonograph
+tech	Reel-to-reel tape recorder	Reel-to-reel audio tape recording	Magnetic tape runs between the open spools as sound is recorded.	Reel-to-reel recorder
+tech	Pager	Pager	Before texting, this pocket receiver beeped and showed a number to call back.	Beeper
+tech	Rotary dial	Rotary dial	Turn the numbered ring to its stop and let it return to enter one phone digit.	Telephone dial;Rotary telephone
+tech	Telephone switchboard	Telephone switchboard	An operator plugged cords into sockets to connect two callers.	Switchboard
+tech	Telegraph key	Telegraph key	Tap the lever to send the short and long signals of Morse code.	Morse key
+tech	Fax machine	Fax	This machine sends a copy of a page over a phone line.	Fax;Facsimile machine
+tech	Typewriter	Typewriter	Press a key and a letter strikes an inked ribbon to leave a mark.	Manual typewriter
+tech	Adding machine	Adding machine	This mechanical device helped people add up numbers before electronic calculators were common.	Mechanical calculator
+tech	Slide rule	Slide rule	Move the marked scales against each other to multiply or divide without electricity.
+tech	Abacus	Abacus	Slide beads along the rods as you count or calculate.	Counting frame
+tech	Cathode-ray tube	Cathode-ray tube	In older televisions, a beam of electrons lit up the face of this component.	CRT;Picture tube
+tech	Computer mouse	Computer mouse	Move the device across a surface to control the arrow on a computer screen.	Mouse
+tech	Trackball	Trackball	Roll the ball with your fingers to move the cursor while the base stays put.	Trackball mouse
+tech	USB flash drive	USB flash drive	Plug this pocket-size storage device into a computer to copy files.	Thumb drive;Memory stick
+tech	Memory card	Memory card	The little removable chip can store photos or saved games.	Flash card;SD card
+tech	Compact disc	Compact disc	A laser reads music or other digital information from the shiny surface.	CD
+tech	Instant camera	Instant camera	The print develops right after this camera spits it out.	Polaroid;Polaroid camera
+tech	Light meter	Light meter	Photographers use this tool to measure available light before taking a picture.	Exposure meter
+tech	View-Master	View-Master	Turn the lever to step through little pictures on a circular reel and see them in 3D.	View Master
+tech	Stereoscope	Stereoscope	The lenses let your eyes combine two photos into one 3D view.	Stereo viewer
+tech	Camera obscura	Camera obscura	Light enters a dark box or room to project the outside scene onto an interior surface.	Pinhole camera
+tech	Geiger counter	Geiger counter	This tool can click as its detector measures ionizing radiation.	Radiation detector;Geiger-Müller counter
+tech	Metal detector	Metal detector	Sweep its coil over the ground to hunt for buried coins.
+tech	Microscope	Microscope	Its lenses magnify something tiny enough to fit on a glass slide.	Light microscope
+tech	Telescope	Telescope	Its mirrors or lenses collect light from very distant objects.
+tech	Binoculars	Binoculars	Two optical tubes let both eyes look at the same distant bird or boat.	Field glasses
+tech	Periscope	Periscope	Mirrors or prisms let you see above an obstacle even while you stay below it.
+tech	Prism	Prism (optics)	This transparent block can split white light into different colors.	Optical prism
+tech	Kaleidoscope	Kaleidoscope	The mirrors repeat bits of colored material into shifting patterns.
+tech	Solar panel	Solar panel	Its cells turn sunlight into electricity.	Photovoltaic panel
+tech	Wind turbine	Wind turbine	Moving air spins these blades to generate electricity.
+tech	Weather vane	Weather vane	This freely spinning pointer shows the direction the wind is coming from.	Wind vane;Weathercock
+tech	Rain gauge	Rain gauge	This open container collects water to measure how much rain fell.	Pluviometer
+tech	Anemometer	Anemometer	The wheel spins faster as the wind gets stronger.	Wind speed meter
+tech	Barometer	Barometer	Weather observers use this instrument to measure air pressure.
+tech	Hygrometer	Hygrometer	The readings show how moist or dry the surrounding air is.	Humidity meter
+tech	Sundial	Sundial	An upright piece casts a shadow on markings that show the time.
+tech	Hourglass	Hourglass	Sand runs through the narrow middle to measure a fixed amount of time.	Sand timer;Sandglass
+tech	Metronome	Metronome	Its even tick helps a musician keep a steady tempo.
+tech	Tuning fork	Tuning fork	The two metal prongs vibrate at a steady pitch after you strike them.
+tech	Stethoscope	Stethoscope	Medical workers listen through these tubes to hear sounds from the chest.
+tech	Circuit board	Printed circuit board	Flat metal paths link the electronic parts mounted on it.	Printed circuit board;PCB
+tech	Multimeter	Multimeter	The probes and dial help measure voltage, current, or electrical resistance.	Volt-ohm meter
+tech	Soldering iron	Soldering iron	The hot tip melts a bit of metal to join wires or electronic components.
+tech	Vacuum tube	Vacuum tube	The parts inside the glass bulb once switched or amplified signals in radios.	Electron tube;Thermionic valve
+tech	Spark plug	Spark plug	A spark at its tip ignites a fuel mixture inside an engine.
+tech	Piston	Piston	In this diagram, name the green part that slides up and down inside the engine cylinder.	
+tech	Car jack	Jack (device)	This portable lifter raises a car so a wheel can be removed.	Vehicle jack;Jack
+tech	Thermostat	Thermostat	It switches heating or cooling according to the temperature.
+tech	Smoke alarm	Smoke detector	This ceiling device sounds an alarm as soon as it senses smoke.	Smoke detector
+heritage	Washboard	Washboard (laundry)	People rubbed wet fabric against these ridges to scrub out dirt.	Laundry washboard
+heritage	Clothes wringer	Mangle (machine)	The rollers squeeze water from wet laundry.	Mangle;Laundry wringer
+heritage	Charcoal iron	Clothes iron	Hot coals inside the hollow body heated it to press cloth.	Coal iron;Box iron
+heritage	Bed warmer	Bed warmer	Hot coals in this long-handled pan warmed the sheets.	Warming pan
+heritage	Candlestick	Candlestick	This stand holds a candle upright and catches wax drips.	Candle holder
+heritage	Oil lamp	Oil lamp	A wick draws liquid fuel from the reservoir to feed the flame.
+heritage	Kerosene lantern	Kerosene lamp	The glass chimney protects a small flame from a gust.	Hurricane lantern;Oil lantern
+heritage	Candle snuffer	Candle snuffer	Cover a small flame with this little cap to put it out.	Snuffer
+heritage	Quill	Quill	A pointed feather dipped in ink leaves writing on paper.	Quill pen
+heritage	Fountain pen	Fountain pen	Ink kept inside the pen flows through its metal nib.
+heritage	Inkwell	Inkwell	A writer used to dip a pen into liquid ink stored here.	Ink pot
+heritage	Wax seal stamp	Seal (emblem)	The engraving leaves a mark in soft wax to close or authenticate a letter.	Seal stamp;Signet
+heritage	Sewing machine	Sewing machine	A needle and thread make a line of stitches through fabric.
+heritage	Spinning wheel	Spinning wheel	The turning wheel helps twist loose fibers into yarn.
+heritage	Drop spindle	Spindle (textiles)	The weighted shaft turns as fibers are drawn out into yarn.	Hand spindle;Spindle
+heritage	Loom	Loom	The frame holds long threads tight so others can be woven across them.	Weaving loom
+heritage	Weaving shuttle	Shuttle (weaving)	The narrow carrier takes a single thread back and forth through the loom's warp.	Shuttle
+heritage	Thimble	Thimble	The dimpled cap shields a finger when it pushes a sewing needle.
+heritage	Embroidery hoop	Embroidery hoop	Two nested rings hold fabric taut while a design is stitched into it.	Tambour frame
+heritage	Shoe last	Last	A solid foot-shaped form holds a shoe in shape for the shoemaker.	Shoemaker's last;Last
+heritage	Shoehorn	Shoehorn	Slip its curved end behind your heel to get the shoe on without bending it.	Shoe horn
+heritage	Boot jack	Boot jack	One foot stands on the board and the notch grips the heel of the other boot.	Boot puller
+heritage	Whetstone	Sharpening stone	Slide a blade along this abrasive block to renew its edge.	Sharpening stone;Hone
+heritage	Saddle	Saddle	Attach this seat to a horse’s back to ride it.	Riding saddle
+heritage	Stirrup	Stirrup	A rider puts a foot in this loop hanging from the saddle.
+heritage	Horseshoe	Horseshoe	This metal U protects the edge of a horse's hoof.
+heritage	Yoke	Yoke	The shaped wooden beam helps two draft animals pull together.	Ox yoke
+heritage	Scythe	Scythe	Sweep the long curved blade close to the ground to cut grass or grain.
+heritage	Sickle	Sickle	Use the little hooked blade to cut bunches of stalks with one hand.	Reaping hook
+heritage	Watering can	Watering can	Its long spout directs water to the base of a plant.
+heritage	Wheelbarrow	Wheelbarrow	Lift both handles to move a load balanced over the wheel in front.
+heritage	Threshing flail	Flail (tool)	The loose stick at the end beats grain out of the husks.	Grain flail;Flail
+heritage	Milk churn	Milk churn	The lidded container once carried fresh milk in bulk.	Milk can
+heritage	Cuckoo clock	Cuckoo clock	A small bird pops out to announce the hour.
+heritage	Pocket watch	Pocket watch	The small timepiece travels in a pocket, often on a chain.
+heritage	Magnetic compass	Compass	The needle points roughly north to help travelers find their direction.	Compass
+heritage	Sextant	Sextant	Navigators used the instrument to measure the angle between a star and the horizon.
+heritage	Astrolabe	Astrolabe	A historical astronomer used its rotating parts to locate stars or tell time.
+heritage	Plumb bob	Plumb bob	A weight hangs on a cord to show a perfectly vertical direction.	Plummet;Plumb line
+heritage	Printing press	Printing press	An inked form is pressed against paper to make many copies of the same page.
+heritage	Semaphore flags	Flag semaphore	Hold two flags at different angles to send letters from a distance.	Signal flags;Semaphore
+heritage	Ship's wheel	Ship's wheel	The helmsman turns the spokes to steer the ship.	Helm
+heritage	Lifebuoy	Lifebuoy	Throw the floating ring to someone who needs to stay above water.	Life ring;Life preserver
+tools	Claw hammer	Claw hammer	Its flat end drives nails and the curved fork pulls them back out.	Hammer
+tools	Mallet	Mallet	The broad head taps pieces together with less marking than a steel hammer.	Rubber mallet;Wooden mallet
+tools	Screwdriver	Screwdriver	Use its shaped tip to turn a screw.
+tools	Allen key	Hex key	The L-shaped shaft fits a six-sided socket in a screw.	Hex key;Allen wrench
+tools	Adjustable wrench	Adjustable spanner	Turn the small wheel to change the width of the jaws.	Adjustable spanner;Crescent wrench
+tools	Socket wrench	Socket wrench	The ratchet handle turns a nut without removing the socket each time.	Ratchet wrench;Ratchet
+tools	Pliers	Pliers	The hinged jaws grip and bend small parts.
+tools	Needle-nose pliers	Needle-nose pliers	Long narrow jaws can reach into tight spaces.	Long-nose pliers
+tools	Locking pliers	Locking pliers	The lever locks the jaws around a part until you press the release.	Vise-Grips;Mole grips
+tools	Wire stripper	Wire stripper	Its different holes remove insulation without cutting through the wire.
+tools	Bolt cutters	Bolt cutter	Long handles give the jaws enough leverage to cut a chain or bolt.	Bolt cutter;Chain cutters
+tools	C-clamp	C-clamp	A threaded screw closes the open frame around work pieces.	G-clamp;Clamp
+tools	Bench vise	Vise	A screw tightens the jaws to hold your work still.	Vise;Vice;Bench vice
+tools	Wood plane	Plane (tool)	The blade takes off a thin shaving as the flat body slides along the wood.	Hand plane;Plane
+tools	Chisel	Chisel	The sharpened edge removes wood when the handle is pushed or tapped.	Wood chisel
+tools	Gouge	Gouge (chisel)	The curved blade carves a hollow channel in wood.	Carving gouge
+tools	Rasp	Rasp	Coarse teeth scrape rough wood into the desired shape.	Wood rasp
+tools	File	File (tool)	Fine rows of teeth smooth or shape the edge of a hard material.	Hand file;Metal file
+tools	Sandpaper	Sandpaper	This rough-coated sheet can take paint off wood or smooth it before finishing.	Abrasive paper;Glasspaper
+tools	Hacksaw	Hacksaw	The narrow blade stretched in the frame is used to cut things like pipe.
+tools	Coping saw	Coping saw	A thin blade and deep frame help a woodworker cut tight curves.
+tools	Awl	Scratch awl	Use the sharp point to mark where a hole should start.	Scratch awl
+tools	Tape measure	Tape measure	The long marked strip pulls out of its case and rolls back inside.	Measuring tape
+tools	Calipers	Calipers	The jaws measure the width or thickness of something.	Caliper;Vernier calipers
+tools	Micrometer	Micrometer (device)	A very fine screw moves the faces together to measure a tiny thickness.	Micrometer screw gauge
+tools	Try square	Try square	The rigid arms check that two straight edges meet at a right angle.	Carpenter's square;Square
+tools	Protractor	Protractor	The semicircular markings measure angles in degrees.
+tools	Drawing compass	Compass (drawing tool)	One leg stays still while the pencil leg moves in a circle.	Pair of compasses;Drafting compass
+tools	Pinking shears	Pinking shears	The zigzag blades leave a toothed edge in fabric.
+tools	Seam ripper	Seam ripper	Slip the little fork under a stitch to cut the thread.	Stitch ripper;Unpicker
+tools	Crochet hook	Crochet hook	A little hooked end draws one loop of yarn through another.
+tools	Knitting needles	Knitting needle	Stitches move between these smooth pointed tools to turn yarn into fabric.	Knitting needle
+tools	Paint roller	Paint roller	The paint-coated cylinder spins as it travels over the wall.
+tools	Palette knife	Palette knife	An artist uses the thin blade to mix paint or spread it over a canvas.	Painting knife
+tools	Easel	Easel	The adjustable stand keeps a canvas upright while it is being painted.
+tools	Potter's wheel	Potter's wheel	The round platform spins while a person shapes wet clay.	Pottery wheel
+tools	Pipette	Pipette	A narrow tube moves small measured amounts of liquid.	Pipet;Dropper
+tools	Petri dish	Petri dish	The shallow lidded dish often holds gel so cells can grow.	Culture dish
+tools	Laboratory beaker	Beaker (laboratory equipment)	This laboratory cup has straight sides, graduations, and a small pouring lip.	Beaker
+tools	Erlenmeyer flask	Erlenmeyer flask	Swirl liquid inside the flat-bottomed vessel with less spilling through its narrow neck.	Conical flask
+tools	Graduated cylinder	Graduated cylinder	A tall narrow container with marks measures specific volumes of liquid.	Measuring cylinder
+tools	Test tube	Test tube	The small glass tube is open at one end and rounded at the other.
+tools	Pruning shears	Pruning shears	Use these one-handed scissors to cut small stems and branches.	Secateurs;Hand pruners
+tools	Garden trowel	Trowel	The pointed little shovel digs holes just big enough for seedlings.	Trowel;Hand trowel
+tools	Garden fork	Garden fork	Look near the lower left. This pronged tool lifts and loosens soil.	Digging fork;Spading fork
+tools	Spring scale	Spring scale	A hook lets the weight stretch a spring, which moves the reading.	Spring balance
+tools	Magnifying glass	Magnifying glass	Look through the curved lens to make an object appear larger.	Hand lens;Magnifier
+toys	Yo-yo	Yo-yo	Wind the string around the middle before letting this toy drop and return to your hand.	Yoyo
+toys	Spinning top	Top	Twist it fast and it balances on its point while it turns.	Toy top
+toys	Kendama	Kendama	Swing the tethered ball up and catch it in a cup or on the spike.
+toys	Cup-and-ball toy	Cup-and-ball	Swing the tethered ball into the wooden cup.	Ball and cup;Bilboquet
+toys	Diabolo	Diabolo	Use a string between two sticks to throw and catch the spinning spool.	Chinese yo-yo
+toys	Jacob's ladder	Jacob's ladder (toy)	Turn one end and the blocks seem to tumble down the ribbons.	Jacob's ladder toy
+toys	Newton's cradle	Newton's cradle	When one ball swings into the middle, the ball on the opposite end swings out.
+toys	Slinky	Slinky	This spring toy can flip end over end down the stairs.	Walking spring
+toys	Etch A Sketch	Etch A Sketch	One knob moves the line sideways and the other moves it up and down.	Etch-a-Sketch
+toys	Magic 8 Ball	Magic 8 Ball	After asking a question, turn the toy over to see a little answer float into view.	Magic Eight Ball
+toys	Rubik's Cube	Rubik's Cube	Turn the layers until every face has a single color.	Rubiks Cube
+toys	Tamagotchi	Tamagotchi	This egg-shaped toy lets you raise and feed a digital pet.	Virtual pet
+toys	Furby	Furby	This fluffy electronic toy chatters and moves its eyes and ears.
+toys	Mr. Potato Head	Mr. Potato Head	Push removable eyes, a mouth and other features into holes around the toy.	Potato Head;Mister Potato Head
+toys	Hula hoop	Hula hoop	Move your hips to keep the ring spinning around your waist.
+toys	Jump rope	Jump rope	Swing the loop around your body and hop over it each time it comes down.	Skipping rope
+toys	Kite	Kite	Wind lifts the light frame and sail while you hang on to a long line.
+toys	Paper airplane	Paper plane	One folded sheet becomes a small working glider.	Paper plane
+toys	Pinwheel	Pinwheel (toy)	The folded blades spin on a pin when you blow on them.	Toy windmill
+toys	Water gun	Water gun	Pull the trigger to shoot a stream of water.	Water pistol;Squirt gun
+toys	Jack-in-the-box	Jack-in-the-box	Turn the crank until a spring makes a surprise figure jump out.	Jack in the box
+toys	Hand puppet	Hand puppet	Fingers inside its body make the toy's head and arms move.
+toys	Marionette	Marionette	A puppeteer above the stage controls its limbs using strings.	String puppet
+toys	Rocking horse	Rocking horse	The curved feet let a child ride back and forth in place.
+toys	Pogo stick	Pogo stick	Stand on the footrests and bounce up and down on the spring.
+toys	Marbles	Marble (toy)	Players flick these little glass spheres across the ground.	Toy marbles;Marble
+toys	Jacks	Knucklebones	Pick up the little pieces and catch the ball before it hits again.	Jackstones;Knucklebones
+toys	Dominoes	Dominoes	Match the dots on these tiles or stand them up in a line to knock over.	Dominos;Domino tiles
+toys	Jigsaw puzzle	Jigsaw puzzle	Fit the interlocking pieces together until they form a picture.	Jigsaw
+toys	Tangram	Tangram	Rearrange the seven flat pieces to build different silhouettes.
+toys	Chess knight	Knight (chess)	The horse-shaped piece jumps in an L shape.	Knight
+toys	Chess rook	Rook (chess)	The tower-shaped piece can travel straight across the squares.	Rook;Castle
+toys	Cribbage board	Cribbage board	Small pegs move along its rows of holes to keep score.
+toys	Backgammon board	Backgammon	Dice decide how far checkers move around the long, triangular points.	Backgammon
+toys	Mancala board	Mancala	Players pick up stones or seeds and drop them one by one into a row of pits.	Mancala
+toys	Chinese checkers	Chinese checkers	Pieces jump toward the opposite point of a six-pointed star.	Sternhalma
+toys	LEGO bricks	Lego	Studs on one block snap into another so the pieces hold together.	Lego;Lego blocks
+toys	Lincoln Logs	Lincoln Logs	Small sticks with notches near the ends stack together into cabins.
+toys	Meccano	Meccano	Nut and bolt fasteners hold together perforated metal strips for working models.	Erector Set
+toys	Teddy bear	Teddy bear	This stuffed animal is named after an American president.	Stuffed bear
+toys	Matryoshka	Matryoshka doll	Split the painted figure at the middle to find another one inside.	Nesting doll;Russian nesting dolls
+toys	Dollhouse	Dollhouse	Small toy people can fit in the furnished rooms of this miniature home.	Doll's house
+toys	Fingerboard	Fingerboard (skateboard)	Two fingers stand in for a rider's feet to perform tricks on this tiny board.	Finger skateboard;Tech Deck
+food	Apple	Apple	The crisp fruit grows in orchards and comes in red, green, and yellow varieties.
+food	Apricot	Apricot	This small orange stone fruit has velvety skin.	
+food	Avocado	Avocado	The bumpy green fruit hides one large round pit.	
+food	Banana	Banana	Peel one of these curved fruits by pulling back the long strips of skin.	
+food	Blackberry	Blackberry	This dark berry is actually a cluster of many tiny pieces.	
+food	Blueberry	Blueberry	These little blue fruits sometimes leave purple spots in a muffin.	
+food	Cantaloupe	Cantaloupe	The melon has a netted skin outside and orange flesh inside.	Muskmelon
+food	Cherry	Cherry	This small red stone fruit often comes with a long thin stem.	Cherries
+food	Coconut	Coconut	Crack the hairy shell to get to the white flesh and clear water in the middle.	
+food	Date	Date palm	This soft brown fruit grows in bunches on a kind of palm.	Dates
+food	Fig	Fig	The tiny edible seeds give this soft fruit a slight crunch.	Figs
+food	Grapefruit	Grapefruit	This large citrus fruit has a slightly bitter taste and can have pink flesh.	
+food	Grape	Grape	The small fruits grow in bunches and can be dried into raisins.	Grapes
+food	Guava	Guava	The tropical fruit often has a green peel and pink flesh with many small seeds.	
+food	Kiwifruit	Kiwifruit	A fuzzy brown skin covers bright green flesh and tiny black seeds.	Kiwi
+food	Kumquat	Kumquat	This little orange citrus fruit is often eaten with its peel.	
+food	Lemon	Lemon	This yellow citrus gives lemonade its sour taste.	
+food	Lime	Lime	This usually green citrus is often squeezed over tacos.	
+food	Mango	Mango	The sweet yellow-orange flesh surrounds a wide, flat stone.	
+food	Nectarine	Nectarine	This relative of the peach has smooth skin.	
+food	Orange	Orange (fruit)	This round citrus is often squeezed to make breakfast juice.	
+food	Papaya	Papaya	Cut the orange-fleshed tropical fruit open to see a cavity filled with dark seeds.	
+food	Peach	Peach	Fuzzy skin covers this juicy fruit with a hard stone in the middle.	
+food	Pear	Pear	The fruit is usually wide at the bottom and narrow near the stem.	
+food	Pineapple	Pineapple	Tough patterned skin surrounds the yellow fruit under the spiky green crown.	
+food	Plum	Plum	This smooth-skinned stone fruit can be dried into a prune.	
+food	Raspberry	Raspberry	This red berry leaves a hollow center when pulled off the plant.	
+food	Strawberry	Strawberry	The little seed-like dots are visible on the outside of this red fruit.	
+food	Tangerine	Tangerine	This small orange citrus peels easily and separates into segments.	Mandarin;Mandarin orange
+food	Watermelon	Watermelon	A green rind wraps around the wet, often bright red flesh.	
+food	Asparagus	Asparagus	The edible part is a young spear with tightly packed tips.	
+food	Beetroot	Beetroot	The juice of this dark root can stain fingers bright red-purple.	Beet
+food	Broccoli	Broccoli	The green unopened flower clusters sit on thick stalks.	
+food	Cabbage	Cabbage	The tightly packed leaves form a round head.	
+food	Carrot	Carrot	The root is usually orange, though it also grows in purple, white, and other colors.	
+food	Cauliflower	Cauliflower	A compact head of pale florets is usually surrounded by green leaves.	
+food	Celery	Celery	These long, crisp stalks have strings that sometimes pull away as you bite.	
+food	Corn	Maize	Many golden kernels grow in neat rows around a cob.	Maize;Sweetcorn
+food	Cucumber	Cucumber	A fresh example has a crisp watery center and can be pickled whole.	
+food	Eggplant	Eggplant	This cooking fruit often has a smooth, shiny purple skin.	Aubergine
+food	Ginger	Ginger	The knobby rootlike stem is grated to add heat and aroma to food.	Ginger root
+food	Leek	Leek	White stems and broad dark leaves make this mild onion relative look like a long fan.	
+food	Lettuce	Lettuce	These tender leafy greens are used in salads and to line sandwiches.	
+food	Onion	Onion	Cutting into its stacked layers can make your eyes water.	
+food	Bell pepper	Bell pepper	The hollow fruit has lobes and seeds inside. Common varieties turn red, green, or yellow.	Sweet pepper;Capsicum
+food	Potato	Potato	The underground tuber can be mashed, baked, or cut into fries.	
+food	Pumpkin	Pumpkin	The hard orange squash is often hollowed out for a Halloween lantern.	
+food	Radish	Radish	The small crunchy root often has red skin and a peppery white center.	
+food	Tomato	Tomato	This juicy fruit is sliced for sandwiches and cooked into many red pasta sauces.	
+food	Zucchini	Zucchini	This long summer squash usually has smooth green skin and mild flesh.	Courgette
+food	Almonds	Almond	These narrow brown seeds can be ground into flour or made into marzipan.	Almond
+food	Chestnuts	Chestnut	These brown nuts can be roasted after they are removed from a prickly husk.	Chestnut
+food	Hazelnuts	Hazelnut	The rounded nuts are used in praline and chocolate spreads.	Hazelnut;Filberts
+food	Peanuts	Peanut	The seeds develop in pods underground and are commonly ground into a spread.	Peanut;Groundnuts
+food	Walnuts	Walnut	The bumpy shell encloses two ridged pieces shaped a little like halves of a brain.	Walnut
+toys	Balloon	Balloon	Blow air into it so the flexible shell expands for a party.	
+heritage	Drum	Drum	Strike the tight skin or membrane to make a rhythm.	Drum
+heritage	Harmonica	Harmonica	Blowing or drawing air through its row of openings makes different notes.	Mouth organ
+heritage	Xylophone	Xylophone	Hit the graduated bars with small mallets to play different notes.	
+toys	Hula doll	Hula girl dashboard doll	The little figure moves as a spring under its costume sways.	Dashboard hula dancer
+tools	Flashlight	Flashlight	A portable battery powers its beam when you press a switch.	Torch
+tools	Scissors	Scissors	Pushing the two handles together makes the crossing blades cut.	Scissors;Pair of scissors
+tools	Stapler	Stapler	It bends a small piece of metal through a stack of pages to fasten them.	
+tools	Hole punch	Hole punch	A lever presses cutters through paper to make holes for a binder.	Paper punch
+tools	Pencil sharpener	Pencil sharpener	A little blade pares away wood to expose a new writing point.	Sharpener
+tools	Clamp	Clamp (tool)	A lever or screw keeps two parts pressed together while you work.	Work clamp
+tools	Calculator	Calculator	Press number keys to add, subtract, multiply, or divide.	
+tools	Paintbrush	Paintbrush	Stiff hairs hold paint and spread it as they sweep over a surface.	Paint brush
+tools	Carpet beater	Carpet beater	People swung the curved woven end against a hanging rug to knock out dust.	Rug beater
+tech	Television	Television set	It receives a signal and uses its screen to show a moving picture.	TV;TV set
+tech	Headphones	Headphones	Two small speakers sit over the ears so one person can hear the sound closely.	Earphones
+tech	Microphone	Microphone	Speak or sing into it to turn sound into a signal that can be recorded.	Mic
+tech	Loudspeaker	Loudspeaker	The moving cone pushes air to turn an electrical signal into sound.	Speaker
+tech	Remote control	Remote control	Press its buttons to control an appliance from across the room.	Remote;TV remote
+tech	Tripod	Tripod	Three adjustable legs hold a camera steady without anyone carrying it.	Camera tripod
+tech	Webcam	Webcam	This small camera usually sends live video to a computer.	Web camera
+tech	Computer keyboard	Computer keyboard	Type letters or commands using the rows of keys on a computer.	Keyboard
+tech	Printer	Printer (computing)	The output tray catches pages after the machine puts text or images on them.	Computer printer
+tech	Digital clock	Digital clock	The time appears as digits instead of hands on a dial.	
+heritage	Cash register	Cash register	The drawer opens after a purchase so the cashier can give change.	Till
+heritage	Accordion	Accordion	The player squeezes and stretches the bellows while pressing keys or buttons.	Squeezebox
+heritage	Tambourine	Tambourine	Shake or strike the frame and its little metal discs jingle.	
+heritage	Trumpet	Trumpet	The player buzzes their lips and uses three valves to change notes.	
+heritage	Trombone	Trombone	Moving a long slide changes the pitch of this brass instrument.	
+heritage	Saxophone	Saxophone	Although its body is usually brass, it makes sound using a vibrating reed.	Sax
+heritage	Clarinet	Clarinet	This usually black woodwind has a single reed and flared bell.	
+heritage	Ukulele	Ukulele	This little four-stringed instrument is closely associated with Hawaii.	Ukelele
+heritage	Violin	Violin	A player usually holds it under the chin and draws a bow across four strings.	Fiddle
+heritage	Harp	Harp	The player plucks strings stretched across a tall triangular frame.	
+heritage	Banjo	Banjo	Its strings stretch over a round body with a tight membrane.	
+heritage	Bagpipes	Bagpipes	A bag stores a supply of air for the pipes while the player continues the tune.	Bagpipe

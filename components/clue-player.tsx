@@ -29,7 +29,10 @@ export function CluePlayer({ url, startSeconds = 0, clipSeconds, active }: Pick<
       element.pause();
       return;
     }
-    if (element.ended || !clipSeconds || element.currentTime >= startSeconds + clipSeconds) element.currentTime = startSeconds;
+    if (element.ended || element.currentTime < startSeconds
+        || (clipSeconds !== undefined && element.currentTime >= startSeconds + clipSeconds)) {
+      element.currentTime = startSeconds;
+    }
     void element.play().catch(() => setFailed(true));
   }
 

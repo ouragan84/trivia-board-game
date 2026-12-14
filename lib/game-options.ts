@@ -8,19 +8,15 @@ export const themes = [
   { id: "music", name: "Music", color: "#ff8fba" },
 ] as const;
 
-export const difficulties = ["Mixed", "Easy", "Medium", "Hard"] as const;
 export type Theme = (typeof themes)[number]["id"];
-export type Difficulty = (typeof difficulties)[number];
 
 export type RoomSettings = {
-  difficulty: Difficulty;
   themes: Theme[];
   trophyGoal?: number;
   questionSet?: "media";
 };
 
 export const defaultSettings: RoomSettings = {
-  difficulty: "Mixed",
   themes: themes.map(({ id }) => id),
 };
 
@@ -34,6 +30,7 @@ export const playerColors = [
 ] as const;
 
 export type PlayerColor = (typeof playerColors)[number]["value"];
+
 export function nextPlayerColor(takenColors: readonly string[]) {
   return playerColors.find(({ value }) => !takenColors.includes(value))?.value
     ?? `hsl(${(takenColors.length * 137.508) % 360}, 75%, 66%)`;

@@ -3,12 +3,23 @@
     "id": "map-ne-prt",
     "theme": "geography",
     "difficulty": "easy",
-    "prompt": "Which country is highlighted on the Iberian Peninsula?",
-    "answer": "Portugal",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Portugal · Lisbon",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Portugal"
+      },
+      {
+        "label": "Capital",
+        "answer": "Lisbon"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "clueImage": {
       "url": "/clues/maps/region-01.webp",
-      "alt": "A regional map with an orange country highlighted on the Iberian Peninsula.",
-      "credit": "Game Night map · Natural Earth data",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
   },
@@ -20,7 +31,7 @@
     "answer": "Belgium",
     "clueImage": {
       "url": "/clues/maps/region-02.webp",
-      "alt": "A regional map with an orange country highlighted between France and the Netherlands.",
+      "alt": "A wide regional map with a country highlighted in orange between France and the Netherlands, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -33,7 +44,7 @@
     "answer": "Austria",
     "clueImage": {
       "url": "/clues/maps/region-03.webp",
-      "alt": "A regional map with an orange country highlighted in Central Europe.",
+      "alt": "A wide regional map with a country highlighted in orange in Central Europe, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -49,7 +60,7 @@
     ],
     "clueImage": {
       "url": "/clues/maps/region-04.webp",
-      "alt": "A regional map with an orange country highlighted east of Germany.",
+      "alt": "A wide regional map with a country highlighted in orange east of Germany, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -62,7 +73,7 @@
     "answer": "Croatia",
     "clueImage": {
       "url": "/clues/maps/region-05.webp",
-      "alt": "A regional map with an orange country highlighted on the Adriatic coast.",
+      "alt": "A wide regional map with a country highlighted in orange on the Adriatic coast, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -75,7 +86,7 @@
     "answer": "Slovenia",
     "clueImage": {
       "url": "/clues/maps/region-06.webp",
-      "alt": "A regional map with an orange country highlighted between Italy and Croatia.",
+      "alt": "A wide regional map with a country highlighted in orange between Italy and Croatia, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -88,7 +99,7 @@
     "answer": "Albania",
     "clueImage": {
       "url": "/clues/maps/region-07.webp",
-      "alt": "A regional map with an orange country highlighted in the western Balkans.",
+      "alt": "A wide regional map with a country highlighted in orange in the western Balkans, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -101,7 +112,7 @@
     "answer": "Montenegro",
     "clueImage": {
       "url": "/clues/maps/region-08.webp",
-      "alt": "A regional map with an orange country highlighted on the Adriatic Sea.",
+      "alt": "A wide regional map with a country highlighted in orange on the Adriatic Sea, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -110,12 +121,26 @@
     "id": "map-ne-isl",
     "theme": "geography",
     "difficulty": "easy",
-    "prompt": "Which country is highlighted in the North Atlantic?",
-    "answer": "Iceland",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Iceland · Reykjavík",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Iceland"
+      },
+      {
+        "label": "Capital",
+        "answer": "Reykjavík",
+        "acceptedAnswers": [
+          "Reykjavik"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "clueImage": {
       "url": "/clues/maps/region-09.webp",
-      "alt": "A regional map with an orange country highlighted in the North Atlantic.",
-      "credit": "Game Night map · Natural Earth data",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
   },
@@ -123,12 +148,23 @@
     "id": "map-ne-nor",
     "theme": "geography",
     "difficulty": "easy",
-    "prompt": "Which country is highlighted on the Scandinavian Peninsula?",
-    "answer": "Norway",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Norway · Oslo",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Norway"
+      },
+      {
+        "label": "Capital",
+        "answer": "Oslo"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "clueImage": {
       "url": "/clues/maps/region-10.webp",
-      "alt": "A regional map with an orange country highlighted on the Scandinavian Peninsula.",
-      "credit": "Game Night map · Natural Earth data",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
   },
@@ -140,7 +176,7 @@
     "answer": "Finland",
     "clueImage": {
       "url": "/clues/maps/region-11.webp",
-      "alt": "A regional map with an orange country highlighted between Sweden and Russia.",
+      "alt": "A wide regional map with a country highlighted in orange between Sweden and Russia, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -153,7 +189,7 @@
     "answer": "Estonia",
     "clueImage": {
       "url": "/clues/maps/region-12.webp",
-      "alt": "A regional map with an orange country highlighted on the Baltic Sea.",
+      "alt": "A wide regional map with a country highlighted in orange on the Baltic Sea, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -166,7 +202,7 @@
     "answer": "Jordan",
     "clueImage": {
       "url": "/clues/maps/region-13.webp",
-      "alt": "A regional map with an orange country highlighted east of the Dead Sea.",
+      "alt": "A wide regional map with a country highlighted in orange east of the Dead Sea, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -179,7 +215,7 @@
     "answer": "Oman",
     "clueImage": {
       "url": "/clues/maps/region-14.webp",
-      "alt": "A regional map with an orange country highlighted on the southeast of the Arabian Peninsula.",
+      "alt": "A wide regional map with a country highlighted in orange on the southeast of the Arabian Peninsula, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -192,7 +228,7 @@
     "answer": "Georgia",
     "clueImage": {
       "url": "/clues/maps/region-15.webp",
-      "alt": "A regional map with an orange country highlighted in the Caucasus.",
+      "alt": "A wide regional map with a country highlighted in orange in the Caucasus, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -205,7 +241,7 @@
     "answer": "Armenia",
     "clueImage": {
       "url": "/clues/maps/region-16.webp",
-      "alt": "A regional map with an orange country highlighted in the South Caucasus.",
+      "alt": "A wide regional map with a country highlighted in orange in the South Caucasus, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -218,7 +254,7 @@
     "answer": "Sri Lanka",
     "clueImage": {
       "url": "/clues/maps/region-17.webp",
-      "alt": "A regional map with an orange country highlighted off southern India.",
+      "alt": "A wide regional map with a country highlighted in orange off southern India, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -231,7 +267,7 @@
     "answer": "Nepal",
     "clueImage": {
       "url": "/clues/maps/region-18.webp",
-      "alt": "A regional map with an orange country highlighted in the Himalayas.",
+      "alt": "A wide regional map with a country highlighted in orange in the Himalayas, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -244,7 +280,7 @@
     "answer": "Laos",
     "clueImage": {
       "url": "/clues/maps/region-19.webp",
-      "alt": "A regional map with an orange country highlighted in mainland Southeast Asia.",
+      "alt": "A wide regional map with a country highlighted in orange in mainland Southeast Asia, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -257,7 +293,7 @@
     "answer": "Cambodia",
     "clueImage": {
       "url": "/clues/maps/region-20.webp",
-      "alt": "A regional map with an orange country highlighted near the Gulf of Thailand.",
+      "alt": "A wide regional map with a country highlighted in orange near the Gulf of Thailand, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -266,12 +302,23 @@
     "id": "map-ne-vnm",
     "theme": "geography",
     "difficulty": "easy",
-    "prompt": "Which country is highlighted on the eastern coast of mainland Southeast Asia?",
-    "answer": "Vietnam",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Vietnam · Hanoi",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Vietnam"
+      },
+      {
+        "label": "Capital",
+        "answer": "Hanoi"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "clueImage": {
       "url": "/clues/maps/region-21.webp",
-      "alt": "A regional map with an orange country highlighted on the eastern coast of mainland Southeast Asia.",
-      "credit": "Game Night map · Natural Earth data",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
   },
@@ -283,7 +330,7 @@
     "answer": "Mongolia",
     "clueImage": {
       "url": "/clues/maps/region-22.webp",
-      "alt": "A regional map with an orange country highlighted between Russia and China.",
+      "alt": "A wide regional map with a country highlighted in orange between Russia and China, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -292,12 +339,23 @@
     "id": "map-ne-mar",
     "theme": "geography",
     "difficulty": "easy",
-    "prompt": "Which country is highlighted near the Strait of Gibraltar?",
-    "answer": "Morocco",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Morocco · Rabat",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Morocco"
+      },
+      {
+        "label": "Capital",
+        "answer": "Rabat"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "clueImage": {
       "url": "/clues/maps/region-23.webp",
-      "alt": "A regional map with an orange country highlighted near the Strait of Gibraltar.",
-      "credit": "Game Night map · Natural Earth data",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
   },
@@ -309,7 +367,7 @@
     "answer": "Tunisia",
     "clueImage": {
       "url": "/clues/maps/region-24.webp",
-      "alt": "A regional map with an orange country highlighted on the southern Mediterranean.",
+      "alt": "A wide regional map with a country highlighted in orange on the southern Mediterranean, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -322,7 +380,7 @@
     "answer": "Senegal",
     "clueImage": {
       "url": "/clues/maps/region-25.webp",
-      "alt": "A regional map with an orange country highlighted on the Atlantic coast of West Africa.",
+      "alt": "A wide regional map with a country highlighted in orange on the Atlantic coast of West Africa, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -338,7 +396,7 @@
     ],
     "clueImage": {
       "url": "/clues/maps/region-26.webp",
-      "alt": "A regional map with an orange country highlighted almost surrounded by Senegal.",
+      "alt": "A wide regional map with a country highlighted in orange almost surrounded by Senegal, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -351,7 +409,7 @@
     "answer": "Ghana",
     "clueImage": {
       "url": "/clues/maps/region-27.webp",
-      "alt": "A regional map with an orange country highlighted on the Gulf of Guinea.",
+      "alt": "A wide regional map with a country highlighted in orange on the Gulf of Guinea, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -364,7 +422,7 @@
     "answer": "Rwanda",
     "clueImage": {
       "url": "/clues/maps/region-28.webp",
-      "alt": "A regional map with an orange country highlighted in the African Great Lakes region.",
+      "alt": "A wide regional map with a country highlighted in orange in the African Great Lakes region, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -377,7 +435,7 @@
     "answer": "Uganda",
     "clueImage": {
       "url": "/clues/maps/region-29.webp",
-      "alt": "A regional map with an orange country highlighted north of Lake Victoria.",
+      "alt": "A wide regional map with a country highlighted in orange north of Lake Victoria, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -386,12 +444,23 @@
     "id": "map-ne-mdg",
     "theme": "geography",
     "difficulty": "easy",
-    "prompt": "Which country is highlighted off the southeastern coast of Africa?",
-    "answer": "Madagascar",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Madagascar · Antananarivo",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Madagascar"
+      },
+      {
+        "label": "Capital",
+        "answer": "Antananarivo"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "clueImage": {
       "url": "/clues/maps/region-30.webp",
-      "alt": "A regional map with an orange country highlighted off the southeastern coast of Africa.",
-      "credit": "Game Night map · Natural Earth data",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
   },
@@ -403,7 +472,7 @@
     "answer": "Uruguay",
     "clueImage": {
       "url": "/clues/maps/region-31.webp",
-      "alt": "A regional map with an orange country highlighted south of Brazil.",
+      "alt": "A wide regional map with a country highlighted in orange south of Brazil, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -416,7 +485,7 @@
     "answer": "Paraguay",
     "clueImage": {
       "url": "/clues/maps/region-32.webp",
-      "alt": "A regional map with an orange country highlighted in the interior of South America.",
+      "alt": "A wide regional map with a country highlighted in orange in the interior of South America, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -429,7 +498,7 @@
     "answer": "Ecuador",
     "clueImage": {
       "url": "/clues/maps/region-33.webp",
-      "alt": "A regional map with an orange country highlighted on the Pacific coast of South America.",
+      "alt": "A wide regional map with a country highlighted in orange on the Pacific coast of South America, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -442,7 +511,7 @@
     "answer": "Panama",
     "clueImage": {
       "url": "/clues/maps/region-34.webp",
-      "alt": "A regional map with an orange country highlighted at the southern end of Central America.",
+      "alt": "A wide regional map with a country highlighted in orange at the southern end of Central America, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -455,7 +524,7 @@
     "answer": "Guatemala",
     "clueImage": {
       "url": "/clues/maps/region-35.webp",
-      "alt": "A regional map with an orange country highlighted south of Mexico.",
+      "alt": "A wide regional map with a country highlighted in orange south of Mexico, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -468,7 +537,7 @@
     "answer": "Costa Rica",
     "clueImage": {
       "url": "/clues/maps/region-36.webp",
-      "alt": "A regional map with an orange country highlighted between Nicaragua and Panama.",
+      "alt": "A wide regional map with a country highlighted in orange between Nicaragua and Panama, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
@@ -477,12 +546,23 @@
     "id": "map-ne-jam",
     "theme": "geography",
     "difficulty": "easy",
-    "prompt": "Which country is highlighted in the Caribbean?",
-    "answer": "Jamaica",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Jamaica · Kingston",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Jamaica"
+      },
+      {
+        "label": "Capital",
+        "answer": "Kingston"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "clueImage": {
       "url": "/clues/maps/region-37.webp",
-      "alt": "A regional map with an orange country highlighted in the Caribbean.",
-      "credit": "Game Night map · Natural Earth data",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
     }
   },
@@ -494,9 +574,3029 @@
     "answer": "Dominican Republic",
     "clueImage": {
       "url": "/clues/maps/region-38.webp",
-      "alt": "A regional map with an orange country highlighted on the eastern side of Hispaniola.",
+      "alt": "A wide regional map with a country highlighted in orange on the eastern side of Hispaniola, and a world map inset showing its location.",
       "credit": "Game Night map · Natural Earth data",
       "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-fra",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "France · Paris",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "France"
+      },
+      {
+        "label": "Capital",
+        "answer": "Paris"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-39.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-gbr",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "United Kingdom · London",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "United Kingdom",
+        "acceptedAnswers": [
+          "UK",
+          "Britain",
+          "Great Britain"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "London"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-40.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-esp",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Spain · Madrid",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Spain"
+      },
+      {
+        "label": "Capital",
+        "answer": "Madrid"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-41.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-ita",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Italy · Rome",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Italy"
+      },
+      {
+        "label": "Capital",
+        "answer": "Rome"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-42.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-deu",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Germany · Berlin",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Germany"
+      },
+      {
+        "label": "Capital",
+        "answer": "Berlin"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-43.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-grc",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Greece · Athens",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Greece"
+      },
+      {
+        "label": "Capital",
+        "answer": "Athens"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-44.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-irl",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Ireland · Dublin",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Ireland",
+        "acceptedAnswers": [
+          "Republic of Ireland"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Dublin"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-45.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-usa",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "United States · Washington, D.C.",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "United States",
+        "acceptedAnswers": [
+          "United States of America",
+          "USA",
+          "U.S.",
+          "America"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Washington, D.C.",
+        "acceptedAnswers": [
+          "Washington DC",
+          "DC"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-46.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-can",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Canada · Ottawa",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Canada"
+      },
+      {
+        "label": "Capital",
+        "answer": "Ottawa"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-47.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mex",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Mexico · Mexico City",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Mexico"
+      },
+      {
+        "label": "Capital",
+        "answer": "Mexico City",
+        "acceptedAnswers": [
+          "Ciudad de México"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-48.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-cub",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Cuba · Havana",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Cuba"
+      },
+      {
+        "label": "Capital",
+        "answer": "Havana"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-49.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-bra",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Brazil · Brasília",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Brazil"
+      },
+      {
+        "label": "Capital",
+        "answer": "Brasília"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-50.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-arg",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Argentina · Buenos Aires",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Argentina"
+      },
+      {
+        "label": "Capital",
+        "answer": "Buenos Aires"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-51.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-ind",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "India · New Delhi",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "India"
+      },
+      {
+        "label": "Capital",
+        "answer": "New Delhi"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-52.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-chn",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "China · Beijing",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "China"
+      },
+      {
+        "label": "Capital",
+        "answer": "Beijing",
+        "acceptedAnswers": [
+          "Peking"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-53.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-jpn",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Japan · Tokyo",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Japan"
+      },
+      {
+        "label": "Capital",
+        "answer": "Tokyo"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-54.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-kor",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "South Korea · Seoul",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "South Korea",
+        "acceptedAnswers": [
+          "Republic of Korea"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Seoul"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-55.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-aus",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Australia · Canberra",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Australia"
+      },
+      {
+        "label": "Capital",
+        "answer": "Canberra"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-56.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-nzl",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "New Zealand · Wellington",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "New Zealand"
+      },
+      {
+        "label": "Capital",
+        "answer": "Wellington"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-57.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-egy",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Egypt · Cairo",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Egypt"
+      },
+      {
+        "label": "Capital",
+        "answer": "Cairo"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-58.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-ken",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Kenya · Nairobi",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Kenya"
+      },
+      {
+        "label": "Capital",
+        "answer": "Nairobi"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-59.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-che",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Switzerland · Bern",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Switzerland"
+      },
+      {
+        "label": "Capital",
+        "answer": "Bern"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-60.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-pol",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Poland · Warsaw",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Poland"
+      },
+      {
+        "label": "Capital",
+        "answer": "Warsaw"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-61.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-hun",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Hungary · Budapest",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Hungary"
+      },
+      {
+        "label": "Capital",
+        "answer": "Budapest"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-62.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-rou",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Romania · Bucharest",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Romania"
+      },
+      {
+        "label": "Capital",
+        "answer": "Bucharest"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-63.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-dnk",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Denmark · København",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Denmark"
+      },
+      {
+        "label": "Capital",
+        "answer": "København"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-64.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-swe",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Sweden · Stockholm",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Sweden"
+      },
+      {
+        "label": "Capital",
+        "answer": "Stockholm"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-65.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-ukr",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Ukraine · Kyiv",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Ukraine"
+      },
+      {
+        "label": "Capital",
+        "answer": "Kyiv",
+        "acceptedAnswers": [
+          "Kiev"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-66.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-tur",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Türkiye · Ankara",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Türkiye",
+        "acceptedAnswers": [
+          "Turkey"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Ankara"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-67.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-tha",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Thailand · Bangkok",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Thailand"
+      },
+      {
+        "label": "Capital",
+        "answer": "Bangkok"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-68.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-phl",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Philippines · Manila",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Philippines"
+      },
+      {
+        "label": "Capital",
+        "answer": "Manila"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-69.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-dza",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Algeria · Algiers",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Algeria"
+      },
+      {
+        "label": "Capital",
+        "answer": "Algiers"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-70.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-eth",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Ethiopia · Addis Ababa",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Ethiopia"
+      },
+      {
+        "label": "Capital",
+        "answer": "Addis Ababa"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-71.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-nga",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Nigeria · Abuja",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Nigeria"
+      },
+      {
+        "label": "Capital",
+        "answer": "Abuja"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-72.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-zmb",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Zambia · Lusaka",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Zambia"
+      },
+      {
+        "label": "Capital",
+        "answer": "Lusaka"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-73.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-bwa",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Botswana · Gaborone",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Botswana"
+      },
+      {
+        "label": "Capital",
+        "answer": "Gaborone"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-74.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-sau",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Saudi Arabia · Riyadh",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Saudi Arabia"
+      },
+      {
+        "label": "Capital",
+        "answer": "Riyadh"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-75.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-irn",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Iran · Tehran",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Iran"
+      },
+      {
+        "label": "Capital",
+        "answer": "Tehran"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-76.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-irq",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Iraq · Baghdad",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Iraq"
+      },
+      {
+        "label": "Capital",
+        "answer": "Baghdad"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-77.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-chl",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Chile · Santiago",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Chile"
+      },
+      {
+        "label": "Capital",
+        "answer": "Santiago"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-78.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-col",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Colombia · Bogota",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Colombia"
+      },
+      {
+        "label": "Capital",
+        "answer": "Bogota",
+        "acceptedAnswers": [
+          "Bogota"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-79.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-per",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Peru · Lima",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Peru"
+      },
+      {
+        "label": "Capital",
+        "answer": "Lima"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-80.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-ven",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Venezuela · Caracas",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Venezuela"
+      },
+      {
+        "label": "Capital",
+        "answer": "Caracas"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-81.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-png",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted country, its capital marked by the dot, or both.",
+    "answer": "Papua New Guinea · Port Moresby",
+    "answerParts": [
+      {
+        "label": "Country",
+        "answer": "Papua New Guinea"
+      },
+      {
+        "label": "Capital",
+        "answer": "Port Moresby"
+      }
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "clueImage": {
+      "url": "/clues/maps/region-82.webp",
+      "alt": "An unlabeled map with a country highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-svk",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted just north of Hungary?",
+    "answer": "Slovakia",
+    "clueImage": {
+      "url": "/clues/maps/region-83.webp",
+      "alt": "A wide regional map with a country highlighted in orange just north of Hungary, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-bgr",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the western shore of the Black Sea?",
+    "answer": "Bulgaria",
+    "clueImage": {
+      "url": "/clues/maps/region-84.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the western shore of the Black Sea, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-srb",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted in the central Balkans?",
+    "answer": "Serbia",
+    "clueImage": {
+      "url": "/clues/maps/region-85.webp",
+      "alt": "A wide regional map with a country highlighted in orange in the central Balkans, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-bih",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the western side of the Balkans?",
+    "answer": "Bosnia and Herzegovina",
+    "acceptedAnswers": [
+      "Bosnia"
+    ],
+    "clueImage": {
+      "url": "/clues/maps/region-86.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the western side of the Balkans, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mkd",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted directly north of Greece?",
+    "answer": "North Macedonia",
+    "clueImage": {
+      "url": "/clues/maps/region-87.webp",
+      "alt": "A wide regional map with a country highlighted in orange directly north of Greece, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-ltu",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the southeastern Baltic coast?",
+    "answer": "Lithuania",
+    "clueImage": {
+      "url": "/clues/maps/region-88.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the southeastern Baltic coast, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-lva",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted between Estonia and Lithuania?",
+    "answer": "Latvia",
+    "clueImage": {
+      "url": "/clues/maps/region-89.webp",
+      "alt": "A wide regional map with a country highlighted in orange between Estonia and Lithuania, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mda",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted between Romania and Ukraine?",
+    "answer": "Moldova",
+    "clueImage": {
+      "url": "/clues/maps/region-90.webp",
+      "alt": "A wide regional map with a country highlighted in orange between Romania and Ukraine, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-blr",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted between Poland and Russia?",
+    "answer": "Belarus",
+    "clueImage": {
+      "url": "/clues/maps/region-91.webp",
+      "alt": "A wide regional map with a country highlighted in orange between Poland and Russia, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-aze",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the western shore of the Caspian Sea?",
+    "answer": "Azerbaijan",
+    "clueImage": {
+      "url": "/clues/maps/region-92.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the western shore of the Caspian Sea, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-kaz",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted south of Russia in Central Asia?",
+    "answer": "Kazakhstan",
+    "clueImage": {
+      "url": "/clues/maps/region-93.webp",
+      "alt": "A wide regional map with a country highlighted in orange south of Russia in Central Asia, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-kgz",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted in the mountains west of China?",
+    "answer": "Kyrgyzstan",
+    "clueImage": {
+      "url": "/clues/maps/region-94.webp",
+      "alt": "A wide regional map with a country highlighted in orange in the mountains west of China, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-uzb",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted in Central Asia, south of Kazakhstan?",
+    "answer": "Uzbekistan",
+    "clueImage": {
+      "url": "/clues/maps/region-95.webp",
+      "alt": "A wide regional map with a country highlighted in orange in Central Asia, south of Kazakhstan, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-tkm",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted east of the Caspian Sea?",
+    "answer": "Turkmenistan",
+    "clueImage": {
+      "url": "/clues/maps/region-96.webp",
+      "alt": "A wide regional map with a country highlighted in orange east of the Caspian Sea, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-bgd",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted at the northern edge of the Bay of Bengal?",
+    "answer": "Bangladesh",
+    "clueImage": {
+      "url": "/clues/maps/region-97.webp",
+      "alt": "A wide regional map with a country highlighted in orange at the northern edge of the Bay of Bengal, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mmr",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted between Bangladesh and Thailand?",
+    "answer": "Myanmar",
+    "acceptedAnswers": [
+      "Burma"
+    ],
+    "clueImage": {
+      "url": "/clues/maps/region-98.webp",
+      "alt": "A wide regional map with a country highlighted in orange between Bangladesh and Thailand, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mys",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the Malay Peninsula and northern Borneo?",
+    "answer": "Malaysia",
+    "clueImage": {
+      "url": "/clues/maps/region-99.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the Malay Peninsula and northern Borneo, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-idn",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted in the island chain north of Australia?",
+    "answer": "Indonesia",
+    "clueImage": {
+      "url": "/clues/maps/region-100.webp",
+      "alt": "A wide regional map with a country highlighted in orange in the island chain north of Australia, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-brn",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the north coast of Borneo?",
+    "answer": "Brunei",
+    "clueImage": {
+      "url": "/clues/maps/region-101.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the north coast of Borneo, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-tls",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the eastern half of Timor?",
+    "answer": "Timor-Leste",
+    "acceptedAnswers": [
+      "East Timor"
+    ],
+    "clueImage": {
+      "url": "/clues/maps/region-102.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the eastern half of Timor, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-pak",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted just west of India?",
+    "answer": "Pakistan",
+    "clueImage": {
+      "url": "/clues/maps/region-103.webp",
+      "alt": "A wide regional map with a country highlighted in orange just west of India, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-afg",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted between Iran and Pakistan?",
+    "answer": "Afghanistan",
+    "clueImage": {
+      "url": "/clues/maps/region-104.webp",
+      "alt": "A wide regional map with a country highlighted in orange between Iran and Pakistan, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-are",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the southern shore of the Persian Gulf?",
+    "answer": "United Arab Emirates",
+    "acceptedAnswers": [
+      "UAE",
+      "The Emirates"
+    ],
+    "clueImage": {
+      "url": "/clues/maps/region-105.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the southern shore of the Persian Gulf, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-qat",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on a peninsula off the Arabian Peninsula?",
+    "answer": "Qatar",
+    "clueImage": {
+      "url": "/clues/maps/region-106.webp",
+      "alt": "A wide regional map with a country highlighted in orange on a peninsula off the Arabian Peninsula, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-kwt",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted at the northwestern end of the Persian Gulf?",
+    "answer": "Kuwait",
+    "clueImage": {
+      "url": "/clues/maps/region-107.webp",
+      "alt": "A wide regional map with a country highlighted in orange at the northwestern end of the Persian Gulf, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-lbn",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the eastern Mediterranean coast?",
+    "answer": "Lebanon",
+    "clueImage": {
+      "url": "/clues/maps/region-108.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the eastern Mediterranean coast, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-yem",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted at the southwest end of the Arabian Peninsula?",
+    "answer": "Yemen",
+    "clueImage": {
+      "url": "/clues/maps/region-109.webp",
+      "alt": "A wide regional map with a country highlighted in orange at the southwest end of the Arabian Peninsula, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-nam",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on Africa’s southwestern coast?",
+    "answer": "Namibia",
+    "clueImage": {
+      "url": "/clues/maps/region-110.webp",
+      "alt": "A wide regional map with a country highlighted in orange on Africa’s southwestern coast, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-ago",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the Atlantic coast just north of Namibia?",
+    "answer": "Angola",
+    "clueImage": {
+      "url": "/clues/maps/region-111.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the Atlantic coast just north of Namibia, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-moz",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted across the channel from Madagascar?",
+    "answer": "Mozambique",
+    "clueImage": {
+      "url": "/clues/maps/region-112.webp",
+      "alt": "A wide regional map with a country highlighted in orange across the channel from Madagascar, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-tza",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted just south of Kenya?",
+    "answer": "Tanzania",
+    "clueImage": {
+      "url": "/clues/maps/region-113.webp",
+      "alt": "A wide regional map with a country highlighted in orange just south of Kenya, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-mwi",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the western shore of Lake Malawi?",
+    "answer": "Malawi",
+    "clueImage": {
+      "url": "/clues/maps/region-114.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the western shore of Lake Malawi, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-zwe",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted between the Zambezi and Limpopo rivers?",
+    "answer": "Zimbabwe",
+    "clueImage": {
+      "url": "/clues/maps/region-115.webp",
+      "alt": "A wide regional map with a country highlighted in orange between the Zambezi and Limpopo rivers, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-cmr",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the Gulf of Guinea, southeast of Nigeria?",
+    "answer": "Cameroon",
+    "clueImage": {
+      "url": "/clues/maps/region-116.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the Gulf of Guinea, southeast of Nigeria, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-gab",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the Atlantic coast south of Cameroon?",
+    "answer": "Gabon",
+    "clueImage": {
+      "url": "/clues/maps/region-117.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the Atlantic coast south of Cameroon, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-civ",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted on the Atlantic coast between Liberia and Ghana?",
+    "answer": "Côte d’Ivoire",
+    "acceptedAnswers": [
+      "Ivory Coast"
+    ],
+    "clueImage": {
+      "url": "/clues/maps/region-118.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the Atlantic coast between Liberia and Ghana, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-bol",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted in the Andes and lowlands south of Peru?",
+    "answer": "Bolivia",
+    "clueImage": {
+      "url": "/clues/maps/region-119.webp",
+      "alt": "A wide regional map with a country highlighted in orange in the Andes and lowlands south of Peru, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-guy",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted between Venezuela and Suriname?",
+    "answer": "Guyana",
+    "clueImage": {
+      "url": "/clues/maps/region-120.webp",
+      "alt": "A wide regional map with a country highlighted in orange between Venezuela and Suriname, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-sur",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted east of Guyana?",
+    "answer": "Suriname",
+    "clueImage": {
+      "url": "/clues/maps/region-121.webp",
+      "alt": "A wide regional map with a country highlighted in orange east of Guyana, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-blz",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the Caribbean coast east of Guatemala?",
+    "answer": "Belize",
+    "clueImage": {
+      "url": "/clues/maps/region-122.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the Caribbean coast east of Guatemala, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-hnd",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted between Guatemala and Nicaragua?",
+    "answer": "Honduras",
+    "clueImage": {
+      "url": "/clues/maps/region-123.webp",
+      "alt": "A wide regional map with a country highlighted in orange between Guatemala and Nicaragua, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-nic",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which country is highlighted just north of Costa Rica?",
+    "answer": "Nicaragua",
+    "clueImage": {
+      "url": "/clues/maps/region-124.webp",
+      "alt": "A wide regional map with a country highlighted in orange just north of Costa Rica, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-ne-slv",
+    "theme": "geography",
+    "difficulty": "hard",
+    "prompt": "Which country is highlighted on the Pacific coast between Guatemala and Honduras?",
+    "answer": "El Salvador",
+    "clueImage": {
+      "url": "/clues/maps/region-125.webp",
+      "alt": "A wide regional map with a country highlighted in orange on the Pacific coast between Guatemala and Honduras, and a world map inset showing its location.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "map-us-al",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Alabama · Montgomery",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Alabama",
+        "acceptedAnswers": [
+          "Alabama State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Montgomery"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-01.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ak",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Alaska · Juneau",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Alaska",
+        "acceptedAnswers": [
+          "Alaska State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Juneau"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-02.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-az",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Arizona · Phoenix",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Arizona",
+        "acceptedAnswers": [
+          "Arizona State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Phoenix"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-03.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ar",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Arkansas · Little Rock",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Arkansas",
+        "acceptedAnswers": [
+          "Arkansas State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Little Rock"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-04.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ca",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "California · Sacramento",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "California",
+        "acceptedAnswers": [
+          "California State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Sacramento"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-05.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-co",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Colorado · Denver",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Colorado",
+        "acceptedAnswers": [
+          "Colorado State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Denver"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-06.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ct",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Connecticut · Hartford",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Connecticut",
+        "acceptedAnswers": [
+          "Connecticut State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Hartford"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-07.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-de",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Delaware · Dover",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Delaware",
+        "acceptedAnswers": [
+          "Delaware State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Dover"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-08.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-fl",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Florida · Tallahassee",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Florida",
+        "acceptedAnswers": [
+          "Florida State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Tallahassee"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-09.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ga",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Georgia · Atlanta",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Georgia",
+        "acceptedAnswers": [
+          "Georgia State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Atlanta"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-10.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-hi",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Hawaii · Honolulu",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Hawaii",
+        "acceptedAnswers": [
+          "Hawaii State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Honolulu"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-11.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-id",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Idaho · Boise",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Idaho",
+        "acceptedAnswers": [
+          "Idaho State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Boise"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-12.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-il",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Illinois · Springfield",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Illinois",
+        "acceptedAnswers": [
+          "Illinois State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Springfield"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-13.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-in",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Indiana · Indianapolis",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Indiana",
+        "acceptedAnswers": [
+          "Indiana State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Indianapolis"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-14.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ia",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Iowa · Des Moines",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Iowa",
+        "acceptedAnswers": [
+          "Iowa State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Des Moines"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-15.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ks",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Kansas · Topeka",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Kansas",
+        "acceptedAnswers": [
+          "Kansas State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Topeka"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-16.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ky",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Kentucky · Frankfort",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Kentucky",
+        "acceptedAnswers": [
+          "Kentucky State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Frankfort"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-17.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-la",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Louisiana · Baton Rouge",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Louisiana",
+        "acceptedAnswers": [
+          "Louisiana State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Baton Rouge"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-18.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-me",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Maine · Augusta",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Maine",
+        "acceptedAnswers": [
+          "Maine State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Augusta"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-19.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-md",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Maryland · Annapolis",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Maryland",
+        "acceptedAnswers": [
+          "Maryland State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Annapolis"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-20.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ma",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Massachusetts · Boston",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Massachusetts",
+        "acceptedAnswers": [
+          "Massachusetts State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Boston"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-21.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-mi",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Michigan · Lansing",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Michigan",
+        "acceptedAnswers": [
+          "Michigan State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Lansing"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-22.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-mn",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Minnesota · St. Paul",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Minnesota",
+        "acceptedAnswers": [
+          "Minnesota State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "St. Paul",
+        "acceptedAnswers": [
+          "Saint Paul"
+        ]
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-23.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ms",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Mississippi · Jackson",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Mississippi",
+        "acceptedAnswers": [
+          "Mississippi State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Jackson"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-24.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-mo",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Missouri · Jefferson City",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Missouri",
+        "acceptedAnswers": [
+          "Missouri State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Jefferson City"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-25.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-mt",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Montana · Helena",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Montana",
+        "acceptedAnswers": [
+          "Montana State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Helena"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-26.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ne",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Nebraska · Lincoln",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Nebraska",
+        "acceptedAnswers": [
+          "Nebraska State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Lincoln"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-27.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-nv",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Nevada · Carson City",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Nevada",
+        "acceptedAnswers": [
+          "Nevada State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Carson City"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-28.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-nh",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "New Hampshire · Concord",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "New Hampshire",
+        "acceptedAnswers": [
+          "New Hampshire State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Concord"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-29.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-nj",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "New Jersey · Trenton",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "New Jersey",
+        "acceptedAnswers": [
+          "New Jersey State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Trenton"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-30.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-nm",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "New Mexico · Santa Fe",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "New Mexico",
+        "acceptedAnswers": [
+          "New Mexico State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Santa Fe"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-31.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ny",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "New York · Albany",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "New York",
+        "acceptedAnswers": [
+          "New York State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Albany"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-32.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-nc",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "North Carolina · Raleigh",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "North Carolina",
+        "acceptedAnswers": [
+          "North Carolina State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Raleigh"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-33.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-nd",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "North Dakota · Bismarck",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "North Dakota",
+        "acceptedAnswers": [
+          "North Dakota State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Bismarck"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-34.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-oh",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Ohio · Columbus",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Ohio",
+        "acceptedAnswers": [
+          "Ohio State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Columbus"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-35.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ok",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Oklahoma · Oklahoma City",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Oklahoma",
+        "acceptedAnswers": [
+          "Oklahoma State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Oklahoma City"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-36.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-or",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Oregon · Salem",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Oregon",
+        "acceptedAnswers": [
+          "Oregon State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Salem"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-37.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-pa",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Pennsylvania · Harrisburg",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Pennsylvania",
+        "acceptedAnswers": [
+          "Pennsylvania State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Harrisburg"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-38.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ri",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Rhode Island · Providence",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Rhode Island",
+        "acceptedAnswers": [
+          "Rhode Island State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Providence"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-39.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-sc",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "South Carolina · Columbia",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "South Carolina",
+        "acceptedAnswers": [
+          "South Carolina State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Columbia"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-40.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-sd",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "South Dakota · Pierre",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "South Dakota",
+        "acceptedAnswers": [
+          "South Dakota State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Pierre"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-41.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-tn",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Tennessee · Nashville",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Tennessee",
+        "acceptedAnswers": [
+          "Tennessee State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Nashville"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-42.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-tx",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Texas · Austin",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Texas",
+        "acceptedAnswers": [
+          "Texas State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Austin"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-43.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-ut",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Utah · Salt Lake City",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Utah",
+        "acceptedAnswers": [
+          "Utah State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Salt Lake City"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-44.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-vt",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Vermont · Montpelier",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Vermont",
+        "acceptedAnswers": [
+          "Vermont State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Montpelier"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-45.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-va",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Virginia · Richmond",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Virginia",
+        "acceptedAnswers": [
+          "Virginia State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Richmond"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-46.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-wa",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Washington · Olympia",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Washington",
+        "acceptedAnswers": [
+          "Washington State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Olympia"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-47.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-wv",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "West Virginia · Charleston",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "West Virginia",
+        "acceptedAnswers": [
+          "West Virginia State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Charleston"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-48.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-wi",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Wisconsin · Madison",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Wisconsin",
+        "acceptedAnswers": [
+          "Wisconsin State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Madison"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-49.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
+    }
+  },
+  {
+    "id": "map-us-wy",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Name the highlighted state, its capital marked by the dot, or both.",
+    "answer": "Wyoming · Cheyenne",
+    "answerParts": [
+      {
+        "label": "State",
+        "answer": "Wyoming",
+        "acceptedAnswers": [
+          "Wyoming State"
+        ]
+      },
+      {
+        "label": "Capital",
+        "answer": "Cheyenne"
+      }
+    ],
+    "sourceUrl": "https://www2.census.gov/govs/cog/2007_cog_map.pdf",
+    "clueImage": {
+      "url": "/clues/maps/state-50.webp",
+      "alt": "An unlabeled map with a state highlighted in orange and its capital marked with a dark dot.",
+      "credit": "Game Night map · Natural Earth boundaries and city coordinates",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/#Admin_1_8211_States_Provinces"
     }
   }
 ]

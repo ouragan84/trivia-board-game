@@ -2,19 +2,39 @@
 
 The game uses its own copy of the question bank stored in this repository. Games make no requests to trivia providers.
 
+See the [question-bank overview](QUESTION_BANK_OVERVIEW.md) for playable counts by theme and format, card fields, and examples. Run `npm run questions:report` after editing cards to refresh it immediately. The development and build commands also refresh it.
+
 `open-trivia-db.json` supplies Quick Picks with multiple-choice questions from [Open Trivia DB](https://opentdb.com/api_config.php), by PixelTail Games and its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The import decodes the text, assigns stable IDs, groups questions into this game's themes, and drops repeated prompts and unusable choices. Source-supplied difficulty labels and answers have been preserved.
 
-`open-trivia-qa.json` adds a filtered [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA) collection by uberspot and contributors, also under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The import checks that each prompt stands on its own, that the four choices include the answer, and that neither its exact prompt nor a close rewording is already in the import. The source lacks difficulty ratings, so these cards are assigned Medium. Source answers are preserved and have received structural checks.
+`open-trivia-qa.json` adds a filtered [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA) collection by uberspot and contributors, also under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The import checks that the four choices include the answer and that neither its exact prompt nor a close rewording is already in the import. Choices are limited to 55 characters and nine words so they fit a timed phone round. The source lacks difficulty ratings, so these cards are assigned Medium. The import preserves the source answers and checks structure. It still needs editorial review for factual quality and whether the questions are fun to play.
 
 `spoken-questions.json` contains the Open Trivia DB cards selected for spoken play, under the same CC BY-SA 4.0 license. These cards keep their source IDs. The review removed choices, fixed wording or answer issues where spotted, added accepted variants, and adjusted some difficulty labels.
 
 `original-questions.json` is the game's hand-authored spoken deck. Review each prompt for a single intended answer and give enough context for it to make sense when read aloud. Add common pronunciations, titles, names, or units to `acceptedAnswers` when they convey the same answer.
 
-`map-questions.json` contains regional map clues rendered from [Natural Earth boundaries](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/). `media-questions.json` adds flag, film, game, art, history and science visuals. Music mixes authored questions, imported Quick Picks and recorded or video excerpts.
+The family Shout Out cards cover Disney and Pixar, kids' television, classic and current games, familiar songs, art, geography, history, and science. Each card records the title, work, or subject used to check its answer.
+
+`map-questions.json` contains wide regional map clues rendered from [Natural Earth boundaries](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/). Each clue includes a locator inset. All 50 U.S. states and a selection of countries have two-part clues, with an unlabeled dot at the capital’s [Natural Earth coordinates](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/). U.S. capital answers can also be checked against the [Census Bureau map](https://www2.census.gov/govs/cog/2007_cog_map.pdf). `media-questions.json` adds flag, film, game, art, history and science visuals. Music mixes authored questions, imported Quick Picks and direct audio excerpts.
+
+Picture This includes film and television backdrops from [TMDB](https://www.themoviedb.org/), actor portraits from [Wikimedia Commons](https://commons.wikimedia.org/), and gameplay images from [Steam](https://store.steampowered.com/) and the [Nintendo Store](https://www.nintendo.com/us/store/). Art cards cover painting, sculpture, architecture, photography, prints, mosaics, textiles, ceramics, design, literature, manuscripts, theater, opera, ballet, and public art. The reveal links to the source of each clue, including open-access images from the [Art Institute of Chicago](https://www.artic.edu/open-access/open-access-images).
+
+`object-catalog.tsv` lists common names, lookup titles, short clues, and accepted alternatives for foods, toys, kitchen tools, technology, and older objects. Run `npm run questions:objects` to match missing entries to images from [Wikimedia Commons](https://commons.wikimedia.org/), [Smithsonian Open Access](https://www.si.edu/openaccess), [Fruits-360](https://github.com/fruits-360/fruits-360-original-size), or [Open Images](https://storage.googleapis.com/openimages/web/download_v7.html). Add `-- --science-museum` to search the [Science Museum Group export](https://coimages.sciencemuseumgroup.org.uk/datasets/index.html) as well. The generated `object-questions.json` includes the photo, creator credit, source page, and image license for each card. The script keeps existing matched photos when rebuilding. Run `npm run questions:objects -- --offline` to update clues and aliases using the existing images without network requests.
+
+Review the resulting images on their own and alongside the prompt. Record misleading photos, visible answers, and broken assets in `object-photo-rejections.tsv` so future imports can look for a different image for the same object.
+
+For family play, write one specific thing to name and give players a concrete clue they can work from. Verify the reveal against an artist, studio, museum, or comparable source. Prefer recognizable subjects across generations and use the detail in the clue to set the difficulty. Avoid premises based on rumors, whole-sentence options that make everyone read a quiz about the choices, and reveals with no concrete answer.
 
 `clueImage.url` and `clueAudio.url` accept a local path or a direct HTTPS media link. Add `sourceUrl`, the rightsholder's `credit`, and `licenseUrl` where applicable. Use an answer-free description for the image's `alt` text. For a recorded song set `recording` to `true`. If linking to a full recording, set `startSeconds` and `clipSeconds` so the TV plays a short section. The TV shows the source and license at the reveal. Changes such as crops, blurs, and excerpts are included in the credit. Use sources that allow the intended playback or display.
 
 `clueVideo` stores the official YouTube video ID, the starting second and the excerpt length. The TV uses the visible standard player and keeps its controls available. Write prompts that can still be answered if YouTube shows an ad or an unavailable-player message. Check that the video title and thumbnail leave the answer open.
+
+For director and game-studio questions, the clip can identify the movie or game if the question only asks for its creator. For a two-part question, use a clue without the title or creator on screen. Skip title cards and production logos.
+
+Name That Tune uses direct audio recordings. Music video cards are archived. Use a web-playable recording with an accurate cue point and track credit.
+
+Tune recordings include Game Night arrangements of traditional and public-domain melodies under `public/clues/tunes`, historical tracks from the [Library of Congress National Jukebox and Citizen DJ](https://citizen-dj.labs.loc.gov/), audio from [Wikimedia Commons](https://commons.wikimedia.org/), and excerpts from [Tom Lehrer's public-domain release](https://tomlehrersongs.com/disclaimer/). The TV needs an internet connection for clues hosted by external sources.
+
+Painting & Artist uses `answerParts` with a title and an artist, each with its own accepted variants. The TV tells people they can answer either or both. The moderator selects who got each part after the reveal.
 
 `estimate-questions.json` supplies Closest To. Use a whole-number `target`, a short `unit`, and a reveal `answer` that states the unit or date clearly. Write the prompt so everyone guesses in the same units and document the source on each card.
 
@@ -22,4 +42,4 @@ Add optional `explanation` text for the answer reveal. An optional `image` conta
 
 To extend the imported bank, run `node scripts/import-opentdb.mjs` with network access. It observes the provider's request interval and appends new question IDs to the local file.
 
-To rebuild the larger import, save the OpenTriviaQA category files as `<category>.txt` in one folder and run `node scripts/import-opentriviaqa.mjs <folder>`. Rebuild the map pack with `node scripts/build-country-maps.mjs <Natural Earth GeoJSON>`. All question metadata ships with the game.
+To rebuild the larger import, save the OpenTriviaQA category files as `<category>.txt` in one folder and run `node scripts/import-opentriviaqa.mjs <folder>`. Rebuild the map pack with `node scripts/build-country-maps.mjs <countries.geojson> <states.geojson> <places.geojson>`. Use the Natural Earth 110m Admin 0 Countries, 10m Admin 1 States and Provinces with Lakes, and 10m Populated Places GeoJSON files. All question metadata ships with the game.

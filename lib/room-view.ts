@@ -1,7 +1,9 @@
 import type { RoomSettings, Theme } from "./game-options";
 import type { AnswerKey, QuestionAudio, QuestionImage, QuestionVideo } from "./question-bank";
 import type { RoundType } from "./round-rules";
+import type { HeldItem, ItemKind, ShopItemKind } from "./board-items";
 import type { PlayerPawn } from "./player-pawns";
+import type { AuctionTurn } from "./auction";
 
 export type PlayerView = {
   id: string;
@@ -11,6 +13,7 @@ export type PlayerView = {
   position: number;
   coins: number;
   trophies: number;
+  items: HeldItem[];
   connected: boolean;
 };
 
@@ -26,6 +29,10 @@ export type BoardRoll = {
 };
 
 export type CoinChange = { playerId: string; before: number; after: number };
+export type BoardCoinPile = { tile: number; coins: number };
+export type BoardPickup = { playerId: string; tile: number; coins: number };
+export type BoardEvent = { kind: "trap" | "chest" | "steal" | "shield" | "mirror-shield" | "porcupocket" | "snare"; playerId: string; coins: number }
+  | { kind: "swap"; playerId: string };
 export type GuessResult = { playerId: string; answer: string; detail?: string };
 export type RoundAward = { playerId: string; coins: number; placement: 1 | 2 };
 
@@ -42,22 +49,32 @@ export type RoomView = {
   roundType: RoundType | null;
   turn: TriviaTurn | null;
   roll: BoardRoll | null;
+  tileCoins: BoardCoinPile[];
+  boardPickup: BoardPickup | null;
+  unopenedChests: number[];
+  boardEvents: BoardEvent[];
+  snares?: { tile: number; ownerId: string }[];
+  duel?: { prize: ItemKind; winnerId?: string | null; tiebreak?: boolean; claimEndsAt?: number; declined?: boolean };
   finalRotation: boolean;
 };
 
 type PublicClue = {
   prompt: string;
+  partHeading?: string;
   clueImage?: Pick<QuestionImage, "url" | "alt">;
   clueAudio?: Pick<QuestionAudio, "url" | "startSeconds" | "clipSeconds">;
   clueVideo?: QuestionVideo;
 };
 
 export type TriviaTurn =
+  | AuctionTurn
   | { stage: "roll" }
+  | { stage: "adjust-roll"; rerolled: boolean }
   | { stage: "fork"; exits: readonly number[]; steps: number }
-  | { stage: "shop"; steps: number }
+  | { stage: "shop"; steps: number; offers: ShopItemKind[]; beforeRoll?: true }
+  | { stage: "swap" }
   | { stage: "theme"; choices: Theme[] }
-  | { stage: "countdown"; endsAt: number; videoClue?: boolean }
+  | { stage: "countdown"; endsAt: number; partHeading?: string }
   | (PublicClue & { stage: "shout"; endsAt: number })
   | (PublicClue & { stage: "picks"; choices: string[]; submitted: string[]; endsAt: number })
   | (PublicClue & { stage: "estimate"; unit: string; submitted: string[]; endsAt: number })
@@ -68,8 +85,8 @@ export type TriviaTurn =
 export type Seat = { playerId: string; token: string };
 
 export function canSkipTurn(turn: TriviaTurn | null) {
-  return turn?.stage === "roll" || turn?.stage === "fork" || turn?.stage === "shop"
-    || turn?.stage === "theme" || turn?.stage === "reveal";
+  return turn?.stage === "roll" || turn?.stage === "adjust-roll" || turn?.stage === "fork" || turn?.stage === "shop"
+    || turn?.stage === "swap" || turn?.stage === "theme" || turn?.stage === "reveal";
 }
 
 export function rankedPlayers(players: readonly PlayerView[]) {

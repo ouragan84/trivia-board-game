@@ -9,7 +9,7 @@ npm ci
 npm run dev
 ```
 
-On the moderator's phone, create a room. On the computer connected to the TV, open the app, choose **TV screen**, and enter the room code. Other players can scan the QR code or enter the room code on their phones. The moderator chooses **Turn & Steal** or **Open Buzzer** and plays in the same turn order. On one device, **Open TV screen** opens the shared view in a second tab.
+Open the app on the screen everyone will watch and choose **Host game**, then **Create room**. The host tab becomes the TV view. Players scan the QR code or choose **Join game** and enter the room code on their phones. The first player to join starts as moderator and plays in the same turn order. The TV’s **Music** toggle controls the background track. Game sound effects are always enabled after the browser allows audio.
 
 For a solo smoke test, open **Playtest**, then select **3 players** or **4 players**. The TV and real phone controls share a fresh room on one screen. Player 1 is the moderator and picks the round type.
 

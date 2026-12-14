@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { useState, type FormEvent } from "react";
+import { useState, type CSSProperties, type FormEvent } from "react";
 import { Brand } from "./brand";
 import { BoardPreview } from "./board-preview";
 import { PawnMiniature } from "./pawn-miniature";
@@ -20,7 +20,7 @@ const pawnOptions = Object.keys(playerPawns) as PlayerPawn[];
 
 export function Lobby({ initialCode }: { initialCode: string }) {
   const router = useRouter();
-  const [mode, setMode] = useState<"host" | "join" | "tv">(initialCode ? "join" : "host");
+  const [mode, setMode] = useState<"host" | "join">(initialCode ? "join" : "host");
   const [code, setCode] = useState(normalizeCode(initialCode));
   const [name, setName] = useState("");
   const [color, setColor] = useState<PlayerColor | "">("");
@@ -41,10 +41,6 @@ export function Lobby({ initialCode }: { initialCode: string }) {
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (mode === "tv") {
-      router.push(`/tv/${code}`);
-      return;
-    }
     if (inProgress) return;
     await enterRoom(mode === "join"
       ? { action: "join", name, code, color: selectedColor || undefined, pawn }
@@ -87,9 +83,6 @@ export function Lobby({ initialCode }: { initialCode: string }) {
             <button type="button" aria-pressed={mode === "join"} onClick={() => { setMode("join"); setError(""); }}>
               Join game
             </button>
-            <button type="button" aria-pressed={mode === "tv"} onClick={() => { setMode("tv"); setError(""); }}>
-              TV screen
-            </button>
           </div>
           <form onSubmit={submit}>
             {mode === "join" && !inProgress && <label className="field">
@@ -97,7 +90,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
               <input value={name} onChange={(event) => setName(event.target.value)}
                 required maxLength={24} autoComplete="nickname" placeholder="Player name" />
             </label>}
-            {mode !== "host" && (
+            {mode === "join" && (
               <label className="field">
                 <span>Room code</span>
                 <input className="code-input" value={code}
@@ -128,19 +121,18 @@ export function Lobby({ initialCode }: { initialCode: string }) {
             {mode === "join" && !inProgress && (
               <fieldset>
                 <legend>Pawn shape</legend>
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(82px, 1fr))", gap: 8 }}>
+                <div className="pawn-choices" style={{ "--pawn-color": previewColor } as CSSProperties}>
                   {pawnOptions.map((option) => (
-                    <label key={option} style={{ display: "grid", justifyItems: "center", textAlign: "center", cursor: "pointer",
-                      padding: 6, borderRadius: 10, border: `1px solid ${option === pawn ? previewColor : "var(--edge)"}` }}>
+                    <label key={option} className="pawn-choice">
+                      <input type="radio" name="pawn-shape" checked={option === pawn} onChange={() => setPawn(option)} />
                       <PawnMiniature pawn={option} color={previewColor} size={52} />
                       <span>{playerPawns[option].name}</span>
-                      <input type="radio" name="pawn-shape" checked={option === pawn} onChange={() => setPawn(option)} />
                     </label>
                   ))}
                 </div>
               </fieldset>
             )}
-            {mode === "host" && <p className="muted">Open this on the computer you’re casting from. Players join on their phones.</p>}
+            {mode === "host" && <p className="muted">Create a room on the screen everyone will watch. Players join on their phones.</p>}
             {inProgress && (
               <div className="rejoin-options">
                 {!!disconnected.length && <strong>Were you already playing?</strong>}
@@ -154,7 +146,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
             )}
             {error && <p className="error" role="alert">{error}</p>}
             {!inProgress && <button className="primary-button" disabled={busy}>
-              {busy ? "Connecting…" : mode === "host" ? "Create room" : mode === "join" ? "Join room" : "Open TV screen"} <span aria-hidden="true">↗</span>
+              {busy ? "Connecting…" : mode === "host" ? "Create room" : "Join room"} <span aria-hidden="true">↗</span>
             </button>}
           </form>
         </section>

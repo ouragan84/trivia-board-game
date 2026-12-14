@@ -1,9 +1,11 @@
 "use client";
 
-import { loadCoinSprite } from "./board-props";
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type RefObject } from "react";
+import { loadCoinSprite } from "./board-props";
 import { maxCoins } from "@/lib/game-options";
 import type { PlayerView, RoundAward } from "@/lib/room-view";
+import { boardItems } from "@/lib/board-items";
+import { ItemMiniature } from "./item-miniature";
 
 const coinsPerStack = 7;
 const stackPitch = 22;
@@ -24,12 +26,13 @@ export function TrophyMark({ image }: { image?: string }) {
     : <span className="trophy-mark trophy-fallback" aria-hidden="true">🏆</span>;
 }
 
-export function PlayerPiles({ players, activeId, awards, source, trophy }: {
+export function PlayerPiles({ players, activeId, awards, source, trophy, isAuction = false }: {
   players: PlayerView[];
   activeId?: string;
   awards?: RoundAward[];
   source: RefObject<HTMLElement | null>;
   trophy?: string;
+  isAuction?: boolean;
 }) {
   const [coinImage, setCoinImage] = useState<string>();
   useEffect(() => {
@@ -55,12 +58,19 @@ export function PlayerPiles({ players, activeId, awards, source, trophy }: {
               <strong>{player.name}</strong>
             </div>
             <div className="pile-totals">
-              <CoinStack coins={player.coins} source={source} />
+              <CoinStack coins={player.coins} source={source} isAuction={isAuction} />
               <div className="pile-trophies" aria-label={`${player.trophies} trophies`}>
                 <TrophyMark image={trophy} />
                 <b key={player.trophies} className="trophy-pop">{player.trophies}</b>
               </div>
             </div>
+            {player.items.length > 0 && <ul className="item-bag tv-item-bag" aria-label={`${player.name}’s items`}>
+              {player.items.map(({ kind, uses }, index) => (
+                <li key={`${kind}-${index}`} aria-label={`${boardItems[kind].name}, ${uses} left`} title={boardItems[kind].name}>
+                  <ItemMiniature kind={kind} /><b>{uses}</b>
+                </li>
+              ))}
+            </ul>}
           </li>
         );
       })}
@@ -68,7 +78,7 @@ export function PlayerPiles({ players, activeId, awards, source, trophy }: {
   );
 }
 
-function CoinStack({ coins, source }: { coins: number; source: RefObject<HTMLElement | null> }) {
+function CoinStack({ coins, source, isAuction }: { coins: number; source: RefObject<HTMLElement | null>; isAuction: boolean }) {
   const slot = useRef<HTMLDivElement>(null);
   const previous = useRef(coins);
   const [motion, setMotion] = useState<{ from: number; to: number; dx: number; dy: number; id: number }>();
@@ -116,7 +126,7 @@ function CoinStack({ coins, source }: { coins: number; source: RefObject<HTMLEle
         {motion && Array.from({ length: arrivals }, (_, index) => {
           const pos = coinPosition(delta > 0 ? motion.from + index : motion.from - 1 - index);
           return (
-            <span className={`coin-disc flying-coin ${delta > 0 ? "coin-in" : "coin-out"}`}
+            <span className={`coin-disc flying-coin ${delta > 0 ? "coin-in" : isAuction ? "coin-bid" : "coin-out"}`}
               key={`${motion.id}-${index}`} style={{
                 ...pos,
                 "--flight-x": `${motion.dx - pos.left - 12}px`,

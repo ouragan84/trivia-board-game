@@ -7,7 +7,8 @@ import { rollDuration } from "@/lib/game-options";
 import type { BoardRoll, PlayerView } from "@/lib/room-view";
 
 const initialPlayer: PlayerView = {
-  id: "preview", name: "Preview", color: "#ff885d", position: 0, coins: 0, trophies: 0, connected: true,
+  id: "preview", name: "Preview", color: "#ff885d", position: 0, coins: 0, trophies: 0,
+  items: [], connected: true,
 };
 
 export function BoardPreview() {

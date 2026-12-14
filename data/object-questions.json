@@ -1,0 +1,3390 @@
+[
+  {
+    "id": "family-object-food-pomegranate",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Break the rind open to find juicy jewel-like seeds.",
+    "answer": "Pomegranate",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/1280px-Pomegranate_Juice_%282019%29.jpg",
+      "credit": "Augustus Binu : flickr · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_%282019%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-kiwano",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. A spiky orange shell holds green pulp.",
+    "answer": "Kiwano",
+    "acceptedAnswers": [
+      "Horned melon"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Cucumis_metuliferus_fruit_-_whole_and_cross_section.jpg/1280px-Cucumis_metuliferus_fruit_-_whole_and_cross_section.jpg",
+      "credit": "Ivar Leidus · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cucumis_metuliferus_fruit_-_whole_and_cross_section.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-passion-fruit",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Scoop tangy pulp and black seeds out of a tough round shell.",
+    "answer": "Passion fruit",
+    "acceptedAnswers": [
+      "Passionfruit"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Passion_fruits_-_whole_and_halved.jpg/1280px-Passion_fruits_-_whole_and_halved.jpg",
+      "credit": "Ivar Leidus · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passion_fruits_-_whole_and_halved.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-mangosteen",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Peel the thick purple shell to reveal white segments.",
+    "answer": "Mangosteen",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Berthe_Hoola_van_Nooten48.jpg",
+      "credit": "Berthe Hoola van Nooten (1817-1892), Pieter De Pannemaeker (lithographer) · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berthe_Hoola_van_Nooten48.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-lychee",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The rough red peel covers white fruit with a glossy brown seed.",
+    "answer": "Lychee",
+    "acceptedAnswers": [
+      "Litchi"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Litchi_chinensis_fruits.JPG/1280px-Litchi_chinensis_fruits.JPG",
+      "credit": "B.navez · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Litchi_chinensis_fruits.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-persimmon",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This smooth orange fruit often has a leafy cap at the stem.",
+    "answer": "Persimmon",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fuyu_persimmon_fruits%2C_one_cut_open.jpg/1280px-Fuyu_persimmon_fruits%2C_one_cut_open.jpg",
+      "credit": "Frank Schulenburg (1969&#8211;) · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuyu_persimmon_fruits%2C_one_cut_open.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-globe-artichoke",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Scrape the soft base of the leaves with your teeth until you reach the heart.",
+    "answer": "Globe artichoke",
+    "acceptedAnswers": [
+      "Artichoke"
+    ],
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/372bddbc15fd4bbb.jpg",
+      "credit": "Daniel Mee · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/danielmee/17134308672",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-bok-choy",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The Chinese cabbage forms spoon-shaped leaves on thick white stalks.",
+    "answer": "Bok choy",
+    "acceptedAnswers": [
+      "Pak choi",
+      "Bok choi"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bok_Choy_%2849553125456%29.jpg/960px-Bok_Choy_%2849553125456%29.jpg",
+      "credit": "spurekar · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bok_Choy_%2849553125456%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-okra",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Cut this ridged pod across and the pieces look like little stars.",
+    "answer": "Okra",
+    "acceptedAnswers": [
+      "Lady's fingers"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hong_Kong_Okra_Aug_25_2012.JPG/1280px-Hong_Kong_Okra_Aug_25_2012.JPG",
+      "credit": "Earth100 · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Okra_Aug_25_2012.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-brussels-sprouts",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Miniature cabbage-like heads grow up a thick central stalk.",
+    "answer": "Brussels sprouts",
+    "acceptedAnswers": [
+      "Brussels sprout"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Brussels_sprout_closeup.jpg/960px-Brussels_sprout_closeup.jpg",
+      "credit": "Eric Hunt · Wikimedia Commons · CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brussels_sprout_closeup.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-oyster-mushroom",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The pale fan-shaped caps resemble seashells.",
+    "answer": "Oyster mushroom",
+    "acceptedAnswers": [
+      "Oyster mushrooms"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pleurotus_ostreatus_JPG7.jpg/1280px-Pleurotus_ostreatus_JPG7.jpg",
+      "credit": "voir ci-dessous / see below · Wikimedia Commons · CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pleurotus_ostreatus_JPG7.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-nori",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. These thin sheets of dried seaweed often wrap sushi rolls.",
+    "answer": "Nori",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nori.jpg",
+      "credit": "Alice Wiegand, ( Lyzzy ) · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nori.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-miso",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This savory Japanese paste made with koji often flavors soup.",
+    "answer": "Miso",
+    "acceptedAnswers": [
+      "Miso paste"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Miso_001.jpg/1280px-Miso_001.jpg",
+      "credit": "https://publicdomainq.net/miso-0018849/ · Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miso_001.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-pistachios",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The creamy greenish nuts sit in pale shells that split open.",
+    "answer": "Pistachios",
+    "acceptedAnswers": [
+      "Pistachio nuts"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Pistachio%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Pistachio%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-gnocchi",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. These Italian dumplings are often made from potato and marked with fork ridges.",
+    "answer": "Gnocchi",
+    "acceptedAnswers": [
+      "Potato gnocchi"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Gnocchi_di_ricotta_burro_e_salvia.jpg/500px-Gnocchi_di_ricotta_burro_e_salvia.jpg",
+      "credit": "Paoletta S. · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-baozi",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Fluffy Chinese steamed buns hold a filling in the middle.",
+    "answer": "Baozi",
+    "acceptedAnswers": [
+      "Bao",
+      "Steamed buns"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Baozi_Chengdu.JPG/1280px-Baozi_Chengdu.JPG",
+      "credit": "Popo le Chien · Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baozi_Chengdu.JPG",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-tamale",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Masa and a filling are steamed inside a corn husk or leaf.",
+    "answer": "Tamale",
+    "acceptedAnswers": [
+      "Tamal",
+      "Tamales"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tamal_oaxaque%C3%B1o.jpg",
+      "credit": "Georgina Meneses · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamal_oaxaque%C3%B1o.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-arepa",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This round corn cake is a staple in Colombia and Venezuela.",
+    "answer": "Arepa",
+    "acceptedAnswers": [
+      "Arepas"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Arepitas_Food_Macro.jpg/500px-Arepitas_Food_Macro.jpg",
+      "credit": "Steven Depolo from Grand Rapids, MI, USA · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arepitas_Food_Macro.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-pretzel",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This snack is famous for its twisted knot.",
+    "answer": "Pretzel",
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/451e7ba901ad661d.jpg",
+      "credit": "Melinda · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/melindasutton/6217529284",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-madeleine",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This little French sponge cake bakes in a shell-shaped mold.",
+    "answer": "Madeleine",
+    "acceptedAnswers": [
+      "Madeleine cake"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Madeleines_pic.jpg/500px-Madeleines_pic.jpg",
+      "credit": "Ruth · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madeleines_pic.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-cannoli",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Crunchy pastry tubes are filled with sweet ricotta.",
+    "answer": "Cannoli",
+    "acceptedAnswers": [
+      "Cannolo"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg/960px-Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg",
+      "credit": "Ensahequ · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-mochi",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Pounded glutinous rice gives this Japanese food its stretchy chew.",
+    "answer": "Mochi",
+    "acceptedAnswers": [
+      "Rice cake"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mochi_002.jpg/1280px-Mochi_002.jpg",
+      "credit": "Kropsoq · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mochi_002.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-croissant",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Layers of buttery dough form this crescent-shaped pastry.",
+    "answer": "Croissant",
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/8cd372586ddb7fa4.jpg",
+      "credit": "darwin Bell · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/darwinbell/307919918",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-cherry-pitter",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Its lever pushes a stone out of a small fruit.",
+    "answer": "Cherry pitter",
+    "acceptedAnswers": [
+      "Cherry stoner"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Cherry-pitter-2.jpg",
+      "credit": "Una Smith · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry-pitter-2.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-potato-masher",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. This broad end crushes soft boiled potatoes.",
+    "answer": "Potato masher",
+    "acceptedAnswers": [
+      "Masher"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Potatisst%C3%B6t.JPG/1280px-Potatisst%C3%B6t.JPG",
+      "credit": "Dnor · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potatisst%C3%B6t.JPG",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-potato-ricer",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Squeeze cooked potato through holes to make grains that look like rice.",
+    "answer": "Potato ricer",
+    "acceptedAnswers": [
+      "Ricer"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/6a_-_Potato_Ricer_%289928751634%29.jpg/1280px-6a_-_Potato_Ricer_%289928751634%29.jpg",
+      "credit": "Leslie Seaton from Seattle, WA, USA · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:6a_-_Potato_Ricer_%289928751634%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-colander",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Water drains through this bowl while the pasta stays inside.",
+    "answer": "Colander",
+    "acceptedAnswers": [
+      "Pasta strainer"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ge%C3%ABmailleerd_vergiet_-_INDUS_V08877.jpg/1280px-Ge%C3%ABmailleerd_vergiet_-_INDUS_V08877.jpg",
+      "credit": "Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ge%C3%ABmailleerd_vergiet_-_INDUS_V08877.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-rolling-pin",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. This cylinder flattens dough when rolled back and forth.",
+    "answer": "Rolling pin",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Chapaticooking.jpg",
+      "credit": "Alena · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chapaticooking.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-pastry-brush",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The bristles spread egg wash or melted butter over baked goods.",
+    "answer": "Pastry brush",
+    "acceptedAnswers": [
+      "Basting brush"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Brave_Rifles_Trooper_cooks_for_holiday_DFAC_meal_151125-A-VH746-023.jpg/1280px-Brave_Rifles_Trooper_cooks_for_holiday_DFAC_meal_151125-A-VH746-023.jpg",
+      "credit": "Staff Sgt. Tomora Clark · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brave_Rifles_Trooper_cooks_for_holiday_DFAC_meal_151125-A-VH746-023.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-whisk",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The wire loops mix eggs and beat air into cream.",
+    "answer": "Whisk",
+    "acceptedAnswers": [
+      "Wire whisk"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Schneebesen1.JPG/500px-Schneebesen1.JPG",
+      "credit": "No machine-readable author provided. Peng assumed (based on copyright claims). · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schneebesen1.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-pastry-blender",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Its curved blades cut cold butter into flour.",
+    "answer": "Pastry blender",
+    "acceptedAnswers": [
+      "Pastry cutter"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Kitchen-Dough-Blender.jpg/1280px-Kitchen-Dough-Blender.jpg",
+      "credit": "Evan-Amos · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitchen-Dough-Blender.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-piping-bag",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Squeeze frosting out of the narrow tip to decorate a cake.",
+    "answer": "Piping bag",
+    "acceptedAnswers": [
+      "Pastry bag",
+      "Icing bag"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Plastic_pastry_bag.JPG/500px-Plastic_pastry_bag.JPG",
+      "credit": "No machine-readable author provided. Polyparadigm~commonswiki assumed (based on copyright claims). · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plastic_pastry_bag.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-cookie-cutter",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Press the outline into dough to make pieces of the same shape.",
+    "answer": "Cookie cutter",
+    "acceptedAnswers": [
+      "Biscuit cutter"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2013q099198&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746ae-27b7-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-pizza-cutter",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The wheel rolls through a pizza crust.",
+    "answer": "Pizza cutter",
+    "acceptedAnswers": [
+      "Pizza wheel"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pizza-slicer.jpg/1280px-Pizza-slicer.jpg",
+      "credit": "Evan-Amos · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pizza-slicer.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-ice-cream-scoop",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Its deep bowl shapes a ball of frozen dessert for a cone.",
+    "answer": "Ice cream scoop",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kitchen-Scooper-Large.jpg/1280px-Kitchen-Scooper-Large.jpg",
+      "credit": "Evan-Amos · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitchen-Scooper-Large.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-apple-corer",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Push the hollow tube through a fruit to remove the seeds together.",
+    "answer": "Apple corer",
+    "acceptedAnswers": [
+      "Corer"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Apple_Corer.jpg/1280px-Apple_Corer.jpg",
+      "credit": "MBatthish · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_Corer.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-egg-slicer",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The thin wires cut even slices from a hard-boiled egg.",
+    "answer": "Egg slicer",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Eierschneider.jpg/500px-Eierschneider.jpg",
+      "credit": "de:user:Rainer Zenz · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eierschneider.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-egg-cup",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. It holds a soft-boiled egg upright while you tap the shell.",
+    "answer": "Egg cup",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/436/963/large_thumbnail_smg00102204.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8011938/egg-cup",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-grater",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Rub cheese over the raised holes to make shreds.",
+    "answer": "Grater",
+    "acceptedAnswers": [
+      "Cheese grater",
+      "Box grater"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kuechenreibe_%28fcm%29.jpg/1280px-Kuechenreibe_%28fcm%29.jpg",
+      "credit": "Photograph&#58; Frank C. Müller , Baden-Baden · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuechenreibe_%28fcm%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-mandoline",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Slide vegetables across its fixed blade to make thin, even slices.",
+    "answer": "Mandoline",
+    "acceptedAnswers": [
+      "Mandolin slicer"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Cooking_Mandolin_with_Carrot.jpg/1280px-Cooking_Mandolin_with_Carrot.jpg",
+      "credit": "No machine-readable author provided. Alex Sims assumed (based on copyright claims). · Wikimedia Commons · CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cooking_Mandolin_with_Carrot.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-vegetable-peeler",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Use the swiveling blade to remove a thin strip of skin from a carrot.",
+    "answer": "Vegetable peeler",
+    "acceptedAnswers": [
+      "Peeler",
+      "Potato peeler"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Peeler_01_Pengo.jpg/1280px-Peeler_01_Pengo.jpg",
+      "credit": "Pengo · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peeler_01_Pengo.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-zester",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The sharp holes shave the colorful outside of a lemon.",
+    "answer": "Zester",
+    "acceptedAnswers": [
+      "Citrus zester"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Zesting_an_orange.jpg/1280px-Zesting_an_orange.jpg",
+      "credit": "Dvortygirl · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zesting_an_orange.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-mortar-and-pestle",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Press and twist the heavy stick in the bowl to crush spices.",
+    "answer": "Mortar and pestle",
+    "acceptedAnswers": [
+      "Pestle and mortar"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/White-Mortar-and-Pestle.jpg/1280px-White-Mortar-and-Pestle.jpg",
+      "credit": "Evan-Amos · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-Mortar-and-Pestle.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-can-opener",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The cutting wheel moves around the rim of a tin.",
+    "answer": "Can opener",
+    "acceptedAnswers": [
+      "Tin opener"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kitchen-Modern-Can-Opener.jpg/1280px-Kitchen-Modern-Can-Opener.jpg",
+      "credit": "Evan-Amos · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitchen-Modern-Can-Opener.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-bottle-opener",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Its lip lifts a crimped metal cap.",
+    "answer": "Bottle opener",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kronkorken.gif/500px-Kronkorken.gif",
+      "credit": "Joho345 · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kronkorken.gif",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-corkscrew",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Twist the metal spiral in, then pull a cork out of a bottle.",
+    "answer": "Corkscrew",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Corkscrews_December_2014-1.jpg/1280px-Corkscrews_December_2014-1.jpg",
+      "credit": "Alvesgaspar · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corkscrews_December_2014-1.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-funnel",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The cone guides liquid through a narrow opening.",
+    "answer": "Funnel",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kitchen_Funnel.jpg/1280px-Kitchen_Funnel.jpg",
+      "credit": "Donovan Govan. · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitchen_Funnel.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-measuring-spoons",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The little bowls measure amounts like half a teaspoon.",
+    "answer": "Measuring spoons",
+    "acceptedAnswers": [
+      "Measuring spoon"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Metric_Volume_Measuring_Vessels_Frontsides-In_use.jpg/1280px-Metric_Volume_Measuring_Vessels_Frontsides-In_use.jpg",
+      "credit": "carol · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metric_Volume_Measuring_Vessels_Frontsides-In_use.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-tongs",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The two springy arms grip and lift hot food.",
+    "answer": "Tongs",
+    "acceptedAnswers": [
+      "Kitchen tongs"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Kitchen-tongs.png/1280px-Kitchen-tongs.png",
+      "credit": "Sac86738 at English Wikipedia · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitchen-tongs.png",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-ladle",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. This deep spoon moves soup from the pot to a bowl.",
+    "answer": "Ladle",
+    "acceptedAnswers": [
+      "Soup ladle"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2013q097881&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746b2-680d-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-slotted-spoon",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Liquid runs through the holes while food stays on the spoon.",
+    "answer": "Slotted spoon",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Typical_slotted_spoons.JPG/1280px-Typical_slotted_spoons.JPG",
+      "credit": "Mfrisk · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Typical_slotted_spoons.JPG",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-skimmer",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The shallow perforated head lifts foam or little pieces from hot liquid.",
+    "answer": "Skimmer",
+    "acceptedAnswers": [
+      "Skimming spoon",
+      "Spider"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/H%C3%A5lslev.JPG/1280px-H%C3%A5lslev.JPG",
+      "credit": "Dnor · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%A5lslev.JPG",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-fish-slice",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Its thin blade slides under a delicate fillet.",
+    "answer": "Fish slice",
+    "acceptedAnswers": [
+      "Fish spatula",
+      "Fish turner"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/328/909/large_thumbnail_smg00177096.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co48501/fish-slice",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-bench-scraper",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Bakers use the straight edge to divide dough and clean the worktop.",
+    "answer": "Bench scraper",
+    "acceptedAnswers": [
+      "Dough scraper",
+      "Pastry scraper"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Degskrapor.png/1280px-Degskrapor.png",
+      "credit": "Micke · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Degskrapor.png",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-oven-mitt",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Its thick lining protects the hand from a hot pan.",
+    "answer": "Oven mitt",
+    "acceptedAnswers": [
+      "Oven glove"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Oven_gloves_in_use.jpg/1280px-Oven_gloves_in_use.jpg",
+      "credit": "Masterclass · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oven_gloves_in_use.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-teapot",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The handle and spout make it easy to pour a brewed drink.",
+    "answer": "Teapot",
+    "acceptedAnswers": [
+      "Tea pot"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Black_tea_pot_cropped.jpg/500px-Black_tea_pot_cropped.jpg",
+      "credit": "Mendhak · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_tea_pot_cropped.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-tea-infuser",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Loose leaves sit inside its mesh while they steep in water.",
+    "answer": "Tea infuser",
+    "acceptedAnswers": [
+      "Tea ball",
+      "Tea strainer"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tea_ball.jpg/1280px-Tea_ball.jpg",
+      "credit": "Hustvedt · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_ball.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-french-press",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Push the plunger down to separate grounds from brewed coffee.",
+    "answer": "French press",
+    "acceptedAnswers": [
+      "Cafetiere",
+      "Coffee press"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/French_press_2020.jpg/960px-French_press_2020.jpg",
+      "credit": "KoeppiK · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:French_press_2020.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-coffee-grinder",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. This tool crushes whole coffee beans before brewing.",
+    "answer": "Coffee grinder",
+    "acceptedAnswers": [
+      "Coffee mill",
+      "Burr grinder"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q066448&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746b2-9a33-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-coffee-percolator",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Water rises up a tube and runs back down through the coffee grounds.",
+    "answer": "Coffee percolator",
+    "acceptedAnswers": [
+      "Percolator"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Perkulator.jpg/960px-Perkulator.jpg",
+      "credit": "Andreaze · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perkulator.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-waffle-iron",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Two plates cook batter into a grid of squares.",
+    "answer": "Waffle iron",
+    "acceptedAnswers": [
+      "Waffle maker"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Un_appareil_%C3%A9lectrique_%C3%A0_gaufres_en_France_en_d%C3%A9cembre_2021.jpg/1280px-Un_appareil_%C3%A9lectrique_%C3%A0_gaufres_en_France_en_d%C3%A9cembre_2021.jpg",
+      "credit": "Benoît Prieur (1975&#8211;) · Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Un_appareil_%C3%A9lectrique_%C3%A0_gaufres_en_France_en_d%C3%A9cembre_2021.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-pressure-cooker",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. A sealed lid traps steam so food cooks at a higher temperature.",
+    "answer": "Pressure cooker",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/22/655/large_thumbnail_1962_0324__0003_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co48651/cast-steel-pressure-cooker-by-a-kendrick-sons-1885-1895",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-slow-cooker",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. An electric base heats the pot gently for several hours.",
+    "answer": "Slow cooker",
+    "acceptedAnswers": [
+      "Crockpot",
+      "Crock-Pot"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Crock_pot.jpg/500px-Crock_pot.jpg",
+      "credit": "Janine from Mililani, Hawaii, United States · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crock_pot.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-wok",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. High sloping sides help keep food inside while tossing it over a hot burner.",
+    "answer": "Wok",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Wok_cooking.jpg/500px-Wok_cooking.jpg",
+      "credit": "Wok to Walk International, S.L. · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wok_cooking.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-tagine",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. The cone-shaped lid lets moisture drip back into a North African stew.",
+    "answer": "Tagine",
+    "acceptedAnswers": [
+      "Tajine",
+      "Tagine pot"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tajine-marocain-un-plat-varie-et-sain_%28cropped%29.jpg/500px-Tajine-marocain-un-plat-varie-et-sain_%28cropped%29.jpg",
+      "credit": "BBouchra00 · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajine-marocain-un-plat-varie-et-sain_%28cropped%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-meat-thermometer",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Use the probe to see how hot the center of a roast is.",
+    "answer": "Meat thermometer",
+    "acceptedAnswers": [
+      "Food thermometer",
+      "Cooking thermometer"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Meat_thermometer.jpg/500px-Meat_thermometer.jpg",
+      "credit": "Bev Sykes from Davis, CA, USA · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meat_thermometer.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-lemon-reamer",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Twist the ridged cone into half a lemon to extract juice.",
+    "answer": "Lemon reamer",
+    "acceptedAnswers": [
+      "Citrus reamer",
+      "Hand juicer"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2022-12-15-Zitronenpresse-3452.jpg/1280px-2022-12-15-Zitronenpresse-3452.jpg",
+      "credit": "Superbass · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-12-15-Zitronenpresse-3452.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-kitchen-butter-churn",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this kitchen tool. Moving cream around in this container separates butter from liquid.",
+    "answer": "Butter churn",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Leeds_butter_churn.jpg/1280px-Leeds_butter_churn.jpg",
+      "credit": "Musphot · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leeds_butter_churn.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the kitchen tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-floppy-disk",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. A magnetic disk inside this thin case once stored computer files.",
+    "answer": "Floppy disk",
+    "acceptedAnswers": [
+      "Diskette"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Floppy_disk_2009_G1.jpg/1280px-Floppy_disk_2009_G1.jpg",
+      "credit": "George Chernilevsky · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floppy_disk_2009_G1.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-vhs-cassette",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. This tape went into a VCR to show a movie on the television.",
+    "answer": "VHS cassette",
+    "acceptedAnswers": [
+      "VHS",
+      "VHS tape",
+      "Videotape"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/374/52/large_thumbnail_smg00018883.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co135519/video-tape-of-mr-footman-discussing-his-museum",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-slide-projector",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. This machine shines light through mounted photographs to show them on a screen.",
+    "answer": "Slide projector",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/242/616/large_thumbnail_cd0143_001_050812_cg_1970_49_lantern_slide_projector.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8404868/biunial-lantern-slide-projector-with-lenses-and-attachements",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-vinyl-record",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. A needle rides in a long spiral groove to play music from this disc.",
+    "answer": "Vinyl record",
+    "acceptedAnswers": [
+      "Record",
+      "LP",
+      "Vinyl"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/644/916/large_thumbnail_smg00255977__0002_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8863703/framed-record-stephen-hawking-sings-galaxy-song-with-monty-python-autographs",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-rotary-dial",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Turn the numbered ring to its stop and let it return to enter one phone digit.",
+    "answer": "Rotary dial",
+    "acceptedAnswers": [
+      "Telephone dial",
+      "Rotary telephone"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rotarydial.JPG/1280px-Rotarydial.JPG",
+      "credit": "R Sull / Dhscommtech at English Wikipedia · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotarydial.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-telegraph-key",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Tap the lever to send the short and long signals of Morse code.",
+    "answer": "Telegraph key",
+    "acceptedAnswers": [
+      "Morse key"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-NMAH2002-27893&max=960",
+      "credit": "Vail, Alfred · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a5-2403-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-fax-machine",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. This machine sends a copy of a page over a phone line.",
+    "answer": "Fax machine",
+    "acceptedAnswers": [
+      "Fax",
+      "Facsimile machine"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/123/401/large_thumbnail_2015_0333__0005_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8457706/infotec-6510-office-fax-facsimile-machine-with-accessories-1980-1990",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-typewriter",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Press a key and a letter strikes an inked ribbon to leave a mark.",
+    "answer": "Typewriter",
+    "acceptedAnswers": [
+      "Manual typewriter"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/MEK_II-371.jpg/1280px-MEK_II-371.jpg",
+      "credit": "GodeNehler · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-adding-machine",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. This mechanical device helped people add up numbers before electronic calculators were common.",
+    "answer": "Adding machine",
+    "acceptedAnswers": [
+      "Mechanical calculator"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=SIA-2006-954&max=960",
+      "credit": "Campbell, J. T. · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a5-0fa0-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-slide-rule",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Move the marked scales against each other to multiply or divide without electricity.",
+    "answer": "Slide rule",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2009q09157&max=960",
+      "credit": "Pickett & Eckel, Incorporated · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a5-5178-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-abacus",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Slide beads along the rods as you count or calculate.",
+    "answer": "Abacus",
+    "acceptedAnswers": [
+      "Counting frame"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/129/492/large_thumbnail_1995_0617.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co61166/charles-cotterells-instrument-for-arithmeticke-by-robert-jole",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-cathode-ray-tube",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. In older televisions, a beam of electrons lit up the face of this component.",
+    "answer": "Cathode-ray tube",
+    "acceptedAnswers": [
+      "CRT",
+      "Picture tube"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mini_Star_416_-_cathode_ray_tube_with_deflection_coils-2212.jpg/1280px-Mini_Star_416_-_cathode_ray_tube_with_deflection_coils-2212.jpg",
+      "credit": "Raimond Spekking · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mini_Star_416_-_cathode_ray_tube_with_deflection_coils-2212.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-computer-mouse",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Move the device across a surface to control the arrow on a computer screen.",
+    "answer": "Computer mouse",
+    "acceptedAnswers": [
+      "Mouse"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/204/334/large_thumbnail_cd0619_069_100511_2010_15_computer_mouse.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8414855/computer-mouse",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-trackball",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Roll the ball with your fingers to move the cursor while the base stays put.",
+    "answer": "Trackball",
+    "acceptedAnswers": [
+      "Trackball mouse"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Wireless-trackman-mouse.jpg/1280px-Wireless-trackman-mouse.jpg",
+      "credit": "Evan-Amos · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wireless-trackman-mouse.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-compact-disc",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. A laser reads music or other digital information from the shiny surface.",
+    "answer": "Compact disc",
+    "acceptedAnswers": [
+      "CD"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/229/557/large_thumbnail_e2015_0423_41__0001_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8554979/check2000-client-server-resource-kit-cd-for-year-2000",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-light-meter",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Photographers use this tool to measure available light before taking a picture.",
+    "answer": "Light meter",
+    "acceptedAnswers": [
+      "Exposure meter"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/374/752/large_thumbnail_smg00085926.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co536967/light-meter",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-stereoscope",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. The lenses let your eyes combine two photos into one 3D view.",
+    "answer": "Stereoscope",
+    "acceptedAnswers": [
+      "Stereo viewer"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/508/756/large_thumbnail_smg00282761.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co153310/stereoscope",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-camera-obscura",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Light enters a dark box or room to project the outside scene onto an interior surface.",
+    "answer": "Camera obscura",
+    "acceptedAnswers": [
+      "Pinhole camera"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/4/262/large_thumbnail_1907_0086__0001_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co3717/camera-obscura",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-geiger-counter",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. This tool can click as its detector measures ionizing radiation.",
+    "answer": "Geiger counter",
+    "acceptedAnswers": [
+      "Radiation detector",
+      "Geiger-Müller counter"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/510/138/large_thumbnail_smg00291304.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co146301/geiger-counter",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-microscope",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Its lenses magnify something tiny enough to fit on a glass slide.",
+    "answer": "Microscope",
+    "acceptedAnswers": [
+      "Light microscope"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2009q05364&max=960",
+      "credit": "R. & J. Beck · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746aa-0f5e-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-telescope",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Its mirrors or lenses collect light from very distant objects.",
+    "answer": "Telescope",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/319/325/large_thumbnail_smg00048841.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co2261/telescope",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-binoculars",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Two optical tubes let both eyes look at the same distant bird or boat.",
+    "answer": "Binoculars",
+    "acceptedAnswers": [
+      "Field glasses"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-ET2013-16787&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746ab-e477-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-periscope",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Mirrors or prisms let you see above an obstacle even while you stay below it.",
+    "answer": "Periscope",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/320/443/large_thumbnail_smg00029525.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co4006/two-power-artillery-periscope-by-c-p-goerz",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-solar-panel",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Its cells turn sunlight into electricity.",
+    "answer": "Solar panel",
+    "acceptedAnswers": [
+      "Photovoltaic panel"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2025-01033-000001&max=960",
+      "credit": "Kyocera Corporation · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746b2-a806-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-wind-turbine",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Moving air spins these blades to generate electricity.",
+    "answer": "Wind turbine",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/56/500/large_thumbnail_1990_0398.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co50748/pre-production-model-of-a-howden-hwp-300-wind-turbine-and-landrover",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-anemometer",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. The wheel spins faster as the wind gets stronger.",
+    "answer": "Anemometer",
+    "acceptedAnswers": [
+      "Wind speed meter"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/203/315/large_thumbnail_cd0630_004_100817_lcmc_t1873_anenometer.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8410989/anemometer",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-barometer",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Weather observers use this instrument to measure air pressure.",
+    "answer": "Barometer",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/129/223/large_thumbnail_cd0675_013_120105_lcmc_t1136_large_stick_thermometer.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8451126/barometer",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-sundial",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. An upright piece casts a shadow on markings that show the time.",
+    "answer": "Sundial",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/MootHallSundial.JPG/960px-MootHallSundial.JPG",
+      "credit": "Wilson44691 · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MootHallSundial.JPG",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-hourglass",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Sand runs through the narrow middle to measure a fixed amount of time.",
+    "answer": "Hourglass",
+    "acceptedAnswers": [
+      "Sand timer",
+      "Sandglass"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Half-hour_sand_glass_MET_ES268.jpg",
+      "credit": "Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-metronome",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Its even tick helps a musician keep a steady tempo.",
+    "answer": "Metronome",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/513/857/large_thumbnail_smg00261987.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co114787/metronome",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-circuit-board",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Flat metal paths link the electronic parts mounted on it.",
+    "answer": "Circuit board",
+    "acceptedAnswers": [
+      "Printed circuit board",
+      "PCB"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/726/214/large_thumbnail_smg00447497.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8447901/circuit-board",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-multimeter",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. The probes and dial help measure voltage, current, or electrical resistance.",
+    "answer": "Multimeter",
+    "acceptedAnswers": [
+      "Volt-ohm meter"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/206/858/large_thumbnail_cd0564_002_090918_2009_52_16_plumbers_british_gas_multimeter_in_case.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8414756/british-gas-multimeter",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-vacuum-tube",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. The parts inside the glass bulb once switched or amplified signals in radios.",
+    "answer": "Vacuum tube",
+    "acceptedAnswers": [
+      "Electron tube",
+      "Thermionic valve"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/336/269/large_thumbnail_smg00175445.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co6686/vacuum-tube",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-spark-plug",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. A spark at its tip ignites a fuel mixture inside an engine.",
+    "answer": "Spark plug",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/402/316/large_thumbnail_smg00194937.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co24822/spark-plug",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-piston",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. In this diagram, name the green part that slides up and down inside the engine cylinder.",
+    "answer": "Piston",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Piston.gif/500px-Piston.gif",
+      "credit": "R. Castelnuovo · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piston.gif",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-thermostat",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. It switches heating or cooling according to the temperature.",
+    "answer": "Thermostat",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/339/456/large_thumbnail_smg00178266.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co3053/thermostat",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-washboard",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. People rubbed wet fabric against these ridges to scrub out dirt.",
+    "answer": "Washboard",
+    "acceptedAnswers": [
+      "Laundry washboard"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2025-01135-000001&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng4d97a5664-4e3c-4f14-9a74-4740d5a90d99",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-clothes-wringer",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The rollers squeeze water from wet laundry.",
+    "answer": "Clothes wringer",
+    "acceptedAnswers": [
+      "Mangle",
+      "Laundry wringer"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/240/408/large_thumbnail_cd0153_013_050905_cc3_1970_51_mangle.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8404869/mangle",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-charcoal-iron",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Hot coals inside the hollow body heated it to press cloth.",
+    "answer": "Charcoal iron",
+    "acceptedAnswers": [
+      "Coal iron",
+      "Box iron"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2017q073466&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746b3-727d-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-candlestick",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. This stand holds a candle upright and catches wax drips.",
+    "answer": "Candlestick",
+    "acceptedAnswers": [
+      "Candle holder"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2013q010001&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a8-790b-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-quill",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. A pointed feather dipped in ink leaves writing on paper.",
+    "answer": "Quill",
+    "acceptedAnswers": [
+      "Quill pen"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q066417&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a1-1b6f-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-fountain-pen",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Ink kept inside the pen flows through its metal nib.",
+    "answer": "Fountain pen",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fountain_pen_writing_%28literacy%29.jpg/1280px-Fountain_pen_writing_%28literacy%29.jpg",
+      "credit": "Petar Milošević · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_%28literacy%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-sewing-machine",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. A needle and thread make a line of stitches through fabric.",
+    "answer": "Sewing machine",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2020q127096&max=960",
+      "credit": "Singer, Isaac M. · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a9-d8a7-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-spinning-wheel",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The turning wheel helps twist loose fibers into yarn.",
+    "answer": "Spinning wheel",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/238/283/large_thumbnail_cd0165_001_050922_mom_1988_163_2_spinning_wheel.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8406883/spinning-wheel",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-drop-spindle",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The weighted shaft turns as fibers are drawn out into yarn.",
+    "answer": "Drop spindle",
+    "acceptedAnswers": [
+      "Hand spindle",
+      "Spindle"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/330/460/large_thumbnail_smg00179167.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co44841/iron-spindle-17th-or-18th-century",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-loom",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The frame holds long threads tight so others can be woven across them.",
+    "answer": "Loom",
+    "acceptedAnswers": [
+      "Weaving loom"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2013-1960&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a9-182b-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-shoe-last",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. A solid foot-shaped form holds a shoe in shape for the shoemaker.",
+    "answer": "Shoe last",
+    "acceptedAnswers": [
+      "Shoemaker's last",
+      "Last"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/374/781/large_thumbnail_smg00097654.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8047741/one-of-two-wooden-shoe-lasts",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-shoehorn",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Slip its curved end behind your heel to get the shoe on without bending it.",
+    "answer": "Shoehorn",
+    "acceptedAnswers": [
+      "Shoe horn"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/294/83/large_thumbnail_1978_7626__0001_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co224653/shoehorn-made-from-rescued-brass-from-thirsk-disaster",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-whetstone",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Slide a blade along this abrasive block to renew its edge.",
+    "answer": "Whetstone",
+    "acceptedAnswers": [
+      "Sharpening stone",
+      "Hone"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2013q096964&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a1-1f55-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-stirrup",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. A rider puts a foot in this loop hanging from the saddle.",
+    "answer": "Stirrup",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2017q081017&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746b3-3fc2-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-horseshoe",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. This metal U protects the edge of a horse's hoof.",
+    "answer": "Horseshoe",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2011q39755&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a4-e79a-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-scythe",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Sweep the long curved blade close to the ground to cut grass or grain.",
+    "answer": "Scythe",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/306/371/large_thumbnail_smg00067252.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co46104/scythe",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-sickle",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Use the little hooked blade to cut bunches of stalks with one hand.",
+    "answer": "Sickle",
+    "acceptedAnswers": [
+      "Reaping hook"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Hasiya_krish.jpg/500px-Hasiya_krish.jpg",
+      "credit": "Krish Dulal · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasiya_krish.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-wheelbarrow",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Lift both handles to move a load balanced over the wheel in front.",
+    "answer": "Wheelbarrow",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/328/772/large_thumbnail_smg00081125.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co25436/model-of-a-chinese-wheelbarrow",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-milk-churn",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The lidded container once carried fresh milk in bulk.",
+    "answer": "Milk churn",
+    "acceptedAnswers": [
+      "Milk can"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q054014&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746aa-f697-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-pocket-watch",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The small timepiece travels in a pocket, often on a chain.",
+    "answer": "Pocket watch",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-2008-10490&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a3-298b-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-magnetic-compass",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The needle points roughly north to help travelers find their direction.",
+    "answer": "Magnetic compass",
+    "acceptedAnswers": [
+      "Compass"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NASM-202A971EEE3F2_001-000003&max=960",
+      "credit": "Bendix Aviation Corp. · National Air and Space Museum · Smithsonian Open Access · CC0",
+      "sourceUrl": "http://n2t.net/ark:/65665/nv996a71e6e-54e6-4601-ba1e-1d1dbc20a86e",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-sextant",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Navigators used the instrument to measure the angle between a star and the horizon.",
+    "answer": "Sextant",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-NMAH2001-01165&max=960",
+      "credit": "Brandis & Sons, Inc. · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a9-4ff5-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-astrolabe",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. A historical astronomer used its rotating parts to locate stars or tell time.",
+    "answer": "Astrolabe",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-77-13824&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746b4-cc5e-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-plumb-bob",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. A weight hangs on a cord to show a perfectly vertical direction.",
+    "answer": "Plumb bob",
+    "acceptedAnswers": [
+      "Plummet",
+      "Plumb line"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/353/149/large_thumbnail_smg00173078.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co53001/plumb-bob",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-printing-press",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. An inked form is pressed against paper to make many copies of the same page.",
+    "answer": "Printing press",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-NMAH2003-10644&max=960",
+      "credit": "Ramage, Adam · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746aa-695c-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-claw-hammer",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Its flat end drives nails and the curved fork pulls them back out.",
+    "answer": "Claw hammer",
+    "acceptedAnswers": [
+      "Hammer"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/131/522/large_thumbnail_cd0646_032_110315_lcmc_t888_claw_hammer.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8412995/claw-hammer",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-mallet",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The broad head taps pieces together with less marking than a steel hammer.",
+    "answer": "Mallet",
+    "acceptedAnswers": [
+      "Rubber mallet",
+      "Wooden mallet"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/724/833/large_thumbnail_smg00360366.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co47497/mallet",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-screwdriver",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Use its shaped tip to turn a screw.",
+    "answer": "Screwdriver",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/509/644/large_thumbnail_1983_7580.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co221946/screwdriver-london-brighton-south-coast-railway",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-allen-key",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The L-shaped shaft fits a six-sided socket in a screw.",
+    "answer": "Allen key",
+    "acceptedAnswers": [
+      "Hex key",
+      "Allen wrench"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/646/734/large_thumbnail_smg00722434__0002_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8916860/allen-key-from-stephen-hawkings-office",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-adjustable-wrench",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Turn the small wheel to change the width of the jaws.",
+    "answer": "Adjustable wrench",
+    "acceptedAnswers": [
+      "Adjustable spanner",
+      "Crescent wrench"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/306/370/large_thumbnail_smg00067251.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co46019/adjustable-spanner",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-pliers",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The hinged jaws grip and bend small parts.",
+    "answer": "Pliers",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/506/832/large_thumbnail_1983_7582.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co221948/pliers-from-london-brighton-south-coast-railway",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-wood-plane",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The blade takes off a thin shaving as the flat body slides along the wood.",
+    "answer": "Wood plane",
+    "acceptedAnswers": [
+      "Hand plane",
+      "Plane"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=ACM-acmobj-200150010001-r2&max=960",
+      "credit": "Anacostia Community Museum · Smithsonian Open Access · CC0",
+      "sourceUrl": "http://n2t.net/ark:/65665/dl862cc238a-d6f6-4685-85aa-9bb2af469d96",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-gouge",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The curved blade carves a hollow channel in wood.",
+    "answer": "Gouge",
+    "acceptedAnswers": [
+      "Carving gouge"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/299/764/large_thumbnail_smg00063828.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co476696/7-8-gouge-by-i-battie-european-1950-1960",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-file",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Fine rows of teeth smooth or shape the edge of a hard material.",
+    "answer": "File",
+    "acceptedAnswers": [
+      "Hand file",
+      "Metal file"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/513/250/large_thumbnail_1983_7745.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co222111/file-from-london-brighton-south-coast-railway",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-hacksaw",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The narrow blade stretched in the frame is used to cut things like pipe.",
+    "answer": "Hacksaw",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/729/989/large_thumbnail_smg00447945.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8444195/hacksaw",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-awl",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Use the sharp point to mark where a hole should start.",
+    "answer": "Awl",
+    "acceptedAnswers": [
+      "Scratch awl"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/435/581/large_thumbnail_smg00179265.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8627347/pointed-awl-with-spring-handle",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-protractor",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The semicircular markings measure angles in degrees.",
+    "answer": "Protractor",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-MAH-64166-1&max=960",
+      "credit": "Delure, Jean-Baptiste-Nicolas · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a5-12ae-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-knitting-needles",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Stitches move between these smooth pointed tools to turn yarn into fabric.",
+    "answer": "Knitting needles",
+    "acceptedAnswers": [
+      "Knitting needle"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/5/193/large_thumbnail_2006_0071.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8010374/knitting-needles-used-by-alexander-crum-brown-to-produce-mathematical-models",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-palette-knife",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. An artist uses the thin blade to mix paint or spread it over a canvas.",
+    "answer": "Palette knife",
+    "acceptedAnswers": [
+      "Painting knife"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/207/610/large_thumbnail_cd0528_003_090515_1998_10_15_unsigned_palate_knife.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8411118/palette-knife",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-pipette",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A narrow tube moves small measured amounts of liquid.",
+    "answer": "Pipette",
+    "acceptedAnswers": [
+      "Pipet",
+      "Dropper"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pipette_gallery.jpg/1280px-Pipette_gallery.jpg",
+      "credit": "User:Squidonius , myself, and User:Beliason (assumed). · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pipette_gallery.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-graduated-cylinder",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A tall narrow container with marks measures specific volumes of liquid.",
+    "answer": "Graduated cylinder",
+    "acceptedAnswers": [
+      "Measuring cylinder"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/335/538/large_thumbnail_smg00028521.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co12401/glass-cylinder-1000-cc",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-test-tube",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The small glass tube is open at one end and rounded at the other.",
+    "answer": "Test tube",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Two_small_test_tubes_held_in_spring_clamps.jpg",
+      "credit": "Amitchell125 at English Wikipedia · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_small_test_tubes_held_in_spring_clamps.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-garden-trowel",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The pointed little shovel digs holes just big enough for seedlings.",
+    "answer": "Garden trowel",
+    "acceptedAnswers": [
+      "Trowel",
+      "Hand trowel"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/238/223/large_thumbnail_cd0166_022_050926_mom_1985_122_2_foundation_set.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8406027/commemorative-trowel",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-garden-fork",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Look near the lower left. This pronged tool lifts and loosens soil.",
+    "answer": "Garden fork",
+    "acceptedAnswers": [
+      "Digging fork",
+      "Spading fork"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/38/776/large_thumbnail_1972_0111__0002_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co19462/stainless-steel-weed-fork",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-spring-scale",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A hook lets the weight stretch a spring, which moves the reading.",
+    "answer": "Spring scale",
+    "acceptedAnswers": [
+      "Spring balance"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2017q125968&max=960",
+      "credit": "John Chatillon and Sons · National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a0-ea87-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-magnifying-glass",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Look through the curved lens to make an object appear larger.",
+    "answer": "Magnifying glass",
+    "acceptedAnswers": [
+      "Hand lens",
+      "Magnifier"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/308/218/large_thumbnail_smg00072558.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co119425/magnifying-glass",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-kendama",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Swing the tethered ball up and catch it in a cup or on the spike.",
+    "answer": "Kendama",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kendama_toy.jpg/960px-Kendama_toy.jpg",
+      "credit": "Gallaz63 · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kendama_toy.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-cup-and-ball-toy",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Swing the tethered ball into the wooden cup.",
+    "answer": "Cup-and-ball toy",
+    "acceptedAnswers": [
+      "Ball and cup",
+      "Bilboquet"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/54/982/large_thumbnail_a683011.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co148618/cup-and-ball-toy",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-kite",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Wind lifts the light frame and sail while you hang on to a long line.",
+    "answer": "Kite",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/249/789/large_thumbnail_cd0071_007_050111_a_s_8005_29_dragonfly_shaped_kite.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8419162/kite",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-jack-in-the-box",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Turn the crank until a spring makes a surprise figure jump out.",
+    "answer": "Jack-in-the-box",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Duveltje_in_doosje%2C_houten_doosje_met_klepdeksel%2C_met_man_met_hoge_hoed_op_springveer%2C_springt_tevoorschijn_als_de_deksel_ontgrendeld_wordt%2C_objectnr_30270.JPG/960px-Duveltje_in_doosje%2C_houten_doosje_met_klepdeksel%2C_met_man_met_hoge_hoed_op_springveer%2C_springt_tevoorschijn_als_de_deksel_ontgrendeld_wordt%2C_objectnr_30270.JPG",
+      "credit": "Museum Rotterdam · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duveltje_in_doosje%2C_houten_doosje_met_klepdeksel%2C_met_man_met_hoge_hoed_op_springveer%2C_springt_tevoorschijn_als_de_deksel_ontgrendeld_wordt%2C_objectnr_30270.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-marionette",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. A puppeteer above the stage controls its limbs using strings.",
+    "answer": "Marionette",
+    "acceptedAnswers": [
+      "String puppet"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/515/52/large_thumbnail_smg00219640.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8356517/spotty-dog-marionette-replica",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-pogo-stick",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Stand on the footrests and bounce up and down on the spring.",
+    "answer": "Pogo stick",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Pogo_Stick.jpg/500px-Pogo_Stick.jpg",
+      "credit": "Srd2005 · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pogo_Stick.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-marbles",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Players flick these little glass spheres across the ground.",
+    "answer": "Marbles",
+    "acceptedAnswers": [
+      "Toy marbles",
+      "Marble"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2011q41573&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a4-f9d1-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-jigsaw-puzzle",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Fit the interlocking pieces together until they form a picture.",
+    "answer": "Jigsaw puzzle",
+    "acceptedAnswers": [
+      "Jigsaw"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/14/106/large_thumbnail_pic_1984_7876.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co224313/jigsaw-puzzle",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-tangram",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Rearrange the seven flat pieces to build different silhouettes.",
+    "answer": "Tangram",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tangram_set_00.jpg/1280px-Tangram_set_00.jpg",
+      "credit": "Nevit Dilmen · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tangram_set_00.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-cribbage-board",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Small pegs move along its rows of holes to keep score.",
+    "answer": "Cribbage board",
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-DD611FDE2DC72-000001&max=960",
+      "credit": "Cooper Hewitt, Smithsonian Design Museum · Smithsonian Open Access · CC0",
+      "sourceUrl": "http://n2t.net/ark:/65665/kq48aa786f8-d4ae-434e-8b43-af03d333474c",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-backgammon-board",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Dice decide how far checkers move around the long, triangular points.",
+    "answer": "Backgammon board",
+    "acceptedAnswers": [
+      "Backgammon"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Backgammon_lg.png/1280px-Backgammon_lg.png",
+      "credit": "Ptkfgs · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Backgammon_lg.png",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-teddy-bear",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. This stuffed animal is named after an American president.",
+    "answer": "Teddy bear",
+    "acceptedAnswers": [
+      "Stuffed bear"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg/500px-Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
+      "credit": "Smithsonian Museum of Natural History · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-apple",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The crisp fruit grows in orchards and comes in red, green, and yellow varieties.",
+    "answer": "Apple",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Apple%2010/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Apple%2010/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-avocado",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The bumpy green fruit hides one large round pit.",
+    "answer": "Avocado",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Avocado%20Green%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Avocado%20Green%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-banana",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Peel one of these curved fruits by pulling back the long strips of skin.",
+    "answer": "Banana",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Banana%202/r1_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Banana%202/r1_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-blackberry",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This dark berry is actually a cluster of many tiny pieces.",
+    "answer": "Blackberry",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Blackberry%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Blackberry%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-cantaloupe",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The melon has a netted skin outside and orange flesh inside.",
+    "answer": "Cantaloupe",
+    "acceptedAnswers": [
+      "Muskmelon"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Cantaloupe%203/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Cantaloupe%203/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-cherry",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This small red stone fruit often comes with a long thin stem.",
+    "answer": "Cherry",
+    "acceptedAnswers": [
+      "Cherries"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Cherry%203/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Cherry%203/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-date",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This soft brown fruit grows in bunches on a kind of palm.",
+    "answer": "Date",
+    "acceptedAnswers": [
+      "Dates"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Dates%202/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Dates%202/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-grapefruit",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This large citrus fruit has a slightly bitter taste and can have pink flesh.",
+    "answer": "Grapefruit",
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/359c3444abd4da0d.jpg",
+      "credit": "J. Money · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/jmoneyyyyyy/6967461333",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-grape",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The small fruits grow in bunches and can be dried into raisins.",
+    "answer": "Grape",
+    "acceptedAnswers": [
+      "Grapes"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Grape%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Grape%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-kiwifruit",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. A fuzzy brown skin covers bright green flesh and tiny black seeds.",
+    "answer": "Kiwifruit",
+    "acceptedAnswers": [
+      "Kiwi"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Kiwi%203/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Kiwi%203/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-nectarine",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This relative of the peach has smooth skin.",
+    "answer": "Nectarine",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Nectarine%20Flat%202/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Nectarine%20Flat%202/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-orange",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This round citrus is often squeezed to make breakfast juice.",
+    "answer": "Orange",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Orange%202/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Orange%202/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-papaya",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Cut the orange-fleshed tropical fruit open to see a cavity filled with dark seeds.",
+    "answer": "Papaya",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Papaya%202/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Papaya%202/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-pear",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The fruit is usually wide at the bottom and narrow near the stem.",
+    "answer": "Pear",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Pear%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Pear%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-pineapple",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Tough patterned skin surrounds the yellow fruit under the spiky green crown.",
+    "answer": "Pineapple",
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/c74f7e84ee000c3d.jpg",
+      "credit": "Yortw · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/yortw/5630904922",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-plum",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This smooth-skinned stone fruit can be dried into a prune.",
+    "answer": "Plum",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Plum%204/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Plum%204/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-raspberry",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This red berry leaves a hollow center when pulled off the plant.",
+    "answer": "Raspberry",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Raspberry%202/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Raspberry%202/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-strawberry",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The little seed-like dots are visible on the outside of this red fruit.",
+    "answer": "Strawberry",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Strawberry%202/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Strawberry%202/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-watermelon",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. A green rind wraps around the wet, often bright red flesh.",
+    "answer": "Watermelon",
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/a2e15f6c7a2edc83.jpg",
+      "credit": "Purple Slog · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/purpleslog/3008648157",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-cabbage",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The tightly packed leaves form a round head.",
+    "answer": "Cabbage",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/cabbage_white_1/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/cabbage_white_1/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-carrot",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The root is usually orange, though it also grows in purple, white, and other colors.",
+    "answer": "Carrot",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Carrot%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Carrot%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-cucumber",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. A fresh example has a crisp watery center and can be pickled whole.",
+    "answer": "Cucumber",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Cucumber%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Cucumber%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-eggplant",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This cooking fruit often has a smooth, shiny purple skin.",
+    "answer": "Eggplant",
+    "acceptedAnswers": [
+      "Aubergine"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/eggplant_long_1/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/eggplant_long_1/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-ginger",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The knobby rootlike stem is grated to add heat and aroma to food.",
+    "answer": "Ginger",
+    "acceptedAnswers": [
+      "Ginger root"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Ginger%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Ginger%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-onion",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. Cutting into its stacked layers can make your eyes water.",
+    "answer": "Onion",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Onion%202/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Onion%202/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-pumpkin",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The hard orange squash is often hollowed out for a Halloween lantern.",
+    "answer": "Pumpkin",
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/1eb23c0cbf0c2ca3.jpg",
+      "credit": "Alexander · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/10326418@N06/1964576196",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-radish",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. The small crunchy root often has red skin and a peppery white center.",
+    "answer": "Radish",
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/c7ef4404b900ddff.jpg",
+      "credit": "Jeff Miccolis · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/jsmiccolis/14186981839",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-tomato",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This juicy fruit is sliced for sandwiches and cooked into many red pasta sauces.",
+    "answer": "Tomato",
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Tomato%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Tomato%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-zucchini",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. This long summer squash usually has smooth green skin and mild flesh.",
+    "answer": "Zucchini",
+    "acceptedAnswers": [
+      "Courgette"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Zucchini%20Green%201/r1_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Zucchini%20Green%201/r1_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-food-almonds",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this food or ingredient. These narrow brown seeds can be ground into flour or made into marzipan.",
+    "answer": "Almonds",
+    "acceptedAnswers": [
+      "Almond"
+    ],
+    "clueImage": {
+      "url": "https://raw.githubusercontent.com/fruits-360/fruits-360-original-size/main/Training/Almonds%201/r0_0.jpg",
+      "sourceUrl": "https://github.com/fruits-360/fruits-360-original-size/blob/main/Training/Almonds%201/r0_0.jpg",
+      "credit": "Mihai Oltean and Horea Mureșan · Fruits-360 · CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the food or ingredient described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-flashlight",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A portable battery powers its beam when you press a switch.",
+    "answer": "Flashlight",
+    "acceptedAnswers": [
+      "Torch"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/448/130/large_thumbnail_smg00208350.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co42356/flashlight-with-hand-drive-generator",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-scissors",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Pushing the two handles together makes the crossing blades cut.",
+    "answer": "Scissors",
+    "acceptedAnswers": [
+      "Pair of scissors"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/298/44/large_thumbnail_smg00068863.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co431126/scissors",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-stapler",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. It bends a small piece of metal through a stack of pages to fasten them.",
+    "answer": "Stapler",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/244/612/large_thumbnail_cd0124_017_050721_t_1995_1_247_stapler.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8408934/crown-long-arm-stapler",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-hole-punch",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A lever presses cutters through paper to make holes for a binder.",
+    "answer": "Hole punch",
+    "acceptedAnswers": [
+      "Paper punch"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/244/615/large_thumbnail_cd0124_020_050721_t_1995_1_251_hole_punch.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8408937/hole-punch",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-pencil-sharpener",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A little blade pares away wood to expose a new writing point.",
+    "answer": "Pencil sharpener",
+    "acceptedAnswers": [
+      "Sharpener"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/244/456/large_thumbnail_cd0125_007_050721_t_1995_1_264_pencil_sharpener.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8408946/pencil-sharpener",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-calculator",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Press number keys to add, subtract, multiply, or divide.",
+    "answer": "Calculator",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/643/791/large_thumbnail_smg00249838__0001_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8406260/elsimate-compet-el-8100-calculator",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-television",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. It receives a signal and uses its screen to show a moving picture.",
+    "answer": "Television",
+    "acceptedAnswers": [
+      "TV",
+      "TV set"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/233/665/large_thumbnail_cd0224_009_060714_hb0107_ferguson_portable_tv.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8415295/television",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-loudspeaker",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. The moving cone pushes air to turn an electrical signal into sound.",
+    "answer": "Loudspeaker",
+    "acceptedAnswers": [
+      "Speaker"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/247/424/large_thumbnail_cd0094_013_050321_eg_7000_876_british_thompson_loudspeaker.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8420614/loudspeaker",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-remote-control",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Press its buttons to control an appliance from across the room.",
+    "answer": "Remote control",
+    "acceptedAnswers": [
+      "Remote",
+      "TV remote"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/240/68/large_thumbnail_cd0157_084_050906_cg_2005_101_2_laserdisc_remote_control.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8413544/remote-control-for-pioneer-laserdisc-player-made-in-peoples-republic-of-china",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-tripod",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Three adjustable legs hold a camera steady without anyone carrying it.",
+    "answer": "Tripod",
+    "acceptedAnswers": [
+      "Camera tripod"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/725/620/large_thumbnail_smg00448035.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8209594/tripod",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-webcam",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. This small camera usually sends live video to a computer.",
+    "answer": "Webcam",
+    "acceptedAnswers": [
+      "Web camera"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/645/870/large_thumbnail_smg00721950__0003_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8805064/webcam",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-tech-computer-keyboard",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this piece of technology. Type letters or commands using the rows of keys on a computer.",
+    "answer": "Computer keyboard",
+    "acceptedAnswers": [
+      "Keyboard"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/72/17/large_thumbnail_2015_0036__0003_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8063591/fds-computer-keyboard-and-mains-adapter",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the piece of technology described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-accordion",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The player squeezes and stretches the bellows while pressing keys or buttons.",
+    "answer": "Accordion",
+    "acceptedAnswers": [
+      "Squeezebox"
+    ],
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/eb643f27a94fa744.jpg",
+      "credit": "Peter Shanks · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/botheredbybees/20449111960",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-trumpet",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The player buzzes their lips and uses three valves to change notes.",
+    "answer": "Trumpet",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/211/461/large_thumbnail_cd0429_011_081014_2008_58_highhams_trumpet_with_case.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8414491/silver-plated-narrow-bar-trumpet-in-original-case",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-saxophone",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Although its body is usually brass, it makes sound using a vibrating reed.",
+    "answer": "Saxophone",
+    "acceptedAnswers": [
+      "Sax"
+    ],
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/c929dbfa9cb5aa18.jpg",
+      "credit": "SIGMA PROJECT · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/sigmaprojectquartet/5595935082",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-violin",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. A player usually holds it under the chin and draws a bow across four strings.",
+    "answer": "Violin",
+    "acceptedAnswers": [
+      "Fiddle"
+    ],
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/5b067552763637ea.jpg",
+      "credit": "__U___ · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/__u___/6753041995",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-harp",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. The player plucks strings stretched across a tall triangular frame.",
+    "answer": "Harp",
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/c64b00fe1e936236.jpg",
+      "credit": "Osteria Del Curaro · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/curaromuseum/3725790537/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-heritage-banjo",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Name this object. Its strings stretch over a round body with a tight membrane.",
+    "answer": "Banjo",
+    "clueImage": {
+      "url": "https://open-images-dataset.s3.amazonaws.com/validation/640ed6e05939293e.jpg",
+      "credit": "Lardy Fatboy · Open Images",
+      "sourceUrl": "https://www.flickr.com/photos/125063549@N08/16419870046",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the object described in the question."
+    }
+  }
+]

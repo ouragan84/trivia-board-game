@@ -1,17 +1,16 @@
 import { NextRequest, NextResponse } from "next/server";
 import { isPlayerPawn } from "@/lib/player-pawns";
+import { shopItemKinds } from "@/lib/board-items";
 import {
-  difficulties,
   normalizeCode,
   playerColors,
   themes,
-  type Difficulty,
   type RoomSettings,
   type Theme,
 } from "@/lib/game-options";
 import {
-  addSeat, advanceTurn, assignModerator, awardShout, chooseQuestion, chooseRoad, createRoom, findSeat, getRoom,
-  isTvHost, reclaimSeat, revealShout, rollBoardPreview, rollForTrivia, skipOfflineTurn, startTrivia, submitGuess, visitShop,
+  addSeat, adjustRoll, advanceTurn, assignModerator, awardParts, awardShout, bidAtAuction, chooseQuestion, chooseRoad, claimAuctionItem, claimDuelPrize, createRoom, findSeat, getRoom,
+  isTvHost, reclaimSeat, revealShout, rollBoardPreview, rollForTrivia, skipAuctionPrice, skipOfflineTurn, startTrivia, submitGuess, swapPlaces, useBoardItem, visitShop,
 } from "@/lib/rooms";
 
 export const runtime = "nodejs";
@@ -22,18 +21,16 @@ function error(message: string, status: number) {
 }
 
 function readSettings(value: unknown): RoomSettings | null {
-  if (!value || typeof value !== "object" || !("difficulty" in value) || !("themes" in value)) {
+  if (!value || typeof value !== "object" || !("themes" in value)) {
     return null;
   }
-  const difficulty = difficulties.find((option) => option === value.difficulty);
-  if (!difficulty || !Array.isArray(value.themes)) return null;
+  if (!Array.isArray(value.themes)) return null;
   const selection = value.themes;
   const enabled = themes.map(({ id }) => id).filter((id) => selection.includes(id));
   if (!enabled.length || enabled.length !== selection.length) return null;
   const goal = "trophyGoal" in value ? value.trophyGoal : undefined;
   if (goal !== undefined && (typeof goal !== "number" || !Number.isSafeInteger(goal) || goal < 1)) return null;
   return {
-    difficulty: difficulty as Difficulty,
     themes: enabled as Theme[],
     trophyGoal: goal,
     ...("questionSet" in value && value.questionSet === "media" ? { questionSet: "media" as const } : {}),
@@ -72,7 +69,7 @@ export async function POST(request: NextRequest) {
   }
   if (action === "create") {
     const settings = readSettings("settings" in body ? body.settings : null);
-    if (!settings) return error("Choose a difficulty and at least one theme.", 400);
+    if (!settings) return error("Choose at least one theme.", 400);
     return NextResponse.json(createRoom(settings), { status: 201 });
   }
 
@@ -105,7 +102,7 @@ export async function POST(request: NextRequest) {
       room.view.previewStarted = true;
     } else {
       const settings = "settings" in body ? readSettings(body.settings) : room.view.settings;
-      if (!settings) return error("Choose a difficulty, themes, and a positive trophy goal.", 400);
+      if (!settings) return error("Choose themes and a positive trophy goal.", 400);
       if (!startTrivia(room)) return error("Wait for a player to join before starting.", 409);
       room.view.settings = settings;
     }
@@ -128,9 +125,48 @@ export async function POST(request: NextRequest) {
     if (!("exit" in body) || typeof body.exit !== "number" || !chooseRoad(room, player, body.exit)) {
       return error("That road choice is unavailable.", 409);
     }
+  } else if (action === "swap") {
+    const target = "target" in body ? body.target : undefined;
+    if ((target !== null && typeof target !== "string") || !swapPlaces(room, player, target)) {
+      return error("That swap is unavailable.", 409);
+    }
+  } else if (action === "roll-option") {
+    const option = "option" in body ? body.option : null;
+    if ((option !== "move" && option !== "boots" && option !== "reroll-first" && option !== "reroll-second")
+        || !adjustRoll(room, player, option)) {
+      return error("That roll option is unavailable.", 409);
+    }
   } else if (action === "shop") {
-    if (!("buy" in body) || typeof body.buy !== "boolean" || !visitShop(room, player, body.buy)) {
+    const choice = "choice" in body ? body.choice : "buy" in body && typeof body.buy === "boolean"
+      ? (body.buy ? "trophy" : "skip") : null;
+    const selection = choice === "skip" || choice === "trophy" ? choice : shopItemKinds.find((item) => item === choice);
+    const discard = "discard" in body && typeof body.discard === "number" ? body.discard : undefined;
+    if (!selection || !visitShop(room, player, selection, discard)) {
       return error("That shop action is unavailable.", 409);
+    }
+  } else if (action === "use-board-item") {
+    const item = "item" in body ? body.item : undefined;
+    const target = "target" in body && typeof body.target === "string" ? body.target : undefined;
+    if ((item !== "snare-kit" && item !== "switcheroo") || !useBoardItem(room, player, item, target)) {
+      return error("That item cannot be used here.", 409);
+    }
+  } else if (action === "auction-bid" || action === "auction-skip") {
+    const lot = "lot" in body ? body.lot : undefined;
+    const price = "price" in body ? body.price : undefined;
+    if (typeof lot !== "number" || typeof price !== "number" ||
+        !(action === "auction-bid" ? bidAtAuction(room, player, lot, price) : skipAuctionPrice(room, player, lot, price))) {
+      return error("That bid is no longer available. Check the new price.", 409);
+    }
+  } else if (action === "auction-claim") {
+    const lot = "lot" in body ? body.lot : undefined;
+    const discard = "discard" in body ? body.discard : undefined;
+    if (typeof lot !== "number" || (discard !== null && typeof discard !== "number") || !claimAuctionItem(room, player, lot, discard)) {
+      return error("That auction choice is unavailable.", 409);
+    }
+  } else if (action === "duel-prize") {
+    const discard = "discard" in body ? body.discard : undefined;
+    if ((discard !== null && typeof discard !== "number") || !claimDuelPrize(room, player, discard)) {
+      return error("That prize choice is unavailable.", 409);
     }
   } else if (action === "reveal") {
     const skip = "skip" in body && body.skip === true;
@@ -138,6 +174,14 @@ export async function POST(request: NextRequest) {
   } else if (action === "award") {
     const ids = "ids" in body ? body.ids : undefined;
     if (!Array.isArray(ids) || !ids.every((id) => typeof id === "string") || !awardShout(room, player, ids)) {
+      return error("These coin awards are unavailable.", 409);
+    }
+  } else if (action === "award-parts") {
+    const parts = "parts" in body ? body.parts : undefined;
+    if (!Array.isArray(parts) || parts.length !== 2) return error("Choose a winner for each part.", 400);
+    const [first, second] = parts;
+    if ((first !== null && typeof first !== "string") || (second !== null && typeof second !== "string")
+        || !awardParts(room, player, [first, second])) {
       return error("These coin awards are unavailable.", 409);
     }
   } else if (action === "answer") {

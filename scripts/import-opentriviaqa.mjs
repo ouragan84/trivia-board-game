@@ -21,6 +21,7 @@ function compact(value) {
 }
 
 const excluded = /\b(all (?:of )?the above|none (?:of )?the above|all of these|none of these|both [ab]|following (?:statements|is|are)|which of these|lyrics?|currently|most recent|as of (?:now|today)|this year|last year|politically correct|rape|rapist|porn|sexual|genocide|slur|retarded)\b/i;
+const weakPrompt = /\b(?:which statement|rumou?red to have|favou?rite part of (?:his|her|their) own body|favou?rite song to play live|favou?rite sport of singer)\b/i;
 const skipWords = new Set("a an the this these that of in is are was were it on for at to how by with which when what who did does has name from".split(" "));
 function terms(prompt) {
   const significant = normalized(prompt).split(" ").filter((word) => !skipWords.has(word));
@@ -61,9 +62,12 @@ for (const [theme, categories] of Object.entries(catalog)) {
       const answer = lines.find((line) => line.startsWith("^ "))?.slice(2).trim();
       const choices = lines.filter((line) => /^[A-D] /.test(line)).map((line) => line.slice(2).trim());
       if (!answer || !prompt || !prompt.endsWith("?") || prompt.length < 22 || prompt.length > 185
-          || /^true or false/i.test(prompt) || excluded.test([prompt, answer, ...choices].join(" "))
+          || /^true or false/i.test(prompt) || weakPrompt.test(prompt)
+          || choices.some((choice) => /^none of the these\.?$/i.test(choice))
+          || excluded.test([prompt, answer, ...choices].join(" "))
           || /[<>�]/.test([prompt, answer, ...choices].join(" "))
-          || choices.length !== 4 || choices.some((choice) => !choice.length || choice.length > 76)
+          || choices.length !== 4 || choices.some((choice) =>
+            !choice.length || choice.length > 55 || choice.split(/\s+/).length > 9)
           || new Set(choices.map(compact)).size !== 4 || !choices.some((choice) => compact(choice) === compact(answer))) continue;
       const hash = createHash("sha256").update(`${compact(prompt)}|${compact(answer)}`).digest("hex").slice(0, 16);
       candidates.push({
