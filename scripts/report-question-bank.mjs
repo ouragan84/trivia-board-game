@@ -40,6 +40,7 @@ try {
     { name: roundRules["picture-this"].name, type: "picture-this" },
     { name: roundRules["name-that-tune"].name, type: "name-that-tune" },
     { name: roundRules["closest-to"].name, type: "closest-to" },
+    { name: roundRules["fill-blank"].name, type: "fill-blank" },
   ].map(({ name, type, includes = () => true }) => ({
     name, type, cards: questionPool(type, defaultSettings, new Set()).filter(includes),
   }));
@@ -71,7 +72,7 @@ try {
   const pickCards = formats.find(({ type }) => type === "quick-picks").cards;
   const tuneCards = formats.find(({ type }) => type === "name-that-tune").cards;
   const estimateCards = formats.find(({ type }) => type === "closest-to").cards;
-  const fillCards = questionPool("fill-blank", defaultSettings, new Set());
+  const fillCards = formats.find(({ type }) => type === "fill-blank").cards;
   const releaseYearCards = estimateCards.filter(({ id }) => id.startsWith("estimate-song-year-"));
   const withClueAudio = (cards) => idsOf(cards.filter(({ clueAudio }) => !!clueAudio?.url)).size;
   const withRevealArt = (cards) => idsOf(cards.filter(({ image }) => !!image?.url)).size;
@@ -108,7 +109,7 @@ try {
     ["New science pictures", countPrefix(pictureCards, "curated-picture-science-"), "NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts."],
     ["New history pictures", countPrefix(pictureCards, "curated-picture-history-"), "NASA and Wikimedia Commons archive photos, portraits, and artifacts."],
     ["Name That Tune", idsOf(tuneCards).size, "Recognizable song excerpts with two-part credits for the song and artist, and album artwork on the reveal where available."],
-    ["Fill in the Blank draft", idsOf(fillCards).size, "Hand-authored short-answer statements across all seven themes, pending the scoring and round timing rules."],
+    ["Fill in the Blank", idsOf(fillCards).size, "Short-answer statements across all seven themes. Includes selected Open Trivia Database adaptations and original clues with card-level sources."],
     ["Local Name That Tune clips", localTuneIds.size, "A private pack built from supplied audio files. Only available clips enter the draw."],
     ["Song release year", idsOf(releaseYearCards).size, "Closest To questions on the first release year of the credited recording. Each answer links to its release source."],
     ["Popular music Quick Picks", countPrefix(pickCards, "popular-music-"), "Curated artists and tracks with chart-matched watch pages and distractors from the catalog."],

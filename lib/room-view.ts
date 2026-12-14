@@ -82,7 +82,8 @@ export type TriviaTurn =
   | (PublicClue & { stage: "shout"; endsAt: number })
   | (PublicClue & { stage: "picks"; choices: string[]; submitted: string[]; endsAt: number })
   | (PublicClue & { stage: "estimate"; unit: string; submitted: string[]; endsAt: number })
-  | { stage: "award"; prompt: string; key: AnswerKey }
+  | (PublicClue & { stage: "fill-blank"; submitted: string[]; endsAt: number })
+  | { stage: "award"; prompt: string; key: AnswerKey; guesses?: GuessResult[] }
   | { stage: "reveal"; prompt: string; key: AnswerKey; coinChanges: CoinChange[]; awards: RoundAward[]; guesses?: GuessResult[] }
   | { stage: "finished" };
 

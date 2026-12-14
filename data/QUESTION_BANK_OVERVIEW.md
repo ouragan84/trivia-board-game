@@ -1,19 +1,19 @@
 # Question bank overview
 
-**7,491 unique playable cards** across 7 themes. The bundled question files contain 7,261 unique IDs. 245 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
+**7,561 unique playable cards** across 7 themes. The bundled question files contain 7,261 unique IDs. 175 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
 
 ## Playable questions by theme and format
 
-| Theme | Shout Out | Quick Picks | Picture This | Name That Tune | Closest To | Unique cards |
-| --- | --- | --- | --- | --- | --- | --- |
-| Film & TV | 809 | 644 | 402 | 0 | 14 | 1,811 |
-| Video games | 262 | 422 | 164 | 0 | 16 | 818 |
-| Geography | 100 | 651 | 359 | 0 | 14 | 1,065 |
-| History | 102 | 642 | 87 | 0 | 14 | 784 |
-| Science & nature | 103 | 643 | 135 | 0 | 23 | 847 |
-| Arts & culture | 161 | 654 | 334 | 0 | 15 | 1,098 |
-| Music | 221 | 310 | 0 | 499 | 38 | 1,068 |
-| **All themes** | 1,758 | 3,966 | 1,481 | 499 | 134 | 7,491 |
+| Theme | Shout Out | Quick Picks | Picture This | Name That Tune | Closest To | Fill in the Blank | Unique cards |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Film & TV | 809 | 644 | 402 | 0 | 14 | 15 | 1,821 |
+| Video games | 262 | 422 | 164 | 0 | 16 | 13 | 828 |
+| Geography | 100 | 651 | 359 | 0 | 14 | 13 | 1,075 |
+| History | 102 | 642 | 87 | 0 | 14 | 13 | 794 |
+| Science & nature | 103 | 643 | 135 | 0 | 23 | 13 | 857 |
+| Arts & culture | 161 | 654 | 334 | 0 | 15 | 12 | 1,108 |
+| Music | 221 | 310 | 0 | 499 | 38 | 10 | 1,078 |
+| **All themes** | 1,758 | 3,966 | 1,481 | 499 | 134 | 89 | 7,561 |
 
 Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.
 
@@ -35,7 +35,7 @@ Picture This includes still images and clips. Name That Tune counts 475 Deezer l
 | New science pictures | 29 | NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts. |
 | New history pictures | 28 | NASA and Wikimedia Commons archive photos, portraits, and artifacts. |
 | Name That Tune | 499 | Recognizable song excerpts with two-part credits for the song and artist, and album artwork on the reveal where available. |
-| Fill in the Blank draft | 70 | Hand-authored short-answer statements across all seven themes, pending the scoring and round timing rules. |
+| Fill in the Blank | 89 | Short-answer statements across all seven themes. Includes selected Open Trivia Database adaptations and original clues with card-level sources. |
 | Local Name That Tune clips | 0 | A private pack built from supplied audio files. Only available clips enter the draw. |
 | Song release year | 22 | Closest To questions on the first release year of the credited recording. Each answer links to its release source. |
 | Popular music Quick Picks | 310 | Curated artists and tracks with chart-matched watch pages and distractors from the catalog. |
@@ -57,6 +57,7 @@ Verified title-answer coverage combines Picture This with the new title-answer S
 | Picture This | 0 | 0 |
 | Name That Tune | 499 | 17 |
 | Closest To | 22 | 17 |
+| Fill in the Blank | 0 | 0 |
 | Song release year (Closest To) | 22 | 17 |
 
 These counts reflect media attached to playable card data. Reveal art is an image stored separately from the clue.
@@ -98,13 +99,13 @@ Object photos come from open collection and image datasets. The spoken questions
 
 | Theme | Easy | Medium | Hard |
 | --- | --- | --- | --- |
-| Film & TV | 849 | 936 | 35 |
-| Video games | 257 | 512 | 60 |
-| Geography | 127 | 863 | 86 |
-| History | 54 | 695 | 50 |
-| Science & nature | 90 | 715 | 48 |
-| Arts & culture | 223 | 790 | 97 |
-| Music | 354 | 711 | 3 |
+| Film & TV | 859 | 936 | 35 |
+| Video games | 267 | 512 | 60 |
+| Geography | 137 | 863 | 86 |
+| History | 64 | 695 | 50 |
+| Science & nature | 100 | 715 | 48 |
+| Arts & culture | 233 | 790 | 97 |
+| Music | 364 | 711 | 3 |
 
 Difficulty labels are retained for editorial review. The game draws across the whole bank. OpenTriviaQA has no source difficulty ratings, so the importer labels those cards Medium.
 
@@ -241,6 +242,22 @@ Difficulty labels are retained for editorial review. The game draws across the w
   "unit": "year",
   "explanation": "The lunar module landed on July 20.",
   "sourceUrl": "https://www.nasa.gov/mission/apollo-11/"
+}
+```
+
+### Fill in the Blank
+
+```json
+{
+  "id": "fill-blank-film-oz",
+  "theme": "film",
+  "difficulty": "easy",
+  "prompt": "Dorothy follows the yellow brick road to the _____ City.",
+  "answer": "Emerald",
+  "acceptedAnswers": [
+    "Emerald City"
+  ],
+  "sourceUrl": "https://www.themoviedb.org/movie/630-the-wizard-of-oz"
 }
 ```
 
@@ -503,7 +520,7 @@ Difficulty labels are retained for editorial review. The game draws across the w
 | File | Rows on disk |
 | --- | --- |
 | [estimate-questions.json](estimate-questions.json) | 134 |
-| [fill-blank-questions.json](fill-blank-questions.json) | 70 |
+| [fill-blank-questions.json](fill-blank-questions.json) | 89 |
 | [filmmaker-questions.json](filmmaker-questions.json) | 84 |
 | [map-questions.json](map-questions.json) | 175 |
 | [media-questions.json](media-questions.json) | 987 |

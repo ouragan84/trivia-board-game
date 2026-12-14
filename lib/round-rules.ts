@@ -4,6 +4,7 @@ export const roundRules = {
   "name-that-tune": { name: "Name That Tune", instruction: "Listen, then shout your guess.", durationMs: 30_000 },
   "quick-picks": { name: "Quick Picks", instruction: "Pick one answer on your phone.", durationMs: 20_000 },
   "closest-to": { name: "Closest To", instruction: "Enter your best guess on your phone.", durationMs: 20_000 },
+  "fill-blank": { name: "Fill in the Blank", instruction: "Type the missing word or phrase on your phone.", durationMs: 30_000 },
 } as const;
 
 export type RoundType = keyof typeof roundRules;
@@ -25,4 +26,21 @@ export type PartCredit = { playerId: string; parts: 1 | 2 };
 
 export function splitCoins(parts: 1 | 2, total: number) {
   return total > 2 ? parts : parts + 1;
+}
+
+export function pickCoins(correctCount: number) {
+  return correctCount === 1 ? 3 : correctCount > 1 ? 2 : 0;
+}
+
+export function matchesBlankAnswer(value: string, answers: readonly string[]) {
+  const words = (text: string) => text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
+    .match(/[\p{L}\p{N}]+/gu) ?? [];
+  const input = words(value);
+  return answers.some((answer) => {
+    const expected = words(answer);
+    if (expected.length === 0) return false;
+    return input.join("") === expected.join("") ||
+      (expected.join("").length >= 3 && input.some((_, start) =>
+        expected.every((word, offset) => input[start + offset] === word)));
+  });
 }

@@ -211,7 +211,7 @@ export async function POST(request: NextRequest) {
       return error("These coin awards are unavailable.", 409);
     }
   } else if (action === "answer") {
-    if (!("value" in body) || typeof body.value !== "number" || !submitGuess(room, player, body.value)) {
+    if (!("value" in body) || (typeof body.value !== "number" && typeof body.value !== "string") || !submitGuess(room, player, body.value)) {
       return error("That answer can’t be submitted.", 409);
     }
   } else if (action === "skip-offline") {

@@ -215,7 +215,7 @@ The [question bank overview](data/QUESTION_BANK_OVERVIEW.md) shows current playa
 
 Name That Tune plays a blind audio excerpt and asks for the song and artist. The moderator uses the same tap-to-credit buttons as other two-part clues. Quick Picks and Closest To use an original countdown cue.
 
-Fill in the Blank has a draft deck of short phone answers. Match without regard to capitalization or spacing and use card-specific keywords and answer variants. Round timing and scoring are pending.
+Fill in the Blank gives everyone 30 seconds to type and lock a short answer. After time expires, the moderator sees the submissions and taps the ones to count. Likely matches ignore capitalization and spacing and highlight card-specific keywords and variants. Use Quick Picks payouts for the answers the moderator accepts.
 
 ### Themes and formats
 

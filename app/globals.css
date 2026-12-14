@@ -738,6 +738,9 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .award-options .secondary-button { justify-content: start; overflow-wrap: anywhere; }
 .award-options i { flex: none; width: 9px; height: 9px; border-radius: 50%; }
 .award-options strong { margin-left: auto; color: var(--mint); }
+.written-awards { grid-template-columns: 1fr; }
+.written-awards small { display: block; margin-top: 2px; color: var(--muted); font-size: .9em; }
+.written-awards .answer-match { color: var(--mint); }
 .estimate-input { display: grid; gap: 10px; }
 .estimate-input label { display: grid; gap: 5px; color: var(--muted); font-weight: 700; font-size: 13px; }
 .estimate-input input {

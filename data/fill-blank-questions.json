@@ -709,5 +709,180 @@
       "Elvis Presley"
     ],
     "sourceUrl": "https://www.britannica.com/biography/Elvis-Presley"
+  },
+  {
+    "id": "otdb-47da331ac1cbfdcb",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "The dog in Marley & Me is a _____.",
+    "answer": "Labrador Retriever",
+    "acceptedAnswers": [
+      "Labrador",
+      "Lab"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-cba31164234dcc9d",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Mark Hamill voiced Batman’s grinning villain, the _____.",
+    "answer": "The Joker",
+    "acceptedAnswers": [
+      "Joker"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-c3b9e9cf3bc2f3d2",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Ethan Hunt is played by _____ in the Mission: Impossible films.",
+    "answer": "Tom Cruise",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-4ae790fc6a16aeec",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In Gremlins, the rule is to never feed a Mogwai after _____.",
+    "answer": "Midnight",
+    "acceptedAnswers": [
+      "12 am"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-62fd303a28ea4425",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Po in the English-language Kung Fu Panda films is voiced by _____.",
+    "answer": "Jack Black",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-f79127a9dcf2a0ce",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In the original Q*bert arcade game, Q*bert is mostly _____ in color.",
+    "answer": "Orange",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-d92e3766e2b81a4e",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In the original Animal Crossing, the shopkeeper who runs Nook’s Cranny is _____.",
+    "answer": "Tom Nook",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-ceadb919a3aec8a6",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "The hero of Half-Life 2 is a physicist named _____.",
+    "answer": "Gordon Freeman",
+    "acceptedAnswers": [
+      "Freeman"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-5f04c64ac2c05618",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Denmark’s capital is _____.",
+    "answer": "Copenhagen",
+    "acceptedAnswers": [
+      "København"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-8003820229d41520",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "The Andes stretch along the western side of _____.",
+    "answer": "South America",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-f8346fd11b2f2788",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Spain and Portugal share the _____ Peninsula.",
+    "answer": "Iberian",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-f180b3a18d6c6059",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "On its first voyage, Titanic was sailing from Southampton to _____.",
+    "answer": "New York City",
+    "acceptedAnswers": [
+      "New York",
+      "NYC"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-0e1b7eedcfdb37b7",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "The Carthaginian general who crossed the Alps with war elephants was _____.",
+    "answer": "Hannibal",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-b127354bb3baa9c2",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "After gaining independence, Kenya chose _____ as its first president.",
+    "answer": "Jomo Kenyatta",
+    "acceptedAnswers": [
+      "Kenyatta"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-d07b8e4e8e025de4",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "The hottest planet in our Solar System is _____.",
+    "answer": "Venus",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-5fc28b07f61fd4ac",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Schrödinger’s thought experiment describes a _____ in a box.",
+    "answer": "Cat",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-9b85af4eb5667dab",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "The most abundant chemical element in the universe is _____.",
+    "answer": "Hydrogen",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-552c717367a7a6de",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "The Japanese art of folding paper into figures is called _____.",
+    "answer": "Origami",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-345dde775103b61d",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "The Creation of Adam on the Sistine Chapel ceiling is a fresco by _____.",
+    "answer": "Michelangelo",
+    "sourceUrl": "https://opentdb.com/"
   }
 ]

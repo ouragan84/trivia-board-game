@@ -86,7 +86,7 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
   const boardCueKey = room.boardEvents.map(({ kind, playerId }) => `${kind}:${playerId}`).join(",");
   const lastBoardCueKey = useRef("");
   const lastSpike = useRef(spikeCue);
-  const thinking = stage === "picks" || stage === "estimate";
+  const thinking = stage === "picks" || stage === "estimate" || stage === "fill-blank";
   const shouldPlayMusic = playing && musicOn && !hasAudioClue && !thinking;
 
   useEffect(() => {

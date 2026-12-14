@@ -1,6 +1,11 @@
 export type Language = "en" | "fr";
 
 const french: Record<string, string> = {
+  "Fill in the Blank": "Complétez la phrase",
+  "Type the missing word or phrase on your phone.": "Saisissez les mots manquants sur votre téléphone.",
+  "Missing word or phrase": "Mots manquants",
+  "Likely match": "Réponse probable",
+  "No answers submitted": "Aucune réponse envoyée",
   "Surprise auction!": "Enchère surprise !",
   "Opening bid · {0}": "Mise de départ · {0}",
   "Tap for one part, again for both, again to clear.": "Touchez une fois pour une réponse, deux fois pour les deux, puis une troisième fois pour effacer.",

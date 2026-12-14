@@ -8,9 +8,9 @@ import { ItemMiniature } from "./item-miniature";
 import { PawnMiniature } from "./pawn-miniature";
 import { themes, trophyGoal } from "@/lib/game-options";
 import type { AnswerPart } from "@/lib/question-bank";
-import { roundRules, shoutCoins, splitCoins, type PartCredit } from "@/lib/round-rules";
+import { matchesBlankAnswer, pickCoins, roundRules, shoutCoins, splitCoins, type PartCredit } from "@/lib/round-rules";
 import { useRoom, useSeat, roomAction } from "@/lib/room-client";
-import { canSkipTurn, type PlayerView, type Seat } from "@/lib/room-view";
+import { canSkipTurn, type GuessResult, type PlayerView, type Seat } from "@/lib/room-view";
 import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
 import { Brand } from "./brand";
 import { QuestionTimer } from "./question-timer";
@@ -253,7 +253,14 @@ export function PhoneController({
         ? <AwardAnswerParts parts={turn.key.answerParts} players={room.players} busy={busy} frenchLine={frenchLine}
           onSubmit={(credits) => perform("award-parts", { credits })} />
         : <AwardCoins answer={turn.key.answer} variants={turn.key.acceptedAnswers} players={room.players} frenchLine={frenchLine}
-          busy={busy} onSubmit={(ids) => perform("award", { ids })} />;
+          guesses={turn.guesses} busy={busy} onSubmit={(ids) => perform("award", { ids })} />;
+    }
+    if (turn.stage === "fill-blank") {
+      if (turn.submitted.includes(player.id)) return <><h1>{t("Locked in ✓")}</h1>{timer}<p className="muted">{t("Look up at the TV")}</p></>;
+      return <><h1>{t("Fill in the Blank")}</h1>{timer}
+        <p className="phone-question"><span lang="en">{turn.prompt}</span>{frenchLine(turn.prompt)}</p>
+        <BlankInput key={turn.endsAt} busy={busy} onSubmit={(value) => perform("answer", { value })} />
+      </>;
     }
     if (turn.stage === "picks" || turn.stage === "estimate") {
       if (turn.submitted.includes(player.id)) return <><h1>{t("Locked in ✓")}</h1>{room.duel && timer}<p className="muted">{t("Look up at the TV")}</p></>;
@@ -490,27 +497,47 @@ function EstimateInput({ unit, frenchUnit, busy, onSubmit }: { unit: string; fre
   );
 }
 
-function AwardCoins({ answer, variants, players, busy, onSubmit, frenchLine }: {
+function BlankInput({ busy, onSubmit }: { busy: boolean; onSubmit: (value: string) => void }) {
+  const [value, setValue] = useState("");
+  const valid = /[\p{L}\p{N}]/u.test(value);
+  const t = useCopy();
+  return <form className="estimate-input" onSubmit={(event) => {
+    event.preventDefault();
+    if (valid && !busy) onSubmit(value.trim());
+  }}>
+    <label>{t("Missing word or phrase")}<input value={value} onChange={(event) => setValue(event.target.value)}
+      maxLength={60} autoCapitalize="none" autoComplete="off" spellCheck={false} /></label>
+    <button className="primary-button" disabled={busy || !valid}>{t("Lock in")}</button>
+  </form>;
+}
+
+function AwardCoins({ answer, variants, players, guesses, busy, onSubmit, frenchLine }: {
   answer: string;
   variants?: string[];
   players: PlayerView[];
+  guesses?: GuessResult[];
   busy: boolean;
   onSubmit: (ids: string[]) => void;
   frenchLine: (original: string) => ReactNode;
 }) {
   const t = useCopy();
   const [ids, setIds] = useState<string[]>([]);
+  const entries = guesses ? new Map(guesses.map(({ playerId, answer: guess }) => [playerId, guess])) : undefined;
+  const eligible = entries ? players.filter(({ id }) => entries.has(id)) : players;
   return (
     <><h1><span lang="en">{answer}</span>{frenchLine(answer)}</h1>
       {!!variants?.length && <p className="muted">{variants.join(" · ")}</p>}
       <p className="round-phone-label">{t("Who got it?")}</p>
-      <div className="award-options" role="group" aria-label={t("Who got it?")}>
-        {players.map(({ id, name, color }) => (
+      {entries && !eligible.length && <p className="muted">{t("No answers submitted")}</p>}
+      <div className={entries ? "award-options written-awards" : "award-options"} role="group" aria-label={t("Who got it?")}>
+        {eligible.map(({ id, name, color }) => (
           <button className="secondary-button" aria-pressed={ids.includes(id)} disabled={busy}
             key={id} onClick={() => setIds((selected) => selected.includes(id)
               ? selected.filter((item) => item !== id) : [...selected, id])}>
-            <i style={{ background: color }} aria-hidden="true" />{name}
-            {ids.includes(id) && <strong>+{shoutCoins(ids.length)}</strong>}
+            <i style={{ background: color }} aria-hidden="true" />
+            <span>{name}{entries && <small>{entries.get(id)}{matchesBlankAnswer(entries.get(id) ?? "", [answer, ...variants ?? []])
+              && <span className="answer-match"> · {t("Likely match")}</span>}</small>}</span>
+            {ids.includes(id) && <strong>+{(entries ? pickCoins : shoutCoins)(ids.length)}</strong>}
           </button>
         ))}
       </div>

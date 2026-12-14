@@ -107,7 +107,7 @@ export function TvDisplay({
   const duelWinner = duel?.winnerId ? room.players.find(({ id }) => id === duel.winnerId) : undefined;
   const phoneCue = auction?.stage === "auction" ? t("Everyone · use your phone")
     : duel?.claimEndsAt !== undefined ? t("{0} · use your phone", duelWinner?.name)
-    : !rolling && (turn?.stage === "picks" || turn?.stage === "estimate") ? t("Everyone · use your phone")
+    : !rolling && (turn?.stage === "picks" || turn?.stage === "estimate" || turn?.stage === "fill-blank") ? t("Everyone · use your phone")
     : turn?.stage === "award" ? t("Moderator · use your phone")
     : !rolling && (turn?.stage === "roll" || turn?.stage === "adjust-roll" || turn?.stage === "theme" || turn?.stage === "fork" || turn?.stage === "shop"
       || turn?.stage === "swap" || turn?.stage === "reveal") ? t("{0} · use your phone", active?.name ?? t("Roller")) : null;
@@ -273,7 +273,7 @@ export function TvDisplay({
                   </div>}
                   {turn.stage === "reveal" && (!duel || !!turn.guesses?.length) &&
                     <RoundResults result={turn} players={room.players} duelWinner={duel?.winnerId ?? undefined}
-                      showGuesses={room.roundType === "closest-to" || room.roundType === "quick-picks"} />}
+                      showGuesses={room.roundType === "closest-to" || room.roundType === "quick-picks" || room.roundType === "fill-blank"} />}
                   {exposed && !("guesses" in turn && turn.guesses?.length) && turn.key.explanation && <p><span lang="en">{turn.key.explanation}</span>
                     {frenchLine(turn.key.explanation)}</p>}
                   {exposed && !("guesses" in turn && turn.guesses?.length) && turn.key.sourceUrl && <p className="clue-source">
@@ -283,7 +283,7 @@ export function TvDisplay({
                     {turn.choices.map((choice, index) => <li key={index}><b>{"ABCD"[index]}</b>
                       <span><span lang="en">{choice}</span>{frenchLine(choice)}</span></li>)}
                   </ol>}
-                  {(turn.stage === "picks" || turn.stage === "estimate") && <p className="lock-count">
+                  {(turn.stage === "picks" || turn.stage === "estimate" || turn.stage === "fill-blank") && <p className="lock-count">
                     {t("{0} / {1} locked in", turn.submitted.length, room.players.length)}
                   </p>}
                   {audio && (

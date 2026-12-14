@@ -54,7 +54,7 @@ The [host song catalog](host-song-catalog.csv) spans chart hits and widely recog
 
 Painting & Artist uses `answerParts` with a title and an artist, each with its own accepted variants. The TV tells people they can answer either or both. The moderator assigns each player one or two parts after the reveal.
 
-`fill-blank-questions.json` contains the drafted Fill in the Blank deck, ready for a typed phone round once the scoring and timing rules are set. Use a short missing word or phrase and add ordinary spelling variants and equivalent short phrases to `acceptedAnswers`.
+`fill-blank-questions.json` contains sourced original clues and selected [Open Trivia Database](https://opentdb.com/) adaptations. Adapted cards keep the original ID for credit and deduplication and are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Use a short missing word or phrase and add ordinary spelling variants and equivalent phrases to `acceptedAnswers`.
 
 `estimate-questions.json` supplies Closest To. Use a whole-number `target`, a short `unit`, and a reveal `answer` that states the unit or date clearly. Write the prompt so everyone guesses in the same units and document the source on each card.
 

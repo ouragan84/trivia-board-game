@@ -75,9 +75,7 @@ const tuneCards = [...localTunes, ...(media as Question[]).filter((card) =>
     explanation: undefined,
   }];
 });
-type DeckType = RoundType | "fill-blank";
-
-const decks: Record<DeckType, Question[]> = {
+const decks: Record<RoundType, Question[]> = {
   "shout-out": [...original, ...reviewed],
   "picture-this": [...(media as Question[]).filter((card) =>
     card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects, ...(maps as Question[]),
@@ -111,7 +109,7 @@ export function markQuestionUsed(used: Set<string>, card: Question) {
   for (const key of keys.get(card.id) ?? questionKeys(card)) used.add(key);
 }
 
-export function questionPool(type: DeckType, settings: RoomSettings, used: Set<string>) {
+export function questionPool(type: RoundType, settings: RoomSettings, used: Set<string>) {
   const enabled = new Set<string>(settings.themes);
   if (settings.questionSet === "media" && type !== "picture-this" && type !== "name-that-tune") return [];
   return decks[type].filter((card) => enabled.has(card.theme) && !keys.get(card.id)?.some((key) => used.has(key)));

@@ -9,7 +9,7 @@ import {
 } from "./question-bank";
 import { canSkipTurn, type GuessResult, type PlayerView, type RoomView, type Seat, type TriviaTurn } from "./room-view";
 import { defaultPlayerPawn, type PlayerPawn } from "./player-pawns";
-import { isSpokenRound, roundRules, roundTypes, shoutCoins, splitCoins, type PartCredit } from "./round-rules";
+import { isSpokenRound, pickCoins, roundRules, roundTypes, shoutCoins, splitCoins, type PartCredit } from "./round-rules";
 import { auctionItems, boardItems, duelPrizes, itemLimit, openingBid, priceForTrophy, shopItemKinds, type ItemKind, type ShopItemKind } from "./board-items";
 import { acceptBid, auctionBidMs, auctionIntroMs, closeBidding, dropAuctionItem, finishPurchase } from "./auction";
 import { fetchDeezerPreview, isDeezerTune } from "./deezer-tunes";
@@ -23,7 +23,7 @@ type Room = {
   tunePreview?: Blob;
   choosingTune?: boolean;
   used: Set<string>;
-  guesses: Map<string, number>;
+  guesses: Map<string, number | string>;
   shopStock: Map<number, ShopItemKind[]>;
   pendingAuction?: boolean;
   hadBoardAction?: boolean;
@@ -100,6 +100,10 @@ export function getRoom(code: string, tokens: string[] = []) {
   }
   if (turn?.stage === "shout" && now >= turn.endsAt) {
     showAward(room);
+    room.view.revision++;
+  }
+  if (turn?.stage === "fill-blank" && now >= turn.endsAt) {
+    showAward(room, [...room.guesses].map(([playerId, answer]) => ({ playerId, answer: String(answer) })));
     room.view.revision++;
   }
   return room;
@@ -606,6 +610,8 @@ function showQuestion(room: Room) {
     room.view.turn = { stage: "shout", ...clue, endsAt };
   } else if (roundType === "closest-to") {
     room.view.turn = { stage: "estimate", ...clue, unit: question.unit ?? "", submitted: [], endsAt };
+  } else if (roundType === "fill-blank") {
+    room.view.turn = { stage: "fill-blank", ...clue, submitted: [], endsAt };
   } else if (question.choices) {
     room.view.turn = {
       stage: "picks", ...clue, choices: sample(question.choices, question.choices.length),
@@ -624,16 +630,20 @@ export function revealShout(room: Room, player: PlayerView, skip = false) {
   return true;
 }
 
-function showAward(room: Room) {
-  if (room.question) room.view.turn = { stage: "award", prompt: room.question.prompt, key: getAnswer(room.question, room.view.code) };
+function showAward(room: Room, guesses?: GuessResult[]) {
+  if (room.question) {
+    room.view.turn = { stage: "award", prompt: room.question.prompt, key: getAnswer(room.question, room.view.code), guesses };
+  }
 }
 
 export function awardShout(room: Room, player: PlayerView, ids: string[]) {
   const { turn, moderatorId } = room.view;
   if (moderatorId !== player.id || turn?.stage !== "award" || turn.key.answerParts) return false;
   const selected = new Set(ids);
-  if (selected.size !== ids.length || ids.some((id) => !room.view.players.some((seat) => seat.id === id))) return false;
-  settle(room, new Map(ids.map((id) => [id, shoutCoins(ids.length)])));
+  const eligible = turn.guesses?.map(({ playerId }) => playerId) ?? room.view.players.map(({ id }) => id);
+  if (selected.size !== ids.length || ids.some((id) => !eligible.includes(id))) return false;
+  const coins = (turn.guesses ? pickCoins : shoutCoins)(ids.length);
+  settle(room, new Map(ids.map((id) => [id, coins])), turn.guesses);
   return true;
 }
 
@@ -647,14 +657,20 @@ export function awardParts(room: Room, player: PlayerView, credits: PartCredit[]
   return true;
 }
 
-export function submitGuess(room: Room, player: PlayerView, value: number) {
+export function submitGuess(room: Room, player: PlayerView, value: number | string) {
   const { turn } = room.view;
-  if ((turn?.stage !== "picks" && turn?.stage !== "estimate") || Date.now() >= turn.endsAt
-      || room.guesses.has(player.id) || !Number.isSafeInteger(value) || value < 0
-      || value >= (turn.stage === "picks" ? turn.choices.length : 1e12)) return false;
-  room.guesses.set(player.id, value);
+  if ((turn?.stage !== "picks" && turn?.stage !== "estimate" && turn?.stage !== "fill-blank") ||
+      Date.now() >= turn.endsAt || room.guesses.has(player.id)) return false;
+  if (turn.stage === "fill-blank") {
+    if (typeof value !== "string" || value.length > 60 || !/[\p{L}\p{N}]/u.test(value)) return false;
+    room.guesses.set(player.id, value.trim().replace(/\s+/g, " "));
+  } else {
+    if (typeof value !== "number" || !Number.isSafeInteger(value) || value < 0 ||
+        value >= (turn.stage === "picks" ? turn.choices.length : 1e12)) return false;
+    room.guesses.set(player.id, value);
+  }
   turn.submitted = [...room.guesses.keys()];
-  if (allGuessesLocked(room)) scorePhoneRound(room);
+  if (turn.stage !== "fill-blank" && allGuessesLocked(room)) scorePhoneRound(room);
   return true;
 }
 
@@ -668,13 +684,15 @@ function scorePhoneRound(room: Room) {
   const { question } = room;
   if (!question) return;
   if (turn?.stage === "picks") {
-    const answers = [...room.guesses].map(([playerId, index]) => ({ playerId, answer: turn.choices[index] }));
+    const answers = [...room.guesses].map(([playerId, index]) => ({ playerId, answer: turn.choices[Number(index)] }));
     const correct = answers.filter(({ answer }) => answer === question.answer);
-    const coins = correct.length === 1 ? 3 : 2;
+    const coins = pickCoins(correct.length);
     settle(room, new Map(correct.map(({ playerId }) => [playerId, coins])), answers);
   } else if (turn?.stage === "estimate" && question.target !== undefined) {
     const target = question.target;
-    const ordered = [...room.guesses].map(([playerId, value]) => ({ playerId, value, distance: Math.abs(target - value) }))
+    const ordered = [...room.guesses].map(([playerId, value]) => ({
+      playerId, value: Number(value), distance: Math.abs(target - Number(value)),
+    }))
       .sort((a, b) => a.distance - b.distance);
     const first = ordered.filter(({ distance }) => distance === ordered[0]?.distance);
     const format = new Intl.NumberFormat("en");
