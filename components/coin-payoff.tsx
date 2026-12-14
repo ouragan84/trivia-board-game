@@ -1,6 +1,7 @@
 "use client";
 
-import { useLayoutEffect, useRef, useState, type CSSProperties, type RefObject } from "react";
+import { loadCoinSprite } from "./board-props";
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type RefObject } from "react";
 import { maxCoins } from "@/lib/game-options";
 import type { PlayerView, RoundAward } from "@/lib/room-view";
 
@@ -30,8 +31,16 @@ export function PlayerPiles({ players, activeId, awards, source, trophy }: {
   source: RefObject<HTMLElement | null>;
   trophy?: string;
 }) {
+  const [coinImage, setCoinImage] = useState<string>();
+  useEffect(() => {
+    let active = true;
+    void loadCoinSprite().then((image) => { if (active) setCoinImage(image); }).catch(() => {});
+    return () => { active = false; };
+  }, []);
+
   return (
-    <ul className="tv-piles" aria-label="Player scores">
+    <ul className="tv-piles" aria-label="Player scores" data-coin-model={!!coinImage}
+      style={coinImage ? { "--board-coin-image": `url(${coinImage})` } as CSSProperties : undefined}>
       {players.map((player) => {
         const award = awards?.find(({ playerId }) => playerId === player.id);
         return (

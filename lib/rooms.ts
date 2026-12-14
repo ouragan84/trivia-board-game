@@ -1,11 +1,12 @@
 import { randomBytes, randomInt } from "node:crypto";
 import { boardExits, boardPath, isShopTile } from "./board";
 import {
-  dieFlightMs, maxCoins, playerColors, rollDuration, roundCountdownMs, trophyGoal, trophyPrice,
+  dieFlightMs, maxCoins, nextPlayerColor, rollDuration, roundCountdownMs, trophyGoal, trophyPrice,
   type PlayerColor, type RoomSettings,
 } from "./game-options";
 import { getAnswer, getClue, markQuestionUsed, questionPool, questionThemes, type Question } from "./question-bank";
 import { canSkipTurn, type GuessResult, type PlayerView, type RoomView, type Seat } from "./room-view";
+import { defaultPlayerPawn, type PlayerPawn } from "./player-pawns";
 import { isSpokenRound, roundRules, roundTypes, shoutCoins } from "./round-rules";
 
 type Room = {
@@ -91,12 +92,9 @@ function issueSeat(room: Room, playerId: string): Seat {
   return { playerId, token };
 }
 
-export function addSeat(room: Room, name: string, color?: PlayerColor): Seat {
+export function addSeat(room: Room, name: string, color?: PlayerColor, pawn: PlayerPawn = defaultPlayerPawn): Seat {
   const id = randomBytes(8).toString("hex");
-  const takenColors = new Set(room.view.players.map((player) => player.color));
-  const spareColor = playerColors.find(({ value }) => !takenColors.has(value))?.value;
-  const extraColor = `hsl(${(room.view.players.length * 137.508) % 360}, 75%, 66%)`;
-  room.view.players.push({ id, name, color: color ?? spareColor ?? extraColor,
+  room.view.players.push({ id, name, color: color ?? nextPlayerColor(room.view.players.map((player) => player.color)), pawn,
     position: 0, coins: 0, trophies: 0, connected: true });
   if (!room.view.assignedModeratorId) {
     room.view.activePlayerId = id;

@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { isPlayerPawn } from "@/lib/player-pawns";
 import {
   difficulties,
   normalizeCode,
@@ -59,11 +60,15 @@ export async function POST(request: NextRequest) {
   const action = body.action;
   const name = "name" in body && typeof body.name === "string" ? body.name.trim() : "";
   const color = playerColors.find(({ value }) => "color" in body && body.color === value)?.value;
+  const pawn = "pawn" in body && isPlayerPawn(body.pawn) ? body.pawn : undefined;
   if (action === "join" && (!name || name.length > 24)) {
     return error("Enter a name of up to 24 characters.", 400);
   }
   if (action === "join" && "color" in body && !color) {
     return error("Choose one of the token colors.", 400);
+  }
+  if (action === "join" && "pawn" in body && !pawn) {
+    return error("Choose one of the four pawns.", 400);
   }
   if (action === "create") {
     const settings = readSettings("settings" in body ? body.settings : null);
@@ -86,7 +91,7 @@ export async function POST(request: NextRequest) {
     if (color && room.view.players.some((player) => player.color === color)) {
       return error("That token color was just taken. Choose another color or use Auto.", 409);
     }
-    const seat = addSeat(room, name, color);
+    const seat = addSeat(room, name, color, pawn);
     return NextResponse.json({ room: room.view, seat }, { status: 201 });
   }
 

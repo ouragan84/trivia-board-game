@@ -5,6 +5,9 @@ import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 import { boardExits, boardTiles, isShopTile, roadColor, shopTiles } from "@/lib/board";
 import { boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
+import { createPawnModel, disposePawnModel } from "@/lib/pawn-model";
+import { defaultPlayerPawn } from "@/lib/player-pawns";
+import { loadBoardProps } from "./board-props";
 import type { BoardRoll, PlayerView } from "@/lib/room-view";
 
 function tileColor(index: number) {
@@ -265,7 +268,9 @@ export function BoardScene(props: BoardProps) {
       return { die, shadow, shown: index ? 3 : 5, orientation: restOrientation(index ? 3 : 5) };
     });
 
+    const disposeBoardProps = loadBoardProps(dice.map(({ die }) => die), [], () => {});
     const tokens = new Map<string, THREE.Group>();
+    let boardDisposed = false;
     renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.08;
@@ -319,9 +324,27 @@ export function BoardScene(props: BoardProps) {
       players.forEach((player) => {
         let token = tokens.get(player.id);
         if (!token) {
-          token = makeToken(player.color);
-          scene.add(token);
-          tokens.set(player.id, token);
+          const anchor = new THREE.Group();
+          const fallback = makeToken(player.color);
+          anchor.add(fallback);
+          scene.add(anchor);
+          tokens.set(player.id, anchor);
+          token = anchor;
+          void createPawnModel(player.pawn ?? defaultPlayerPawn, player.color, 0.66).then((instance) => {
+            if (boardDisposed) {
+              disposePawnModel(instance);
+              return;
+            }
+            anchor.remove(fallback);
+            anchor.add(instance.model);
+            const materials = new Set<THREE.Material>();
+            fallback.traverse((part) => {
+              if (!(part instanceof THREE.Mesh)) return;
+              part.geometry.dispose();
+              if (part.material instanceof THREE.Material) materials.add(part.material);
+            });
+            materials.forEach((material) => material.dispose());
+          }).catch(() => { /* Keep the procedural pawn if its model cannot load. */ });
         }
         const moving = roll?.playerId === player.id && fromTile !== undefined;
         const step = moving ? traveled - floor : 0;
@@ -376,8 +399,10 @@ export function BoardScene(props: BoardProps) {
     setReady(true);
 
     return () => {
+      boardDisposed = true;
       resize.disconnect();
       renderer.setAnimationLoop(null);
+      disposeBoardProps();
       scene.traverse((object) => {
         if (object instanceof THREE.Mesh) {
           object.geometry.dispose();

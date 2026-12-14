@@ -1,11 +1,13 @@
 import type { RoomSettings, Theme } from "./game-options";
 import type { AnswerKey, QuestionAudio, QuestionImage, QuestionVideo } from "./question-bank";
 import type { RoundType } from "./round-rules";
+import type { PlayerPawn } from "./player-pawns";
 
 export type PlayerView = {
   id: string;
   name: string;
   color: string;
+  pawn?: PlayerPawn;
   position: number;
   coins: number;
   trophies: number;

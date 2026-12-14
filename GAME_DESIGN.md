@@ -9,6 +9,7 @@ Living design notes. Updated December 12, 2026.
 - Trivia earns coins. Players bank them between turns and pass a shop to buy trophies. Crossroads let the active player choose their direction. Power-ups and a board action that can boot another player are ideas for later.
 - Use the [Aariz lobby](https://play.aariz.app/) as a reference for the moderator and player join flow. The moderator is always in the player lineup and also handles room controls.
 - Players can choose an available token color when creating or joining a room. Auto assigns a free color. Taken colors are shown as unavailable.
+- Each player can choose Classic, Meeple, Sailboat, or Racer. Classic is the default. Players can share a pawn shape, and color distinguishes them. Phones show the player's colored pawn while waiting to start. The TV lobby shows each player's name, colored pawn, and connection status.
 - Spoken questions use the players' own words and a human ruling. Some spaces can use multiple choice. All-play spaces give the whole room an opportunity to answer, with the format determining how answers are checked.
 - Start with English. French is a later pass, with AI-assisted translation and review of clues, accepted answers, film titles, and wordplay.
 - Theme labels help players choose the sort of question they feel like answering. Use a flexible theme for each card. The overall deck can pull from many sources and subjects without inheriting their category lists.

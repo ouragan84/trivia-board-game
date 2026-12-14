@@ -644,6 +644,11 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
   background: linear-gradient(165deg, #fff2ab 0%, #ffd761 51%, #e8a430 100%);
   box-shadow: inset 0 0 0 1px #bb782f;
 }
+[data-coin-model="true"] .coin-disc {
+  background: var(--board-coin-image) center / 100% 100% no-repeat;
+  box-shadow: none;
+}
+[data-coin-model="true"] .coin-disc::before { content: none; }
 .flying-coin { z-index: 2; opacity: 0; animation-timing-function: ease-in-out; animation-fill-mode: forwards; }
 .coin-in { animation-name: coin-arrive; }
 .coin-out { animation-name: coin-leave; }

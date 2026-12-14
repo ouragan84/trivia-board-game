@@ -4,6 +4,8 @@ import { useState } from "react";
 import { difficulties, themes, trophyGoal, type Difficulty, type Theme } from "@/lib/game-options";
 import { roomAction } from "@/lib/room-client";
 import type { RoomView } from "@/lib/room-view";
+import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
+import { PawnMiniature } from "./pawn-miniature";
 
 export function TvLobby({ room, hostToken, qr, embedded, onRoom }: {
   room: RoomView;
@@ -85,8 +87,10 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom }: {
           </form>
         ) : <p>Waiting for the host to start</p>}
         <ul className="tv-lobby-seats" aria-label="Joined players">
-          {room.players.map(({ id, name, color, connected: online }) => <li key={id} className={online ? "" : "seat-offline"}>
-            <i aria-hidden="true" style={{ backgroundColor: color }} />{name}
+          {room.players.map(({ id, name, color, pawn = defaultPlayerPawn, connected: online }) => <li key={id} className={online ? "" : "seat-offline"}>
+            <PawnMiniature pawn={pawn} color={color} />
+            <i aria-hidden="true" style={{ backgroundColor: color }} />
+            <span><strong>{name}</strong><br /><small>{playerPawns[pawn].name} · {online ? "Connected" : "Offline"}</small></span>
           </li>)}
         </ul>
         {error && <p className="error" role="alert">{error}</p>}

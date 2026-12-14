@@ -5,13 +5,18 @@ import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { Brand } from "./brand";
 import { BoardPreview } from "./board-preview";
+import { PawnMiniature } from "./pawn-miniature";
 import {
   defaultSettings,
+  nextPlayerColor,
   normalizeCode,
   playerColors,
   type PlayerColor,
 } from "@/lib/game-options";
 import { rememberSeat, rememberTvHost, roomAction, useRoom, useSeat } from "@/lib/room-client";
+import { defaultPlayerPawn, playerPawns, type PlayerPawn } from "@/lib/player-pawns";
+
+const pawnOptions = Object.keys(playerPawns) as PlayerPawn[];
 
 export function Lobby({ initialCode }: { initialCode: string }) {
   const router = useRouter();
@@ -19,6 +24,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
   const [code, setCode] = useState(normalizeCode(initialCode));
   const [name, setName] = useState("");
   const [color, setColor] = useState<PlayerColor | "">("");
+  const [pawn, setPawn] = useState<PlayerPawn>(defaultPlayerPawn);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -31,6 +37,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
     ? joinRoom.players.filter(({ connected }) => !connected) : [];
   const unavailableColors = joinRoom?.players.map(({ color }) => color) ?? [];
   const selectedColor = unavailableColors.includes(color) ? "" : color;
+  const previewColor = selectedColor || nextPlayerColor(unavailableColors);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -40,7 +47,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
     }
     if (inProgress) return;
     await enterRoom(mode === "join"
-      ? { action: "join", name, code, color: selectedColor || undefined }
+      ? { action: "join", name, code, color: selectedColor || undefined, pawn }
       : { action: "create", settings: defaultSettings });
   }
 
@@ -115,6 +122,21 @@ export function Lobby({ initialCode }: { initialCode: string }) {
                       </label>
                     );
                   })}
+                </div>
+              </fieldset>
+            )}
+            {mode === "join" && !inProgress && (
+              <fieldset>
+                <legend>Pawn shape</legend>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(82px, 1fr))", gap: 8 }}>
+                  {pawnOptions.map((option) => (
+                    <label key={option} style={{ display: "grid", justifyItems: "center", textAlign: "center", cursor: "pointer",
+                      padding: 6, borderRadius: 10, border: `1px solid ${option === pawn ? previewColor : "var(--edge)"}` }}>
+                      <PawnMiniature pawn={option} color={previewColor} size={52} />
+                      <span>{playerPawns[option].name}</span>
+                      <input type="radio" name="pawn-shape" checked={option === pawn} onChange={() => setPawn(option)} />
+                    </label>
+                  ))}
                 </div>
               </fieldset>
             )}

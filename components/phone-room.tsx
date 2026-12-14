@@ -7,6 +7,8 @@ import { themes, trophyGoal, trophyPrice } from "@/lib/game-options";
 import { formatCoinChange, roundRules, shoutCoins } from "@/lib/round-rules";
 import { useRoom, useSeat, roomAction } from "@/lib/room-client";
 import { canSkipTurn, type PlayerView, type Seat } from "@/lib/room-view";
+import { PawnMiniature } from "./pawn-miniature";
+import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
 import { Brand } from "./brand";
 import { QuestionTimer } from "./question-timer";
 
@@ -192,6 +194,10 @@ export function PhoneController({
           {turn ? triviaControl() : room.previewStarted ? rollControl() : (
             <>
               <h1>You’re in.</h1>
+              <figure style={{ margin: "0 0 14px" }}>
+                <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size={144} />
+                <figcaption>{playerPawns[player.pawn ?? defaultPlayerPawn].name}</figcaption>
+              </figure>
               {!embedded && <ul className="seat-list" aria-label="Players">
                 {room.players.map((item) => <li key={item.id}><i aria-hidden="true" style={{ background: item.color }} />{item.name}</li>)}
               </ul>}

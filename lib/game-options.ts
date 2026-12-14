@@ -34,6 +34,10 @@ export const playerColors = [
 ] as const;
 
 export type PlayerColor = (typeof playerColors)[number]["value"];
+export function nextPlayerColor(takenColors: readonly string[]) {
+  return playerColors.find(({ value }) => !takenColors.includes(value))?.value
+    ?? `hsl(${(takenColors.length * 137.508) % 360}, 75%, 66%)`;
+}
 export const dieFlightMs = 1080;
 export const boardStepMs = 225;
 export const maxCoins = 20;
