@@ -2194,6 +2194,24 @@
     }
   },
   {
+    "id": "family-object-tools-socket-wrench",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The ratchet handle turns a nut without removing the socket each time.",
+    "answer": "Socket wrench",
+    "acceptedAnswers": [
+      "Ratchet wrench",
+      "Ratchet"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Socket_wrench_and_sockets.JPG/1280px-Socket_wrench_and_sockets.JPG",
+      "credit": "Kae · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Socket_wrench_and_sockets.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
     "id": "family-object-tools-pliers",
     "theme": "science",
     "difficulty": "medium",
@@ -2203,6 +2221,43 @@
       "url": "https://coimages.sciencemuseumgroup.org.uk/506/832/large_thumbnail_1983_7582.jpg",
       "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co221948/pliers-from-london-brighton-south-coast-railway",
       "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-c-clamp",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A threaded screw closes the open frame around work pieces.",
+    "answer": "C-clamp",
+    "acceptedAnswers": [
+      "G-clamp",
+      "Clamp"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/G-clamp.jpg/500px-G-clamp.jpg",
+      "credit": "DineshAdv at en.wikipedia · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G-clamp.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-bench-vise",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A screw tightens the jaws to hold your work still.",
+    "answer": "Bench vise",
+    "acceptedAnswers": [
+      "Vise",
+      "Vice",
+      "Bench vice"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/9/87/large_thumbnail_pic_1990_7607.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co221775/bench-vice-belonging-to-george-stephenson",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "alt": "Image of the tool described in the question."
     }
@@ -2226,6 +2281,23 @@
     }
   },
   {
+    "id": "family-object-tools-chisel",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The sharpened edge removes wood when the handle is pushed or tapped.",
+    "answer": "Chisel",
+    "acceptedAnswers": [
+      "Wood chisel"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Neolithic_chisels_4100-2700_BC.jpg/1280px-Neolithic_chisels_4100-2700_BC.jpg",
+      "credit": "Bullenwächter · Wikimedia Commons · CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neolithic_chisels_4100-2700_BC.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
     "id": "family-object-tools-gouge",
     "theme": "science",
     "difficulty": "medium",
@@ -2239,6 +2311,23 @@
       "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co476696/7-8-gouge-by-i-battie-european-1950-1960",
       "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-rasp",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Coarse teeth scrape rough wood into the desired shape.",
+    "answer": "Rasp",
+    "acceptedAnswers": [
+      "Wood rasp"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Raspel_Baiter.jpg/1280px-Raspel_Baiter.jpg",
+      "credit": "Simon A. Eugster · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raspel_Baiter.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "alt": "Image of the tool described in the question."
     }
   },
@@ -2261,6 +2350,24 @@
     }
   },
   {
+    "id": "family-object-tools-sandpaper",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. This rough-coated sheet can take paint off wood or smooth it before finishing.",
+    "answer": "Sandpaper",
+    "acceptedAnswers": [
+      "Abrasive paper",
+      "Glasspaper"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Schleifpapier_verschiedene_Sorten.jpg/1280px-Schleifpapier_verschiedene_Sorten.jpg",
+      "credit": "Simon Eugster &#8211; Simon / ?! 12:43, 14 May 2008 (UTC) · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schleifpapier_verschiedene_Sorten.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
     "id": "family-object-tools-hacksaw",
     "theme": "science",
     "difficulty": "medium",
@@ -2271,6 +2378,20 @@
       "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8444195/hacksaw",
       "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-coping-saw",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A thin blade and deep frame help a woodworker cut tight curves.",
+    "answer": "Coping saw",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Coping_saw_2.jpg/500px-Coping_saw_2.jpg",
+      "credit": "Pitoutom · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coping_saw_2.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "alt": "Image of the tool described in the question."
     }
   },
@@ -2292,6 +2413,40 @@
     }
   },
   {
+    "id": "family-object-tools-tape-measure",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The long marked strip pulls out of its case and rolls back inside.",
+    "answer": "Tape measure",
+    "acceptedAnswers": [
+      "Measuring tape"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/482/946/large_thumbnail_smg00253949.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co137848/tape-measure",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-micrometer",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. A very fine screw moves the faces together to measure a tiny thickness.",
+    "answer": "Micrometer",
+    "acceptedAnswers": [
+      "Micrometer screw gauge"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/208/351/large_thumbnail_cd0510_003_090224_1969_30_67_1_33b_automatic_micrometer.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8429590/micrometer",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group Collection · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
     "id": "family-object-tools-protractor",
     "theme": "science",
     "difficulty": "medium",
@@ -2302,6 +2457,56 @@
       "credit": "Delure, Jean-Baptiste-Nicolas · National Museum of American History · Smithsonian Open Access · CC0",
       "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a5-12ae-704b-e053-15f76fa0b4fa",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-drawing-compass",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. One leg stays still while the pencil leg moves in a circle.",
+    "answer": "Drawing compass",
+    "acceptedAnswers": [
+      "Pair of compasses",
+      "Drafting compass"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Zirkel.jpg",
+      "credit": "No machine-readable author provided. Peng assumed (based on copyright claims). · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zirkel.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-pinking-shears",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The zigzag blades leave a toothed edge in fabric.",
+    "answer": "Pinking shears",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/William_Whiteley_%26_Sons_Pinking_Shears.jpg/1280px-William_Whiteley_%26_Sons_Pinking_Shears.jpg",
+      "credit": "Williamwhiteley1760 · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Whiteley_%26_Sons_Pinking_Shears.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-seam-ripper",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Slip the little fork under a stitch to cut the thread.",
+    "answer": "Seam ripper",
+    "acceptedAnswers": [
+      "Stitch ripper",
+      "Unpicker"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Seam_ripper.jpg/1280px-Seam_ripper.jpg",
+      "credit": "No machine-readable author provided. Dmeranda assumed (based on copyright claims). · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seam_ripper.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "alt": "Image of the tool described in the question."
     }
   },
@@ -2340,6 +2545,23 @@
     }
   },
   {
+    "id": "family-object-tools-potters-wheel",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The round platform spins while a person shapes wet clay.",
+    "answer": "Potter's wheel",
+    "acceptedAnswers": [
+      "Pottery wheel"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/T%C3%B6pferscheibe.jpg/1280px-T%C3%B6pferscheibe.jpg",
+      "credit": "Oliver Kurmis · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%B6pferscheibe.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
     "id": "family-object-tools-pipette",
     "theme": "science",
     "difficulty": "medium",
@@ -2353,6 +2575,40 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pipette_gallery.jpg/1280px-Pipette_gallery.jpg",
       "credit": "User:Squidonius , myself, and User:Beliason (assumed). · Wikimedia Commons · CC BY-SA 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pipette_gallery.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-petri-dish",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The shallow lidded dish often holds gel so cells can grow.",
+    "answer": "Petri dish",
+    "acceptedAnswers": [
+      "Culture dish"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Antonio_e_Biagio_e_Cesare_Arrigo_Petri_dish.jpg/1280px-Antonio_e_Biagio_e_Cesare_Arrigo_Petri_dish.jpg",
+      "credit": "Ufficio Comunicazione, Azienda Ospedaliera SS. Antonio e Biagio e Cesare Arrigo, Alessandria and Biblioteca Biomedica Centro di Documentazione · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antonio_e_Biagio_e_Cesare_Arrigo_Petri_dish.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-erlenmeyer-flask",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Swirl liquid inside the flat-bottomed vessel with less spilling through its narrow neck.",
+    "answer": "Erlenmeyer flask",
+    "acceptedAnswers": [
+      "Conical flask"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/250_mL_Erlenmeyer_flask.jpg/960px-250_mL_Erlenmeyer_flask.jpg",
+      "credit": "Pilarbini · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:250_mL_Erlenmeyer_flask.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt": "Image of the tool described in the question."
     }
@@ -2460,6 +2716,23 @@
     }
   },
   {
+    "id": "family-object-toys-yo-yo",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Wind the string around the middle before letting this toy drop and return to your hand.",
+    "answer": "Yo-yo",
+    "acceptedAnswers": [
+      "Yoyo"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Yo-Yo-Plastic-Toy-Green.jpg/1280px-Yo-Yo-Plastic-Toy-Green.jpg",
+      "credit": "Evan-Amos · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yo-Yo-Plastic-Toy-Green.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
     "id": "family-object-toys-kendama",
     "theme": "arts",
     "difficulty": "easy",
@@ -2492,6 +2765,54 @@
     }
   },
   {
+    "id": "family-object-toys-newtons-cradle",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. When one ball swings into the middle, the ball on the opposite end swings out.",
+    "answer": "Newton's cradle",
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Newtons_cradle_animation_book_2.gif",
+      "credit": "DemonDeLuxe (Dominique Toussaint) · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newtons_cradle_animation_book_2.gif",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-slinky",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. This spring toy can flip end over end down the stairs.",
+    "answer": "Slinky",
+    "acceptedAnswers": [
+      "Walking spring"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2006-02-04_Metal_spiral.jpg/1280px-2006-02-04_Metal_spiral.jpg",
+      "credit": "Roger McLassus · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-magic-8-ball",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. After asking a question, turn the toy over to see a little answer float into view.",
+    "answer": "Magic 8 Ball",
+    "acceptedAnswers": [
+      "Magic Eight Ball"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Magic8ball.jpg",
+      "credit": "ChristianHeldt · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magic8ball.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
     "id": "family-object-toys-furby",
     "theme": "arts",
     "difficulty": "easy",
@@ -2506,6 +2827,23 @@
     }
   },
   {
+    "id": "family-object-toys-jump-rope",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Swing the loop around your body and hop over it each time it comes down.",
+    "answer": "Jump rope",
+    "acceptedAnswers": [
+      "Skipping rope"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ghanaian_kid_%28skipping_rope%29_06_%28cropped%29.jpg/960px-Ghanaian_kid_%28skipping_rope%29_06_%28cropped%29.jpg",
+      "credit": "Pambelle12 · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghanaian_kid_%28skipping_rope%29_06_%28cropped%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
     "id": "family-object-toys-kite",
     "theme": "arts",
     "difficulty": "easy",
@@ -2516,6 +2854,40 @@
       "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8419162/kite",
       "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-paper-airplane",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. One folded sheet becomes a small working glider.",
+    "answer": "Paper airplane",
+    "acceptedAnswers": [
+      "Paper plane"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Papierflieger_--_2021_--_7215.jpg/1280px-Papierflieger_--_2021_--_7215.jpg",
+      "credit": "Dietmar Rabich (1962&#8211;) · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papierflieger_--_2021_--_7215.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-pinwheel",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. The folded blades spin on a pin when you blow on them.",
+    "answer": "Pinwheel",
+    "acceptedAnswers": [
+      "Toy windmill"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Green_pinwheel.jpg/1280px-Green_pinwheel.jpg",
+      "credit": "Tom Woodward · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_pinwheel.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "alt": "Image of the toy or game piece described in the question."
     }
   },
@@ -2614,6 +2986,23 @@
     }
   },
   {
+    "id": "family-object-toys-chess-knight",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. The horse-shaped piece jumps in an L shape.",
+    "answer": "Chess knight",
+    "acceptedAnswers": [
+      "Knight"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Chess_piece_-_White_knight.JPG/960px-Chess_piece_-_White_knight.JPG",
+      "credit": "MichaelMaggs · Wikimedia Commons · CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chess_piece_-_White_knight.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
     "id": "family-object-toys-cribbage-board",
     "theme": "arts",
     "difficulty": "easy",
@@ -2645,6 +3034,23 @@
     }
   },
   {
+    "id": "family-object-toys-mancala-board",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Players pick up stones or seeds and drop them one by one into a row of pits.",
+    "answer": "Mancala board",
+    "acceptedAnswers": [
+      "Mancala"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Yao_People_Playing_%22Bawo%22.jpg/960px-Yao_People_Playing_%22Bawo%22.jpg",
+      "credit": "MozMozJ · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yao_People_Playing_%22Bawo%22.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
     "id": "family-object-toys-lego-bricks",
     "theme": "arts",
     "difficulty": "easy",
@@ -2663,6 +3069,23 @@
     }
   },
   {
+    "id": "family-object-toys-meccano",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Nut and bolt fasteners hold together perforated metal strips for working models.",
+    "answer": "Meccano",
+    "acceptedAnswers": [
+      "Erector Set"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Munich_-_Deutsches_Museum_-_07-0647.jpg/1280px-Munich_-_Deutsches_Museum_-_07-0647.jpg",
+      "credit": "Jorge Royan · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munich_-_Deutsches_Museum_-_07-0647.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
     "id": "family-object-toys-teddy-bear",
     "theme": "arts",
     "difficulty": "easy",
@@ -2676,6 +3099,24 @@
       "credit": "Smithsonian Museum of Natural History · Wikimedia Commons · CC BY-SA 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-matryoshka",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Split the painted figure at the middle to find another one inside.",
+    "answer": "Matryoshka",
+    "acceptedAnswers": [
+      "Nesting doll",
+      "Russian nesting dolls"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Russian-Matroshka.jpg/1280px-Russian-Matroshka.jpg",
+      "credit": "No machine-readable author provided. Fanghong assumed (based on copyright claims). · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russian-Matroshka.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "alt": "Image of the toy or game piece described in the question."
     }
   },
@@ -3223,6 +3664,23 @@
     }
   },
   {
+    "id": "family-object-tools-paintbrush",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Stiff hairs hold paint and spread it as they sweep over a surface.",
+    "answer": "Paintbrush",
+    "acceptedAnswers": [
+      "Paint brush"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=ACM-acmobj-199200170001&max=960",
+      "credit": "Anacostia Community Museum · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/dl85926e76f-4d41-4fcc-8be8-2f3ccf8306cf",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
     "id": "family-object-tech-television",
     "theme": "science",
     "difficulty": "medium",
@@ -3417,6 +3875,487 @@
       "sourceUrl": "https://www.flickr.com/photos/125063549@N08/16419870046",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "alt": "Image of the object described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-lite-brite",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Push colored pegs through dark paper and light the design from behind.",
+    "answer": "Lite-Brite",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hello_on_a_Lite-Brite.jpg/1280px-Hello_on_a_Lite-Brite.jpg",
+      "credit": "thomas ambridge · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hello_on_a_Lite-Brite.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-twister-mat",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Follow the spinner and move a hand or foot to one of the big colored circles.",
+    "answer": "Twister mat",
+    "acceptedAnswers": [
+      "Twister"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/E3_2011_-_IndieCade_Twister_race_%285831107414%29.jpg/1280px-E3_2011_-_IndieCade_Twister_race_%285831107414%29.jpg",
+      "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:E3_2011_-_IndieCade_Twister_race_%285831107414%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-othello",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Flank the opponent's discs to flip them to your color.",
+    "answer": "Othello",
+    "acceptedAnswers": [
+      "Reversi"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Othello_Spielbrett.jpg/1280px-Othello_Spielbrett.jpg",
+      "credit": "Neuhaus · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Othello_Spielbrett.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-checkers",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Jump diagonally over an opposing disc to capture it and reach the far side to make a king.",
+    "answer": "Checkers",
+    "acceptedAnswers": [
+      "Draughts"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/436/470/large_thumbnail_smg00081827.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8636469/one-set-of-ivory-and-blackwood-draughts-32-pieces-in-total",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-mahjong-tiles",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Players use tiles marked with bamboo, circles, and characters to form sets.",
+    "answer": "Mahjong tiles",
+    "acceptedAnswers": [
+      "Mahjong",
+      "Mah-jongg"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mahjong_game.jpg/1280px-Mahjong_game.jpg",
+      "credit": "yui* · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahjong_game.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-shadow-puppets",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Hold the flat figures between a light and a screen so the audience sees only their silhouettes.",
+    "answer": "Shadow puppets",
+    "acceptedAnswers": [
+      "Shadow puppet"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/738/495/large_thumbnail_1990_5036_7158__0001_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8208759/javanese-shadow-puppet-of-arjuna",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-zoetrope",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Spin the slotted drum and peer in to see a row of pictures appear to move.",
+    "answer": "Zoetrope",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/729/111/large_thumbnail_smg00448988.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8210131/zoetrope",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-mobius-strip",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Give a strip of paper one twist before joining its ends to make this one-sided loop.",
+    "answer": "Mobius strip",
+    "acceptedAnswers": [
+      "Möbius band",
+      "Moebius strip"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/M%C3%B6bius_Strip.jpg/1280px-M%C3%B6bius_Strip.jpg",
+      "credit": "David Benbennick · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%B6bius_Strip.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-toys-paper-fortune-teller",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Name this toy or game piece. Move this folded paper with your fingers to reveal a message hidden under a flap.",
+    "answer": "Paper fortune teller",
+    "acceptedAnswers": [
+      "Cootie catcher",
+      "Chatterbox"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Cootie_catcher.jpg",
+      "credit": "Paul Blais · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cootie_catcher.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the toy or game piece described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-spokeshave",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Pull its blade along curved wood to shave it smooth, as when making a wheel spoke.",
+    "answer": "Spokeshave",
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/512/732/large_thumbnail_1983_7698.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co222064/spokeshave-from-london-brighton-south-coast-railway",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-brace-drill",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Turn the U-shaped handle by hand to spin an old-fashioned drill bit.",
+    "answer": "Brace drill",
+    "acceptedAnswers": [
+      "Bit brace",
+      "Hand brace",
+      "Brace and bit"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/306/219/large_thumbnail_smg00066864.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co45738/sixpenny-hand-brace-and-bit-c-1910",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-nail-puller",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The forked end grips the head of a nail so it can be levered out.",
+    "answer": "Nail puller",
+    "acceptedAnswers": [
+      "Cat's paw",
+      "Nail extractor"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/305/923/large_thumbnail_smg00065765.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co45881/nail-puller-claw-type",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-oil-can",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The long spout lets a mechanic put a drop of lubricant onto a point that is hard to reach.",
+    "answer": "Oil can",
+    "acceptedAnswers": [
+      "Oiler"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/297/157/large_thumbnail_yinp741_0001_0002__0003_.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co8611400/oil-can-for-oiling-textile-machinery",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-tire-lever",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Slip the ends underneath the edge of a tyre so it can be lifted off the rim.",
+    "answer": "Tire lever",
+    "acceptedAnswers": [
+      "Tyre lever"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/332/846/large_thumbnail_smg00076415.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co26604/motorcar-tyre-lever",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-hand-auger",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Its spiral brings wood chips out as it bores a hole.",
+    "answer": "Hand auger",
+    "acceptedAnswers": [
+      "Auger",
+      "Wood auger"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/300/980/large_thumbnail_smg00063669.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co41154/ship-wrights-auger",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-bradawl",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Twist its narrow pointed blade to make a starting hole for a small screw.",
+    "answer": "Bradawl",
+    "acceptedAnswers": [
+      "Awl"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/512/721/large_thumbnail_1983_7667_0003.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co222033/bradawl-from-london-brighton-south-coast-railway",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-leather-stitching-pony",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. This clamp holds a piece of leather upright, leaving both hands free to stitch.",
+    "answer": "Leather stitching pony",
+    "acceptedAnswers": [
+      "Stitching pony",
+      "Leather stitching clamp",
+      "Stitching clamp"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/397/472/large_thumbnail_smg00156904.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co479663/leather-stitching-clamp",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-cobblers-hammer",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Its smooth rounded face seats parts of a shoe without leaving sharp dents.",
+    "answer": "Cobblers' hammer",
+    "acceptedAnswers": [
+      "Shoemaker's hammer"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2011q39757&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746a4-f1d1-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-buttonhook",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The hook goes through a tiny buttonhole and pulls the button back through it.",
+    "answer": "Buttonhook",
+    "acceptedAnswers": [
+      "Button hook"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/429/199/large_thumbnail_smg00100936.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co10882/steel-button-hook-with-handle-of-pearlised-blue-and-clear-imitation-celluloid",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-adze",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Its blade sits sideways to the handle so you can take shallow cuts off a wooden surface.",
+    "answer": "Adze",
+    "acceptedAnswers": [
+      "Adz"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/327/662/large_thumbnail_smg00182193.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co45602/egyptian-native-made-tool-adze",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-farriers-rasp",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. The long coarse file smooths the outside edge of a horse's hoof.",
+    "answer": "Farrier's rasp",
+    "acceptedAnswers": [
+      "Hoof rasp"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/422/816/large_thumbnail_smg00196504.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co144202/hoof-rasp",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-bobbin-winder",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. This mechanism fills a small spool with thread for sewing or weaving.",
+    "answer": "Bobbin winder",
+    "acceptedAnswers": [
+      "Bobbin winding machine"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/527/235/large_thumbnail_smg00214625.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co44538/bobbin-winder",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-abacus",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Slide the little beads along rods to keep track of a calculation.",
+    "answer": "Abacus",
+    "acceptedAnswers": [
+      "Counting frame",
+      "Abacus counter",
+      "Soroban"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Abacus_%28PSF%29.png/1280px-Abacus_%28PSF%29.png",
+      "credit": "Pearson Scott Foresman · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abacus_%28PSF%29.png",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-map-measurer",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Roll a little wheel along a winding line on a map to find the true distance.",
+    "answer": "Map measurer",
+    "acceptedAnswers": [
+      "Opisometer",
+      "Curvimeter"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/356/526/large_thumbnail_smg00174464.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co52963/map-measurer",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-bellows",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Open and close its hinged sides to push a stream of air toward a fire.",
+    "answer": "Bellows",
+    "acceptedAnswers": [
+      "Fire bellows"
+    ],
+    "clueImage": {
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-AHB2014q069994&max=960",
+      "credit": "National Museum of American History · Smithsonian Open Access · CC0",
+      "sourceUrl": "https://n2t.net/ark:/65665/ng49ca746b3-17f7-704b-e053-15f76fa0b4fa",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-trammel-points",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Clamp two points to a long beam so they can mark a circle much bigger than an ordinary compass.",
+    "answer": "Trammel points",
+    "acceptedAnswers": [
+      "Beam compass",
+      "Trammels",
+      "Trammel"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/312/410/large_thumbnail_smg00047603.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co60204/beam-compass",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-dividers",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. Both legs are pointed so you can transfer a distance or mark equal intervals.",
+    "answer": "Dividers",
+    "acceptedAnswers": [
+      "Drafting dividers"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/327/496/large_thumbnail_smg00180037.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co45930/pair-dividers-steel-austrian-17th-century",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
+    }
+  },
+  {
+    "id": "family-object-tools-squeegee",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Name this tool. In screen printing, its wide rubber strip pushes ink through a mesh stencil.",
+    "answer": "Squeegee",
+    "acceptedAnswers": [
+      "Window squeegee"
+    ],
+    "clueImage": {
+      "url": "https://coimages.sciencemuseumgroup.org.uk/321/138/large_thumbnail_smg00178712.jpg",
+      "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/objects/co37781/squeegee-for-silk-screening",
+      "credit": "© The Board of Trustees of the Science Museum · Science Museum Group · CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "alt": "Image of the tool described in the question."
     }
   }
 ]

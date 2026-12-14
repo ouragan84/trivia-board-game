@@ -577,7 +577,7 @@
     "explanation": "Kevin MacLeod released the flute-and-pizzicato track in 2014.",
     "clueAudio": {
       "url": "/clues/audio-07.mp3",
-      "recording": true,
+      "recording": false,
       "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
       "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
@@ -640,7 +640,7 @@
     "explanation": "The clip is from 34 Ghosts IV, which Trent Reznor and Atticus Ross wrote.",
     "clueAudio": {
       "url": "/clues/audio-12.mp3",
-      "recording": true,
+      "recording": false,
       "credit": "Nine Inch Nails · CC BY-NC-SA 3.0 US · Excerpt",
       "sourceUrl": "https://archive.org/details/nineinchnails_ghosts_I_IV",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/"
@@ -1469,7 +1469,7 @@
     "id": "visual-painting-calling-matthew",
     "theme": "arts",
     "difficulty": "hard",
-    "prompt": "Can you name this painting, the artist, or both?",
+    "prompt": "Can you name this painting, the artist, or both? This early Baroque work hangs in a Roman chapel. A beam of light follows Christ’s hand as he points toward a table of tax collectors.",
     "answer": "The Calling of Saint Matthew · Caravaggio",
     "answerParts": [
       {
@@ -1679,7 +1679,7 @@
     "id": "visual-painting-childs-bath",
     "theme": "arts",
     "difficulty": "hard",
-    "prompt": "Can you name this painting, the artist, or both?",
+    "prompt": "Can you name this painting, the artist, or both? An American Impressionist working in France painted this scene in 1893. The viewpoint and decorative pattern draw on Japanese prints.",
     "answer": "The Child's Bath · Mary Cassatt",
     "answerParts": [
       {
@@ -1796,7 +1796,7 @@
     "id": "visual-painting-normandy-train",
     "theme": "arts",
     "difficulty": "hard",
-    "prompt": "Can you name this painting, the artist, or both?",
+    "prompt": "Can you name this painting, the artist, or both? In 1877 an Impressionist painted a series of Paris railway scenes at the Gare Saint-Lazare. Look for a steam engine beneath the station’s glass roof.",
     "answer": "Arrival of the Normandy Train, Gare Saint-Lazare · Claude Monet",
     "answerParts": [
       {
@@ -8126,7 +8126,7 @@
     "id": "visual-art-design-wassily-chair",
     "theme": "arts",
     "difficulty": "hard",
-    "prompt": "Name the tubular-steel club chair Marcel Breuer designed at the Bauhaus in the 1920s. Its nickname refers to painter Wassily Kandinsky.",
+    "prompt": "Name the tubular-steel club chair Marcel Breuer designed at the Bauhaus in the 1920s. Its nickname honors a Russian-born abstract painter who also taught at the school.",
     "answer": "Wassily Chair",
     "acceptedAnswers": [
       "Model B3 chair"
@@ -10606,7 +10606,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/happy-birthday-to-you.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"
     }
@@ -10624,7 +10624,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/twinkle-twinkle-little-star.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Twinkle%2C_Twinkle%2C_Little_Star"
     }
@@ -10637,7 +10637,7 @@
     "answer": "Mary Had a Little Lamb",
     "clueAudio": {
       "url": "/clues/tunes/mary-had-a-little-lamb.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mary_Had_a_Little_Lamb"
     }
@@ -10654,7 +10654,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/old-macdonald-had-a-farm.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Old_MacDonald_Had_a_Farm"
     }
@@ -10670,7 +10670,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/row-row-row-your-boat.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Row%2C_Row%2C_Row_Your_Boat"
     }
@@ -10686,7 +10686,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/london-bridge-is-falling-down.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/London_Bridge_Is_Falling_Down"
     }
@@ -10699,7 +10699,7 @@
     "answer": "Three Blind Mice",
     "clueAudio": {
       "url": "/clues/tunes/three-blind-mice.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Three_Blind_Mice"
     }
@@ -10716,7 +10716,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/for-hes-a-jolly-good-fellow.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/For_He's_a_Jolly_Good_Fellow"
     }
@@ -10729,7 +10729,7 @@
     "answer": "Amazing Grace",
     "clueAudio": {
       "url": "/clues/tunes/amazing-grace.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Amazing_Grace"
     }
@@ -10742,7 +10742,7 @@
     "answer": "Oh! Susanna",
     "clueAudio": {
       "url": "/clues/tunes/oh-susanna.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Oh!_Susanna"
     }
@@ -10755,7 +10755,7 @@
     "answer": "Camptown Races",
     "clueAudio": {
       "url": "/clues/tunes/camptown-races.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Camptown_Races"
     }
@@ -10771,7 +10771,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/when-the-saints-go-marching-in.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/When_the_Saints_Go_Marching_In"
     }
@@ -10784,7 +10784,7 @@
     "answer": "Swing Low, Sweet Chariot",
     "clueAudio": {
       "url": "/clues/tunes/swing-low-sweet-chariot.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Swing_Low%2C_Sweet_Chariot"
     }
@@ -10797,7 +10797,7 @@
     "answer": "We Wish You a Merry Christmas",
     "clueAudio": {
       "url": "/clues/tunes/we-wish-you-a-merry-christmas.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/We_Wish_You_a_Merry_Christmas"
     }
@@ -10814,7 +10814,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/deck-the-halls.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Deck_the_Halls"
     }
@@ -10830,7 +10830,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/o-tannenbaum.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/O_Tannenbaum"
     }
@@ -10843,7 +10843,7 @@
     "answer": "Joy to the World",
     "clueAudio": {
       "url": "/clues/tunes/joy-to-the-world.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Joy_to_the_World"
     }
@@ -10856,7 +10856,7 @@
     "answer": "Hark! The Herald Angels Sing",
     "clueAudio": {
       "url": "/clues/tunes/hark-the-herald-angels-sing.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Hark!_The_Herald_Angels_Sing"
     }
@@ -10872,7 +10872,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/the-first-noel.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_First_Noel"
     }
@@ -10889,7 +10889,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/silent-night.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Silent_Night"
     }
@@ -10906,7 +10906,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/ode-to-joy.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
     }
@@ -10922,7 +10922,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/fur-elise.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/F%C3%BCr_Elise"
     }
@@ -10939,7 +10939,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/canon-in-d.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pachelbel's_Canon"
     }
@@ -10952,7 +10952,7 @@
     "answer": "In the Hall of the Mountain King",
     "clueAudio": {
       "url": "/clues/tunes/in-the-hall-of-the-mountain-king.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King"
     }
@@ -10965,7 +10965,7 @@
     "answer": "Morning Mood",
     "clueAudio": {
       "url": "/clues/tunes/morning-mood.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Morning_Mood"
     }
@@ -10982,7 +10982,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/sakura-sakura.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sakura_Sakura"
     }
@@ -10995,7 +10995,7 @@
     "answer": "Waltzing Matilda",
     "clueAudio": {
       "url": "/clues/tunes/waltzing-matilda.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Waltzing_Matilda"
     }
@@ -11012,7 +11012,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/frere-jacques.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Fr%C3%A8re_Jacques"
     }
@@ -11025,7 +11025,7 @@
     "answer": "Au clair de la lune",
     "clueAudio": {
       "url": "/clues/tunes/au-clair-de-la-lune.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Au_clair_de_la_lune"
     }
@@ -11042,7 +11042,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/greensleeves.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Greensleeves"
     }
@@ -11058,7 +11058,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/michael-row-the-boat-ashore.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Michael%2C_Row_the_Boat_Ashore"
     }
@@ -11071,7 +11071,7 @@
     "answer": "Take Me Out to the Ball Game",
     "clueAudio": {
       "url": "/clues/tunes/take-me-out-to-the-ball-game.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Take_Me_Out_to_the_Ball_Game"
     }
@@ -11084,7 +11084,7 @@
     "answer": "Yankee Doodle",
     "clueAudio": {
       "url": "/clues/tunes/yankee-doodle.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/Yankee_Doodle"
     }
@@ -11100,7 +11100,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/the-star-spangled-banner.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/The_Star-Spangled_Banner"
     }
@@ -11116,7 +11116,7 @@
     ],
     "clueAudio": {
       "url": "/clues/tunes/my-bonnie-lies-over-the-ocean.wav",
-      "recording": true,
+      "recording": false,
       "credit": "Game Night synthesized performance · public-domain melody",
       "sourceUrl": "https://en.wikipedia.org/wiki/My_Bonnie_Lies_over_the_Ocean"
     }
@@ -11133,7 +11133,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17035_01_b11377_02/dlc_victor_17035_01_b11377_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 132,
       "clipSeconds": 18,
       "credit": "Sousa's Band; Liliuokalani; Clarke, Herbert L. · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11152,7 +11152,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_16160_02_b14843_06/dlc_victor_16160_02_b14843_06.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 12,
       "clipSeconds": 18,
       "credit": "Carey, Henry · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11168,7 +11168,7 @@
     "answer": "Auld Lang Syne",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_16390_02_b25373_02/dlc_victor_16390_02_b25373_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 36,
       "clipSeconds": 18,
       "credit": "Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11187,7 +11187,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17387_01_b13445_01/dlc_victor_17387_01_b13445_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 35,
       "clipSeconds": 18,
       "credit": "Baker, Elsie; Jacobs-Bond, Carrie · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11203,7 +11203,7 @@
     "answer": "Columbia, the Gem of the Ocean",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_35009_01_c2589_02/dlc_victor_35009_01_c2589_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 42,
       "clipSeconds": 18,
       "credit": "Macdonough, Harry; Shaw, David T. · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11222,7 +11222,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-popular/Good-bye-Dolly-Gray_jukebox-119482_001_00-02-35.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Barnes, Paul; Rogers, Walter B. · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-119482/",
@@ -11240,7 +11240,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18603_01_b22966_07/dlc_victor_18603_01_b22966_07.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Selvin's Novelty Orchestra; Kellette, John William · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11256,7 +11256,7 @@
     "answer": "In the Good Old Summertime",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-popular/In-the-good-old-summer-time_jukebox-119453_001_00-00-31.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Evans, George; Bieling, John H.; Hooley, William F. · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-119453/",
@@ -11271,7 +11271,7 @@
     "answer": "In the Shade of the Old Apple Tree",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_16174_02_b2459_06/dlc_victor_16174_02_b2459_06.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 37,
       "clipSeconds": 18,
       "credit": "Van Alstyne, Egbert; Burr, Henry · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11290,7 +11290,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17506_01_b14005_01/dlc_victor_17506_01_b14005_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 147,
       "clipSeconds": 18,
       "credit": "Berlin, Irving · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11306,7 +11306,7 @@
     "answer": "Lead, Kindly Light",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_97_02_b504_02/dlc_victor_97_02_b504_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 97,
       "clipSeconds": 18,
       "credit": "Dykes, John Bacchus; Bieling, John H.; Hooley, William F. · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11327,7 +11327,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-popular/Low-bridge-Everybody-down_jukebox-132392_001_00-00-02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Murray, Billy; Allen, Thos. S. · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-132392/",
@@ -11342,7 +11342,7 @@
     "answer": "My Old Kentucky Home",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_16389_03_b1347_05/dlc_victor_16389_03_b1347_05.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 98,
       "clipSeconds": 18,
       "credit": "Foster, Stephen Collins; Macdonough, Harry · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11361,7 +11361,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17492_01_b14029_03/dlc_victor_17492_01_b14029_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 62,
       "clipSeconds": 18,
       "credit": "Fisher, Fred · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11377,7 +11377,7 @@
     "answer": "Silver Threads Among the Gold",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_31342_01_c2023_02/dlc_victor_31342_01_c2023_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 17,
       "clipSeconds": 18,
       "credit": "Danks, H. P.; Jose, Richard · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11396,7 +11396,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_2881_01_b1508_01/dlc_victor_2881_01_b1508_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 30,
       "clipSeconds": 18,
       "credit": "Rosas, Juventino; Victor Dance Orchestra · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11412,7 +11412,7 @@
     "answer": "Some of These Days",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_16834_01_b9740_03/dlc_victor_16834_01_b9740_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 76,
       "clipSeconds": 18,
       "credit": "Brooks, Shelton · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11431,7 +11431,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_1059_01_b1059_01/dlc_victor_1059_01_b1059_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 5,
       "clipSeconds": 18,
       "credit": "Levy, Jules · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11447,7 +11447,7 @@
     "answer": "The World Is Waiting for the Sunrise",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-popular/The-world-is-waiting-for-the-sunrise_jukebox-43386_001_00-00-20.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Steel, John; Rattay, Howard; Seitz, Ernest · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-43386/",
@@ -11462,7 +11462,7 @@
     "answer": "Till We Meet Again",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18526_01_b22360_01/dlc_victor_18526_01_b22360_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Whiting, Richard A.; Hart, Charles; Macdonough, Harry · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11478,7 +11478,7 @@
     "answer": "They Didn't Believe Me",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_35491_01_c16462_01/dlc_victor_35491_01_c16462_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 67,
       "clipSeconds": 18,
       "credit": "Kline, Olive; Kern, Jerome; Green, Alice · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11494,7 +11494,7 @@
     "answer": "When You and I Were Young, Maggie",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17474_01_b13895_02/dlc_victor_17474_01_b13895_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Harrison, Charles; Butterfield, James A. · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11510,7 +11510,7 @@
     "answer": "Home! Sweet Home!",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_31515_01_c3141_00/dlc_victor_31515_01_c3141_00.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 13,
       "clipSeconds": 18,
       "credit": "Jose, Richard; Bishop, Henry R. · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11530,7 +11530,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/Devils-dream-reel_jukebox-123798_001_00-00-00.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Taylor, John; Victor Dance Orchestra · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-123798/",
@@ -11548,7 +11548,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-folk-songs/Lamplighters-hornpipe_jukebox-28465_001_00-00-00.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Victor Military Band · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-28465/",
@@ -11563,7 +11563,7 @@
     "answer": "The Old Oaken Bucket",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_3091_01_b3091_01/dlc_victor_3091_01_b3091_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 24,
       "clipSeconds": 18,
       "credit": "Kiallmark, George · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11582,7 +11582,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17982_01_b16472_04/dlc_victor_17982_01_b16472_04.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 16,
       "clipSeconds": 18,
       "credit": "Wood, C. Robert; Johnson, Oliver; Moody, Wallace · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11601,7 +11601,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18713_01_b24516_03/dlc_victor_18713_01_b24516_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Bowman, Euday L.; Arden, Victor; All Star Trio · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11617,7 +11617,7 @@
     "answer": "After You've Gone",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18509_01_b22160_07/dlc_victor_18509_01_b22160_07.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 60,
       "clipSeconds": 18,
       "credit": "Harris, Marion; Layton, Turner · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11633,7 +11633,7 @@
     "answer": "Ain't We Got Fun?",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18757_02_b25150_04/dlc_victor_18757_02_b25150_04.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Benson Orchestra of Chicago; Whiting, Richard A.; Baum, Joe · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11649,7 +11649,7 @@
     "answer": "Avalon",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_35701_01_c24391_03/dlc_victor_35701_01_c24391_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Byers, Hale; Ambassador Orchestra; Bayes, Nora · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11665,7 +11665,7 @@
     "answer": "Dardanella",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-jazz/Dardanella_jukebox-34232_001_00-01-00.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Selvin's Novelty Orchestra; Black, Johnny S.; Bernard, Felix · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-34232/",
@@ -11680,7 +11680,7 @@
     "answer": "Fidgety Feet",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-jazz/Fidgety-feet_jukebox-185939_001_00-01-30.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Original Dixieland Jazz Band; LaRocca, Nick; Shields, Larry · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-185939/",
@@ -11698,7 +11698,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18522_01_b22422_02/dlc_victor_18522_01_b22422_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 14,
       "clipSeconds": 18,
       "credit": "Carleton, Bob; Fields, Arthur · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11717,7 +11717,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18772_02_b25072_05/dlc_victor_18772_02_b25072_05.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 121,
       "clipSeconds": 18,
       "credit": "Delaney, Tom; Original Dixieland Jazz Band · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11737,7 +11737,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18394_01_b20549_03/dlc_victor_18394_01_b20549_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 123,
       "clipSeconds": 18,
       "credit": "De Lachau, Ada; Fuller, Earl; Earl Fuller's Famous Jazz Band · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11753,7 +11753,7 @@
     "answer": "Livery Stable Blues",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18255_01_b19331_01/dlc_victor_18255_01_b19331_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 83,
       "clipSeconds": 18,
       "credit": "Original Dixieland Jazz Band; LaRocca, Nick; Ragas, Henry · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11769,7 +11769,7 @@
     "answer": "Nola",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18056_03_b17399_03/dlc_victor_18056_03_b17399_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 31,
       "clipSeconds": 18,
       "credit": "Arndt, Felix; Arndt, Felix · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11788,7 +11788,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18473_01_b21882_02/dlc_victor_18473_01_b21882_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Smith, Walter; Joseph C. Smith's Orchestra; Hickman, Art · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11804,7 +11804,7 @@
     "answer": "Royal Garden Blues",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18798_01_b25413_04/dlc_victor_18798_01_b25413_04.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Williams, Clarence; Williams, Spencer; Bernard, Al · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11820,7 +11820,7 @@
     "answer": "Saxophobia",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18728_01_b23969_03/dlc_victor_18728_01_b23969_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 31,
       "clipSeconds": 18,
       "credit": "Wiedoeft, Rudy · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11836,7 +11836,7 @@
     "answer": "St. Louis Rag",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_2783_01_b1154_01/dlc_victor_2783_01_b1154_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 31,
       "clipSeconds": 18,
       "credit": "Turpin, Tom; Arthur Pryor's Orchestra · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11852,7 +11852,7 @@
     "answer": "Swanee",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18651_02_b23645_04/dlc_victor_18651_02_b23645_04.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Gershwin, George; Arden, Victor; All Star Trio · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11871,7 +11871,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18472_01_b21701_03/dlc_victor_18472_01_b21701_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Original Dixieland Jazz Band; LaRocca, Nick; Ragas, Henry · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11887,7 +11887,7 @@
     "answer": "Whispering",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18690_01_b24393_09/dlc_victor_18690_01_b24393_09.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Byers, Hale; Ambassador Orchestra; Schonberger, John · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11903,7 +11903,7 @@
     "answer": "You Ain't Heard Nothing Yet",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-jazz/You-aint-heard-nothing-yet_jukebox-35469_001_00-00-00.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "De Sylva, B. G.; Arden, Victor; Meyer, George W. · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-35469/",
@@ -11918,7 +11918,7 @@
     "answer": "Wabash Blues",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18820_02_b25703_01/dlc_victor_18820_02_b25703_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 64,
       "clipSeconds": 18,
       "credit": "Foeste, William; Benson Orchestra of Chicago; Walthall, Albert · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11934,7 +11934,7 @@
     "answer": "Crazy Blues",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18729_02_b24826_03/dlc_victor_18729_02_b24826_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Alexander, Edna; Belledna, Alex; Original Dixieland Jazz Band · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11950,7 +11950,7 @@
     "answer": "Hesitation Blues",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18163_01_b18339_03/dlc_victor_18163_01_b18339_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Smythe, Billy; Victor Military Band · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11966,7 +11966,7 @@
     "answer": "Kansas City Blues",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18163_01_b18373_01/dlc_victor_18163_01_b18373_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Victor Military Band; Bowman, Elmer · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -11985,7 +11985,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18772_01_b25412_02/dlc_victor_18772_01_b25412_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Bernard, Al; Handy, W. C.; Original Dixieland Jazz Band · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12004,7 +12004,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17657_01_b15244_02/dlc_victor_17657_01_b15244_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 2,
       "clipSeconds": 18,
       "credit": "Harvey, Morton; Handy, W. C. · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12023,7 +12023,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18513_01_b22066_02/dlc_victor_18513_01_b22066_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Original Dixieland Jazz Band; Ragas, Henry; LaRocca, Nick · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12039,7 +12039,7 @@
     "answer": "A Pretty Girl Is Like a Melody",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18588_01_b23026_05/dlc_victor_18588_01_b23026_05.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 8,
       "clipSeconds": 18,
       "credit": "Steel, John; Rattay, Howard; Berlin, Irving · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12055,7 +12055,7 @@
     "answer": "Alice Blue Gown",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18700_01_b24513_03/dlc_victor_18700_01_b24513_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Joseph C. Smith's Orchestra; Tierney, Harry · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12071,7 +12071,7 @@
     "answer": "April Showers",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18825_01_b25675_03/dlc_victor_18825_01_b25675_03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 30,
       "clipSeconds": 18,
       "credit": "Silvers, Louis; Paul Whiteman Orchestra · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12090,7 +12090,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_5784_01_b9049_01/dlc_victor_5784_01_b9049_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 124,
       "clipSeconds": 18,
       "credit": "Hoschna, Karl L.; Macdonough, Harry; Marsh, Lucy Isabelle · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12106,7 +12106,7 @@
     "answer": "I Love a Piano",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17945_01_b16965_01/dlc_victor_17945_01_b16965_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 32,
       "clipSeconds": 18,
       "credit": "Bourdon, Rosario; Berlin, Irving; Murray, Billy · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12122,7 +12122,7 @@
     "answer": "Look for the Silver Lining",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18731_01_b24792_06/dlc_victor_18731_01_b24792_06.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 39,
       "clipSeconds": 18,
       "credit": "Harrison, Charles; Bourdon, Rosario; Kern, Jerome · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12138,7 +12138,7 @@
     "answer": "My Wild Irish Rose",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_35085_01_c8257_02/dlc_victor_35085_01_c8257_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 26,
       "clipSeconds": 18,
       "credit": "Olcott, Chauncey; Macdonough, Harry · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12154,7 +12154,7 @@
     "answer": "Oh! How I Hate to Get Up in the Morning",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18489_01_b22118_02/dlc_victor_18489_01_b22118_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 37,
       "clipSeconds": 18,
       "credit": "Berlin, Irving; Fields, Arthur · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12170,7 +12170,7 @@
     "answer": "Poor Butterfly",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18211_01_b18900_01/dlc_victor_18211_01_b18900_01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 48,
       "clipSeconds": 18,
       "credit": "Baker, Elsie; Hubbell, Raymond; Brown, Edna · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12186,7 +12186,7 @@
     "answer": "Put Your Arms Around Me, Honey",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_5827_01_b9801_02/dlc_victor_5827_01_b9801_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 36,
       "clipSeconds": 18,
       "credit": "Von Tilzer, Albert · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12202,7 +12202,7 @@
     "answer": "Say It with Music",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18803_01_b25471_04/dlc_victor_18803_01_b25471_04.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 4,
       "clipSeconds": 18,
       "credit": "Berlin, Irving; Paul Whiteman Orchestra · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12222,7 +12222,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18777_01_b25322_04/dlc_victor_18777_01_b25322_04.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 1,
       "clipSeconds": 18,
       "credit": "Rimsky-Korsakov, Nikolay; Paul Whiteman Orchestra · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12238,7 +12238,7 @@
     "answer": "The Love Nest",
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18676_01_b24106_02/dlc_victor_18676_01_b24106_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 41,
       "clipSeconds": 18,
       "credit": "Steel, John; Rattay, Howard; Bourdon, Rosario · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12257,7 +12257,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-musical-theater/You-made-me-love-you-I-didnt-want-to-do-it_jukebox-133340_001_00-00-08.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Halley, William J.; Monaco, James V. · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-133340/",
@@ -12275,7 +12275,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-musical-theater/Youre-a-grand-old-flag_jukebox-23964_001_00-00-30.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Cohan, George M.; Campbell, Albert; Hooley, William F. · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-23964/",
@@ -12293,7 +12293,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-musical-theater/Simple-melody_jukebox-17522_001_00-00-32.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Berlin, Irving; Murray, Billy; Baker, Elsie · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-17522/",
@@ -12312,7 +12312,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Blue-Danube-waltz_jukebox-118067_001_00-00-07.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Strauss, Johann; Sousa's Band; Victor Orchestra · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-118067/",
@@ -12331,7 +12331,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Bridal-chorus_jukebox-187359_001_00-00-00.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Wagner, Richard · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-187359/",
@@ -12349,7 +12349,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-popular/Wedding-march_jukebox-31000_001_00-00-44.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Arthur Pryor's Band; Sousa's Band; Sousa, John Philip · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-31000/",
@@ -12367,7 +12367,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Cavalleria-rusticana--Intermezzo_jukebox-127036_001_00-00-13.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Mascagni, Pietro; Helena, Edith · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-127036/",
@@ -12385,7 +12385,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Espana_jukebox-134077_001_00-00-00.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Waldteufel, Emil; Victor Military Band · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-134077/",
@@ -12400,7 +12400,7 @@
     "answer": "Farandole",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Farandole-part-4_jukebox-134339_001_00-00-15.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Bizet, Georges; Vessella's Italian Band · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-134339/",
@@ -12419,7 +12419,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Handels-largo_jukebox-223036_001_00-02-12.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Handel, George Frideric; Sousa's Band; Victor Orchestra · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-223036/",
@@ -12438,7 +12438,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Humoresque_jukebox-133290_001_00-02-18.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Dvořák, Antonín; Pilzer, Maximilian · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-133290/",
@@ -12456,7 +12456,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/La-Marseillaise_jukebox-121062_001_00-00-03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Rouget de Lisle, Claude Joseph; Gogorza, Emilio de; Francisco, Carlos, Sig. · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-121062/",
@@ -12475,7 +12475,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Les-patineurs-waltz_jukebox-121020_001_00-00-00.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Sousa's Band; Waldteufel, Emil · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-121020/",
@@ -12493,7 +12493,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Moonlight-sonata--First-movement_jukebox-130233_001_00-01-14.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Vessella's Italian Band; Beethoven, Ludwig van · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-130233/",
@@ -12512,7 +12512,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Rhapsodie-hongroise-no-2_jukebox-118010_001_00-00-26.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Liszt, Franz; Sousa's Band · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-118010/",
@@ -12531,7 +12531,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Schuberts-serenade_jukebox-127804_001_00-03-04.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Wheeler, William; Schubert, Franz; Wheeler, Elizabeth · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-127804/",
@@ -12546,7 +12546,7 @@
     "answer": "Solveig's Song",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Solvejgs-song_jukebox-22201_001_00-00-43.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Galli-Curci, Amelita; Grieg, Edvard · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-22201/",
@@ -12565,7 +12565,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Southern-roses-waltz_jukebox-422357_001_00-00-05.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Arthur Pryor's Band; Strauss, Johann · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-422357/",
@@ -12580,7 +12580,7 @@
     "answer": "The Last Rose of Summer",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/The-last-rose-of-summer_jukebox-24056_001_00-00-30.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Galli-Curci, Amelita · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-24056/",
@@ -12599,7 +12599,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/Washington-Post-march_jukebox-118166_001_00-00-00.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Sousa's Band; Sousa, John Philip · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-118166/",
@@ -12617,7 +12617,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17470_01_b13756_02/dlc_victor_17470_01_b13756_02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Strauss, Johann; Victor Military Band · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12636,7 +12636,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-classical/William-Tell-overture_jukebox-119734_001_00-00-01.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Arthur Pryor's Band; Rossini, Gioacchino · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-119734/",
@@ -12655,7 +12655,7 @@
     ],
     "clueAudio": {
       "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17231_01_b4475_07/dlc_victor_17231_01_b4475_07.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 86,
       "clipSeconds": 18,
       "credit": "Victor Orchestra; Verdi, Giuseppe · Library of Congress National Jukebox · U.S. public domain excerpt",
@@ -12675,7 +12675,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Barcarolle_jukebox-127890_001_00-00-25.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Farrar, Geraldine; Victor Orchestra; Offenbach, Jacques · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-127890/",
@@ -12694,7 +12694,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Brindisi_jukebox-133942_001_00-01-44.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Donizetti, Gaetano; Braslau, Sophie · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-133942/",
@@ -12712,7 +12712,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Habanera_jukebox-11761_001_00-03-02.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Bizet, Georges; Farrar, Geraldine · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-11761/",
@@ -12727,7 +12727,7 @@
     "answer": "Là ci darem la mano",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/La-ci-darem-la-mano_jukebox-125909_001_00-02-07.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Farrar, Geraldine; Mozart, Wolfgang Amadeus; Scotti, Antonio · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-125909/",
@@ -12742,7 +12742,7 @@
     "answer": "La donna è mobile",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/La-donna-e-mobile_jukebox-134213_001_00-01-59.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Verdi, Giuseppe; Martinelli, Giovanni · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-134213/",
@@ -12760,7 +12760,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Largo-al-factotum_jukebox-131055_001_00-03-44.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Victor Orchestra; Rossini, Gioacchino; Amato, Pasquale · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-131055/",
@@ -12779,7 +12779,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Light-cavalry-overture_jukebox-134029_001_00-00-25.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Suppé, Franz von · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-134029/",
@@ -12794,7 +12794,7 @@
     "answer": "O mio babbino caro",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/O-mio-babbino-caro_jukebox-31468_001_00-00-26.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Puccini, Giacomo; Alda, Frances · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-31468/",
@@ -12812,7 +12812,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Vesti-la-giubba_jukebox-11941_001_00-01-32.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Leoncavallo, Ruggiero; Martinelli, Giovanni · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-11941/",
@@ -12831,7 +12831,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Musettas-waltz_jukebox-15051_001_00-00-27.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Pickels, William; Puccini, Giacomo · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-15051/",
@@ -12849,7 +12849,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Una-furtiva-lagrima_jukebox-296220_001_00-03-48.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Library of Congress National Jukebox · Citizen DJ · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-296220/",
@@ -12867,7 +12867,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Un-bel-di-vedremo_jukebox-134649_001_00-02-28.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Destinnová, Ema; Puccini, Giacomo · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-134649/",
@@ -12882,7 +12882,7 @@
     "answer": "Vissi d'arte",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Vissi-darte_jukebox-134982_001_00-00-43.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "La Forge, Frank; Puccini, Giacomo; Alda, Frances · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-134982/",
@@ -12897,7 +12897,7 @@
     "answer": "Voi che sapete",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Voi-che-sapete_jukebox-124720_001_00-03-03.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Mozart, Wolfgang Amadeus; Melba, Nellie · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-124720/",
@@ -12912,7 +12912,7 @@
     "answer": "E lucevan le stelle",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/E-lucevan-le-stelle_jukebox-128039_001_00-01-31.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Library of Congress National Jukebox · Citizen DJ · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-128039/",
@@ -12927,7 +12927,7 @@
     "answer": "Caro nome",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Caro-nome_jukebox-20153_001_00-02-12.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Galli-Curci, Amelita; Verdi, Giuseppe · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-20153/",
@@ -12942,7 +12942,7 @@
     "answer": "Parigi, o cara",
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Parigi-o-cara_jukebox-125063_001_00-02-52.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Constantino, Florencio; Verdi, Giuseppe; Nielsen, Alice · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-125063/",
@@ -12960,7 +12960,7 @@
     ],
     "clueAudio": {
       "url": "https://citizen-dj.labs.loc.gov/audio/samplepacks/loc-jukebox-opera/Rigoletto--Quartet_jukebox-134865_001_00-00-41.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "credit": "Bori, Lucrezia; McCormack, John; Verdi, Giuseppe · Library of Congress National Jukebox · U.S. public domain excerpt",
       "sourceUrl": "https://www.loc.gov/item/jukebox-134865/",
@@ -12975,7 +12975,7 @@
     "answer": "The Elements",
     "clueAudio": {
       "url": "https://tomlehrersongs.com/wp-content/uploads/2021/10/4-The-Elements.mp3?_=1",
-      "recording": true,
+      "recording": false,
       "startSeconds": 20,
       "clipSeconds": 18,
       "credit": "Tom Lehrer · composer’s public-domain release · excerpt",
@@ -12991,7 +12991,7 @@
     "answer": "New Math",
     "clueAudio": {
       "url": "https://tomlehrersongs.com/wp-content/uploads/2021/10/10-New-Math.mp3?_=1",
-      "recording": true,
+      "recording": false,
       "startSeconds": 8,
       "clipSeconds": 18,
       "credit": "Tom Lehrer · composer’s public-domain release · excerpt",
@@ -13007,7 +13007,7 @@
     "answer": "The Wiener Schnitzel Waltz",
     "clueAudio": {
       "url": "https://tomlehrersongs.com/wp-content/uploads/2021/10/11-The-Wiener-Schnitzel-Waltz.mp3?_=1",
-      "recording": true,
+      "recording": false,
       "startSeconds": 8,
       "clipSeconds": 18,
       "credit": "Tom Lehrer · composer’s public-domain release · excerpt",
@@ -13026,7 +13026,7 @@
     ],
     "clueAudio": {
       "url": "https://tomlehrersongs.com/wp-content/uploads/2021/10/7-Pollution.mp3?_=1",
-      "recording": true,
+      "recording": false,
       "startSeconds": 8,
       "clipSeconds": 18,
       "credit": "Tom Lehrer · composer’s public-domain release · excerpt",
@@ -13042,7 +13042,7 @@
     "answer": "Lobachevsky",
     "clueAudio": {
       "url": "https://tomlehrersongs.com/wp-content/uploads/2021/10/6-Lobachevsky.mp3?_=1",
-      "recording": true,
+      "recording": false,
       "startSeconds": 8,
       "clipSeconds": 18,
       "credit": "Tom Lehrer · composer’s public-domain release · excerpt",
@@ -13058,7 +13058,7 @@
     "answer": "Bright College Days",
     "clueAudio": {
       "url": "https://tomlehrersongs.com/wp-content/uploads/2021/10/2-Bright-College-Days.mp3?_=1",
-      "recording": true,
+      "recording": false,
       "startSeconds": 8,
       "clipSeconds": 18,
       "credit": "Tom Lehrer · composer’s public-domain release · excerpt",
@@ -13077,7 +13077,7 @@
     ],
     "clueAudio": {
       "url": "https://tomlehrersongs.com/wp-content/uploads/2021/10/13-Wernher-von-Braun.mp3?_=1",
-      "recording": true,
+      "recording": false,
       "startSeconds": 8,
       "clipSeconds": 18,
       "credit": "Tom Lehrer · composer’s public-domain release · excerpt",
@@ -13093,7 +13093,7 @@
     "answer": "That's Mathematics",
     "clueAudio": {
       "url": "https://tomlehrersongs.com/wp-content/uploads/2021/10/25-Thats-Mathematics.mp3?_=1",
-      "recording": true,
+      "recording": false,
       "startSeconds": 8,
       "clipSeconds": 18,
       "credit": "Tom Lehrer · composer’s public-domain release · excerpt",
@@ -13109,7 +13109,7 @@
     "answer": "The Folk Song Army",
     "clueAudio": {
       "url": "https://tomlehrersongs.com/wp-content/uploads/2021/10/4-The-Folk-Song-Army.mp3?_=1",
-      "recording": true,
+      "recording": false,
       "startSeconds": 8,
       "clipSeconds": 18,
       "credit": "Tom Lehrer · composer’s public-domain release · excerpt",
@@ -13129,7 +13129,7 @@
     ],
     "clueAudio": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/03/United_States_Navy_Band_-_God_Save_the_Queen.oga/United_States_Navy_Band_-_God_Save_the_Queen.oga.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "Wikimedia Commons · Public domain · excerpt",
@@ -13145,7 +13145,7 @@
     "answer": "Taps",
     "clueAudio": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/25/Taps_on_bugle.ogg/Taps_on_bugle.ogg.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "United States Army Band · Wikimedia Commons · Public domain · excerpt",
@@ -13161,12 +13161,2025 @@
     "answer": "Reveille",
     "clueAudio": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Reveille_on_bugle.ogg/Reveille_on_bugle.ogg.mp3",
-      "recording": true,
+      "recording": false,
       "startSeconds": 0,
       "clipSeconds": 18,
       "credit": "United States Army Band · Wikimedia Commons · Public domain · excerpt",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reveille_on_bugle.ogg",
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Reveille_on_bugle.ogg"
+    }
+  },
+  {
+    "id": "curated-picture-science-pluto-new-horizons-heart",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which dwarf planet has a bright heart-shaped region that NASA's New Horizons photographed in 2015?",
+    "answer": "Pluto",
+    "clueImage": {
+      "url": "https://images-assets.nasa.gov/image/PIA20037/PIA20037~small.jpg",
+      "sourceUrl": "https://images.nasa.gov/details/PIA20037",
+      "credit": "NASA · NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-europa-jupiter-moon-galileo",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which icy moon of Jupiter is the destination of the NASA Clipper mission launched in 2024?",
+    "answer": "Europa",
+    "clueImage": {
+      "url": "https://images-assets.nasa.gov/image/PIA00294/PIA00294~small.jpg",
+      "sourceUrl": "https://images.nasa.gov/details/PIA00294",
+      "credit": "NASA · NASA/JPL",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-titan-saturn-moon-cassini",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which large moon of Saturn has a thick atmosphere and lakes of liquid methane?",
+    "answer": "Titan",
+    "clueImage": {
+      "url": "https://images-assets.nasa.gov/image/PIA16177/PIA16177~small.jpg",
+      "sourceUrl": "https://images.nasa.gov/details/PIA16177",
+      "credit": "NASA · NASA/JPL-Caltech/Space Science Institute",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-neptune-voyager-2",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What blue planet did Voyager 2 visit last, in 1989?",
+    "answer": "Neptune",
+    "clueImage": {
+      "url": "https://images-assets.nasa.gov/image/PIA01493/PIA01493~small.jpg",
+      "sourceUrl": "https://images.nasa.gov/details/PIA01493",
+      "credit": "NASA · NASA/JPL",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-uranus-voyager-2",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which planet rotates on its side and was visited by Voyager 2 in 1986?",
+    "answer": "Uranus",
+    "clueImage": {
+      "url": "https://images-assets.nasa.gov/image/PIA18182/PIA18182~medium.jpg",
+      "sourceUrl": "https://images.nasa.gov/details/PIA18182",
+      "credit": "NASA · NASA/JPL-Caltech",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-valles-marineris-mars",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "The canyon system Valles Marineris cuts across which planet?",
+    "answer": "Mars",
+    "clueImage": {
+      "url": "https://images-assets.nasa.gov/image/PIA02005/PIA02005~small.jpg",
+      "sourceUrl": "https://images.nasa.gov/details/PIA02005",
+      "credit": "NASA · NASA/JPL/MSSS",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-andromeda-galaxy-hubble",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which large spiral galaxy is also called M31 and lies near our Milky Way in the Local Group?",
+    "answer": "Andromeda",
+    "acceptedAnswers": [
+      "Andromeda Galaxy",
+      "Messier 31"
+    ],
+    "clueImage": {
+      "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000833/GSFC_20171208_Archive_e000833~small.jpg",
+      "sourceUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000833",
+      "credit": "NASA",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-aurora-over-earth-from-iss",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the name of these lights that glow in the upper atmosphere near Earth's poles?",
+    "answer": "An aurora",
+    "acceptedAnswers": [
+      "Aurora",
+      "Northern lights",
+      "Southern lights"
+    ],
+    "clueImage": {
+      "url": "https://images-assets.nasa.gov/image/iss029e012564/iss029e012564~medium.jpg",
+      "sourceUrl": "https://images.nasa.gov/details/iss029e012564",
+      "credit": "NASA",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-axolotl",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which salamander keeps the feathery external gills it had when it was young?",
+    "answer": "An axolotl",
+    "acceptedAnswers": [
+      "Axolotl",
+      "Mexican walking fish"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Axolotl_ganz.jpg/960px-Axolotl_ganz.jpg",
+      "credit": "LoKiLeCh · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-platypus",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which Australian animal has a broad bill, lays eggs, and feeds its young with milk?",
+    "answer": "A platypus",
+    "acceptedAnswers": [
+      "Platypus",
+      "Duck-billed platypus"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg/960px-Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg",
+      "credit": "Charles J. Sharp · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-pangolin",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "This mammal has overlapping scales and can roll itself into a ball. What is it?",
+    "answer": "A pangolin",
+    "acceptedAnswers": [
+      "Pangolin",
+      "Scaly anteater"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Eupholidota.jpg",
+      "credit": "derivative work: user:The Explaner · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eupholidota.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-okapi",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which forest animal is related to the giraffe and has zebra-like stripes on its legs?",
+    "answer": "An okapi",
+    "acceptedAnswers": [
+      "Okapi"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Saint-Aignan_%28Loir-et-Cher%29._Okapi.jpg/960px-Saint-Aignan_%28Loir-et-Cher%29._Okapi.jpg",
+      "credit": "Daniel Jolivet · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-common-cuttlefish",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which sea animal can quickly change skin patterns and has a hard internal part called a cuttlebone?",
+    "answer": "A cuttlefish",
+    "acceptedAnswers": [
+      "Cuttlefish"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sepia_com%C3%BAn_%28Sepia_officinalis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-21%2C_DD_62.jpg/960px-Sepia_com%C3%BAn_%28Sepia_officinalis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-21%2C_DD_62.jpg",
+      "credit": "Diego Delso · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sepia_com%C3%BAn_(Sepia_officinalis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_62.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-portuguese-man-o-war",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which ocean animal colony has a gas-filled float and trailing stinging tentacles?",
+    "answer": "Portuguese man o' war",
+    "acceptedAnswers": [
+      "Man o' war",
+      "Portuguese man of war"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Portuguese_Man-O-War_%28Physalia_physalis%29.jpg/960px-Portuguese_Man-O-War_%28Physalia_physalis%29.jpg",
+      "credit": "Image courtesy of Islands in the Sea 2002, NOAA/OER. · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portuguese_Man-O-War_(Physalia_physalis).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-puffin",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What seabird's large, bright bill can hold several little fish at once?",
+    "answer": "A puffin",
+    "acceptedAnswers": [
+      "Puffin"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Papageitaucher_Fratercula_arctica.jpg/960px-Papageitaucher_Fratercula_arctica.jpg",
+      "credit": "Richard Bartz · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papageitaucher_Fratercula_arctica.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-mimosa-pudica",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which plant folds its leaves after they are touched?",
+    "answer": "The sensitive plant",
+    "acceptedAnswers": [
+      "Touch-me-not",
+      "Mimosa pudica",
+      "Sensitive plant"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mimosa_pudica_in_September_month.jpg/960px-Mimosa_pudica_in_September_month.jpg",
+      "credit": "Suyash.dwivedi · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_in_September_month.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-fly-agaric",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What is the common name of this mushroom with a red cap and pale spots?",
+    "answer": "Fly agaric",
+    "acceptedAnswers": [
+      "Amanita muscaria",
+      "Fly amanita"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Amanita_muscaria_Aberystwyth_2023.jpg/960px-Amanita_muscaria_Aberystwyth_2023.jpg",
+      "credit": "Kieran Roy Powell · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-geode",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What kind of rock can have an ordinary-looking outside and a hollow interior lined with crystals?",
+    "answer": "A geode",
+    "acceptedAnswers": [
+      "Geode"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Geode_inside_outside.jpg/960px-Geode_inside_outside.jpg",
+      "credit": "Manfred Heyde · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geode_inside_outside.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-snowflake",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "How many arms does a typical branching snow crystal have?",
+    "answer": "Six",
+    "acceptedAnswers": [
+      "6",
+      "Six arms"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/960px-Snowflake_%28lumehelves%29.jpg",
+      "credit": "Janek Lass · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-dandelion",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What flower produces seeds attached to tiny parachutes that can float away in the wind?",
+    "answer": "A dandelion",
+    "acceptedAnswers": [
+      "Dandelion"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/DandelionFlower.jpg/960px-DandelionFlower.jpg",
+      "credit": "Greg Hume · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DandelionFlower.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-ammonite",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What extinct sea animal left the spiral shells often found as fossils in stone?",
+    "answer": "An ammonite",
+    "acceptedAnswers": [
+      "Ammonite"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Pleuroceras_solare%2C_Little_Switzerland%2C_Bavaria%2C_Germany.jpg/960px-Pleuroceras_solare%2C_Little_Switzerland%2C_Bavaria%2C_Germany.jpg",
+      "credit": "Llez (H. Zell) . · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pleuroceras_solare,_Little_Switzerland,_Bavaria,_Germany.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-trilobite",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What extinct ocean animal left fossils with a segmented body divided into three long lobes?",
+    "answer": "A trilobite",
+    "acceptedAnswers": [
+      "Trilobite"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Trilobita_Diversity.png/960px-Trilobita_Diversity.png",
+      "credit": "PaleoNeolitic (montage creator) · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trilobita_Diversity.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-horseshoe-crab",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which shore animal has a helmet-shaped shell and a long, pointed tail?",
+    "answer": "A horseshoe crab",
+    "acceptedAnswers": [
+      "Horseshoe crab"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tachypleus_gigas.JPG/960px-Tachypleus_gigas.JPG",
+      "credit": "Shubham Chatterjee · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tachypleus_gigas.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-emperor-penguin",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which is the largest penguin species, known for breeding on Antarctic sea ice?",
+    "answer": "An emperor penguin",
+    "acceptedAnswers": [
+      "Emperor penguin"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg",
+      "credit": "Ian Duffy from UK · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-komodo-dragon",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which giant lizard gets its name from an Indonesian island?",
+    "answer": "A Komodo dragon",
+    "acceptedAnswers": [
+      "Komodo dragon"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/202306_Varanus_komodoensis.jpg/960px-202306_Varanus_komodoensis.jpg",
+      "credit": "James Jolokia ( james1203 ) · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-narwhal",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Which Arctic whale has a long spiral tusk that is actually a tooth?",
+    "answer": "A narwhal",
+    "acceptedAnswers": [
+      "Narwhal"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg/960px-%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+      "credit": "пресс-служба ПАО \"Газпром нефть\" · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-giant-sequoia",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "Which kind of tree includes General Sherman, famous for the size of its trunk?",
+    "answer": "A giant sequoia",
+    "acceptedAnswers": [
+      "Giant sequoia",
+      "Sequoia",
+      "Giant redwood"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Grizzly_Giant_Mariposa_Grove.jpg/960px-Grizzly_Giant_Mariposa_Grove.jpg",
+      "credit": "Mike Murphy ( talk · contribs ) · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grizzly_Giant_Mariposa_Grove.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-hoodoo-geology",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "What is the name for these tall, irregular rock spires at places like Bryce Canyon?",
+    "answer": "Hoodoos",
+    "acceptedAnswers": [
+      "Hoodoo",
+      "Rock spires"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/USA_10654_Bryce_Canyon_Luca_Galuzzi_2007.jpg/960px-USA_10654_Bryce_Canyon_Luca_Galuzzi_2007.jpg",
+      "credit": "Luca Galuzzi ( Lucag ) · Wikimedia Commons · CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USA_10654_Bryce_Canyon_Luca_Galuzzi_2007.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-science-basalt-column",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "What volcanic rock forms long columns like those at the Giant's Causeway?",
+    "answer": "Basalt",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Basalt_12_%2848674276333%29.jpg/960px-Basalt_12_%2848674276333%29.jpg",
+      "credit": "James St. John · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basalt_12_(48674276333).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image accompanying the science question."
+    }
+  },
+  {
+    "id": "curated-picture-history-earthrise",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which Apollo mission took the famous color photo of Earth rising over the Moon's horizon?",
+    "answer": "Apollo 8",
+    "acceptedAnswers": [
+      "Apollo Eight"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/960px-NASA-Apollo8-Dec24-Earthrise.jpg",
+      "credit": "NASA/Bill Anders · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-skylab-space-station-orbit",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What was the name of America's first space station, launched in 1973?",
+    "answer": "Skylab",
+    "clueImage": {
+      "url": "https://images-assets.nasa.gov/image/sl4-143-4707/sl4-143-4707~medium.jpg",
+      "sourceUrl": "https://images.nasa.gov/details/sl4-143-4707",
+      "credit": "NASA",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-sputnik-1",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What was the name of the first artificial satellite, launched in 1957?",
+    "answer": "Sputnik 1",
+    "acceptedAnswers": [
+      "Sputnik",
+      "Sputnik One"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg/960px-%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg",
+      "credit": "Andrey Butko · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-vostok-1",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which cosmonaut, shown in his helmet, became the first person to orbit Earth?",
+    "answer": "Yuri Gagarin",
+    "acceptedAnswers": [
+      "Gagarin"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%28cropped%29.jpg/960px-%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%28cropped%29.jpg",
+      "credit": "ТАСС · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_(cropped).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-spirit-of-st-louis",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which pilot made the first solo nonstop flight across the Atlantic in this single-engine plane in 1927?",
+    "answer": "Charles Lindbergh",
+    "acceptedAnswers": [
+      "Lindbergh"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Spirit_Of_St_Louis2.jpg/960px-Spirit_Of_St_Louis2.jpg",
+      "credit": "Ad Meskens , zie ook: vliegtuigen · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spirit_Of_St_Louis2.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-concorde",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which supersonic passenger jet, known for its drooping nose, ended regular service in 2003?",
+    "answer": "Concorde",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/British_Airways_Concorde_G-BOAC_03.jpg/960px-British_Airways_Concorde_G-BOAC_03.jpg",
+      "credit": "Eduard Marmet · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-ford-model-t",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which model was produced in large numbers on Henry Ford's moving assembly line?",
+    "answer": "Ford Model T",
+    "acceptedAnswers": [
+      "Model T",
+      "Tin Lizzie"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1925_Ford_Model_T_touring.jpg/960px-1925_Ford_Model_T_touring.jpg",
+      "credit": "ModelTMitch · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-stephensons-rocket",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which locomotive named after something that shoots into the sky won the Rainhill Trials in 1829?",
+    "answer": "Stephenson's Rocket",
+    "acceptedAnswers": [
+      "Rocket",
+      "The Rocket"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Stephenson%27s_Rocket_drawing.jpg",
+      "credit": "Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stephenson%27s_Rocket_drawing.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-rms-titanic",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In what city was the ocean liner Titanic built?",
+    "answer": "Belfast",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/RMS_Titanic_3_%28cropped_to_ship%29.jpg/960px-RMS_Titanic_3_%28cropped_to_ship%29.jpg",
+      "credit": "Francis Godolphin Osbourne Stuart · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-ss-great-britain",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which engineer designed this iron-hulled ship now preserved in Bristol?",
+    "answer": "Isambard Kingdom Brunel",
+    "acceptedAnswers": [
+      "Brunel"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bristol_MMB_43_SS_Great_Britain.jpg/960px-Bristol_MMB_43_SS_Great_Britain.jpg",
+      "credit": "mattbuck ( category ) · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bristol_MMB_43_SS_Great_Britain.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-titanic-belfast",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "This pointed museum stands beside the Belfast yard where what famous ocean liner was built?",
+    "answer": "Titanic",
+    "acceptedAnswers": [
+      "RMS Titanic"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Titanic_Belfast_HDR.jpg/960px-Titanic_Belfast_HDR.jpg",
+      "credit": "Own work · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titanic_Belfast_HDR.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-great-exhibition",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What was the name of the huge glass-and-iron building that housed London's Great Exhibition in 1851?",
+    "answer": "The Crystal Palace",
+    "acceptedAnswers": [
+      "Crystal Palace"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Crystal_Palace_in_Hyde_Park_for_Grand_International_Exhibition_of_1851.jpg/960px-The_Crystal_Palace_in_Hyde_Park_for_Grand_International_Exhibition_of_1851.jpg",
+      "credit": "Read & Co. Engravers & Printers · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Crystal_Palace_in_Hyde_Park_for_Grand_International_Exhibition_of_1851.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-eiffel-tower",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "The Eiffel Tower was built for what international event in Paris?",
+    "answer": "The 1889 World's Fair",
+    "acceptedAnswers": [
+      "World's Fair",
+      "1889 Paris Exposition",
+      "Exposition Universelle"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg",
+      "credit": "Benh LIEU SONG · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-suez-canal",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which two bodies of water does the Suez Canal connect?",
+    "answer": "The Mediterranean and Red Sea",
+    "acceptedAnswers": [
+      "Mediterranean Sea and Red Sea",
+      "Red Sea and Mediterranean"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Iss016e019375.jpg/960px-Iss016e019375.jpg",
+      "credit": "NASA · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iss016e019375.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-ajanta-caves",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "In which country are the Buddhist caves of Ajanta, known for ancient murals and stone carvings?",
+    "answer": "India",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ajanta_%2863%29.jpg/960px-Ajanta_%2863%29.jpg",
+      "credit": "No machine-readable author provided. Soman assumed (based on copyright claims). · Wikimedia Commons · CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ajanta_(63).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-al-khazneh",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which ancient city in Jordan has a rock-cut building nicknamed the Treasury?",
+    "answer": "Petra",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Al_khazneh.jpg/960px-Al_khazneh.jpg",
+      "credit": "Susanahajer · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_khazneh.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-chichen-itza",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Which civilization built the pyramid called El Castillo at Chichén Itzá?",
+    "answer": "The Maya",
+    "acceptedAnswers": [
+      "Maya",
+      "Mayan civilization"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/960px-Chichen_Itza_3.jpg",
+      "credit": "Daniel Schwen · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-stonehenge",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "In which country is this prehistoric stone circle on Salisbury Plain?",
+    "answer": "England",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/960px-Stonehenge2007_07_30.jpg",
+      "credit": "garethwiscombe · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-great-zimbabwe",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which modern African country is named for the ruins of this medieval stone city?",
+    "answer": "Zimbabwe",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Conical_Tower_-_Great_Enclosure_III_%2833736918448%29.jpg/960px-Conical_Tower_-_Great_Enclosure_III_%2833736918448%29.jpg",
+      "credit": "Andrew Moore from Johannesburg, South Africa · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-mesa-verde-national-park",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What is the name of this large ancestral Pueblo cliff dwelling at Mesa Verde?",
+    "answer": "Cliff Palace",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cliff_Palace-Colorado-Mesa_Verde_NP.jpg/960px-Cliff_Palace-Colorado-Mesa_Verde_NP.jpg",
+      "credit": "Tobi 87 · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-rosetta-stone",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Alongside two Egyptian scripts, what language appears on the Rosetta Stone and helped scholars decipher it?",
+    "answer": "Ancient Greek",
+    "acceptedAnswers": [
+      "Greek",
+      "Classical Greek"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/960px-Rosetta_Stone.JPG",
+      "credit": "Hans Hillewaert · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-golden-spike",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "This golden spike marked the completion of the first U.S. transcontinental railroad. In which modern U.S. state was it driven?",
+    "answer": "Utah",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/The-Golden-Spike-7Oct2012.jpg/960px-The-Golden-Spike-7Oct2012.jpg",
+      "credit": "Wjenning · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The-Golden-Spike-7Oct2012.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-mary-anning",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What did Mary Anning collect along the cliffs near Lyme Regis, England?",
+    "answer": "Fossils",
+    "acceptedAnswers": [
+      "Fossil specimens"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mary_Anning_painting.jpg/960px-Mary_Anning_painting.jpg",
+      "credit": "Credited to 'Mr. Grey' in Crispin Tickell's book 'Mary Anning of Lyme Regis' (1996) · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Anning_painting.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-florence-nightingale",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What nickname did Florence Nightingale earn during the Crimean War for checking on patients at night?",
+    "answer": "The Lady with the Lamp",
+    "acceptedAnswers": [
+      "Lady with the Lamp"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Florence_Nightingale_%28H_Hering_NPG_x82368%29.jpg/960px-Florence_Nightingale_%28H_Hering_NPG_x82368%29.jpg",
+      "credit": "Henry Hering (1814-1893) · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-ada-lovelace",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Who wrote an algorithm in her published notes on Babbage's proposed Analytical Engine?",
+    "answer": "Ada Lovelace",
+    "acceptedAnswers": [
+      "Ada Byron",
+      "Countess of Lovelace"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "credit": "Antoine Claudet · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-louis-braille",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "What reading-and-writing system does the French educator shown here give his name to?",
+    "answer": "Braille",
+    "acceptedAnswers": [
+      "Braille alphabet"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Engraving_of_Louis_Braille_by_Henri_Thiriat_%28cropped%29.jpg/960px-Engraving_of_Louis_Braille_by_Henri_Thiriat_%28cropped%29.jpg",
+      "credit": "Henri Thiriat · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Engraving_of_Louis_Braille_by_Henri_Thiriat_(cropped).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-lunar-landing-research-vehicle",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "NASA used this unusual flying machine to prepare astronauts to land where?",
+    "answer": "The Moon",
+    "acceptedAnswers": [
+      "Moon"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lunar_Landing_Research_Vehicle_No._2_in_1967_%28ECN-1606%29.jpg/960px-Lunar_Landing_Research_Vehicle_No._2_in_1967_%28ECN-1606%29.jpg",
+      "credit": "NASA/Dryden Flight Research Center · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunar_Landing_Research_Vehicle_No._2_in_1967_(ECN-1606).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "curated-picture-history-san-francisco-earthquake-of-1906",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "Which city was devastated by a major earthquake and fires in April 1906?",
+    "answer": "San Francisco",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Post-and-Grant-Avenue-Look.jpg/960px-Post-and-Grant-Avenue-Look.jpg",
+      "credit": "Chadwick, H. D · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Post-and-Grant-Avenue-Look.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the history question."
+    }
+  },
+  {
+    "id": "visual-movie-title-a-minecraft-movie",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "A Minecraft Movie",
+    "prompt": "Which live-action film sends four visitors into a world built from blocks, where they meet a man named Steve?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/950387-a-minecraft-movie"
+    }
+  },
+  {
+    "id": "visual-movie-title-elemental",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Elemental",
+    "prompt": "Which Pixar movie follows a fiery shopkeeper's daughter and a water inspector in the same city?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/4fLZUr1e65hKPPVw0R3PmKFKxj1.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/976573-elemental"
+    }
+  },
+  {
+    "id": "visual-movie-title-turning-red",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Turning Red",
+    "prompt": "Which Pixar movie follows a teenager in Toronto who turns into a red panda when her emotions run high?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/b8Ma7TkasTDpMIkoIngzHVcgANa.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/508947-turning-red"
+    }
+  },
+  {
+    "id": "visual-movie-title-luca",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Luca",
+    "prompt": "Which Pixar film follows two young sea monsters hiding their identities in an Italian seaside town?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/508943-luca"
+    }
+  },
+  {
+    "id": "visual-movie-title-puss-in-boots-the-last-wish",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Puss in Boots: The Last Wish",
+    "prompt": "Which animated adventure follows a cat in a hat as he tries to restore his nine lives with a wish?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/jr8tSoJGj33XLgFBy6lmZhpGQNu.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/315162-puss-in-boots-the-last-wish"
+    }
+  },
+  {
+    "id": "visual-movie-title-the-bad-guys",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Bad Guys",
+    "prompt": "Which animated heist movie stars a crew led by a wolf and a safecracker named Mr. Snake?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/a8w3luV9uCjveB8v7grHfvXVOFJ.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/629542-the-bad-guys"
+    }
+  },
+  {
+    "id": "visual-movie-title-nimona",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Nimona",
+    "prompt": "Which animated movie follows a pink-haired shapeshifter who helps a knight accused of killing the queen?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/sidvlo7V8VMyskNKGwua0Tarbol.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/961323-nimona"
+    }
+  },
+  {
+    "id": "visual-movie-title-the-sea-beast",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Sea Beast",
+    "prompt": "Which animated movie follows a girl who stows away on a monster-hunting ship and befriends a huge red creature?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/wUwizGzbTk5CTiKBnE4Pq1MONwD.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/560057-the-sea-beast"
+    }
+  },
+  {
+    "id": "visual-movie-title-the-mitchells-vs-the-machines",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Mitchells vs. the Machines",
+    "prompt": "Which animation follows a family whose cross-country road trip is interrupted by a robot uprising?",
+    "acceptedAnswers": [
+      "Mitchells vs the Machines"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/lYUY55nratROILxZq8GA03gtSY1.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/501929-the-mitchells-vs-the-machines"
+    }
+  },
+  {
+    "id": "visual-movie-title-the-super-mario-bros-movie",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Super Mario Bros. Movie",
+    "prompt": "Which animated film sends two Brooklyn plumbers through a pipe to different kingdoms?",
+    "acceptedAnswers": [
+      "Super Mario Bros Movie"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/9n2tJBplPbgR2ca05hS5CKXwP2c.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/502356-the-super-mario-bros-movie"
+    }
+  },
+  {
+    "id": "visual-movie-title-migration",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Migration",
+    "prompt": "Which animated adventure follows a duck family that heads south from New England hoping to reach Jamaica?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/d1ECsrOqB17DamTMPtiUTd6HdXd.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/940551-migration"
+    }
+  },
+  {
+    "id": "visual-movie-title-wonka",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Wonka",
+    "prompt": "Which musical prequel follows a young chocolatier who dreams of opening a shop in the Galeries Gourmet?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/xwzJiqdDIlXYeUkPjbOvXZicig2.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/787699-wonka"
+    }
+  },
+  {
+    "id": "visual-movie-title-dungeons-dragons-honor-among-thieves",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Dungeons & Dragons: Honor Among Thieves",
+    "prompt": "Which fantasy comedy follows a bard, a barbarian, a sorcerer, and a druid on a heist in Neverwinter?",
+    "acceptedAnswers": [
+      "Dungeons and Dragons Honor Among Thieves"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/AdBXP8e6K3FYdDrMx3Wr6WZqCYF.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/493529-dungeons-dragons-honor-among-thieves"
+    }
+  },
+  {
+    "id": "visual-movie-title-onward",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Onward",
+    "prompt": "Which Pixar adventure follows two elf brothers who have one day to bring back their dad with magic?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/bcT8CaBIj086WVD7K529h78eujb.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/508439-onward"
+    }
+  },
+  {
+    "id": "visual-movie-title-klaus",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Klaus",
+    "prompt": "Which animated Christmas film pairs a postman named Jesper with a reclusive toymaker?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/508965-klaus"
+    }
+  },
+  {
+    "id": "visual-movie-title-the-boy-and-the-heron",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Boy and the Heron",
+    "prompt": "Which Studio Ghibli film sends a boy named Mahito into a mysterious tower after a gray bird speaks to him?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/iun1MpN1LxqxYgpIMh09IePHZ6Y.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/508883"
+    }
+  },
+  {
+    "id": "visual-movie-title-glass-onion",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Glass Onion",
+    "prompt": "Which Benoit Blanc mystery takes a group of old friends to a tech billionaire's island?",
+    "acceptedAnswers": [
+      "Glass Onion: A Knives Out Mystery"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/y3uOfZAYwLkbvhunswBCskNMrfI.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/661374-glass-onion-a-knives-out-mystery"
+    }
+  },
+  {
+    "id": "visual-movie-title-the-fall-guy",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Fall Guy",
+    "prompt": "Which action comedy follows a stunt double who investigates a missing movie star?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/2rjI2uXmjitMAaXVO21r9ao7v2j.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/746036-the-fall-guy"
+    }
+  },
+  {
+    "id": "visual-movie-title-twisters",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Twisters",
+    "prompt": "Which 2024 movie follows a former storm chaser testing a way to tame tornadoes in Oklahoma?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/7aPrv2HFssWcOtpig5G3HEVk3uS.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/718821-twisters"
+    }
+  },
+  {
+    "id": "visual-tv-title-percy-jackson-and-the-olympians",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Percy Jackson and the Olympians",
+    "prompt": "Which Disney+ series follows a New York kid accused of stealing Zeus's master bolt?",
+    "acceptedAnswers": [
+      "Percy Jackson"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/103540-percy-jackson-and-the-olympians"
+    }
+  },
+  {
+    "id": "visual-tv-title-dream-productions",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Dream Productions",
+    "prompt": "Which Inside Out spinoff follows the studio crew making the pictures Riley sees in her sleep?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/6sHfXN6sCzCcIJa3wwXPIJqFtuI.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/255868-untitled-inside-out-series"
+    }
+  },
+  {
+    "id": "visual-tv-title-win-or-lose",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Win or Lose",
+    "prompt": "Which Pixar series tells the week leading up to a school softball championship from different characters' perspectives?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/l3RyxkgMEm6E4D1uZDwQfi0P9TK.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/114500-win-or-lose"
+    }
+  },
+  {
+    "id": "visual-tv-title-pokemon-horizons",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Pokémon Horizons",
+    "prompt": "Which Pokémon series follows Liko and Roy aboard the Brave Olivine?",
+    "acceptedAnswers": [
+      "Pokemon Horizons: The Series",
+      "Horizons"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/uNEj1N4ff4ZX25KYWBKu62ihLPE.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/220150"
+    }
+  },
+  {
+    "id": "visual-tv-title-ms-marvel",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Ms. Marvel",
+    "prompt": "Which Disney+ series follows superhero fan Kamala Khan as she discovers powers of her own?",
+    "acceptedAnswers": [
+      "Ms Marvel"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/mfcLUWASJghU8MTNK38eYktfE83.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/92782-ms-marvel"
+    }
+  },
+  {
+    "id": "visual-tv-title-agatha-all-along",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Agatha All Along",
+    "prompt": "Which Marvel series centers on a witch who recruits a coven to walk the Witches' Road?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/tYLXJW1sZQU09VWY1BhSVPKGIwc.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/138501-agatha"
+    }
+  },
+  {
+    "id": "visual-tv-title-x-men-97",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "X-Men '97",
+    "prompt": "Which Disney+ series picks up the story of a team of mutants from the 1990s Fox cartoon?",
+    "acceptedAnswers": [
+      "X Men 97"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/iDnTAeR2WNA62XQG0ivtteDSjd5.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/138502-x-men-97"
+    }
+  },
+  {
+    "id": "visual-tv-title-moon-girl-and-devil-dinosaur",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Moon Girl and Devil Dinosaur",
+    "prompt": "Which animated series pairs inventor Lunella with a giant red reptile?",
+    "acceptedAnswers": [
+      "Marvel's Moon Girl and Devil Dinosaur"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/ieZ9AdB3yJF9jZSVO39zZ9d4D1y.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/92788-marvel-s-moon-girl-and-devil-dinosaur"
+    }
+  },
+  {
+    "id": "visual-tv-title-monsters-at-work",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Monsters at Work",
+    "prompt": "Which Pixar spinoff follows rookie Tylor Tuskmon as Monsters, Inc. switches from screams to laughs?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/2O3ZRECju00Jod6LrVB3uRgZMXK.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/90461-monsters-at-work"
+    }
+  },
+  {
+    "id": "visual-tv-title-baymax",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Baymax!",
+    "prompt": "Which Disney+ series sends a soft healthcare robot around San Fransokyo helping people?",
+    "acceptedAnswers": [
+      "Baymax"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/4cc6nqWpwe6V7ivixpcLFWhuiIm.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/114466-baymax"
+    }
+  },
+  {
+    "id": "visual-tv-title-zootopia",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Zootopia+",
+    "prompt": "Which six-episode anthology follows supporting characters from Disney's city of talking mammals?",
+    "acceptedAnswers": [
+      "Zootopia Plus"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/kq4IbjT5LRWVHEafDzLVZZEAf0O.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/114463-zootopia"
+    }
+  },
+  {
+    "id": "visual-tv-title-the-legend-of-vox-machina",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Legend of Vox Machina",
+    "prompt": "Which animated fantasy series adapts the first Critical Role adventuring party's campaign?",
+    "acceptedAnswers": [
+      "Vox Machina"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/qCGwPCwlSiLdlYinzy9rSQDjQX1.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/135934-the-legend-of-vox-machina"
+    }
+  },
+  {
+    "id": "visual-tv-title-the-bad-batch",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Bad Batch",
+    "prompt": "Which Star Wars cartoon follows an experimental squad of clone troopers after Order 66?",
+    "acceptedAnswers": [
+      "Star Wars: The Bad Batch"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/3WPSacMlowx8xYy3hC4xOPusGFd.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/105971-star-wars-the-bad-batch"
+    }
+  },
+  {
+    "id": "visual-tv-title-heartstopper",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Heartstopper",
+    "prompt": "Which series based on Alice Oseman's comics follows British schoolmates Charlie Spring and Nick Nelson?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/124834-heartstopper"
+    }
+  },
+  {
+    "id": "visual-tv-title-the-owl-house",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Owl House",
+    "prompt": "Which animated series sends Luz Noceda to the Boiling Isles to learn magic with a witch named Eda?",
+    "acceptedAnswers": [
+      "Owl House"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/bGqKaVROpz7pWUNuBxgU8hbcXYn.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/92685-the-owl-house"
+    }
+  },
+  {
+    "id": "visual-tv-title-amphibia",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Amphibia",
+    "prompt": "Which animated series transports Anne Boonchuy to a land of talking frogs?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/jSTglzkXYPMOI6sNdXGqGM02AP2.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/85349-amphibia"
+    }
+  },
+  {
+    "id": "visual-tv-title-kipo-and-the-age-of-wonderbeasts",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Kipo and the Age of Wonderbeasts",
+    "prompt": "Which animated series follows a girl from an underground burrow who meets mutant animals on the surface?",
+    "acceptedAnswers": [
+      "Kipo"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/uaCBOSZnFSJtOLWSvxA2NVreGv1.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/95599-kipo-and-the-age-of-wonderbeasts"
+    }
+  },
+  {
+    "id": "visual-tv-title-kid-cosmic",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Kid Cosmic",
+    "prompt": "Which animated series follows a desert-town kid who discovers five stones that grant superpowers?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/3twr9PEWUxb6FHVZ8hzOaBpSh8u.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/116249-kid-cosmic"
+    }
+  },
+  {
+    "id": "visual-tv-title-jentry-chau-vs-the-underworld",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Jentry Chau vs. the Underworld",
+    "prompt": "Which animated series follows a Texas teenager whose fire powers attract demons from Chinese mythology?",
+    "acceptedAnswers": [
+      "Jentry Chau"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/dF5O0dEvxf95FgNMGqYnieExyrw.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/223447-jentry-chau-vs-the-underworld"
+    }
+  },
+  {
+    "id": "visual-tv-title-sonic-prime",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Sonic Prime",
+    "prompt": "Which Sonic show sends the blue hedgehog through a shattered multiverse after he breaks the Paradox Prism?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/pYiIcenKt7L2cMrhn67xAxCGgzR.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/115577-sonic-prime"
+    }
+  },
+  {
+    "id": "visual-tv-title-jurassic-world-camp-cretaceous",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Jurassic World Camp Cretaceous",
+    "prompt": "Which series leaves six teenage campers behind on Isla Nublar during a dinosaur breakout?",
+    "acceptedAnswers": [
+      "Camp Cretaceous"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/ogAoaYiqwkV7Qm2JFvUKMSihmIL.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/93741-jurassic-world-camp-cretaceous"
+    }
+  },
+  {
+    "id": "visual-tv-title-mickey-mouse-funhouse",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Mickey Mouse Funhouse",
+    "prompt": "Which Disney Junior series takes Mickey and his friends through magical doors in a talking playhouse?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/15kPsiGw23HiXuotnrr9Bzu5z8e.jpg",
+      "alt": "Still or publicity image from the mystery series.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/tv/127633-mickey-mouse-funhouse"
+    }
+  },
+  {
+    "id": "visual-movie-title-the-adam-project",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Adam Project",
+    "prompt": "Which time-travel movie stars Ryan Reynolds as a pilot who crash-lands in 2022 and meets his younger self?",
+    "acceptedAnswers": [
+      "Adam Project"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/ewUqXnwiRLhgmGhuksOdLgh49Ch.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/696806-the-adam-project"
+    }
+  },
+  {
+    "id": "visual-movie-title-godzilla-x-kong-the-new-empire",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Godzilla x Kong: The New Empire",
+    "prompt": "Which 2024 MonsterVerse film teams up two giant titans against the Skar King?",
+    "acceptedAnswers": [
+      "The New Empire",
+      "Godzilla vs Kong 2"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/823464-godzilla-x-kong-the-new-empire"
+    }
+  },
+  {
+    "id": "visual-movie-title-in-the-heights",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "In the Heights",
+    "prompt": "Which movie musical follows bodega owner Usnavi and his neighbors in Washington Heights?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/ecf1XdS0uUTJ6nBn77chOBhT6ls.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/467909-in-the-heights"
+    }
+  },
+  {
+    "id": "visual-movie-title-leo",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Leo",
+    "prompt": "Which animated comedy follows a long-lived classroom lizard who gives schoolkids advice?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/t9rOTMHcE26MqcTSRF1LUicsY5b.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/1075794-leo"
+    }
+  },
+  {
+    "id": "visual-movie-title-lightyear",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Lightyear",
+    "prompt": "Which Pixar film follows a Space Ranger and his robot cat Sox as they try to get their crew home?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/hwUxHPkuUleJeoick4uZsrKDXxF.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/718789-lightyear"
+    }
+  },
+  {
+    "id": "visual-movie-title-trolls-world-tour",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Trolls World Tour",
+    "prompt": "Which Trolls sequel introduces tribes devoted to different kinds of music, including the rock trolls led by Queen Barb?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/qsxhnirlp7y4Ae9bd11oYJSX59j.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/446893-trolls-world-tour"
+    }
+  },
+  {
+    "id": "visual-movie-title-minions-the-rise-of-gru",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Minions: The Rise of Gru",
+    "prompt": "Which Despicable Me prequel follows young Gru trying to join the Vicious 6?",
+    "acceptedAnswers": [
+      "The Rise of Gru",
+      "Minions 2"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/wZS4xSfPtk1NPQnx9zsT5R2WhCu.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/438148-minions-the-rise-of-gru"
+    }
+  },
+  {
+    "id": "visual-movie-title-despicable-me-4",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Despicable Me 4",
+    "prompt": "Which sequel adds Gru Jr. to the family and sends the family into hiding from Maxime Le Mal?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/519182-despicable-me-4"
+    }
+  },
+  {
+    "id": "visual-movie-title-paddington-in-peru",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Paddington in Peru",
+    "prompt": "Which 2024 sequel sends a marmalade-loving bear and the Browns to South America to look for Aunt Lucy?",
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/7N7CtZftqEvgojR3QloukU0oWPg.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/516729-paddington-in-peru"
+    }
+  },
+  {
+    "id": "visual-movie-title-the-super-mario-galaxy-movie",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "The Super Mario Galaxy Movie",
+    "prompt": "Which animated sequel sends two plumbing brothers into space to rescue Rosalina and stop Bowser Jr.?",
+    "acceptedAnswers": [
+      "Super Mario Galaxy Movie",
+      "Mario Galaxy Movie"
+    ],
+    "clueImage": {
+      "url": "https://image.tmdb.org/t/p/w780/9Z2uDYXqJrlmePznQQJhL6d92Rq.jpg",
+      "alt": "Still or publicity image from the mystery film.",
+      "credit": "Film and television imagery via TMDB",
+      "sourceUrl": "https://www.themoviedb.org/movie/1226863-the-super-mario-galaxy-movie"
+    }
+  },
+  {
+    "id": "visual-movie-title-hoppers",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Hoppers",
+    "prompt": "Which Pixar film follows an animal lover who uses a robotic beaver to befriend a whole pond of animals?",
+    "clueImage": {
+      "url": "https://lumiere-a.akamaihd.net/v1/images/g_movies_hoppers_still_7_89b8fdaf.jpeg?region=0%2C0%2C1300%2C730",
+      "alt": "Still from the mystery film.",
+      "credit": "Disney / Pixar",
+      "sourceUrl": "https://movies.disney.com/hoppers"
+    }
+  },
+  {
+    "id": "visual-movie-title-elio",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Elio",
+    "prompt": "Which Pixar film sends an eleven-year-old into space and pairs him with an alien named Glordon?",
+    "clueImage": {
+      "url": "https://lumiere-a.akamaihd.net/v1/images/g_studios_elio_gallerystill_2_8de52ed1.jpeg?region=0%2C0%2C1300%2C730",
+      "alt": "Still from the mystery film.",
+      "credit": "Disney / Pixar",
+      "sourceUrl": "https://movies.disney.com/elio"
+    }
+  },
+  {
+    "id": "visual-movie-title-kpop-demon-hunters",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "KPop Demon Hunters",
+    "prompt": "Which animated musical stars a girl group that defends its fans from a rival boy band made up of demons?",
+    "clueImage": {
+      "url": "https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQXt55XsAlz2ptvClXhwyDGeT_Gr4AR63K70USD2dMsxkuXNnqXZ_FIvAc6j1LeQxpQ94uHIbxiBPZesONi1dHKg_gVFwN40t3IO-jkroS-pgwUQY2j643gAinmtTGbmwmw0-iI0jj3pOhds9m3CYto06.jpg?r=0f3",
+      "alt": "Still from the mystery film.",
+      "credit": "Netflix / Sony Pictures Animation",
+      "sourceUrl": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-release-date-cast-news"
+    }
+  },
+  {
+    "id": "visual-movie-title-moana-2",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Moana 2",
+    "prompt": "Which Disney sequel sends a young wayfinder across the ocean to lift a curse on Motufetu?",
+    "clueImage": {
+      "url": "https://lumiere-a.akamaihd.net/v1/images/pp_moana2_herobanner_3113-1_4d977ff8.jpeg?region=0,0,2048,878&width=1536",
+      "alt": "Still from the mystery film.",
+      "credit": "Disney",
+      "sourceUrl": "https://movies.disney.com/moana-2"
+    }
+  },
+  {
+    "id": "visual-movie-title-inside-out-2",
+    "theme": "film",
+    "difficulty": "easy",
+    "answer": "Inside Out 2",
+    "prompt": "Which Pixar sequel introduces new emotions while Riley is away at hockey camp?",
+    "clueImage": {
+      "url": "https://lumiere-a.akamaihd.net/v1/images/g_disney_insideout2_798_05_4ecb5fb3.jpeg?region=1%2C0%2C1298%2C730",
+      "alt": "Still from the mystery film.",
+      "credit": "Disney / Pixar",
+      "sourceUrl": "https://movies.disney.com/inside-out-2"
+    }
+  },
+  {
+    "id": "visual-art-extra-angel-of-the-north",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Name Antony Gormley’s steel sculpture overlooking Gateshead in northeast England. Its spread wings are longer than the statue is tall.",
+    "answer": "Angel of the North",
+    "acceptedAnswers": [
+      "The Angel of the North"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Angel_of_the_North_2010.jpg/960px-Angel_of_the_North_2010.jpg",
+      "credit": "saw2th · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angel_of_the_North_2010.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-double-headed-serpent",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Name this turquoise mosaic from Aztec Mexico. The creature curls around two central openings, with matching fanged jaws at the ends.",
+    "answer": "Double-headed serpent",
+    "acceptedAnswers": [
+      "Aztec double-headed serpent",
+      "Double headed snake"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Double_headed_turquoise_serpentAztecbritish_museum.jpg/960px-Double_headed_turquoise_serpentAztecbritish_museum.jpg",
+      "credit": "Geni · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Double_headed_turquoise_serpentAztecbritish_museum.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-the-standard-of-ur",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Name this shell-and-lapis artwork from ancient Sumer. Its two faces show battle and a banquet in rows.",
+    "answer": "The Standard of Ur",
+    "acceptedAnswers": [
+      "Standard of Ur"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg/960px-Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg",
+      "credit": "Denis Bourez from France · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denis_Bourez_-_British_Museum,_London_(8747049029)_(2).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-ishtar-gate",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Name this glazed blue gateway Nebuchadnezzar II built at Babylon in the sixth century BCE. Much of it can now be seen in Berlin.",
+    "answer": "Ishtar Gate",
+    "acceptedAnswers": [
+      "The Ishtar Gate"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg/960px-Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+      "credit": "LBM1948 · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn,_Museo_de_P%C3%A9rgamo_05.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-dome-of-the-rock",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Name this seventh-century shrine in Jerusalem. The golden roof rises over an octagonal building decorated with tiles.",
+    "answer": "Dome of the Rock",
+    "acceptedAnswers": [
+      "The Dome of the Rock"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Jerusalem_DomeoftheRock_J65_%28cropped%29.JPG/960px-Jerusalem_DomeoftheRock_J65_%28cropped%29.JPG",
+      "credit": "Ludvig14 · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerusalem_DomeoftheRock_J65_(cropped).JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-palace-of-westminster",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Name this Gothic Revival complex in London where the UK Parliament meets. Its tower houses Big Ben.",
+    "answer": "Palace of Westminster",
+    "acceptedAnswers": [
+      "Houses of Parliament",
+      "Westminster Palace"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/960px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+      "credit": "ThatsTheBoss · Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-willis-tower",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Name the Chicago skyscraper completed in 1973 that was once the tallest building in the world. Its current name changed in 2009.",
+    "answer": "Willis Tower",
+    "acceptedAnswers": [
+      "Sears Tower",
+      "The Willis Tower"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sears_Tower%2C_Wacker_Drive_and_Jackson_Boulevard%2C_Chicago%2C_IL_-_54189600901.jpg/960px-Sears_Tower%2C_Wacker_Drive_and_Jackson_Boulevard%2C_Chicago%2C_IL_-_54189600901.jpg",
+      "credit": "w_lemay · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sears_Tower,_Wacker_Drive_and_Jackson_Boulevard,_Chicago,_IL_-_54189600901.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-marina-bay-sands",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Name this Singapore complex where a boat-shaped rooftop park sits on top of three towers.",
+    "answer": "Marina Bay Sands",
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/1280px-Marina_Bay_Sands_%28I%29.jpg",
+      "credit": "This Photo was taken by Supanut Arunoprayote . · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_%28I%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-habitat-67",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Name Moshe Safdie’s modular concrete apartment complex built for Montreal’s 1967 world exposition.",
+    "answer": "Habitat 67",
+    "acceptedAnswers": [
+      "Habitat"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Habitat_67_2019_dllu_01.jpg/960px-Habitat_67_2019_dllu_01.jpg",
+      "credit": "Dllu · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Habitat_67_2019_dllu_01.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-the-tetons-and-the-snake-river",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Name this Ansel Adams photograph taken in Wyoming in 1942. A winding river leads into the mountains it is named for.",
+    "answer": "The Tetons and the Snake River",
+    "acceptedAnswers": [
+      "Tetons and the Snake River"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Adams_The_Tetons_and_the_Snake_River.jpg/960px-Adams_The_Tetons_and_the_Snake_River.jpg",
+      "credit": "Ansel Adams · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adams_The_Tetons_and_the_Snake_River.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-ndebele-house-painting",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Name this Southern African mural tradition known for vivid geometric patterns on houses and carried abroad by artist Esther Mahlangu.",
+    "answer": "Ndebele house painting",
+    "acceptedAnswers": [
+      "Ndebele art",
+      "Ndebele painting"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ndebele_Architecture.jpg/960px-Ndebele_Architecture.jpg",
+      "credit": "Angela Abel · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ndebele_Architecture.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-the-mausoleum-at-halicarnassus",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "This model reconstructs an ancient Wonder of the World built in present-day Bodrum, Turkey. Which tomb gave its name to large burial buildings?",
+    "answer": "The Mausoleum at Halicarnassus",
+    "acceptedAnswers": [
+      "Mausoleum at Halicarnassus",
+      "Tomb of Mausolus"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Mausoleum_at_Halicarnassus_at_the_Bodrum_Museum_of_Underwater_Archaeology.jpg",
+      "credit": "Jona Lendering · Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mausoleum_at_Halicarnassus_at_the_Bodrum_Museum_of_Underwater_Archaeology.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-madonna-of-bruges",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Name this Michelangelo marble that left Italy during his lifetime for a church in what is now Belgium. The child stands between his seated mother’s knees.",
+    "answer": "Madonna of Bruges",
+    "acceptedAnswers": [
+      "The Madonna of Bruges"
+    ],
+    "clueImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Madonna_michelangelo.jpg",
+      "credit": "Michelangelo · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madonna_michelangelo.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-the-gates-of-hell",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Name this unfinished Rodin project inspired by Dante. It incorporates a figure later cast on its own as The Thinker.",
+    "answer": "The Gates of Hell",
+    "acceptedAnswers": [
+      "Gates of Hell"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/La_puerta_del_Infierno_de_Rodin_del_museo_Soumaya_%28con_fondo_negro%29.jpg/960px-La_puerta_del_Infierno_de_Rodin_del_museo_Soumaya_%28con_fondo_negro%29.jpg",
+      "credit": "Jahuey · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_puerta_del_Infierno_de_Rodin_del_museo_Soumaya_(con_fondo_negro).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-gateway-arch",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Name Eero Saarinen’s stainless steel monument overlooking the Mississippi River in St. Louis.",
+    "answer": "Gateway Arch",
+    "acceptedAnswers": [
+      "The Gateway Arch",
+      "Saint Louis Arch",
+      "St Louis Arch"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/St_Louis_night_expblend_cropped.jpg/960px-St_Louis_night_expblend_cropped.jpg",
+      "credit": "St_Louis_night_expblend.jpg : Daniel Schwen derivative work: ← fetch comms · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": "Image accompanying the art question."
+    }
+  },
+  {
+    "id": "visual-art-extra-the-peacock-room",
+    "theme": "arts",
+    "difficulty": "hard",
+    "prompt": "Name Whistler’s blue-and-gold Victorian interior, painted for a London collector’s porcelain and later moved to the Smithsonian.",
+    "answer": "The Peacock Room",
+    "acceptedAnswers": [
+      "Peacock Room",
+      "Harmony in Blue and Gold"
+    ],
+    "clueImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Peacock_Room.jpg/960px-The_Peacock_Room.jpg",
+      "credit": "Freer Gallery of Art and Arthur M Sackler Gallery · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Peacock_Room.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt": "Image accompanying the art question."
     }
   }
 ]

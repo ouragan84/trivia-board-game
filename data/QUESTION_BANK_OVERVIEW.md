@@ -1,23 +1,49 @@
 # Question bank overview
 
-**6,305 unique playable cards** across 7 themes. The files contain 6,324 unique IDs in total, including 19 archived or otherwise outside the live draw.
+**6,732 unique playable cards** across 7 themes. The files contain 6,907 unique IDs in total, including 175 archived or otherwise outside the live draw.
 
 ## Playable questions by theme and format
 
 | Theme | Shout Out | Quick Picks | Picture This | Name That Tune | Closest To | Unique cards |
 | --- | --- | --- | --- | --- | --- | --- |
-| Film & TV | 333 | 647 | 262 | 0 | 14 | 1,198 |
-| Video games | 181 | 432 | 164 | 0 | 16 | 747 |
+| Film & TV | 809 | 647 | 318 | 0 | 14 | 1,730 |
+| Video games | 262 | 432 | 164 | 0 | 16 | 828 |
 | Geography | 100 | 651 | 225 | 0 | 14 | 931 |
-| History | 102 | 642 | 59 | 0 | 14 | 756 |
-| Science & nature | 103 | 643 | 71 | 0 | 23 | 783 |
-| Arts & culture | 161 | 654 | 265 | 0 | 15 | 1,029 |
-| Music | 145 | 544 | 0 | 156 | 16 | 861 |
-| **All themes** | 1,125 | 4,213 | 1,046 | 156 | 112 | 6,305 |
+| History | 102 | 642 | 87 | 0 | 14 | 784 |
+| Science & nature | 103 | 643 | 135 | 0 | 23 | 847 |
+| Arts & culture | 161 | 654 | 301 | 0 | 15 | 1,065 |
+| Music | 221 | 310 | 0 | 0 | 16 | 547 |
+| **All themes** | 1,758 | 3,979 | 1,230 | 0 | 112 | 6,732 |
 
 Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.
 
-Picture This includes still images and clips. Name That Tune counts audio recordings only. Music video cards are archived.
+Picture This includes still images and clips. Name That Tune counts audio recordings in the live draw. The legacy recordings and music video cards are archived.
+
+## Media collections
+
+| Collection | Cards | Source and method |
+| --- | --- | --- |
+| Name the movie | 138 | TMDB backdrops and studio publicity stills with a plot or character hint. |
+| Name the TV show | 105 | TMDB backdrops with a premise or character clue. |
+| Name the actor | 61 | Wikimedia Commons portraits paired with a role or career clue. |
+| Name the game | 145 | Publisher-supplied Steam and Nintendo screenshots. |
+| Identify the art | 169 | Museum open-access collections and Wikimedia Commons, with era, place, artist, or story hints for harder clues. |
+| Identify the object | 267 | Museum exports and open image datasets joined to a curated object list, then reviewed visually. |
+| New science pictures | 29 | NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts. |
+| New history pictures | 28 | NASA and Wikimedia Commons archive photos, portraits, and artifacts. |
+| Popular music Quick Picks | 310 | Curated artists and tracks with chart-matched watch pages and distractors from the catalog. |
+
+Verified title-answer coverage combines Picture This with the new title-answer Shout Out cards and collapses matching titles across both formats.
+
+| Subject | Distinct title answers |
+| --- | --- |
+| Movies | 373 |
+| TV shows | 124 |
+| Video games | 180 |
+
+The [host song catalog](host-song-catalog.csv) contains 740 tracks, with 320 direct YouTube watch links. It is a reference file for manual playback on a host screen.
+
+The smallest formats are Name That Tune and Closest To. Cleared clips of recognizable songs would replenish Name That Tune. Official historical dates, NASA mission statistics, and national mapping data can supply new numeric clues for Closest To.
 
 ## Family question collections
 
@@ -27,12 +53,12 @@ Picture This includes still images and clips. Name That Tune counts audio record
 | Picture This | Kitchen tools | 45 |
 | Picture This | Technology | 42 |
 | Picture This | Older objects and instruments | 31 |
-| Picture This | Tools | 27 |
-| Picture This | Toys and game pieces | 14 |
-| Shout Out | Movies | 126 |
-| Shout Out | TV | 108 |
-| Shout Out | Video games | 108 |
-| Shout Out | Songs | 125 |
+| Picture This | Tools | 62 |
+| Picture This | Toys and game pieces | 34 |
+| Shout Out | Movies | 528 |
+| Shout Out | TV | 182 |
+| Shout Out | Video games | 189 |
+| Shout Out | Songs | 201 |
 | Shout Out | Art | 68 |
 | Shout Out | Geography | 14 |
 | Shout Out | History | 14 |
@@ -53,13 +79,13 @@ Object photos come from open collection and image datasets. The spoken questions
 
 | Theme | Easy | Medium | Hard |
 | --- | --- | --- | --- |
-| Film & TV | 393 | 779 | 35 |
-| Video games | 213 | 485 | 60 |
+| Film & TV | 782 | 922 | 35 |
+| Video games | 257 | 522 | 60 |
 | Geography | 127 | 729 | 86 |
-| History | 43 | 678 | 50 |
-| Science & nature | 79 | 662 | 48 |
-| Arts & culture | 197 | 766 | 78 |
-| Music | 77 | 720 | 64 |
+| History | 54 | 695 | 50 |
+| Science & nature | 90 | 715 | 48 |
+| Arts & culture | 217 | 773 | 87 |
+| Music | 354 | 190 | 3 |
 
 Difficulty labels are retained for editorial review. The game draws across the whole bank. OpenTriviaQA has no source difficulty ratings, so the importer labels those cards Medium.
 
@@ -130,29 +156,6 @@ Difficulty labels are retained for editorial review. The game draws across the w
     "alt": "A white dragon on a flag divided diagonally into yellow and orange.",
     "credit": "Wikimedia Commons · Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
-  }
-}
-```
-
-### Name That Tune
-
-```json
-{
-  "id": "audio-meme-monkeys",
-  "theme": "music",
-  "difficulty": "medium",
-  "prompt": "Name this viral internet tune. Its title starts and ends with the same animal.",
-  "answer": "Monkeys Spinning Monkeys",
-  "acceptedAnswers": [
-    "Monkeys Spinning"
-  ],
-  "explanation": "Kevin MacLeod released the flute-and-pizzicato track in 2014.",
-  "clueAudio": {
-    "url": "/clues/audio-07.mp3",
-    "recording": true,
-    "credit": "Kevin MacLeod · CC BY 4.0 · Excerpt",
-    "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
   }
 }
 ```
@@ -412,11 +415,12 @@ Difficulty labels are retained for editorial review. The game draws across the w
 | --- | --- |
 | [estimate-questions.json](estimate-questions.json) | 112 |
 | [map-questions.json](map-questions.json) | 175 |
-| [media-questions.json](media-questions.json) | 834 |
-| [object-questions.json](object-questions.json) | 212 |
+| [media-questions.json](media-questions.json) | 963 |
+| [object-questions.json](object-questions.json) | 267 |
 | [open-trivia-db.json](open-trivia-db.json) | 660 |
-| [open-trivia-qa.json](open-trivia-qa.json) | 3,553 |
-| [original-questions.json](original-questions.json) | 779 |
+| [open-trivia-qa.json](open-trivia-qa.json) | 3,009 |
+| [original-questions.json](original-questions.json) | 1,412 |
+| [popular-music-questions.json](popular-music-questions.json) | 310 |
 | [spoken-questions.json](spoken-questions.json) | 346 |
 
 The [question-bank notes](README.md) describe the sources and import rules. Regenerate this file with `npm run questions:report`. Starting development or building the app also refreshes it.

@@ -67,6 +67,32 @@ try {
 
   const pictureCards = formats.find(({ type }) => type === "picture-this").cards;
   const spokenCards = formats.find(({ type }) => type === "shout-out").cards;
+  const pickCards = formats.find(({ type }) => type === "quick-picks").cards;
+  const countPrefix = (cards, prefix) => idsOf(cards.filter(({ id }) => id.startsWith(prefix))).size;
+  const normalizedTitle = (value) => value.normalize("NFKD").toLowerCase().replace(/\p{M}/gu, "")
+    .replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/^(?:a|an|the) /, "");
+  const knownTitleCounts = [["Movies", "movie", "movies"], ["TV shows", "tv", "tv"], ["Video games", "game", "games"]]
+    .map(([label, pictureKind, spokenKind]) => {
+      const pictures = pictureCards.filter(({ id }) => id.startsWith(`visual-${pictureKind}-title-`));
+      const spoken = spokenCards.filter(({ id, answer, acceptedAnswers, sourceUrl }) => {
+        if (!id.startsWith(`family-trivia-${spokenKind}-popular-`) || !sourceUrl) return false;
+        const sourceTitle = decodeURIComponent(sourceUrl.split("/").at(-1)).replace(/_/g, " ").replace(/ \([^()]+\)$/, "");
+        return [answer, ...(acceptedAnswers ?? [])].some((value) => normalizedTitle(value) === normalizedTitle(sourceTitle));
+      });
+      return [label, new Set([...pictures, ...spoken].map(({ answer }) => normalizedTitle(answer))).size];
+    });
+  const musicCatalog = readFileSync(join(dataPath, "host-song-catalog.csv"), "utf8").trim().split(/\r?\n/).slice(1);
+  const subjectTable = table(["Collection", "Cards", "Source and method"], [
+    ["Name the movie", countPrefix(pictureCards, "visual-movie-title-"), "TMDB backdrops and studio publicity stills with a plot or character hint."],
+    ["Name the TV show", countPrefix(pictureCards, "visual-tv-title-"), "TMDB backdrops with a premise or character clue."],
+    ["Name the actor", countPrefix(pictureCards, "visual-actor-"), "Wikimedia Commons portraits paired with a role or career clue."],
+    ["Name the game", countPrefix(pictureCards, "visual-game-title-"), "Publisher-supplied Steam and Nintendo screenshots."],
+    ["Identify the art", idsOf(pictureCards.filter(({ id }) => /^visual-(?:art[s]?-|painting-)/.test(id))).size, "Museum open-access collections and Wikimedia Commons, with era, place, artist, or story hints for harder clues."],
+    ["Identify the object", countPrefix(pictureCards, "family-object-"), "Museum exports and open image datasets joined to a curated object list, then reviewed visually."],
+    ["New science pictures", countPrefix(pictureCards, "curated-picture-science-"), "NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts."],
+    ["New history pictures", countPrefix(pictureCards, "curated-picture-history-"), "NASA and Wikimedia Commons archive photos, portraits, and artifacts."],
+    ["Popular music Quick Picks", countPrefix(pickCards, "popular-music-"), "Curated artists and tracks with chart-matched watch pages and distractors from the catalog."],
+  ]);
   const familyPacks = [
     ["Picture This", pictureCards, "family-object-", [
       ["food", "Food and ingredients"], ["kitchen", "Kitchen tools"], ["tech", "Technology"],
@@ -109,7 +135,13 @@ try {
     "## Playable questions by theme and format",
     tableOfFormats,
     "Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.",
-    "Picture This includes still images and clips. Name That Tune counts audio recordings only. Music video cards are archived.",
+    "Picture This includes still images and clips. Name That Tune counts audio recordings in the live draw. The legacy recordings and music video cards are archived.",
+    "## Media collections",
+    subjectTable,
+    "Verified title-answer coverage combines Picture This with the new title-answer Shout Out cards and collapses matching titles across both formats.",
+    table(["Subject", "Distinct title answers"], knownTitleCounts),
+    `The [host song catalog](host-song-catalog.csv) contains ${number.format(musicCatalog.length)} tracks, with ${number.format(musicCatalog.filter((row) => row.includes("https://www.youtube.com/watch?v=")).length)} direct YouTube watch links. It is a reference file for manual playback on a host screen.`,
+    "The smallest formats are Name That Tune and Closest To. Cleared clips of recognizable songs would replenish Name That Tune. Official historical dates, NASA mission statistics, and national mapping data can supply new numeric clues for Closest To.",
     "## Family question collections",
     familyTable,
     "Object photos come from open collection and image datasets. The spoken questions are hand-authored and include a source for each answer. The [question-bank notes](README.md) describe how to build the object collection.",

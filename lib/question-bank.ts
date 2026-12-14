@@ -4,6 +4,7 @@ import media from "../data/media-questions.json";
 import objects from "../data/object-questions.json";
 import choices from "../data/open-trivia-db.json";
 import importedChoices from "../data/open-trivia-qa.json";
+import popularMusic from "../data/popular-music-questions.json";
 import maps from "../data/map-questions.json";
 import estimates from "../data/estimate-questions.json";
 import type { RoomSettings, Theme } from "./game-options";
@@ -55,7 +56,7 @@ const decks: Record<RoundType, Question[]> = {
     card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects, ...(maps as Question[])],
   "name-that-tune": (media as Question[]).filter((card) =>
     card.theme === "music" && card.clueAudio?.recording && !card.clueVideo),
-  "quick-picks": [...choices, ...importedChoices],
+  "quick-picks": [...choices, ...importedChoices, ...popularMusic],
   "closest-to": estimates,
 };
 const titles = questionTitleCatalog(Object.values(decks).flat());

@@ -1,0 +1,4342 @@
+[
+  {
+    "id": "popular-music-4ade65cd29e646",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Come Together”?",
+    "answer": "The Beatles",
+    "choices": [
+      "The Beatles",
+      "Elton John",
+      "Queen & David Bowie",
+      "ABBA"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=45cYwDMibGo"
+  },
+  {
+    "id": "popular-music-8a07e3ff8aa420",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Beatles?",
+    "answer": "Here Comes the Sun",
+    "choices": [
+      "Here Comes the Sun",
+      "Tiny Dancer",
+      "Under Pressure",
+      "Dancing Queen"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=KQetemT1sWc"
+  },
+  {
+    "id": "popular-music-2378f5c123fe00",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Beatles?",
+    "answer": "Help!",
+    "choices": [
+      "Help!",
+      "Tiny Dancer",
+      "Under Pressure",
+      "Dancing Queen"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=2Q_ZzBGPdqE"
+  },
+  {
+    "id": "popular-music-577ca5289e6402",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Tiny Dancer”?",
+    "answer": "Elton John",
+    "choices": [
+      "Elton John",
+      "The Beatles",
+      "Queen & David Bowie",
+      "ABBA"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=0FjWM9VasZw"
+  },
+  {
+    "id": "popular-music-68a31df3b9d5b4",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Elton John?",
+    "answer": "Rocket Man",
+    "choices": [
+      "Rocket Man",
+      "Under Pressure",
+      "Help!",
+      "Dancing Queen"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=DtVBCG6ThDk"
+  },
+  {
+    "id": "popular-music-3629e28c08f21f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Elton John?",
+    "answer": "I'm Still Standing",
+    "choices": [
+      "I'm Still Standing",
+      "Under Pressure",
+      "Help!",
+      "Dancing Queen"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=MDPLNNYVvOA"
+  },
+  {
+    "id": "popular-music-a84e39761585ce",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Under Pressure”?",
+    "answer": "Queen & David Bowie",
+    "choices": [
+      "Queen & David Bowie",
+      "Elton John",
+      "The Beatles",
+      "ABBA"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=a01QQZyl-_I"
+  },
+  {
+    "id": "popular-music-81955acc74c41f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Queen?",
+    "answer": "Bohemian Rhapsody",
+    "choices": [
+      "Bohemian Rhapsody",
+      "I'm Still Standing",
+      "Dancing Queen",
+      "Help!"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ"
+  },
+  {
+    "id": "popular-music-6fe9b10c98f113",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Queen?",
+    "answer": "We Will Rock You",
+    "choices": [
+      "We Will Rock You",
+      "I'm Still Standing",
+      "Dancing Queen",
+      "Help!"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=-tJYN-eG1zk"
+  },
+  {
+    "id": "popular-music-2daa14397d6bac",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Another One Bites the Dust”?",
+    "answer": "Queen",
+    "choices": [
+      "Queen",
+      "ABBA",
+      "Elton John",
+      "The Beatles"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=rY0WxgSXdEE"
+  },
+  {
+    "id": "popular-music-69e6c9e90ffe33",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Queen?",
+    "answer": "Don't Stop Me Now",
+    "choices": [
+      "Don't Stop Me Now",
+      "Dancing Queen",
+      "I'm Still Standing",
+      "September"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=HgzGwKwLmgM"
+  },
+  {
+    "id": "popular-music-66ea8ed3df62cf",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Queen?",
+    "answer": "We Are the Champions",
+    "choices": [
+      "We Are the Champions",
+      "Dancing Queen",
+      "September",
+      "I'm Still Standing"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=04854XqcfCY"
+  },
+  {
+    "id": "popular-music-8a4613587983bb",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Dancing Queen”?",
+    "answer": "ABBA",
+    "choices": [
+      "ABBA",
+      "Queen",
+      "Earth, Wind & Fire",
+      "Bee Gees"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=xFrGuyw1V8s"
+  },
+  {
+    "id": "popular-music-c393916806b021",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by ABBA?",
+    "answer": "Mamma Mia",
+    "choices": [
+      "Mamma Mia",
+      "We Are the Champions",
+      "September",
+      "Stayin' Alive"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=unfzfe8f9NI"
+  },
+  {
+    "id": "popular-music-61598e7d6a540d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by ABBA?",
+    "answer": "Take a Chance on Me",
+    "choices": [
+      "Take a Chance on Me",
+      "September",
+      "We Are the Champions",
+      "Stayin' Alive"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=-crgQGdpZR0"
+  },
+  {
+    "id": "popular-music-200ea333148bfe",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Gimme! Gimme! Gimme! (A Man After Midnight)”?",
+    "answer": "ABBA",
+    "choices": [
+      "ABBA",
+      "Earth, Wind & Fire",
+      "Bee Gees",
+      "Queen"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=-mHMvYn6RVs"
+  },
+  {
+    "id": "popular-music-a93bced8a8cc8e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by ABBA?",
+    "answer": "Waterloo",
+    "choices": [
+      "Waterloo",
+      "September",
+      "Stayin' Alive",
+      "Take Me Home, Country Roads"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Sj_9CiNkkn4"
+  },
+  {
+    "id": "popular-music-f34a50bbc8f326",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Earth, Wind & Fire?",
+    "answer": "September",
+    "choices": [
+      "September",
+      "Waterloo",
+      "Stayin' Alive",
+      "Take Me Home, Country Roads"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Gs069dndIYk"
+  },
+  {
+    "id": "popular-music-e55d6a561ed227",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Boogie Wonderland”?",
+    "answer": "Earth, Wind & Fire",
+    "choices": [
+      "Earth, Wind & Fire",
+      "Bee Gees",
+      "ABBA",
+      "John Denver"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=god7hAPv8f0"
+  },
+  {
+    "id": "popular-music-4076310bd9cf96",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Bee Gees?",
+    "answer": "Stayin' Alive",
+    "choices": [
+      "Stayin' Alive",
+      "Boogie Wonderland",
+      "Take Me Home, Country Roads",
+      "Heart of Glass"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=I_izvAbhExY"
+  },
+  {
+    "id": "popular-music-df472965aca89b",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Bee Gees?",
+    "answer": "How Deep Is Your Love",
+    "choices": [
+      "How Deep Is Your Love",
+      "Take Me Home, Country Roads",
+      "Heart of Glass",
+      "Boogie Wonderland"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=XpqqjU7u5Yc"
+  },
+  {
+    "id": "popular-music-4bf257ccf1aeb4",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Take Me Home, Country Roads”?",
+    "answer": "John Denver",
+    "choices": [
+      "John Denver",
+      "Blondie",
+      "Bee Gees",
+      "Michael Jackson"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=1vrEljMfXYo"
+  },
+  {
+    "id": "popular-music-031aef2cd79f52",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Blondie?",
+    "answer": "Heart of Glass",
+    "choices": [
+      "Heart of Glass",
+      "Billie Jean",
+      "Take Me Home, Country Roads",
+      "How Deep Is Your Love"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=WGU_4-5RaxU"
+  },
+  {
+    "id": "popular-music-0a8d9f7f17ed7c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Michael Jackson?",
+    "answer": "Billie Jean",
+    "choices": [
+      "Billie Jean",
+      "Heart of Glass",
+      "Take Me Home, Country Roads",
+      "How Deep Is Your Love"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y"
+  },
+  {
+    "id": "popular-music-31ac423f4f7178",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Beat It”?",
+    "answer": "Michael Jackson",
+    "choices": [
+      "Michael Jackson",
+      "Blondie",
+      "John Denver",
+      "Bee Gees"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=oRdxUFDoQe0"
+  },
+  {
+    "id": "popular-music-50ce07ec4bc5f2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Michael Jackson?",
+    "answer": "Thriller",
+    "choices": [
+      "Thriller",
+      "Heart of Glass",
+      "I Wanna Dance with Somebody (Who Loves Me)",
+      "Take Me Home, Country Roads"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=sOnqjkJTMaA"
+  },
+  {
+    "id": "popular-music-1ff102065d2b2f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Michael Jackson?",
+    "answer": "Man in the Mirror",
+    "choices": [
+      "Man in the Mirror",
+      "I Wanna Dance with Somebody (Who Loves Me)",
+      "Heart of Glass",
+      "Take Me Home, Country Roads"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=PivWY9wn5ps"
+  },
+  {
+    "id": "popular-music-c21983ca1810c7",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Smooth Criminal”?",
+    "answer": "Michael Jackson",
+    "choices": [
+      "Michael Jackson",
+      "Whitney Houston",
+      "Cyndi Lauper",
+      "Blondie"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=h_D3VFfhvs4"
+  },
+  {
+    "id": "popular-music-fd1b5380b8218d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Michael Jackson?",
+    "answer": "Black or White",
+    "choices": [
+      "Black or White",
+      "I Wanna Dance with Somebody (Who Loves Me)",
+      "Girls Just Want to Have Fun",
+      "Like a Prayer"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=F2AitTPI5U0"
+  },
+  {
+    "id": "popular-music-6d0b858860eaf4",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Whitney Houston?",
+    "answer": "I Wanna Dance with Somebody (Who Loves Me)",
+    "choices": [
+      "I Wanna Dance with Somebody (Who Loves Me)",
+      "Black or White",
+      "Girls Just Want to Have Fun",
+      "Like a Prayer"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=eH3giaIzONA"
+  },
+  {
+    "id": "popular-music-57f3c0423564ff",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “How Will I Know”?",
+    "answer": "Whitney Houston",
+    "choices": [
+      "Whitney Houston",
+      "Cyndi Lauper",
+      "Michael Jackson",
+      "Madonna"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=m3-hY-hlhBg"
+  },
+  {
+    "id": "popular-music-dee61b43a2618b",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Whitney Houston?",
+    "answer": "I Have Nothing",
+    "choices": [
+      "I Have Nothing",
+      "Girls Just Want to Have Fun",
+      "Like a Prayer",
+      "Careless Whisper"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=FxYw0XPEoKE"
+  },
+  {
+    "id": "popular-music-b91b47de71cdb9",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Cyndi Lauper?",
+    "answer": "Girls Just Want to Have Fun",
+    "choices": [
+      "Girls Just Want to Have Fun",
+      "Like a Prayer",
+      "I Have Nothing",
+      "Careless Whisper"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=PIb6AZdTr-A"
+  },
+  {
+    "id": "popular-music-fc8d8db64e5baa",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Like a Prayer”?",
+    "answer": "Madonna",
+    "choices": [
+      "Madonna",
+      "George Michael",
+      "Cyndi Lauper",
+      "Wham!"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=79fzeNUqQbQ"
+  },
+  {
+    "id": "popular-music-bdc19a836909a4",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by George Michael?",
+    "answer": "Careless Whisper",
+    "choices": [
+      "Careless Whisper",
+      "Wake Me Up Before You Go-Go",
+      "Like a Prayer",
+      "Girls Just Want to Have Fun"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=izGwDsrQ1eQ"
+  },
+  {
+    "id": "popular-music-6bc81821c37961",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Wham!?",
+    "answer": "Wake Me Up Before You Go-Go",
+    "choices": [
+      "Wake Me Up Before You Go-Go",
+      "Careless Whisper",
+      "Take on Me",
+      "Like a Prayer"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pIgZ7gMze7A"
+  },
+  {
+    "id": "popular-music-5c6824e56d5449",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Last Christmas”?",
+    "answer": "Wham!",
+    "choices": [
+      "Wham!",
+      "a-ha",
+      "Rick Astley",
+      "George Michael"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=E8gmARGvPlI"
+  },
+  {
+    "id": "popular-music-ba407d285d79c3",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by a-ha?",
+    "answer": "Take on Me",
+    "choices": [
+      "Take on Me",
+      "Never Gonna Give You Up",
+      "Last Christmas",
+      "Every Breath You Take"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=djV11Xbc914"
+  },
+  {
+    "id": "popular-music-6e9dbc282d3780",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Rick Astley?",
+    "answer": "Never Gonna Give You Up",
+    "choices": [
+      "Never Gonna Give You Up",
+      "Every Breath You Take",
+      "Take on Me",
+      "Livin' on a Prayer"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  },
+  {
+    "id": "popular-music-b91e7b943e4b4b",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Every Breath You Take”?",
+    "answer": "The Police",
+    "choices": [
+      "The Police",
+      "Bon Jovi",
+      "Rick Astley",
+      "a-ha"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=OMOGaugKpzs"
+  },
+  {
+    "id": "popular-music-1650a09dc18ec1",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Bon Jovi?",
+    "answer": "Livin' on a Prayer",
+    "choices": [
+      "Livin' on a Prayer",
+      "Every Breath You Take",
+      "Eye of the Tiger",
+      "Never Gonna Give You Up"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=lDK9QqIzhwk"
+  },
+  {
+    "id": "popular-music-fd80eae1a9c29d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Bon Jovi?",
+    "answer": "You Give Love a Bad Name",
+    "choices": [
+      "You Give Love a Bad Name",
+      "Eye of the Tiger",
+      "Africa",
+      "Every Breath You Take"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=KrZHPOeOxQQ"
+  },
+  {
+    "id": "popular-music-3bc6a04389556c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Eye of the Tiger”?",
+    "answer": "Survivor",
+    "choices": [
+      "Survivor",
+      "Toto",
+      "Bon Jovi",
+      "Bruce Springsteen"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=btPJPFnesV4"
+  },
+  {
+    "id": "popular-music-c69c64746b6460",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Toto?",
+    "answer": "Africa",
+    "choices": [
+      "Africa",
+      "Dancing in the Dark",
+      "Eye of the Tiger",
+      "The Final Countdown"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=FTQbiNvZqaY"
+  },
+  {
+    "id": "popular-music-e862618a7bd3f3",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Bruce Springsteen?",
+    "answer": "Dancing in the Dark",
+    "choices": [
+      "Dancing in the Dark",
+      "The Final Countdown",
+      "Africa",
+      "Back in Black"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=129kuDCQtHs"
+  },
+  {
+    "id": "popular-music-599b4fcee679d6",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “The Final Countdown”?",
+    "answer": "Europe",
+    "choices": [
+      "Europe",
+      "AC/DC",
+      "Bruce Springsteen",
+      "Toto"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=9jK-NcRmVcw"
+  },
+  {
+    "id": "popular-music-ab2246aaef6e73",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by AC/DC?",
+    "answer": "Back in Black",
+    "choices": [
+      "Back in Black",
+      "The Final Countdown",
+      "Dancing in the Dark",
+      "Sweet Child o' Mine"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pAgnJDJN4VA"
+  },
+  {
+    "id": "popular-music-9ed73bbc22c0af",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by AC/DC?",
+    "answer": "Thunderstruck",
+    "choices": [
+      "Thunderstruck",
+      "Sweet Child o' Mine",
+      "The Final Countdown",
+      "Dancing in the Dark"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=v2AC41dglnM"
+  },
+  {
+    "id": "popular-music-e9829e56bf0485",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Highway to Hell”?",
+    "answer": "AC/DC",
+    "choices": [
+      "AC/DC",
+      "Guns N' Roses",
+      "Nirvana",
+      "Europe"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=l482T0yNkeo"
+  },
+  {
+    "id": "popular-music-3d20623ab5af5b",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Guns N' Roses?",
+    "answer": "Sweet Child o' Mine",
+    "choices": [
+      "Sweet Child o' Mine",
+      "Highway to Hell",
+      "Smells Like Teen Spirit",
+      "Californication"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=1w7OgIMMRc4"
+  },
+  {
+    "id": "popular-music-304a4779121b39",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Guns N' Roses?",
+    "answer": "Welcome to the Jungle",
+    "choices": [
+      "Welcome to the Jungle",
+      "Smells Like Teen Spirit",
+      "Highway to Hell",
+      "Californication"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=o1tj2zJ2Wvg"
+  },
+  {
+    "id": "popular-music-72e5e45d8788da",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Smells Like Teen Spirit”?",
+    "answer": "Nirvana",
+    "choices": [
+      "Nirvana",
+      "Guns N' Roses",
+      "Red Hot Chili Peppers",
+      "AC/DC"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=hTWKbfoikeg"
+  },
+  {
+    "id": "popular-music-461a86eb70ba79",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Nirvana?",
+    "answer": "Come as You Are",
+    "choices": [
+      "Come as You Are",
+      "Californication",
+      "Welcome to the Jungle",
+      "Basket Case"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=vabnZ9-ex7o"
+  },
+  {
+    "id": "popular-music-01e8ca54615224",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Red Hot Chili Peppers?",
+    "answer": "Californication",
+    "choices": [
+      "Californication",
+      "Come as You Are",
+      "Basket Case",
+      "Welcome to the Jungle"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=YlUKcNNmywk"
+  },
+  {
+    "id": "popular-music-2423582eab6df3",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Can't Stop”?",
+    "answer": "Red Hot Chili Peppers",
+    "choices": [
+      "Red Hot Chili Peppers",
+      "Green Day",
+      "Nirvana",
+      "Oasis"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=8DyziWtkfBw"
+  },
+  {
+    "id": "popular-music-3ba47f413f5620",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Green Day?",
+    "answer": "Basket Case",
+    "choices": [
+      "Basket Case",
+      "Can't Stop",
+      "Wonderwall",
+      "Zombie"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=NUTGr5t3MoY"
+  },
+  {
+    "id": "popular-music-2c5ac7e857c14c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Green Day?",
+    "answer": "Boulevard of Broken Dreams",
+    "choices": [
+      "Boulevard of Broken Dreams",
+      "Wonderwall",
+      "Zombie",
+      "Can't Stop"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Soa3gO7tL-c"
+  },
+  {
+    "id": "popular-music-4a3dcd440584d5",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Wonderwall”?",
+    "answer": "Oasis",
+    "choices": [
+      "Oasis",
+      "The Cranberries",
+      "Green Day",
+      "R.E.M."
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6hzrDeceEKc"
+  },
+  {
+    "id": "popular-music-483dd2335e341b",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Cranberries?",
+    "answer": "Zombie",
+    "choices": [
+      "Zombie",
+      "Wonderwall",
+      "Losing My Religion",
+      "Boulevard of Broken Dreams"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6Ejga4kJUts"
+  },
+  {
+    "id": "popular-music-d3b21c3b0000b3",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Cranberries?",
+    "answer": "Linger",
+    "choices": [
+      "Linger",
+      "Losing My Religion",
+      "Don't Speak",
+      "Wonderwall"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=G6Kspj3OO0s"
+  },
+  {
+    "id": "popular-music-919b460ebf9861",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Losing My Religion”?",
+    "answer": "R.E.M.",
+    "choices": [
+      "R.E.M.",
+      "No Doubt",
+      "The Cranberries",
+      "Shania Twain"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=xwtdhWltSIg"
+  },
+  {
+    "id": "popular-music-900af616aa3758",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by No Doubt?",
+    "answer": "Don't Speak",
+    "choices": [
+      "Don't Speak",
+      "Man! I Feel Like a Woman!",
+      "Losing My Religion",
+      "All I Want for Christmas Is You"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=TR3Vdo5etCQ"
+  },
+  {
+    "id": "popular-music-28c5e27133ae0e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Shania Twain?",
+    "answer": "Man! I Feel Like a Woman!",
+    "choices": [
+      "Man! I Feel Like a Woman!",
+      "All I Want for Christmas Is You",
+      "Don't Speak",
+      "Losing My Religion"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ZJL4UGSbeFg"
+  },
+  {
+    "id": "popular-music-5cc9dc1e5ccf65",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “All I Want for Christmas Is You”?",
+    "answer": "Mariah Carey",
+    "choices": [
+      "Mariah Carey",
+      "Shania Twain",
+      "No Doubt",
+      "Britney Spears"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=yXQViqx6GMY"
+  },
+  {
+    "id": "popular-music-cba36fc8104a44",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Mariah Carey?",
+    "answer": "Always Be My Baby",
+    "choices": [
+      "Always Be My Baby",
+      "...Baby One More Time",
+      "Man! I Feel Like a Woman!",
+      "Don't Speak"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=LfRNRymrv9k"
+  },
+  {
+    "id": "popular-music-9ebc0918269419",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Mariah Carey?",
+    "answer": "We Belong Together",
+    "choices": [
+      "We Belong Together",
+      "...Baby One More Time",
+      "Man! I Feel Like a Woman!",
+      "I Want It That Way"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=0habxsuXW4g"
+  },
+  {
+    "id": "popular-music-e9dfc71a60a310",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “...Baby One More Time”?",
+    "answer": "Britney Spears",
+    "choices": [
+      "Britney Spears",
+      "Mariah Carey",
+      "Backstreet Boys",
+      "Shania Twain"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=C-u5WLJ9Yk4"
+  },
+  {
+    "id": "popular-music-13197406a1c7c8",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Britney Spears?",
+    "answer": "Oops!... I Did It Again",
+    "choices": [
+      "Oops!... I Did It Again",
+      "I Want It That Way",
+      "We Belong Together",
+      "Bye Bye Bye"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=CduA0TULnow"
+  },
+  {
+    "id": "popular-music-ce1a7ff8a89f17",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Britney Spears?",
+    "answer": "Toxic",
+    "choices": [
+      "Toxic",
+      "I Want It That Way",
+      "We Belong Together",
+      "Bye Bye Bye"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=LOZuxwVk7TU"
+  },
+  {
+    "id": "popular-music-f0130fb1d69964",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “I Want It That Way”?",
+    "answer": "Backstreet Boys",
+    "choices": [
+      "Backstreet Boys",
+      "Britney Spears",
+      "NSYNC",
+      "Spice Girls"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4fndeDfaWCg"
+  },
+  {
+    "id": "popular-music-987c4303f84669",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Backstreet Boys?",
+    "answer": "Everybody (Backstreet's Back)",
+    "choices": [
+      "Everybody (Backstreet's Back)",
+      "Bye Bye Bye",
+      "Toxic",
+      "Wannabe"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6M6samPEMpM"
+  },
+  {
+    "id": "popular-music-229143386c5c7a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Backstreet Boys?",
+    "answer": "As Long as You Love Me",
+    "choices": [
+      "As Long as You Love Me",
+      "Bye Bye Bye",
+      "Wannabe",
+      "Say My Name"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=0Gl2QnHNpkA"
+  },
+  {
+    "id": "popular-music-ea02ba9b5964f6",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Bye Bye Bye”?",
+    "answer": "NSYNC",
+    "choices": [
+      "NSYNC",
+      "Spice Girls",
+      "Backstreet Boys",
+      "Destiny's Child"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Eo-KmOd3i7s"
+  },
+  {
+    "id": "popular-music-17335f97803b5a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Spice Girls?",
+    "answer": "Wannabe",
+    "choices": [
+      "Wannabe",
+      "Say My Name",
+      "Bye Bye Bye",
+      "No Scrubs"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=gJLIiF15wjQ"
+  },
+  {
+    "id": "popular-music-024763454e96c6",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Destiny's Child?",
+    "answer": "Say My Name",
+    "choices": [
+      "Say My Name",
+      "No Scrubs",
+      "Wannabe",
+      "All Star"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=sQgd6MccwZc"
+  },
+  {
+    "id": "popular-music-3c7a5ea439b1c2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “No Scrubs”?",
+    "answer": "TLC",
+    "choices": [
+      "TLC",
+      "Smash Mouth",
+      "Destiny's Child",
+      "Goo Goo Dolls"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=FrLequ6dUdM"
+  },
+  {
+    "id": "popular-music-fbd3ccc8349970",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Smash Mouth?",
+    "answer": "All Star",
+    "choices": [
+      "All Star",
+      "Iris",
+      "No Scrubs",
+      "Barbie Girl"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=L_jWHffIx5E"
+  },
+  {
+    "id": "popular-music-1e0c5c5f58bdec",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Goo Goo Dolls?",
+    "answer": "Iris",
+    "choices": [
+      "Iris",
+      "Barbie Girl",
+      "All Star",
+      "Livin' la Vida Loca"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=NdYWuo9OFAw"
+  },
+  {
+    "id": "popular-music-4ccc61df6a164e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Barbie Girl”?",
+    "answer": "Aqua",
+    "choices": [
+      "Aqua",
+      "Ricky Martin",
+      "Goo Goo Dolls",
+      "Shakira"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ZyhrYis509A"
+  },
+  {
+    "id": "popular-music-9196bfb5977467",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ricky Martin?",
+    "answer": "Livin' la Vida Loca",
+    "choices": [
+      "Livin' la Vida Loca",
+      "Whenever, Wherever",
+      "Barbie Girl",
+      "Iris"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=p47fEXGabaY"
+  },
+  {
+    "id": "popular-music-1e230b00f399b2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Shakira?",
+    "answer": "Whenever, Wherever",
+    "choices": [
+      "Whenever, Wherever",
+      "Livin' la Vida Loca",
+      "Barbie Girl",
+      "Iris"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=weRHyjj34ZE"
+  },
+  {
+    "id": "popular-music-814776a8ff3d9f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Hips Don't Lie”?",
+    "answer": "Shakira",
+    "choices": [
+      "Shakira",
+      "Ricky Martin",
+      "Beyoncé",
+      "Aqua"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=RXU4YkE3R2Y"
+  },
+  {
+    "id": "popular-music-1faefdd7c904e6",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Shakira?",
+    "answer": "Waka Waka (This Time for Africa)",
+    "choices": [
+      "Waka Waka (This Time for Africa)",
+      "Crazy in Love",
+      "Livin' la Vida Loca",
+      "Barbie Girl"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Ntn1-SocNiY"
+  },
+  {
+    "id": "popular-music-b3b06e1a31f4cd",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Shakira?",
+    "answer": "Try Everything",
+    "choices": [
+      "Try Everything",
+      "Crazy in Love",
+      "Livin' la Vida Loca",
+      "Don't Stop the Music"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=c6rP-YP4c5I"
+  },
+  {
+    "id": "popular-music-30df36d070426c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Crazy in Love”?",
+    "answer": "Beyoncé",
+    "choices": [
+      "Beyoncé",
+      "Shakira",
+      "Rihanna",
+      "Ricky Martin"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ViwtNLUqkMY"
+  },
+  {
+    "id": "popular-music-65fb6d7020e68a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Beyoncé?",
+    "answer": "Single Ladies (Put a Ring on It)",
+    "choices": [
+      "Single Ladies (Put a Ring on It)",
+      "Try Everything",
+      "Don't Stop the Music",
+      "Livin' la Vida Loca"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4m1EFMoRFvY"
+  },
+  {
+    "id": "popular-music-a244e7ece104b3",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Beyoncé?",
+    "answer": "Halo",
+    "choices": [
+      "Halo",
+      "Don't Stop the Music",
+      "Try Everything",
+      "Just Dance"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=bnVUHWCynig"
+  },
+  {
+    "id": "popular-music-6b0fe0dd9d88af",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Love on Top”?",
+    "answer": "Beyoncé",
+    "choices": [
+      "Beyoncé",
+      "Rihanna",
+      "Shakira",
+      "Lady Gaga"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Ob7vObnFUJc"
+  },
+  {
+    "id": "popular-music-90da30d9b610fd",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Rihanna?",
+    "answer": "Don't Stop the Music",
+    "choices": [
+      "Don't Stop the Music",
+      "Love on Top",
+      "Just Dance",
+      "Try Everything"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=yd8jh9QYfEs"
+  },
+  {
+    "id": "popular-music-8e8d7c69daab60",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Rihanna?",
+    "answer": "We Found Love",
+    "choices": [
+      "We Found Love",
+      "Love on Top",
+      "Just Dance",
+      "Try Everything"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=tg00YEETFzg"
+  },
+  {
+    "id": "popular-music-8feefd8df4a176",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Diamonds”?",
+    "answer": "Rihanna",
+    "choices": [
+      "Rihanna",
+      "Lady Gaga",
+      "Beyoncé",
+      "Shakira"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=1WifEFI6eK8"
+  },
+  {
+    "id": "popular-music-5a030f76da15cd",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Rihanna?",
+    "answer": "Only Girl (In the World)",
+    "choices": [
+      "Only Girl (In the World)",
+      "Just Dance",
+      "Love on Top",
+      "Firework"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pa14VNsdSYM"
+  },
+  {
+    "id": "popular-music-cec90b50ab38f2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Rihanna?",
+    "answer": "Lift Me Up",
+    "choices": [
+      "Lift Me Up",
+      "Just Dance",
+      "Love on Top",
+      "Firework"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ospQ06jJe-I"
+  },
+  {
+    "id": "popular-music-2c72deb1f20b05",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Just Dance”?",
+    "answer": "Lady Gaga",
+    "choices": [
+      "Lady Gaga",
+      "Rihanna",
+      "Katy Perry",
+      "Beyoncé"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=2Abk1jAONjw"
+  },
+  {
+    "id": "popular-music-ddf59d699f7e2f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Lady Gaga?",
+    "answer": "Poker Face",
+    "choices": [
+      "Poker Face",
+      "Lift Me Up",
+      "Firework",
+      "Love on Top"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=bESGLojNYSo"
+  },
+  {
+    "id": "popular-music-b48fadda8cfefd",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Lady Gaga?",
+    "answer": "Bad Romance",
+    "choices": [
+      "Bad Romance",
+      "Firework",
+      "Lift Me Up",
+      "Love on Top"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=qrO4YZeyl0I"
+  },
+  {
+    "id": "popular-music-d0061e0808c7fb",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Born This Way”?",
+    "answer": "Lady Gaga",
+    "choices": [
+      "Lady Gaga",
+      "Katy Perry",
+      "Rihanna",
+      "Taylor Swift"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=wV1FrqwZyKw"
+  },
+  {
+    "id": "popular-music-068e13bfaef980",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Lady Gaga?",
+    "answer": "Abracadabra",
+    "choices": [
+      "Abracadabra",
+      "Firework",
+      "Lift Me Up",
+      "Love Story"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=vBynw9Isr28"
+  },
+  {
+    "id": "popular-music-58976d77a33b4a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Katy Perry?",
+    "answer": "Firework",
+    "choices": [
+      "Firework",
+      "Abracadabra",
+      "Love Story",
+      "Lift Me Up"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=QGJuMBdaqIw"
+  },
+  {
+    "id": "popular-music-81a3349ebedb30",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Roar”?",
+    "answer": "Katy Perry",
+    "choices": [
+      "Katy Perry",
+      "Lady Gaga",
+      "Taylor Swift",
+      "Rihanna"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=e9SeJIgWRPk"
+  },
+  {
+    "id": "popular-music-949a691e471839",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Katy Perry?",
+    "answer": "Teenage Dream",
+    "choices": [
+      "Teenage Dream",
+      "Abracadabra",
+      "Love Story",
+      "Lift Me Up"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=98WtmW-lfeE"
+  },
+  {
+    "id": "popular-music-db01b5f7c0b3f8",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Katy Perry?",
+    "answer": "California Gurls",
+    "choices": [
+      "California Gurls",
+      "Love Story",
+      "Abracadabra",
+      "Lift Me Up"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=F57P9C4SAW4"
+  },
+  {
+    "id": "popular-music-a2712bd68b3069",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Hot N Cold”?",
+    "answer": "Katy Perry",
+    "choices": [
+      "Katy Perry",
+      "Taylor Swift",
+      "Lady Gaga",
+      "Rihanna"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=kTHNpusq654"
+  },
+  {
+    "id": "popular-music-b82a9f1095f63d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Katy Perry?",
+    "answer": "Dark Horse",
+    "choices": [
+      "Dark Horse",
+      "Love Story",
+      "Abracadabra",
+      "Rolling in the Deep"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=0KSOMA3QBU0"
+  },
+  {
+    "id": "popular-music-ec25bb4c97f2e5",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Taylor Swift?",
+    "answer": "Love Story",
+    "choices": [
+      "Love Story",
+      "Dark Horse",
+      "Abracadabra",
+      "Rolling in the Deep"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=8xg3vE8Ie_E"
+  },
+  {
+    "id": "popular-music-ea6f0cc65035cf",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “You Belong with Me”?",
+    "answer": "Taylor Swift",
+    "choices": [
+      "Taylor Swift",
+      "Katy Perry",
+      "Adele",
+      "Lady Gaga"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=VuNIsY6JdUw"
+  },
+  {
+    "id": "popular-music-0172756134f445",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Taylor Swift?",
+    "answer": "Shake It Off",
+    "choices": [
+      "Shake It Off",
+      "Dark Horse",
+      "Rolling in the Deep",
+      "Abracadabra"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=nfWlot6h_JM"
+  },
+  {
+    "id": "popular-music-9c71384c43d3fd",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Taylor Swift?",
+    "answer": "Blank Space",
+    "choices": [
+      "Blank Space",
+      "Dark Horse",
+      "Rolling in the Deep",
+      "Yellow"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=e-ORhEE9VVg"
+  },
+  {
+    "id": "popular-music-e5513c2b50b8a1",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Style”?",
+    "answer": "Taylor Swift",
+    "choices": [
+      "Taylor Swift",
+      "Adele",
+      "Katy Perry",
+      "Coldplay"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=-CmadmM5cOk"
+  },
+  {
+    "id": "popular-music-3e234ed8810e5a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Taylor Swift?",
+    "answer": "Wildest Dreams",
+    "choices": [
+      "Wildest Dreams",
+      "Rolling in the Deep",
+      "Dark Horse",
+      "Yellow"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=IdneKLhsWOQ"
+  },
+  {
+    "id": "popular-music-40137e25d95c38",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Taylor Swift?",
+    "answer": "Anti-Hero",
+    "choices": [
+      "Anti-Hero",
+      "Rolling in the Deep",
+      "Yellow",
+      "Dark Horse"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=b1kbLwvqugk"
+  },
+  {
+    "id": "popular-music-bc0035c4789cf2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Cruel Summer”?",
+    "answer": "Taylor Swift",
+    "choices": [
+      "Taylor Swift",
+      "Adele",
+      "Coldplay",
+      "Katy Perry"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ic8j13piAhQ"
+  },
+  {
+    "id": "popular-music-556b060203ac84",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Taylor Swift?",
+    "answer": "Fortnight",
+    "choices": [
+      "Fortnight",
+      "Rolling in the Deep",
+      "Yellow",
+      "Dark Horse"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=q3zqJs7JUCQ"
+  },
+  {
+    "id": "popular-music-44ea775ddf77b3",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Adele?",
+    "answer": "Rolling in the Deep",
+    "choices": [
+      "Rolling in the Deep",
+      "Fortnight",
+      "Yellow",
+      "Mr. Brightside"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=rYEDA3JcQqw"
+  },
+  {
+    "id": "popular-music-8968c8b9a1ac99",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Someone Like You”?",
+    "answer": "Adele",
+    "choices": [
+      "Adele",
+      "Taylor Swift",
+      "Coldplay",
+      "The Killers"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=hLQl3WQQoQ0"
+  },
+  {
+    "id": "popular-music-15168b6a49fcb6",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Adele?",
+    "answer": "Easy on Me",
+    "choices": [
+      "Easy on Me",
+      "Yellow",
+      "Fortnight",
+      "Mr. Brightside"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=X-yIEMduRXk"
+  },
+  {
+    "id": "popular-music-15e94178f03f25",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Adele?",
+    "answer": "Skyfall",
+    "choices": [
+      "Skyfall",
+      "Yellow",
+      "Fortnight",
+      "Mr. Brightside"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=DeumyOzKqgI"
+  },
+  {
+    "id": "popular-music-5850d21e285294",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Yellow”?",
+    "answer": "Coldplay",
+    "choices": [
+      "Coldplay",
+      "Adele",
+      "Taylor Swift",
+      "The Killers"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=yKNxeF4KMsY"
+  },
+  {
+    "id": "popular-music-50c38732c04c5d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Coldplay?",
+    "answer": "Clocks",
+    "choices": [
+      "Clocks",
+      "Skyfall",
+      "Mr. Brightside",
+      "Seven Nation Army"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=d020hcWA_Wg"
+  },
+  {
+    "id": "popular-music-3a5e41e224fc40",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Coldplay?",
+    "answer": "Fix You",
+    "choices": [
+      "Fix You",
+      "Skyfall",
+      "Mr. Brightside",
+      "Seven Nation Army"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=k4V3Mo61fJM"
+  },
+  {
+    "id": "popular-music-5814feeb2b66c1",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Viva la Vida”?",
+    "answer": "Coldplay",
+    "choices": [
+      "Coldplay",
+      "The Killers",
+      "The White Stripes",
+      "Adele"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=dvgZkm1xWPE"
+  },
+  {
+    "id": "popular-music-47e3f882c1548f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Coldplay?",
+    "answer": "Paradise",
+    "choices": [
+      "Paradise",
+      "Mr. Brightside",
+      "Seven Nation Army",
+      "Complicated"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=1G4isv_Fylg"
+  },
+  {
+    "id": "popular-music-c981d8ba466533",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Coldplay?",
+    "answer": "A Sky Full of Stars",
+    "choices": [
+      "A Sky Full of Stars",
+      "Mr. Brightside",
+      "Seven Nation Army",
+      "Complicated"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=VPRjCeoBqrI"
+  },
+  {
+    "id": "popular-music-35b22b5a2d2711",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Mr. Brightside”?",
+    "answer": "The Killers",
+    "choices": [
+      "The Killers",
+      "The White Stripes",
+      "Coldplay",
+      "Avril Lavigne"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=gGdGFtwCNBE"
+  },
+  {
+    "id": "popular-music-53b7c19e3d452d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The White Stripes?",
+    "answer": "Seven Nation Army",
+    "choices": [
+      "Seven Nation Army",
+      "Complicated",
+      "Mr. Brightside",
+      "Because of You"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=0J2QdDbelmY"
+  },
+  {
+    "id": "popular-music-0b43110daf33c2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Avril Lavigne?",
+    "answer": "Complicated",
+    "choices": [
+      "Complicated",
+      "Because of You",
+      "Seven Nation Army",
+      "Mr. Brightside"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=5NPBIwQyPWE"
+  },
+  {
+    "id": "popular-music-4d5c8f7cb38e4d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Because of You”?",
+    "answer": "Kelly Clarkson",
+    "choices": [
+      "Kelly Clarkson",
+      "Avril Lavigne",
+      "Nelly Furtado",
+      "The White Stripes"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Ra-Om7UMSJc"
+  },
+  {
+    "id": "popular-music-99fd495e3e999c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Kelly Clarkson?",
+    "answer": "Stronger (What Doesn't Kill You)",
+    "choices": [
+      "Stronger (What Doesn't Kill You)",
+      "Promiscuous",
+      "Complicated",
+      "Mirrors"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Xn676-fLq7I"
+  },
+  {
+    "id": "popular-music-d8d5d098ff399a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Nelly Furtado?",
+    "answer": "Promiscuous",
+    "choices": [
+      "Promiscuous",
+      "Stronger (What Doesn't Kill You)",
+      "Mirrors",
+      "Baby"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=0J3vgcE5i2o"
+  },
+  {
+    "id": "popular-music-652879c9545821",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Say It Right”?",
+    "answer": "Nelly Furtado",
+    "choices": [
+      "Nelly Furtado",
+      "Justin Timberlake",
+      "Justin Bieber",
+      "Kelly Clarkson"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6JnGBs88sL0"
+  },
+  {
+    "id": "popular-music-8eaf8e0863a517",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Justin Timberlake?",
+    "answer": "Mirrors",
+    "choices": [
+      "Mirrors",
+      "Baby",
+      "Say It Right",
+      "Stronger (What Doesn't Kill You)"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=uuZE_IRwLNI"
+  },
+  {
+    "id": "popular-music-285e91618d6435",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Justin Bieber?",
+    "answer": "Baby",
+    "choices": [
+      "Baby",
+      "Mirrors",
+      "Say It Right",
+      "Stronger (What Doesn't Kill You)"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=kffacxfA7G4"
+  },
+  {
+    "id": "popular-music-4fbe93e5af658e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Sorry”?",
+    "answer": "Justin Bieber",
+    "choices": [
+      "Justin Bieber",
+      "Justin Timberlake",
+      "Nelly Furtado",
+      "Usher"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=8ELbX5CMomE"
+  },
+  {
+    "id": "popular-music-f9a0261ba44f1e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Justin Bieber?",
+    "answer": "What Do You Mean?",
+    "choices": [
+      "What Do You Mean?",
+      "Yeah!",
+      "Mirrors",
+      "Say It Right"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=NywWB67Z7zQ"
+  },
+  {
+    "id": "popular-music-241970899f5310",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Justin Bieber?",
+    "answer": "Ghost",
+    "choices": [
+      "Ghost",
+      "Yeah!",
+      "Mirrors",
+      "So Sick"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=KRUWn3dLoRg"
+  },
+  {
+    "id": "popular-music-32314f82f7bf80",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Peaches”?",
+    "answer": "Justin Bieber",
+    "choices": [
+      "Justin Bieber",
+      "Usher",
+      "Ne-Yo",
+      "Justin Timberlake"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ay9y3CTkT40"
+  },
+  {
+    "id": "popular-music-6fe4e2e8ea0a91",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Usher?",
+    "answer": "Yeah!",
+    "choices": [
+      "Yeah!",
+      "Peaches",
+      "So Sick",
+      "No One"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=GxBSyx85Kp8"
+  },
+  {
+    "id": "popular-music-0203bcb0b0adcc",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Usher?",
+    "answer": "Burn",
+    "choices": [
+      "Burn",
+      "So Sick",
+      "Peaches",
+      "No One"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=t5XNWFw5HVw"
+  },
+  {
+    "id": "popular-music-5c566eb1f0f6fb",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “DJ Got Us Fallin' in Love”?",
+    "answer": "Usher",
+    "choices": [
+      "Usher",
+      "Ne-Yo",
+      "Alicia Keys",
+      "Justin Bieber"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=C-dvTjK_07c"
+  },
+  {
+    "id": "popular-music-eee57fda69c951",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ne-Yo?",
+    "answer": "So Sick",
+    "choices": [
+      "So Sick",
+      "DJ Got Us Fallin' in Love",
+      "No One",
+      "All of Me"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=IxszlJppRQI"
+  },
+  {
+    "id": "popular-music-0884ba086b2bc7",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ne-Yo?",
+    "answer": "Miss Independent",
+    "choices": [
+      "Miss Independent",
+      "No One",
+      "DJ Got Us Fallin' in Love",
+      "All of Me"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=k6M5C-oKw9k"
+  },
+  {
+    "id": "popular-music-b9bf08b44a06eb",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “No One”?",
+    "answer": "Alicia Keys",
+    "choices": [
+      "Alicia Keys",
+      "Ne-Yo",
+      "John Legend",
+      "Outkast"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=rywUS-ohqeE"
+  },
+  {
+    "id": "popular-music-8703a4b03fe0dd",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Alicia Keys?",
+    "answer": "Girl on Fire",
+    "choices": [
+      "Girl on Fire",
+      "All of Me",
+      "Hey Ya!",
+      "Miss Independent"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=J91ti_MpdHA"
+  },
+  {
+    "id": "popular-music-ba848217b6c47d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by John Legend?",
+    "answer": "All of Me",
+    "choices": [
+      "All of Me",
+      "Hey Ya!",
+      "Girl on Fire",
+      "I Gotta Feeling"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=450p7goxZqg"
+  },
+  {
+    "id": "popular-music-3315bbe183529c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Hey Ya!”?",
+    "answer": "Outkast",
+    "choices": [
+      "Outkast",
+      "John Legend",
+      "Black Eyed Peas",
+      "Alicia Keys"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=PWgvGjAhvIw"
+  },
+  {
+    "id": "popular-music-9cf5ad39668536",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Outkast?",
+    "answer": "Ms. Jackson",
+    "choices": [
+      "Ms. Jackson",
+      "I Gotta Feeling",
+      "All of Me",
+      "Feel Good Inc."
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=MYxAiK6VnXw"
+  },
+  {
+    "id": "popular-music-dcda8b10d62d26",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Black Eyed Peas?",
+    "answer": "I Gotta Feeling",
+    "choices": [
+      "I Gotta Feeling",
+      "Ms. Jackson",
+      "Feel Good Inc.",
+      "All of Me"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=uSD4vsh1zDA"
+  },
+  {
+    "id": "popular-music-a6c64896e2de7d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Where Is the Love?”?",
+    "answer": "Black Eyed Peas",
+    "choices": [
+      "Black Eyed Peas",
+      "Gorillaz",
+      "Outkast",
+      "Bruno Mars"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=WpYeekQkAdc"
+  },
+  {
+    "id": "popular-music-50497f9eb49edc",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Gorillaz?",
+    "answer": "Feel Good Inc.",
+    "choices": [
+      "Feel Good Inc.",
+      "Where Is the Love?",
+      "Just the Way You Are",
+      "Ms. Jackson"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=HyHNuVaZJ-k"
+  },
+  {
+    "id": "popular-music-7b648f47538032",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Gorillaz?",
+    "answer": "Clint Eastwood",
+    "choices": [
+      "Clint Eastwood",
+      "Just the Way You Are",
+      "Where Is the Love?",
+      "Ms. Jackson"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=1V_xRb0x9aw"
+  },
+  {
+    "id": "popular-music-4727b3d169b09f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Just the Way You Are”?",
+    "answer": "Bruno Mars",
+    "choices": [
+      "Bruno Mars",
+      "Gorillaz",
+      "Black Eyed Peas",
+      "Outkast"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=LjhCEhWiKXk"
+  },
+  {
+    "id": "popular-music-aa9cc58b73c46f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Bruno Mars?",
+    "answer": "Grenade",
+    "choices": [
+      "Grenade",
+      "Clint Eastwood",
+      "Where Is the Love?",
+      "Happy"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=SR6iYWJxHqs"
+  },
+  {
+    "id": "popular-music-c0d5931cf5ea63",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Bruno Mars?",
+    "answer": "Locked Out of Heaven",
+    "choices": [
+      "Locked Out of Heaven",
+      "Clint Eastwood",
+      "Happy",
+      "Where Is the Love?"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=e-fA-gBCkj0"
+  },
+  {
+    "id": "popular-music-513cfb0c1a86e1",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “When I Was Your Man”?",
+    "answer": "Bruno Mars",
+    "choices": [
+      "Bruno Mars",
+      "Pharrell Williams",
+      "Gorillaz",
+      "Daft Punk"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ekzHIouo8Q4"
+  },
+  {
+    "id": "popular-music-8a2f65a71b55af",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Bruno Mars?",
+    "answer": "Treasure",
+    "choices": [
+      "Treasure",
+      "Happy",
+      "Harder, Better, Faster, Stronger",
+      "Clint Eastwood"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=nPvuNsRccVw"
+  },
+  {
+    "id": "popular-music-e623646cb6dc33",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Bruno Mars?",
+    "answer": "24K Magic",
+    "choices": [
+      "24K Magic",
+      "Happy",
+      "Harder, Better, Faster, Stronger",
+      "Clint Eastwood"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=UqyT8IEBkvY"
+  },
+  {
+    "id": "popular-music-cbe8af33b5b52a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “That's What I Like”?",
+    "answer": "Bruno Mars",
+    "choices": [
+      "Bruno Mars",
+      "Pharrell Williams",
+      "Daft Punk",
+      "Sia"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=PMivT7MJ41M"
+  },
+  {
+    "id": "popular-music-636a37bd900c7d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Pharrell Williams?",
+    "answer": "Happy",
+    "choices": [
+      "Happy",
+      "Harder, Better, Faster, Stronger",
+      "That's What I Like",
+      "Chandelier"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ZbZSe6N_BXs"
+  },
+  {
+    "id": "popular-music-f8265e740ff3ac",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Daft Punk?",
+    "answer": "Harder, Better, Faster, Stronger",
+    "choices": [
+      "Harder, Better, Faster, Stronger",
+      "Happy",
+      "That's What I Like",
+      "Chandelier"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=gAjR4_CbPpQ"
+  },
+  {
+    "id": "popular-music-82a1ba45ba46bc",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Get Lucky”?",
+    "answer": "Daft Punk",
+    "choices": [
+      "Daft Punk",
+      "Pharrell Williams",
+      "Sia",
+      "Bruno Mars"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=5NV6Rdv1a3I"
+  },
+  {
+    "id": "popular-music-cee2b755acf29e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Daft Punk?",
+    "answer": "Lose Yourself to Dance",
+    "choices": [
+      "Lose Yourself to Dance",
+      "Chandelier",
+      "Happy",
+      "That's What I Like"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=NF-kLy44Hls"
+  },
+  {
+    "id": "popular-music-735658115d7fc9",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Daft Punk?",
+    "answer": "Instant Crush",
+    "choices": [
+      "Instant Crush",
+      "Chandelier",
+      "Happy",
+      "That's What I Like"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=a5uQMwRMHcs"
+  },
+  {
+    "id": "popular-music-516890ff19e96f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Chandelier”?",
+    "answer": "Sia",
+    "choices": [
+      "Sia",
+      "Daft Punk",
+      "Pharrell Williams",
+      "Avicii"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=2vjPBrBU-TM"
+  },
+  {
+    "id": "popular-music-39bd0185847df1",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Sia?",
+    "answer": "Elastic Heart",
+    "choices": [
+      "Elastic Heart",
+      "Instant Crush",
+      "Levels",
+      "Happy"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=KWZGAExj-es"
+  },
+  {
+    "id": "popular-music-db6fbad7e7366e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Sia?",
+    "answer": "Cheap Thrills",
+    "choices": [
+      "Cheap Thrills",
+      "Instant Crush",
+      "Levels",
+      "Happy"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=nYh-n7EOtMA"
+  },
+  {
+    "id": "popular-music-e576fadc540710",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Unstoppable”?",
+    "answer": "Sia",
+    "choices": [
+      "Sia",
+      "Avicii",
+      "Daft Punk",
+      "Calvin Harris"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=cxjvTXo9WWM"
+  },
+  {
+    "id": "popular-music-3d7538b5fe2656",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Sia?",
+    "answer": "Snowman",
+    "choices": [
+      "Snowman",
+      "Levels",
+      "Instant Crush",
+      "Summer"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=gset79KMmt0"
+  },
+  {
+    "id": "popular-music-df910a01e69757",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Sia?",
+    "answer": "Alive",
+    "choices": [
+      "Alive",
+      "Levels",
+      "Summer",
+      "Instant Crush"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=t2NgsJrrAyM"
+  },
+  {
+    "id": "popular-music-0fb465386f60dc",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Levels”?",
+    "answer": "Avicii",
+    "choices": [
+      "Avicii",
+      "Sia",
+      "Calvin Harris",
+      "Swedish House Mafia"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=_ovdm2yX4MA"
+  },
+  {
+    "id": "popular-music-a4a200838f8276",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Avicii?",
+    "answer": "Wake Me Up",
+    "choices": [
+      "Wake Me Up",
+      "Alive",
+      "Summer",
+      "Don't You Worry Child"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=IcrbM1l_BoI"
+  },
+  {
+    "id": "popular-music-2c5d6023d3082a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Avicii?",
+    "answer": "Hey Brother",
+    "choices": [
+      "Hey Brother",
+      "Summer",
+      "Alive",
+      "Don't You Worry Child"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=YxIiPLVR6NA"
+  },
+  {
+    "id": "popular-music-069b10986cb997",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “The Nights”?",
+    "answer": "Avicii",
+    "choices": [
+      "Avicii",
+      "Calvin Harris",
+      "Swedish House Mafia",
+      "Zedd"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=UtF6Jej8yb4"
+  },
+  {
+    "id": "popular-music-23141f129e455d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Calvin Harris?",
+    "answer": "Summer",
+    "choices": [
+      "Summer",
+      "The Nights",
+      "Don't You Worry Child",
+      "Clarity"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ebXbLfLACGM"
+  },
+  {
+    "id": "popular-music-d9a9e367e25921",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Calvin Harris?",
+    "answer": "Feels",
+    "choices": [
+      "Feels",
+      "Don't You Worry Child",
+      "Clarity",
+      "The Nights"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ozv4q2ov3Mk"
+  },
+  {
+    "id": "popular-music-19518ea6676724",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Don't You Worry Child”?",
+    "answer": "Swedish House Mafia",
+    "choices": [
+      "Swedish House Mafia",
+      "Zedd",
+      "Calvin Harris",
+      "Marshmello"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=1y6smkh6c-0"
+  },
+  {
+    "id": "popular-music-b493f7358b1ae2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Zedd?",
+    "answer": "Clarity",
+    "choices": [
+      "Clarity",
+      "Alone",
+      "Don't You Worry Child",
+      "Something Just Like This"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=IxxstCcJlsc"
+  },
+  {
+    "id": "popular-music-4cafc68907f283",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Marshmello?",
+    "answer": "Alone",
+    "choices": [
+      "Alone",
+      "Something Just Like This",
+      "Clarity",
+      "Don't You Worry Child"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ALZHF5UqnU4"
+  },
+  {
+    "id": "popular-music-2d6287d6dfab66",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Something Just Like This”?",
+    "answer": "The Chainsmokers & Coldplay",
+    "choices": [
+      "The Chainsmokers & Coldplay",
+      "Marshmello",
+      "Zedd",
+      "Ellie Goulding"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=FM7MFYoylVs"
+  },
+  {
+    "id": "popular-music-f063a661ffa289",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Chainsmokers?",
+    "answer": "Closer",
+    "choices": [
+      "Closer",
+      "Burn",
+      "Alone",
+      "Clarity"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=0zGcUoRlhmw"
+  },
+  {
+    "id": "popular-music-1810d94274924a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Chainsmokers?",
+    "answer": "Don't Let Me Down",
+    "choices": [
+      "Don't Let Me Down",
+      "Burn",
+      "Call Me Maybe",
+      "Alone"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Io0fBr1XBUA"
+  },
+  {
+    "id": "popular-music-e8e673ffe3e97c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Burn”?",
+    "answer": "Ellie Goulding",
+    "choices": [
+      "Ellie Goulding",
+      "The Chainsmokers",
+      "Carly Rae Jepsen",
+      "Train"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=CGyEd0aKWZE"
+  },
+  {
+    "id": "popular-music-cfd1a4a0683ebd",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ellie Goulding?",
+    "answer": "Love Me Like You Do",
+    "choices": [
+      "Love Me Like You Do",
+      "Call Me Maybe",
+      "Don't Let Me Down",
+      "Hey, Soul Sister"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=AJtDXIazrMo"
+  },
+  {
+    "id": "popular-music-f2d50c11e9ee5f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Carly Rae Jepsen?",
+    "answer": "Call Me Maybe",
+    "choices": [
+      "Call Me Maybe",
+      "Love Me Like You Do",
+      "Hey, Soul Sister",
+      "Counting Stars"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=fWNaR-rxAic"
+  },
+  {
+    "id": "popular-music-c86aa953acec50",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Good Time”?",
+    "answer": "Owl City & Carly Rae Jepsen",
+    "choices": [
+      "Owl City & Carly Rae Jepsen",
+      "Train",
+      "OneRepublic",
+      "Ellie Goulding"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=H7HmzwI67ec"
+  },
+  {
+    "id": "popular-music-03f52a37defb2d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Train?",
+    "answer": "Hey, Soul Sister",
+    "choices": [
+      "Hey, Soul Sister",
+      "Counting Stars",
+      "Good Time",
+      "What Makes You Beautiful"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=kVpv8-5XWOI"
+  },
+  {
+    "id": "popular-music-5fbf2f6fa58353",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by OneRepublic?",
+    "answer": "Counting Stars",
+    "choices": [
+      "Counting Stars",
+      "What Makes You Beautiful",
+      "Hey, Soul Sister",
+      "Good Time"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=hT_nvWreIhg"
+  },
+  {
+    "id": "popular-music-863649030e492e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “What Makes You Beautiful”?",
+    "answer": "One Direction",
+    "choices": [
+      "One Direction",
+      "OneRepublic",
+      "Train",
+      "Owl City & Carly Rae Jepsen"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=QJO3ROT-A4E"
+  },
+  {
+    "id": "popular-music-9608c64085e9c5",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by One Direction?",
+    "answer": "Story of My Life",
+    "choices": [
+      "Story of My Life",
+      "Counting Stars",
+      "Sign of the Times",
+      "Hey, Soul Sister"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=W-TE_Ys4iwM"
+  },
+  {
+    "id": "popular-music-7b4f01470ca8bf",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by One Direction?",
+    "answer": "Best Song Ever",
+    "choices": [
+      "Best Song Ever",
+      "Sign of the Times",
+      "Counting Stars",
+      "Hey, Soul Sister"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=o_v9MY_FMcw"
+  },
+  {
+    "id": "popular-music-40bc128d3a6869",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Steal My Girl”?",
+    "answer": "One Direction",
+    "choices": [
+      "One Direction",
+      "Harry Styles",
+      "OneRepublic",
+      "Ed Sheeran"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=UpsKGvPjAgw"
+  },
+  {
+    "id": "popular-music-de7bc6b8ba6cee",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Harry Styles?",
+    "answer": "Sign of the Times",
+    "choices": [
+      "Sign of the Times",
+      "Steal My Girl",
+      "Thinking Out Loud",
+      "Counting Stars"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=qN4ooNx77u0"
+  },
+  {
+    "id": "popular-music-cb8b45f435fa19",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Harry Styles?",
+    "answer": "Watermelon Sugar",
+    "choices": [
+      "Watermelon Sugar",
+      "Steal My Girl",
+      "Thinking Out Loud",
+      "Counting Stars"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=E07s5ZYygMg"
+  },
+  {
+    "id": "popular-music-1fab2a7a820372",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Adore You”?",
+    "answer": "Harry Styles",
+    "choices": [
+      "Harry Styles",
+      "Ed Sheeran",
+      "One Direction",
+      "Hozier"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=VF-r5TtlT9w"
+  },
+  {
+    "id": "popular-music-b40d2057fe4423",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Harry Styles?",
+    "answer": "As It Was",
+    "choices": [
+      "As It Was",
+      "Thinking Out Loud",
+      "Steal My Girl",
+      "Take Me to Church"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=H5v3kku4y6Q"
+  },
+  {
+    "id": "popular-music-8902410ee121d2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ed Sheeran?",
+    "answer": "Thinking Out Loud",
+    "choices": [
+      "Thinking Out Loud",
+      "As It Was",
+      "Take Me to Church",
+      "Steal My Girl"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=lp-EO5I60KA"
+  },
+  {
+    "id": "popular-music-f52750b9ca6ebf",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Shape of You”?",
+    "answer": "Ed Sheeran",
+    "choices": [
+      "Ed Sheeran",
+      "Harry Styles",
+      "Hozier",
+      "Imagine Dragons"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=JGwWNGJdvx8"
+  },
+  {
+    "id": "popular-music-59b1924577a91d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ed Sheeran?",
+    "answer": "Perfect",
+    "choices": [
+      "Perfect",
+      "Take Me to Church",
+      "As It Was",
+      "Radioactive"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=2Vv-BfVoq4g"
+  },
+  {
+    "id": "popular-music-9a6f12e50f732e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ed Sheeran?",
+    "answer": "Bad Habits",
+    "choices": [
+      "Bad Habits",
+      "Take Me to Church",
+      "Radioactive",
+      "As It Was"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=orJSJGHjBLI"
+  },
+  {
+    "id": "popular-music-50d850c7829445",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Shivers”?",
+    "answer": "Ed Sheeran",
+    "choices": [
+      "Ed Sheeran",
+      "Hozier",
+      "Imagine Dragons",
+      "Harry Styles"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Il0S8BoucSA"
+  },
+  {
+    "id": "popular-music-bf12d1620be9de",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Hozier?",
+    "answer": "Take Me to Church",
+    "choices": [
+      "Take Me to Church",
+      "Radioactive",
+      "Shivers",
+      "Centuries"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=PVjiKRfKpPI"
+  },
+  {
+    "id": "popular-music-a2f79c6bc0bd80",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Imagine Dragons?",
+    "answer": "Radioactive",
+    "choices": [
+      "Radioactive",
+      "Take Me to Church",
+      "Shivers",
+      "Centuries"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=w3viBe2Q0P8"
+  },
+  {
+    "id": "popular-music-2db1e7411d318e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Demons”?",
+    "answer": "Imagine Dragons",
+    "choices": [
+      "Imagine Dragons",
+      "Hozier",
+      "Ed Sheeran",
+      "Fall Out Boy"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=mWRsgZuwf_8"
+  },
+  {
+    "id": "popular-music-d451be564f402f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Imagine Dragons?",
+    "answer": "Believer",
+    "choices": [
+      "Believer",
+      "Centuries",
+      "Take Me to Church",
+      "High Hopes"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=7wtfhZwyrcc"
+  },
+  {
+    "id": "popular-music-9d7f254268bfdc",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Imagine Dragons?",
+    "answer": "Thunder",
+    "choices": [
+      "Thunder",
+      "Centuries",
+      "High Hopes",
+      "Ride"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=fKopy74weus"
+  },
+  {
+    "id": "popular-music-3613fc283104d3",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Bones”?",
+    "answer": "Imagine Dragons",
+    "choices": [
+      "Imagine Dragons",
+      "Fall Out Boy",
+      "Panic! at the Disco",
+      "Twenty One Pilots"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=TO-_3tck2tg"
+  },
+  {
+    "id": "popular-music-2f70ddeea8aa80",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Fall Out Boy?",
+    "answer": "Centuries",
+    "choices": [
+      "Centuries",
+      "High Hopes",
+      "Bones",
+      "Ride"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=LBr7kECsjcQ"
+  },
+  {
+    "id": "popular-music-1d0a3d74a8b202",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Panic! at the Disco?",
+    "answer": "High Hopes",
+    "choices": [
+      "High Hopes",
+      "Ride",
+      "Centuries",
+      "Heat Waves"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=IPXIgEAGe4U"
+  },
+  {
+    "id": "popular-music-5e09cb8196d439",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Ride”?",
+    "answer": "Twenty One Pilots",
+    "choices": [
+      "Twenty One Pilots",
+      "Glass Animals",
+      "Panic! at the Disco",
+      "Portugal. The Man"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Pw-0pbY9JeU"
+  },
+  {
+    "id": "popular-music-25e0bf085d8807",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Glass Animals?",
+    "answer": "Heat Waves",
+    "choices": [
+      "Heat Waves",
+      "Feel It Still",
+      "Ride",
+      "Shut Up and Dance"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=mRD0-GxqHVo"
+  },
+  {
+    "id": "popular-music-405daf41e89c32",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Portugal. The Man?",
+    "answer": "Feel It Still",
+    "choices": [
+      "Feel It Still",
+      "Shut Up and Dance",
+      "Heat Waves",
+      "Safe and Sound"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pBkHHoOIIn8"
+  },
+  {
+    "id": "popular-music-6477b797bacc8b",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Shut Up and Dance”?",
+    "answer": "Walk the Moon",
+    "choices": [
+      "Walk the Moon",
+      "Capital Cities",
+      "Portugal. The Man",
+      "Foster the People"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6JCLY0Rlx6Q"
+  },
+  {
+    "id": "popular-music-68486751afc410",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Capital Cities?",
+    "answer": "Safe and Sound",
+    "choices": [
+      "Safe and Sound",
+      "Pumped Up Kicks",
+      "Shut Up and Dance",
+      "Pompeii"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=47dtFZ8CFo8"
+  },
+  {
+    "id": "popular-music-022cc9c282bc01",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Foster the People?",
+    "answer": "Pumped Up Kicks",
+    "choices": [
+      "Pumped Up Kicks",
+      "Pompeii",
+      "Safe and Sound",
+      "Location"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=SDTZ7iX4vTQ"
+  },
+  {
+    "id": "popular-music-742ae3048767f0",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Pompeii”?",
+    "answer": "Bastille",
+    "choices": [
+      "Bastille",
+      "Khalid",
+      "Foster the People",
+      "Capital Cities"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=F90Cw4l-8NY"
+  },
+  {
+    "id": "popular-music-cc4fd29a4478a1",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Khalid?",
+    "answer": "Location",
+    "choices": [
+      "Location",
+      "Pompeii",
+      "Pumped Up Kicks",
+      "Circles"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=by3yRdlQvzs"
+  },
+  {
+    "id": "popular-music-f9af5ec58c0be9",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Khalid?",
+    "answer": "Young Dumb & Broke",
+    "choices": [
+      "Young Dumb & Broke",
+      "Circles",
+      "Pompeii",
+      "Pumped Up Kicks"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=IPfJnp1guPc"
+  },
+  {
+    "id": "popular-music-9ffeb762e2438e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Better”?",
+    "answer": "Khalid",
+    "choices": [
+      "Khalid",
+      "Post Malone",
+      "The Weeknd",
+      "Bastille"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=x3bfa3DZ8JM"
+  },
+  {
+    "id": "popular-music-82c26949427cf8",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Post Malone?",
+    "answer": "Circles",
+    "choices": [
+      "Circles",
+      "Better",
+      "Blinding Lights",
+      "Pompeii"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=wXhTHyIgQ_U"
+  },
+  {
+    "id": "popular-music-23ed61475dff6d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Post Malone?",
+    "answer": "Better Now",
+    "choices": [
+      "Better Now",
+      "Blinding Lights",
+      "Better",
+      "Pompeii"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=UYwF-jdcVjY"
+  },
+  {
+    "id": "popular-music-f3cf3baa579c14",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Blinding Lights”?",
+    "answer": "The Weeknd",
+    "choices": [
+      "The Weeknd",
+      "Post Malone",
+      "Khalid",
+      "Bastille"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4NRXx6U8ABQ"
+  },
+  {
+    "id": "popular-music-8a2ee1868c0055",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Weeknd?",
+    "answer": "Save Your Tears",
+    "choices": [
+      "Save Your Tears",
+      "Better Now",
+      "Better",
+      "New Rules"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=XXYlFuWEuKI"
+  },
+  {
+    "id": "popular-music-00bc09e1c114f7",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Weeknd?",
+    "answer": "Can't Feel My Face",
+    "choices": [
+      "Can't Feel My Face",
+      "Better Now",
+      "Better",
+      "New Rules"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=KEI4qSrkPAs"
+  },
+  {
+    "id": "popular-music-b9f230f41ebaff",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Starboy”?",
+    "answer": "The Weeknd",
+    "choices": [
+      "The Weeknd",
+      "Post Malone",
+      "Dua Lipa",
+      "Khalid"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=34Na4j8AVgA"
+  },
+  {
+    "id": "popular-music-bb542eb4a9602f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Weeknd?",
+    "answer": "I Feel It Coming",
+    "choices": [
+      "I Feel It Coming",
+      "New Rules",
+      "Better Now",
+      "Better"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=qFLhGq0060w"
+  },
+  {
+    "id": "popular-music-372c5b1c1734da",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Weeknd?",
+    "answer": "In Your Eyes",
+    "choices": [
+      "In Your Eyes",
+      "New Rules",
+      "Better Now",
+      "Better"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=E3QiD99jPAg"
+  },
+  {
+    "id": "popular-music-e427c7dd227df9",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Take My Breath”?",
+    "answer": "The Weeknd",
+    "choices": [
+      "The Weeknd",
+      "Dua Lipa",
+      "Post Malone",
+      "Ariana Grande"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=rhTl_OyehF8"
+  },
+  {
+    "id": "popular-music-3dd69c7072bd56",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by The Weeknd?",
+    "answer": "Die for You",
+    "choices": [
+      "Die for You",
+      "New Rules",
+      "One Last Time",
+      "Better Now"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=RpyN9pFXUCg"
+  },
+  {
+    "id": "popular-music-8fa2b189674999",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Dua Lipa?",
+    "answer": "New Rules",
+    "choices": [
+      "New Rules",
+      "Die for You",
+      "One Last Time",
+      "Better Now"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=k2qgadSvNyU"
+  },
+  {
+    "id": "popular-music-c58fd1c0990407",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Don't Start Now”?",
+    "answer": "Dua Lipa",
+    "choices": [
+      "Dua Lipa",
+      "The Weeknd",
+      "Ariana Grande",
+      "Post Malone"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=oygrmJFKYZY"
+  },
+  {
+    "id": "popular-music-9308c5445febfc",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Dua Lipa?",
+    "answer": "Levitating",
+    "choices": [
+      "Levitating",
+      "Die for You",
+      "One Last Time",
+      "bad guy"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=WHuBW3qKm9g"
+  },
+  {
+    "id": "popular-music-2dc52794e5dcc4",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Dua Lipa?",
+    "answer": "Physical",
+    "choices": [
+      "Physical",
+      "One Last Time",
+      "Die for You",
+      "bad guy"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=9HDEHj2yzew"
+  },
+  {
+    "id": "popular-music-8b6e496a94be59",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Houdini”?",
+    "answer": "Dua Lipa",
+    "choices": [
+      "Dua Lipa",
+      "Ariana Grande",
+      "The Weeknd",
+      "Billie Eilish"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=suAR1PYFNYA"
+  },
+  {
+    "id": "popular-music-91e68d45a51265",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Dua Lipa?",
+    "answer": "Training Season",
+    "choices": [
+      "Training Season",
+      "One Last Time",
+      "Die for You",
+      "bad guy"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ZjBZ8MUnB0E"
+  },
+  {
+    "id": "popular-music-cb8b8d744bbbcf",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ariana Grande?",
+    "answer": "One Last Time",
+    "choices": [
+      "One Last Time",
+      "Training Season",
+      "bad guy",
+      "Die for You"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Wg92RrNhB8s"
+  },
+  {
+    "id": "popular-music-be2209deda5c8e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Into You”?",
+    "answer": "Ariana Grande",
+    "choices": [
+      "Ariana Grande",
+      "Dua Lipa",
+      "Billie Eilish",
+      "The Weeknd"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=1ekZEVeXwek"
+  },
+  {
+    "id": "popular-music-a5fbb6a93e7f83",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ariana Grande?",
+    "answer": "No Tears Left to Cry",
+    "choices": [
+      "No Tears Left to Cry",
+      "Training Season",
+      "bad guy",
+      "Die for You"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ffxKSjUwKdU"
+  },
+  {
+    "id": "popular-music-d3a7ea09a49d84",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ariana Grande?",
+    "answer": "thank u, next",
+    "choices": [
+      "thank u, next",
+      "bad guy",
+      "Training Season",
+      "drivers license"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=gl1aHhXnN1k"
+  },
+  {
+    "id": "popular-music-c015519286af41",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “7 rings”?",
+    "answer": "Ariana Grande",
+    "choices": [
+      "Ariana Grande",
+      "Billie Eilish",
+      "Dua Lipa",
+      "Olivia Rodrigo"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=QYh6mYIJG2Y"
+  },
+  {
+    "id": "popular-music-6ac3edeeececac",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ariana Grande?",
+    "answer": "positions",
+    "choices": [
+      "positions",
+      "bad guy",
+      "Training Season",
+      "drivers license"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=tcYodQoapMg"
+  },
+  {
+    "id": "popular-music-cb79b50c6bba55",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Ariana Grande?",
+    "answer": "we can't be friends (wait for your love)",
+    "choices": [
+      "we can't be friends (wait for your love)",
+      "bad guy",
+      "drivers license",
+      "Training Season"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=KNtJGQkC-WI"
+  },
+  {
+    "id": "popular-music-e29a450a5dd482",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “bad guy”?",
+    "answer": "Billie Eilish",
+    "choices": [
+      "Billie Eilish",
+      "Ariana Grande",
+      "Olivia Rodrigo",
+      "Dua Lipa"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=DyDfgMOUjCI"
+  },
+  {
+    "id": "popular-music-62d84d45244e9c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Billie Eilish?",
+    "answer": "everything i wanted",
+    "choices": [
+      "everything i wanted",
+      "we can't be friends (wait for your love)",
+      "drivers license",
+      "Training Season"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=EgBJmlPo8Xw"
+  },
+  {
+    "id": "popular-music-f8380c2d550e6e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Billie Eilish?",
+    "answer": "Happier Than Ever",
+    "choices": [
+      "Happier Than Ever",
+      "we can't be friends (wait for your love)",
+      "drivers license",
+      "Espresso"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=5GJWxDKyk3A"
+  },
+  {
+    "id": "popular-music-37d41e9b83ca1a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “What Was I Made For?”?",
+    "answer": "Billie Eilish",
+    "choices": [
+      "Billie Eilish",
+      "Olivia Rodrigo",
+      "Ariana Grande",
+      "Sabrina Carpenter"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=cW8VLC9nnTo"
+  },
+  {
+    "id": "popular-music-08f8b0fe3bac8a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Billie Eilish?",
+    "answer": "BIRDS OF A FEATHER",
+    "choices": [
+      "BIRDS OF A FEATHER",
+      "drivers license",
+      "we can't be friends (wait for your love)",
+      "Espresso"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=V9PVRfjEBTI"
+  },
+  {
+    "id": "popular-music-b99bbd3293510d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Billie Eilish?",
+    "answer": "WILDFLOWER",
+    "choices": [
+      "WILDFLOWER",
+      "drivers license",
+      "we can't be friends (wait for your love)",
+      "Espresso"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=l08Zw-RY__Q"
+  },
+  {
+    "id": "popular-music-18e8a82959a949",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “drivers license”?",
+    "answer": "Olivia Rodrigo",
+    "choices": [
+      "Olivia Rodrigo",
+      "Billie Eilish",
+      "Sabrina Carpenter",
+      "Ariana Grande"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ZmDBbnmKpqQ"
+  },
+  {
+    "id": "popular-music-dfff38ae8a2e0d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Olivia Rodrigo?",
+    "answer": "deja vu",
+    "choices": [
+      "deja vu",
+      "WILDFLOWER",
+      "Espresso",
+      "we can't be friends (wait for your love)"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=cii6ruuycQA"
+  },
+  {
+    "id": "popular-music-5a3d3daa941f95",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Olivia Rodrigo?",
+    "answer": "good 4 u",
+    "choices": [
+      "good 4 u",
+      "WILDFLOWER",
+      "Espresso",
+      "we can't be friends (wait for your love)"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=gNi_6U5Pm_o"
+  },
+  {
+    "id": "popular-music-c2abc2bb158cfd",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “vampire”?",
+    "answer": "Olivia Rodrigo",
+    "choices": [
+      "Olivia Rodrigo",
+      "Sabrina Carpenter",
+      "Billie Eilish",
+      "Doja Cat"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=RlPNh_PBZb4"
+  },
+  {
+    "id": "popular-music-3adf3568eba100",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Olivia Rodrigo?",
+    "answer": "bad idea right?",
+    "choices": [
+      "bad idea right?",
+      "Espresso",
+      "WILDFLOWER",
+      "Say So"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Dj9qJsJTsjQ"
+  },
+  {
+    "id": "popular-music-782e174e9c99b2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Olivia Rodrigo?",
+    "answer": "get him back!",
+    "choices": [
+      "get him back!",
+      "Espresso",
+      "WILDFLOWER",
+      "Say So"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ZsJ-BHohXRI"
+  },
+  {
+    "id": "popular-music-c8fae3558ef864",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Espresso”?",
+    "answer": "Sabrina Carpenter",
+    "choices": [
+      "Sabrina Carpenter",
+      "Olivia Rodrigo",
+      "Doja Cat",
+      "Billie Eilish"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=51zjlMhdSTE"
+  },
+  {
+    "id": "popular-music-b2901f973b2f34",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Sabrina Carpenter?",
+    "answer": "Please Please Please",
+    "choices": [
+      "Please Please Please",
+      "get him back!",
+      "Say So",
+      "Party in the U.S.A."
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Yl_thbk40A0"
+  },
+  {
+    "id": "popular-music-26f3c5f248d16c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Sabrina Carpenter?",
+    "answer": "Taste",
+    "choices": [
+      "Taste",
+      "get him back!",
+      "Say So",
+      "Party in the U.S.A."
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=KEG7b851Ric"
+  },
+  {
+    "id": "popular-music-d3b62f7c3060aa",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Feather”?",
+    "answer": "Sabrina Carpenter",
+    "choices": [
+      "Sabrina Carpenter",
+      "Doja Cat",
+      "Olivia Rodrigo",
+      "Miley Cyrus"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=kLbn61Z4LDI"
+  },
+  {
+    "id": "popular-music-92a96b8a6017d3",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Sabrina Carpenter?",
+    "answer": "Nonsense",
+    "choices": [
+      "Nonsense",
+      "Say So",
+      "Party in the U.S.A.",
+      "get him back!"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=YcSP1ZUf1eQ"
+  },
+  {
+    "id": "popular-music-45964cf3648ee4",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Sabrina Carpenter?",
+    "answer": "Manchild",
+    "choices": [
+      "Manchild",
+      "Say So",
+      "Party in the U.S.A.",
+      "get him back!"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=aSugSGCC12I"
+  },
+  {
+    "id": "popular-music-53af504ac98519",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Say So”?",
+    "answer": "Doja Cat",
+    "choices": [
+      "Doja Cat",
+      "Sabrina Carpenter",
+      "Miley Cyrus",
+      "Olivia Rodrigo"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=pok8H_KF1FA"
+  },
+  {
+    "id": "popular-music-2a60b8d4b8fa2a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Doja Cat?",
+    "answer": "Kiss Me More (feat. SZA)",
+    "choices": [
+      "Kiss Me More (feat. SZA)",
+      "Party in the U.S.A.",
+      "Manchild",
+      "Lose You to Love Me"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=0EVVKs6DQLo"
+  },
+  {
+    "id": "popular-music-c1566c00924015",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Doja Cat?",
+    "answer": "Paint The Town Red",
+    "choices": [
+      "Paint The Town Red",
+      "Party in the U.S.A.",
+      "Manchild",
+      "Lose You to Love Me"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=m4_9TFeMfJE"
+  },
+  {
+    "id": "popular-music-1a90e76775f300",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Party in the U.S.A.”?",
+    "answer": "Miley Cyrus",
+    "choices": [
+      "Miley Cyrus",
+      "Doja Cat",
+      "Sabrina Carpenter",
+      "Selena Gomez"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=M11SvDtPBhA"
+  },
+  {
+    "id": "popular-music-fad51aef8bf99d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Miley Cyrus?",
+    "answer": "Wrecking Ball",
+    "choices": [
+      "Wrecking Ball",
+      "Paint The Town Red",
+      "Lose You to Love Me",
+      "Manchild"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=My2FRPA3Gf8"
+  },
+  {
+    "id": "popular-music-992506ed9260b9",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Miley Cyrus?",
+    "answer": "Flowers",
+    "choices": [
+      "Flowers",
+      "Lose You to Love Me",
+      "Paint The Town Red",
+      "Heart Attack"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=G7KNmW9a75Y"
+  },
+  {
+    "id": "popular-music-ae37a13f752b4c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Used to Be Young”?",
+    "answer": "Miley Cyrus",
+    "choices": [
+      "Miley Cyrus",
+      "Selena Gomez",
+      "Demi Lovato",
+      "Doja Cat"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=IZ3XMOdOdKM"
+  },
+  {
+    "id": "popular-music-429fd67b9ccd90",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Miley Cyrus?",
+    "answer": "Midnight Sky",
+    "choices": [
+      "Midnight Sky",
+      "Lose You to Love Me",
+      "Heart Attack",
+      "Sucker"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=aS1no1myeTM"
+  },
+  {
+    "id": "popular-music-83a40ebfb949ad",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Selena Gomez?",
+    "answer": "Lose You to Love Me",
+    "choices": [
+      "Lose You to Love Me",
+      "Midnight Sky",
+      "Heart Attack",
+      "Sucker"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=zlJDTxahav0"
+  },
+  {
+    "id": "popular-music-bb18c973eb4b26",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Same Old Love”?",
+    "answer": "Selena Gomez",
+    "choices": [
+      "Selena Gomez",
+      "Demi Lovato",
+      "Miley Cyrus",
+      "Jonas Brothers"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=9h30Bx4Klxg"
+  },
+  {
+    "id": "popular-music-a4d944599c827a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Demi Lovato?",
+    "answer": "Heart Attack",
+    "choices": [
+      "Heart Attack",
+      "Same Old Love",
+      "Sucker",
+      "Stitches"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=AByfaYcOm4A"
+  },
+  {
+    "id": "popular-music-8fd36cdd2ffbc9",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Demi Lovato?",
+    "answer": "Cool for the Summer",
+    "choices": [
+      "Cool for the Summer",
+      "Sucker",
+      "Stitches",
+      "Same Old Love"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=il9nqWw9W3Y"
+  },
+  {
+    "id": "popular-music-bd5b9a9145d884",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Sucker”?",
+    "answer": "Jonas Brothers",
+    "choices": [
+      "Jonas Brothers",
+      "Shawn Mendes",
+      "Demi Lovato",
+      "Selena Gomez"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=CnAmeh0-E-U"
+  },
+  {
+    "id": "popular-music-57e92eb2445973",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Shawn Mendes?",
+    "answer": "Stitches",
+    "choices": [
+      "Stitches",
+      "Sucker",
+      "Cool for the Summer",
+      "Havana"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=VbfpW0pbvaU"
+  },
+  {
+    "id": "popular-music-96a52d8ba228ef",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Shawn Mendes?",
+    "answer": "Treat You Better",
+    "choices": [
+      "Treat You Better",
+      "Havana",
+      "Sucker",
+      "Water"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=lY2yjAdbvdQ"
+  },
+  {
+    "id": "popular-music-8774533630e87f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “There's Nothing Holdin' Me Back”?",
+    "answer": "Shawn Mendes",
+    "choices": [
+      "Shawn Mendes",
+      "Camila Cabello",
+      "Tyla",
+      "ROSÉ & Bruno Mars"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=dT2owtxkU8k"
+  },
+  {
+    "id": "popular-music-877f85aad41f0f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Camila Cabello?",
+    "answer": "Havana",
+    "choices": [
+      "Havana",
+      "Water",
+      "There's Nothing Holdin' Me Back",
+      "APT."
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=HCjNJDNzw8Y"
+  },
+  {
+    "id": "popular-music-c9be6751d5b86f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Tyla?",
+    "answer": "Water",
+    "choices": [
+      "Water",
+      "APT.",
+      "Havana",
+      "Beautiful Things"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=XoiOOiuH8iI"
+  },
+  {
+    "id": "popular-music-9c69fcb2ce575f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “APT.”?",
+    "answer": "ROSÉ & Bruno Mars",
+    "choices": [
+      "ROSÉ & Bruno Mars",
+      "Benson Boone",
+      "Tyla",
+      "Lewis Capaldi"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=8Ebqe2Dbzls"
+  },
+  {
+    "id": "popular-music-b33880f3fed9f4",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Benson Boone?",
+    "answer": "Beautiful Things",
+    "choices": [
+      "Beautiful Things",
+      "Someone You Loved",
+      "APT.",
+      "Water"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Oa_RSwwpPaA"
+  },
+  {
+    "id": "popular-music-1cb4d5afc5cd77",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Lewis Capaldi?",
+    "answer": "Someone You Loved",
+    "choices": [
+      "Someone You Loved",
+      "Beautiful Things",
+      "Daylight",
+      "APT."
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=zABLecsR5UE"
+  },
+  {
+    "id": "popular-music-625ddb51e92abb",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Before You Go”?",
+    "answer": "Lewis Capaldi",
+    "choices": [
+      "Lewis Capaldi",
+      "David Kushner",
+      "Stephen Sanchez",
+      "Benson Boone"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Jtauh8GcxBY"
+  },
+  {
+    "id": "popular-music-3602875cad6a45",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by David Kushner?",
+    "answer": "Daylight",
+    "choices": [
+      "Daylight",
+      "Until I Found You",
+      "Before You Go",
+      "MONTERO (Call Me by Your Name)"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=MoN9ql6Yymw"
+  },
+  {
+    "id": "popular-music-30ee8814a3fd74",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Stephen Sanchez?",
+    "answer": "Until I Found You",
+    "choices": [
+      "Until I Found You",
+      "MONTERO (Call Me by Your Name)",
+      "Daylight",
+      "Not Like Us"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=GxldQ9eX2wo"
+  },
+  {
+    "id": "popular-music-ec78a77004eaf9",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “MONTERO (Call Me by Your Name)”?",
+    "answer": "Lil Nas X",
+    "choices": [
+      "Lil Nas X",
+      "Kendrick Lamar",
+      "Stephen Sanchez",
+      "David Kushner"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6swmTBVI83k"
+  },
+  {
+    "id": "popular-music-b0e31741c3807f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Kendrick Lamar?",
+    "answer": "Not Like Us",
+    "choices": [
+      "Not Like Us",
+      "MONTERO (Call Me by Your Name)",
+      "Hotline Bling",
+      "Until I Found You"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=H58vbez_m4E"
+  },
+  {
+    "id": "popular-music-a233c505eee00a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Kendrick Lamar?",
+    "answer": "HUMBLE.",
+    "choices": [
+      "HUMBLE.",
+      "Hotline Bling",
+      "MONTERO (Call Me by Your Name)",
+      "Until I Found You"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=tvTRZJ-4EyI"
+  },
+  {
+    "id": "popular-music-fbdd6bc00ec320",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Hotline Bling”?",
+    "answer": "Drake",
+    "choices": [
+      "Drake",
+      "Kendrick Lamar",
+      "Travis Scott",
+      "Lil Nas X"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=uxpDa-c-4Mc"
+  },
+  {
+    "id": "popular-music-8686a2617066c2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Drake?",
+    "answer": "God's Plan",
+    "choices": [
+      "God's Plan",
+      "SICKO MODE",
+      "HUMBLE.",
+      "Lose Yourself"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=xpVfcZ0ZcFM"
+  },
+  {
+    "id": "popular-music-f80e8b95bb5387",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Drake?",
+    "answer": "Nice for What",
+    "choices": [
+      "Nice for What",
+      "SICKO MODE",
+      "Lose Yourself",
+      "HUMBLE."
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=U9BwWKXjVaI"
+  },
+  {
+    "id": "popular-music-f8ad613482ec65",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “SICKO MODE”?",
+    "answer": "Travis Scott",
+    "choices": [
+      "Travis Scott",
+      "Drake",
+      "Eminem",
+      "Kendrick Lamar"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6ONRf7h3Mdk"
+  },
+  {
+    "id": "popular-music-dee9fc2b92ee81",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Travis Scott?",
+    "answer": "goosebumps",
+    "choices": [
+      "goosebumps",
+      "Lose Yourself",
+      "Nice for What",
+      "Can't Hold Us"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=Dst9gZkq1a8"
+  },
+  {
+    "id": "popular-music-0fae7b30b93eb4",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Eminem?",
+    "answer": "Lose Yourself",
+    "choices": [
+      "Lose Yourself",
+      "goosebumps",
+      "Can't Hold Us",
+      "Nice for What"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=xFYQQPAOz7Y"
+  },
+  {
+    "id": "popular-music-a674538609fa8e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “The Real Slim Shady”?",
+    "answer": "Eminem",
+    "choices": [
+      "Eminem",
+      "Macklemore & Ryan Lewis",
+      "Travis Scott",
+      "Daddy Yankee"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=eJO5HU_7_1w"
+  },
+  {
+    "id": "popular-music-93e71b0714ad02",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Eminem?",
+    "answer": "Mockingbird",
+    "choices": [
+      "Mockingbird",
+      "Can't Hold Us",
+      "Limbo",
+      "PROVENZA"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=S9bCLPwzSC0"
+  },
+  {
+    "id": "popular-music-78d21e3856264f",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Macklemore & Ryan Lewis?",
+    "answer": "Can't Hold Us",
+    "choices": [
+      "Can't Hold Us",
+      "Limbo",
+      "Mockingbird",
+      "PROVENZA"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=2zNSgSzhBfM"
+  },
+  {
+    "id": "popular-music-fc6756628199f7",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Limbo”?",
+    "answer": "Daddy Yankee",
+    "choices": [
+      "Daddy Yankee",
+      "Karol G",
+      "Macklemore & Ryan Lewis",
+      "Eminem"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=6BTjG-dhf5s"
+  },
+  {
+    "id": "popular-music-f3cb325f6c4394",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Karol G?",
+    "answer": "PROVENZA",
+    "choices": [
+      "PROVENZA",
+      "Limbo",
+      "DESPECHÁ",
+      "Can't Hold Us"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ca48oMV59LU"
+  },
+  {
+    "id": "popular-music-e113b11c66536e",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Karol G?",
+    "answer": "BICHOTA",
+    "choices": [
+      "BICHOTA",
+      "DESPECHÁ",
+      "Todo de Ti",
+      "Limbo"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=QaXhVryxVBk"
+  },
+  {
+    "id": "popular-music-ab7483bb1d3d1d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “DESPECHÁ”?",
+    "answer": "ROSALÍA",
+    "choices": [
+      "ROSALÍA",
+      "Rauw Alejandro",
+      "Karol G",
+      "Farruko"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=5g2hT4GmAGU"
+  },
+  {
+    "id": "popular-music-734c4199667f03",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Rauw Alejandro?",
+    "answer": "Todo de Ti",
+    "choices": [
+      "Todo de Ti",
+      "Pepas",
+      "DESPECHÁ",
+      "The Fox (What Does the Fox Say?)"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=CFPLIaMpGrY"
+  },
+  {
+    "id": "popular-music-456b80b19aed7c",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Farruko?",
+    "answer": "Pepas",
+    "choices": [
+      "Pepas",
+      "The Fox (What Does the Fox Say?)",
+      "Todo de Ti",
+      "Fight Song"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=y8trd3gjJt0"
+  },
+  {
+    "id": "popular-music-382c5e5ba33021",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “The Fox (What Does the Fox Say?)”?",
+    "answer": "Ylvis",
+    "choices": [
+      "Ylvis",
+      "Rachel Platten",
+      "Farruko",
+      "Christina Perri"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=jofNR_WkoCE"
+  },
+  {
+    "id": "popular-music-55c935de8f61e2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Rachel Platten?",
+    "answer": "Fight Song",
+    "choices": [
+      "Fight Song",
+      "A Thousand Years",
+      "The Fox (What Does the Fox Say?)",
+      "Pepas"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=xo1VInw-SKc"
+  },
+  {
+    "id": "popular-music-9eccd3fdc7ed1d",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Christina Perri?",
+    "answer": "A Thousand Years",
+    "choices": [
+      "A Thousand Years",
+      "Fight Song",
+      "Beautiful Crazy",
+      "The Fox (What Does the Fox Say?)"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=rtOvBOTyX00"
+  },
+  {
+    "id": "popular-music-bb5c68a679f144",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Jar of Hearts”?",
+    "answer": "Christina Perri",
+    "choices": [
+      "Christina Perri",
+      "Luke Combs",
+      "Chris Stapleton",
+      "Rachel Platten"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=8v_4O44sfjM"
+  },
+  {
+    "id": "popular-music-4fbcd7413ab9ca",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Luke Combs?",
+    "answer": "Beautiful Crazy",
+    "choices": [
+      "Beautiful Crazy",
+      "Tennessee Whiskey",
+      "Jar of Hearts",
+      "Choosin' Texas"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=rItv9i6c7AY"
+  },
+  {
+    "id": "popular-music-42fa930a6fa509",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Chris Stapleton?",
+    "answer": "Tennessee Whiskey",
+    "choices": [
+      "Tennessee Whiskey",
+      "Choosin' Texas",
+      "Beautiful Crazy",
+      "The Fate of Ophelia"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=4zAThXFOy2c"
+  },
+  {
+    "id": "popular-music-52a5dca18933eb",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Choosin' Texas”?",
+    "answer": "Ella Langley",
+    "choices": [
+      "Ella Langley",
+      "Taylor Swift",
+      "Chris Stapleton",
+      "Luke Combs"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=nUsrYVxrDwI"
+  },
+  {
+    "id": "popular-music-057fe09b74f37a",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Taylor Swift?",
+    "answer": "The Fate of Ophelia",
+    "choices": [
+      "The Fate of Ophelia",
+      "Choosin' Texas",
+      "Tennessee Whiskey",
+      "Beautiful Crazy"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=ko70cExuzZM"
+  },
+  {
+    "id": "popular-music-203d4b296dcdd2",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which song was released by Taylor Swift?",
+    "answer": "Opalite",
+    "choices": [
+      "Opalite",
+      "Choosin' Texas",
+      "Tennessee Whiskey",
+      "Beautiful Crazy"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=3PJC6uPIekc"
+  },
+  {
+    "id": "popular-music-5b235419a65d33",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which artist released “Elizabeth Taylor”?",
+    "answer": "Taylor Swift",
+    "choices": [
+      "Taylor Swift",
+      "Ella Langley",
+      "Chris Stapleton",
+      "Luke Combs"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=7X5iDKPrZH0"
+  }
+]

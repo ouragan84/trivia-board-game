@@ -10,7 +10,6 @@ const catalog = {
   history: ["history"],
   science: ["science-technology", "animals"],
   arts: ["humanities", "literature", "entertainment"],
-  music: ["music"],
 };
 
 function normalized(value) {
