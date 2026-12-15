@@ -15,7 +15,10 @@ export type PlayerView = {
   trophies: number;
   items: HeldItem[];
   connected: boolean;
+  stats?: Partial<Record<PlayerStat, number>>;
 };
+
+export type PlayerStat = "questionsRight" | "coinsCollected" | "itemsPurchased" | "duelsWon" | "auctionsWon";
 
 export type BoardRoll = {
   playerId: string;

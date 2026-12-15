@@ -965,7 +965,17 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .podium-steps [data-rank="1"] .podium-block { min-height: clamp(95px, 20vh, 230px); background: #574630; }
 .podium-steps [data-rank="2"] .podium-block { min-height: clamp(82px, 16vh, 180px); }
 .podium-block > b { color: #ffdd8b; font-size: 1.35em; }
-.podium-others { display: flex; flex-wrap: wrap; justify-content: center; column-gap: .95em; list-style: none; padding: 0; margin: 0; color: var(--muted); font-size: .78em; }
+.podium-coins { color: #ffe4ad; }
+.final-stats { min-width: 0; overflow-x: auto; }
+.final-stats table { width: 100%; min-width: 32em; border-collapse: collapse; font-size: .78em; font-variant-numeric: tabular-nums; }
+.final-stats caption { padding: .42em 0; font-weight: 800; text-align: left; font-size: 1.2em; }
+.final-stats th, .final-stats td { padding: .29em .42em; border-bottom: 1px solid var(--edge); }
+.final-stats thead { color: var(--muted); }
+.final-stats tbody { background: #24332c; }
+.final-stats tbody tr:nth-child(even) { background: #293931; }
+.final-stats th:nth-child(2) { text-align: left; width: 20%; }
+.final-player { display: flex; align-items: center; gap: .4em; text-align: left; overflow-wrap: anywhere; }
+.final-player i { width: .58em; height: .58em; border-radius: 50%; flex: none; }
 .podium-confetti { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: -1; }
 .podium-confetti i { position: absolute; left: var(--x); top: -16px; width: 7px; height: 12px;
   background: var(--paper); animation: podium-confetti 2.8s var(--delay) ease-in 2 both; }
@@ -978,6 +988,14 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
   .tv-full .tv-pile { --score-pawn: 33px; }
   .tv-full .tv-responses:has(li:nth-child(4)) { grid-template-columns: minmax(0, 1fr); }
   .phone-inventory .item-miniature { width: 42px; height: 42px; }
+}
+@media (max-height: 820px) {
+  .tv-full .question-overlay.winner-podium { --overlay-top: 24px; gap: 6px; padding-block: 12px; }
+  .tv-full .winner-podium h2 { font-size: clamp(29px, 3.8vw, 58px); }
+  .tv-full .podium-dance { width: clamp(58px, 10vmin, 96px); }
+  .tv-full .podium-steps [data-rank="1"] .podium-block { min-height: clamp(96px, 17vh, 140px); }
+  .tv-full .podium-steps [data-rank="2"] .podium-block { min-height: clamp(82px, 14vh, 116px); }
+  .tv-full .podium-block { min-height: clamp(68px, 12vh, 95px); }
 }
 @media (prefers-reduced-motion: reduce) { .podium-confetti, .podium-dance, .tv-full .auction-overlay { animation: none; } .podium-confetti { display: none; } }
 

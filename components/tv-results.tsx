@@ -2,10 +2,18 @@
 
 import type { CSSProperties } from "react";
 import { defaultPlayerPawn } from "@/lib/player-pawns";
-import { rankedPlayers, type PlayerView, type TriviaTurn } from "@/lib/room-view";
+import { rankedPlayers, type PlayerStat, type PlayerView, type TriviaTurn } from "@/lib/room-view";
 import { TrophyMark } from "./coin-payoff";
 import { useCopy } from "./language-controls";
 import { PawnMiniature } from "./pawn-miniature";
+
+const statColumns: { stat: PlayerStat; label: string }[] = [
+  { stat: "questionsRight", label: "Questions right" },
+  { stat: "coinsCollected", label: "Coins collected" },
+  { stat: "itemsPurchased", label: "Items purchased" },
+  { stat: "duelsWon", label: "Duels won" },
+  { stat: "auctionsWon", label: "Auctions won" },
+];
 
 export function RoundResults({ result, players, showGuesses, duelWinner }: {
   result: Extract<TriviaTurn, { stage: "reveal" }>;
@@ -52,13 +60,32 @@ export function WinnerPodium({ players, trophy }: { players: PlayerView[]; troph
         <div className="podium-block">
           <b>#{rank}</b><strong>{player.name}</strong>
           <span className="rank-trophies"><TrophyMark image={trophy} /> {t(player.trophies === 1 ? "{0} trophy" : "{0} trophies", player.trophies)}</span>
-          {places.some(({ player: other }) => other.id !== player.id && other.trophies === player.trophies) &&
-            <small>{t(player.coins === 1 ? "{0} coin" : "{0} coins", player.coins)}</small>}
+          <small className="podium-coins">{t(player.coins === 1 ? "{0} coin" : "{0} coins", player.coins)}</small>
         </div>
       </li>)}
     </ol>
-    {places.length > 3 && <ol className="podium-others">{places.slice(3).map(({ player, rank }) => <li key={player.id}>
-      #{rank} · {player.name} · {t(player.trophies === 1 ? "{0} trophy" : "{0} trophies", player.trophies)}
-    </li>)}</ol>}
+    <div className="final-stats" tabIndex={0}>
+      <table>
+        <caption>{t("Final standings")}</caption>
+        <thead><tr>
+          <th scope="col">{t("Rank")}</th>
+          <th scope="col">{t("Player")}</th>
+          <th scope="col">{t("Trophies")}</th>
+          <th scope="col">{t("Coins left")}</th>
+          {statColumns.map(({ stat, label }) => <th scope="col" key={stat}>{t(label)}</th>)}
+        </tr></thead>
+        <tbody>{places.map(({ player, rank }) => (
+          <tr key={player.id}>
+            <td>#{rank}</td>
+            <th scope="row"><span className="final-player">
+              <i aria-hidden="true" style={{ background: player.color }} />{player.name}
+            </span></th>
+            <td>{player.trophies}</td>
+            <td>{player.coins}</td>
+            {statColumns.map(({ stat }) => <td key={stat}>{player.stats?.[stat] ?? 0}</td>)}
+          </tr>
+        ))}</tbody>
+      </table>
+    </div>
   </article>;
 }

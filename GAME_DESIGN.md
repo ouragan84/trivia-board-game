@@ -29,6 +29,8 @@ Living design notes. Updated December 13, 2026.
 4. The TV reveals the answer and identifies the winners in their token colors. Scores, coin piles, and trophies stay visible as coins fly into or out of the same piles. Balances stay between zero and 20. The roller passes the dice after the payoff.
 5. The first purchase that meets the room's trophy target triggers the end of the current rotation. Finish that rotation and rank everyone by trophies, then remaining coins. Equal scores share a place.
 
+Every podium place shows trophies and coins left. The table below lists every player in rank order. Questions right counts credited answers across all formats, including partial and shared credit. Coins collected counts the coins added to a player's balance during play, excluding refunds. Items purchased counts shop items. Duels and auctions count when a winner is decided, including when that player drops the prize. These stats describe the current game.
+
 Some tiles start with a visible pile of one or two coins. Both detours carry more coins in pickups than their shortcuts. Landing takes the pile off the board and adds the coins, up to the room's 20-coin limit. Passing over it leaves it for another player. The purple Swap tiles on Lakeside and the outer road let the roller exchange positions with any other player or stay put. A roller who swaps to a shop can shop. A swap activates only the destination's shop. Trivia follows on the same turn.
 
 | Round | Play | Coins |

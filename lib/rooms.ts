@@ -7,7 +7,7 @@ import {
 import {
   answerPartHeading, getAnswer, getClue, markQuestionUsed, pictureCollection, questionPool, questionThemes, type Question,
 } from "./question-bank";
-import { canSkipTurn, type GuessResult, type PlayerView, type RoomView, type Seat, type TriviaTurn } from "./room-view";
+import { canSkipTurn, type GuessResult, type PlayerStat, type PlayerView, type RoomView, type Seat, type TriviaTurn } from "./room-view";
 import { defaultPlayerPawn, type PlayerPawn } from "./player-pawns";
 import { isSpokenRound, pickCoins, roundRules, roundTypes, shoutCoins, splitCoins, type PartCredit } from "./round-rules";
 import { auctionItems, boardItems, duelPrizes, itemLimit, openingBid, priceForTrophy, shopItemKinds, type ItemKind, type ShopItemKind } from "./board-items";
@@ -61,7 +61,13 @@ function transferCoins(from: PlayerView, to: PlayerView, amount: number) {
   const coins = Math.min(from.coins, maxCoins - to.coins, amount);
   from.coins -= coins;
   to.coins += coins;
+  if (coins > 0) recordStat(to, "coinsCollected", coins);
   return coins;
+}
+
+function recordStat(player: PlayerView, stat: PlayerStat, amount = 1) {
+  const stats = player.stats ??= {};
+  stats[stat] = (stats[stat] ?? 0) + amount;
 }
 
 export function getRoom(code: string, tokens: string[] = []) {
@@ -123,6 +129,8 @@ function updateAuction(room: Room, now: number) {
     view.turn = { ...turn, stage: "auction", skipped: [], endsAt: now + auctionBidMs };
   } else if (turn?.stage === "auction" && turn.endsAt <= now) {
     view.turn = closeBidding(turn, view.players, now);
+    const winner = view.players.find(({ id }) => id === turn.leaderId);
+    if (winner) recordStat(winner, "auctionsWon");
   } else if (turn?.stage === "auction-claim") {
     const winner = view.players.find(({ id }) => id === turn.leaderId);
     if (!winner || (winner.connected && turn.endsAt > now)) return;
@@ -165,12 +173,14 @@ function resolveLanding(room: Room) {
   if (pile) {
     const coins = Math.min(maxCoins - player.coins, pile.coins);
     player.coins += coins;
+    if (coins > 0) recordStat(player, "coinsCollected", coins);
     view.tileCoins = view.tileCoins.filter((item) => item.tile !== tile);
     view.boardPickup = { playerId: player.id, tile, coins };
   }
   if (view.unopenedChests.includes(tile)) {
     const coins = Math.min(maxCoins - player.coins, chestReward);
     player.coins += coins;
+    if (coins > 0) recordStat(player, "coinsCollected", coins);
     view.unopenedChests = view.unopenedChests.filter((item) => item !== tile);
     view.boardEvents.push({ kind: "chest", playerId: player.id, coins });
   }
@@ -493,6 +503,7 @@ export function visitShop(room: Room, player: PlayerView, selection: "trophy" | 
     }
     player.coins -= item.price;
     player.items.push({ kind: selection, uses: item.uses });
+    recordStat(player, "itemsPurchased");
     room.view.shopPurchases = (room.view.shopPurchases ?? 0) + 1;
   }
   if (turn.beforeRoll) {
@@ -704,6 +715,7 @@ function scorePhoneRound(room: Room) {
       room.view.duel.winnerId = winnerId;
       room.view.duel.tiebreak = first.length > 1;
       const winner = room.view.players.find(({ id }) => id === winnerId);
+      if (winner) recordStat(winner, "duelsWon");
       if (winner && winner.items.length < itemLimit) {
         grantDuelPrize(winner, room.view.duel.prize);
       } else if (winner?.connected) {
@@ -711,7 +723,9 @@ function scorePhoneRound(room: Room) {
       } else if (winner) {
         room.view.duel.declined = true;
       }
-      settle(room, new Map(), guesses);
+      const credited = new Set(ordered.filter(({ distance }) => distance === 0).map(({ playerId }) => playerId));
+      if (winnerId) credited.add(winnerId);
+      settle(room, new Map(), guesses, undefined, credited);
       return;
     }
     const awards = new Map(first.map(({ playerId }) => [playerId, shoutCoins(first.length)]));
@@ -748,12 +762,15 @@ export function claimDuelPrize(room: Room, player: PlayerView, discard: number |
   return true;
 }
 
-function settle(room: Room, awards: ReadonlyMap<string, number>, guesses?: GuessResult[], second?: ReadonlySet<string>) {
+function settle(room: Room, awards: ReadonlyMap<string, number>, guesses?: GuessResult[], second?: ReadonlySet<string>,
+  credited: Pick<ReadonlySet<string>, "has"> = awards) {
   if (!room.question) return;
   const coinChanges = room.view.players.map((player) => {
     const before = player.coins;
     const after = Math.max(0, Math.min(maxCoins, before + (awards.get(player.id) ?? 0)));
     player.coins = after;
+    if (credited.has(player.id)) recordStat(player, "questionsRight");
+    if (after > before) recordStat(player, "coinsCollected", after - before);
     return { playerId: player.id, before, after };
   });
   room.view.turn = {
