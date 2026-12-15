@@ -1,22 +1,18 @@
-const perimeter = [
-  [-10.6, 4.8], [-9.2, 5.9], [-7.55, 6.25], [-5.85, 6.4], [-4.15, 6.4], [-2.45, 6.4],
-  [-.75, 6.4], [.95, 6.4], [2.65, 6.4], [4.35, 6.4], [6.05, 6.4], [7.75, 6.2], [9.34, 5.8],
-  [10.75, 4.92], [11.5, 3.55], [11.95, 2.0], [12, .3], [12, -1.4], [11.8, -3.05], [11.05, -4.55],
-  [9.65, -5.55], [8, -6.05], [6.3, -6.28], [4.6, -6.4], [2.9, -6.4], [1.2, -6.4], [-.5, -6.4],
-  [-2.2, -6.4], [-3.9, -6.4], [-5.6, -6.36], [-7.3, -6.15], [-8.95, -5.75], [-10.45, -4.85], [-11.45, -3.5],
-  [-11.9, -1.9], [-12, -.2], [-11.85, 1.5], [-11.55, 3.2],
-] as const;
-
-const orchard = [
-  [-3.0, 4.85], [-1.9, 3.7], [-.3, 3.15], [1.35, 2.6], [2.28, 1.1], [3.64, .17],
-  [5.0, -.45], [6.56, .02], [7.78, 1.18], [8.55, 2.45], [10.25, 2.75],
-] as const;
-const lakeside = [
-  [3.30, -4.95], [2.3, -3.9], [.62, -3.22], [-.80, -3.02], [-2.55, -3.68], [-4.35, -4.02],
-  [-5.85, -3.61], [-6.52, -2.18], [-7.92, -1.33], [-9.40, -1.69], [-10.60, -2.54],
-] as const;
-
 type Point = readonly [number, number];
+const start: Point = [-7.3, 5.75];
+const orchardGate: Point = [5.25, 5.25];
+const lakeGate: Point = [4.05, -3.7];
+const orchardJunction: Point = [5.45, -5.7];
+const lakeJunction: Point = [-9.15, -4.5];
+
+const mainRoad = [
+  { steps: 12, points: [start, [-4.9, 6.15], [-2.3, 5.55], [.15, 5.1], [2.77, 5.93], orchardGate] },
+  { steps: 13, points: [orchardGate, [4.1, 4.27], [3.63, 2.7], [4.49, .62], [4.8, -1.1], [3.88, -2.62], lakeGate] },
+  { steps: 3, points: [lakeGate, [4.55, -4.75], orchardJunction] },
+  { steps: 13, points: [orchardJunction, [2.4, -5.83], [-.85, -5.25], [-3.7, -6.0], [-6.0, -6.18], lakeJunction] },
+  { steps: 13, points: [lakeJunction, [-10.7, -3.1], [-11.65, -1.2], [-11.65, 1.2],
+    [-10.95, 3.0], [-9.65, 4.75], start] },
+] satisfies { steps: number; points: Point[] }[];
 
 export const boardScale = 1.40;
 export const boardDepthScale = 1.86;
@@ -25,8 +21,25 @@ function worldPoint([x, z]: Point): Point {
   return [x * boardScale, z * boardDepthScale];
 }
 
+function sampleCurve(points: readonly Point[]): Point[] {
+  const interpolate = (before: number, from: number, to: number, after: number, t: number) =>
+    from + .5 * t * (to - before + t * (2 * before - 5 * from + 4 * to - after
+      + t * (3 * from - before - 3 * to + after)));
+  const samples = points.slice(0, -1).flatMap((from, index) => {
+    const before = points[index - 1] ?? from;
+    const to = points[index + 1];
+    const after = points[index + 2] ?? to;
+    return Array.from({ length: 16 }, (_, step): Point => [
+      interpolate(before[0], from[0], to[0], after[0], step / 16),
+      interpolate(before[1], from[1], to[1], after[1], step / 16),
+    ]);
+  });
+  return [...samples, points[points.length - 1]];
+}
+
 // Use distance in world units, including the longer north–south scale.
 function spaceRoute(points: readonly Point[], steps: number): Point[] {
+  points = sampleCurve(points);
   const distances = [0];
   for (let index = 1; index < points.length; index++) {
     const [x, z] = points[index];
@@ -45,39 +58,47 @@ function spaceRoute(points: readonly Point[], steps: number): Point[] {
   });
 }
 
-const loop = spaceRoute([...perimeter, perimeter[0]].map(worldPoint), 50).slice(0, -1);
-const orchardFork = 6;
-const orchardMerge = 19;
-const lakeFork = 31;
-const lakeMerge = 43;
-const orchardRoad = spaceRoute([loop[orchardFork], ...orchard.map(worldPoint), loop[orchardMerge]], 15).slice(1, -1);
-const inlet = lakeside.map(worldPoint);
-const lakesideRoad = [
-  ...spaceRoute([loop[lakeFork], ...inlet.slice(0, 3)], 4).slice(1),
-  ...spaceRoute([...inlet.slice(3), loop[lakeMerge]], 10).slice(0, -1),
-];
+const loop = mainRoad.flatMap(({ steps, points }) => spaceRoute(points.map(worldPoint), steps).slice(0, -1));
+const orchardFork = mainRoad[0].steps;
+const lakeFork = orchardFork + mainRoad[1].steps;
+const orchardMerge = lakeFork + mainRoad[2].steps;
+const lakeMerge = orchardMerge + mainRoad[3].steps;
+const orchardRoad = spaceRoute(([orchardGate, [7.6, 5.39], [10.85, 4.6], [12.18, 2.52], [11.52, .76],
+  [10.48, -.9], [10.81, -2.63], [11.19, -4.05], [9.53, -5.66], [7.72, -6.15], orchardJunction] as const).map(worldPoint),
+  22).slice(1, -1);
+const lakesideRoad = spaceRoute(([lakeGate, [1.99, -3.82], [1.04, -2.61], [1.19, -1.04], [1.1, .28],
+  [.25, 1.32], [-1.48, 2.02], [-3.1, 2.48], [-4.9, 2.17], [-6.41, 1.02], [-6.6, -.66],
+  [-7.7, -2.48], [-8.22, -3.62], lakeJunction] as const).map(worldPoint),
+  22).slice(1, -1);
 const orchardEntrance = loop.length;
 const lakeEntrance = orchardEntrance + orchardRoad.length;
 export const boardTiles = [...loop, ...orchardRoad, ...lakesideRoad];
-export const boardCameraOffset = [6.8, 12, 15] as const;
-export const finishShopTile = loop.length - 1;
-export const shopTiles = [orchardEntrance + 9, finishShopTile];
+export const boardCameraOffset = [4.7, 16.4, 14.5] as const;
+const lastMainTile = loop.length - 1;
+export const finishShopTile = lastMainTile - 4;
+export const lakesideShopTile = lakeEntrance + 10;
+export const shopTiles = [orchardEntrance + 15, lakesideShopTile, finishShopTile];
 export const isShopTile = (tile: number) => shopTiles.includes(tile);
-export const trapTiles: readonly number[] = [9, 38, orchardEntrance + 7, lakeEntrance + 10];
-export const chestTiles: readonly number[] = [orchardEntrance + 10, lakeEntrance + 8];
-export const swapTiles: readonly number[] = [42, lakeEntrance + 7];
-export const duelTiles: readonly number[] = [15, 32, orchardEntrance + 12, lakeEntrance + 5];
+export const trapTiles: readonly number[] = [15, 35, orchardEntrance + 7, orchardEntrance + 12,
+  lakeEntrance + 4, lakeEntrance + 15];
+export const chestTiles: readonly number[] = [18, 26, orchardEntrance + 3, orchardEntrance + 10, orchardEntrance + 18,
+  lakeEntrance + 2, lakeEntrance + 12, lakeEntrance + 18];
+export const swapTiles: readonly number[] = [43, lakeEntrance + 17];
+export const stealTiles: readonly number[] = [6, 33, orchardEntrance + 5, lakeEntrance + 5];
+export const duelTiles: readonly number[] = [9, 29, orchardEntrance + 13, lakeEntrance + 7, lakeEntrance + 20];
 export const trapCost = 2;
 export const chestReward = 3;
-export const lakeFootbridge = [lakeEntrance + 3, lakeEntrance + 4] as const;
+export const riverFootbridge = [lakeEntrance + 6, lakeEntrance + 7, lakeEntrance + 8] as const;
 
 export const boardCoinPiles = [
-  { tile: 3, coins: 1 }, { tile: 11, coins: 1 }, { tile: 13, coins: 1 },
-  { tile: 22, coins: 2 }, { tile: 27, coins: 2 }, { tile: 36, coins: 1 },
-  { tile: 39, coins: 1 }, { tile: 45, coins: 2 }, { tile: 48, coins: 1 },
-  { tile: orchardEntrance, coins: 1 }, { tile: orchardEntrance + 4, coins: 2 },
-  { tile: orchardEntrance + 8, coins: 2 }, { tile: orchardEntrance + 13, coins: 1 },
-  { tile: lakeEntrance + 2, coins: 1 }, { tile: lakeEntrance + 3, coins: 2 }, { tile: lakeEntrance + 12, coins: 2 },
+  { tile: 3, coins: 1 }, { tile: 8, coins: 2 }, { tile: 13, coins: 2 }, { tile: 16, coins: 1 },
+  { tile: 19, coins: 2 }, { tile: 21, coins: 2 }, { tile: 23, coins: 2 }, { tile: 27, coins: 2 },
+  { tile: 31, coins: 2 }, { tile: 38, coins: 1 },
+  { tile: 42, coins: 1 }, { tile: 46, coins: 2 }, { tile: 51, coins: 1 },
+  { tile: orchardEntrance, coins: 2 }, { tile: orchardEntrance + 6, coins: 2 }, { tile: orchardEntrance + 9, coins: 2 },
+  { tile: orchardEntrance + 14, coins: 2 }, { tile: orchardEntrance + 19, coins: 2 },
+  { tile: lakeEntrance, coins: 2 }, { tile: lakeEntrance + 3, coins: 2 }, { tile: lakeEntrance + 6, coins: 2 },
+  { tile: lakeEntrance + 11, coins: 2 }, { tile: lakeEntrance + 14, coins: 2 }, { tile: lakeEntrance + 19, coins: 2 },
 ] as const;
 
 export function boardExits(tile: number): readonly number[] {
@@ -85,19 +106,21 @@ export function boardExits(tile: number): readonly number[] {
   if (tile === lakeFork) return [tile + 1, lakeEntrance];
   if (tile === lakeEntrance - 1) return [orchardMerge];
   if (tile === boardTiles.length - 1) return [lakeMerge];
-  return [tile === finishShopTile ? 0 : tile + 1];
+  return [tile === lastMainTile ? 0 : tile + 1];
 }
 
 export function roadName(tile: number) {
   if (tile === orchardEntrance) return "Orchard";
   if (tile === lakeEntrance) return "Lakeside";
+  if (tile === orchardFork + 1) return "Town Gate";
   return "Shortcut";
 }
 
 export function roadPerks(tile: number) {
   if (tile === orchardEntrance) return "Shop · Chest · Duel · Trap";
-  if (tile === lakeEntrance) return "Chest · Swap · Duel · Trap";
-  return tile === orchardFork + 1 ? "Shorter · Duel · Trap" : "Shorter · Duel · Trap · Swap";
+  if (tile === lakeEntrance) return "Shop · Chest · Duel · Trap";
+  if (tile === orchardFork + 1) return "Chests and coins · Fork ahead";
+  return "Shorter · Chests and coins";
 }
 
 export function movesRemaining(steps: number) {
@@ -105,9 +128,9 @@ export function movesRemaining(steps: number) {
 }
 
 export function roadColor(tile: number) {
-  if (tile >= lakeEntrance) return 0x8cb7bd;
-  if (tile >= orchardEntrance) return 0xdbb281;
-  return 0xe1d3ad;
+  if (tile >= lakeEntrance) return 0x91afad;
+  if (tile >= orchardEntrance) return 0xc8aa79;
+  return 0xcfc3a6;
 }
 
 export function roadArrowAngle(from: number, to: number) {

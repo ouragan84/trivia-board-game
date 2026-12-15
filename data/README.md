@@ -58,6 +58,12 @@ Painting & Artist uses `answerParts` with a title and an artist, each with its o
 
 `estimate-questions.json` supplies Closest To. Use a whole-number `target`, a short `unit`, and a reveal `answer` that states the unit or date clearly. Write the prompt so everyone guesses in the same units and document the source on each card.
 
+`order-questions.json` supplies Put Three in Order. Store three distinct `order` labels in the correct sequence, and specify the ordering criterion in the prompt. The reveal can show the underlying dates or quantities. `family-expansion-questions.json` adds sourced food, everyday facts, notable people, books, science, history, and games cards. Cards with choices use Quick Picks. Everyday Knowledge also draws its food photos from the existing credited object deck.
+
+The `town-otqa-` cards are hand-selected and rewritten from the downloaded [OpenTriviaQA General](https://github.com/uberspot/OpenTriviaQA/blob/master/categories/general) and [History](https://github.com/uberspot/OpenTriviaQA/blob/master/categories/history) banks, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The `order-town-` and `fill-blank-town-` cards carry their own factual sources on each card.
+
+`map-pin-questions.json` contains street-level photos from the [Panoramax catalog](https://docs.panoramax.fr/federated-catalog/overview/) with individual creator credit, photo license, image URL, and camera coordinates. Keep coordinates and the place label on the server until the reveal. Run `node scripts/expand-map-pin-deck.mjs <target count>` to find new photos near distinct [Natural Earth populated places](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/). The script keeps existing cards and checks each new image link.
+
 Add optional `explanation` text for the answer reveal. An optional `image` contains `url`, `alt`, and, when available, `credit`, `licenseUrl`, and `sourceUrl`. Use an image on the reveal if it would give the answer away. The app shares reveal media with the TV after the ruling.
 
 To extend the imported bank, run `node scripts/import-opentdb.mjs` with network access. It observes the provider's request interval and appends new question IDs to the local file.

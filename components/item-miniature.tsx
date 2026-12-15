@@ -7,7 +7,7 @@ import { makeItemModel, type ItemModelKind } from "@/lib/item-models";
 const size = 144;
 const fallback: Record<ItemModelKind, string> = {
   trophy: "🏆", "trophy-voucher": "🎟", "lucky-boots": "🥾", "spare-die": "⚄", "coin-shield": "🛡", porcupocket: "🦔",
-  "mirror-shield": "🛡", switcheroo: "↔", "snare-kit": "⚙",
+  "mirror-shield": "🛡", switcheroo: "↔", "snare-kit": "⚙", "swap-ticket": "🎟", "big-purse": "👛",
 };
 const previews = new Map<HTMLCanvasElement, { kind: ItemModelKind; turns: boolean }>();
 const models = new Map<ItemModelKind, THREE.Group>();

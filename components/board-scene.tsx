@@ -5,7 +5,7 @@ import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 import {
   boardCameraOffset, boardCoinPiles, boardDepthScale, boardExits, boardScale, boardTiles, chestTiles, duelTiles,
-  finishShopTile, isShopTile, lakeFootbridge, roadColor, shopTiles, swapTiles, trapTiles,
+  finishShopTile, isShopTile, riverFootbridge, roadColor, shopTiles, stealTiles, swapTiles, trapTiles,
 } from "@/lib/board";
 import { boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
 import { makeItemModel } from "@/lib/item-models";
@@ -15,9 +15,12 @@ import type { BoardCoinPile, BoardRoll, PlayerView } from "@/lib/room-view";
 import { addBoardAtmosphere } from "./board-atmosphere";
 import { addImportedLandmarks } from "./board-landmarks";
 import { loadBoardProps } from "./board-props";
-import { addSceneryFloor, groundHeight, terrainDepth, terrainWidth } from "./board-terrain";
+import { addSceneryFloor, groundHeight, routeDistance, terrainDepth, terrainWidth } from "./board-terrain";
 
-const tileGround = boardTiles.map(([x, z]) => Math.max(.032, groundHeight(x, z)));
+const bridgeHeight = .20;
+const bridgeTiles = new Set<number>(riverFootbridge);
+const tileGround = boardTiles.map(([x, z], tile) =>
+  bridgeTiles.has(tile) ? bridgeHeight : Math.max(.032, groundHeight(x, z)));
 
 function tileColor(index: number) {
   if (index === 0) return 0xfff0d0;
@@ -26,6 +29,7 @@ function tileColor(index: number) {
   if (chestTiles.includes(index)) return 0xdbb16f;
   if (duelTiles.includes(index)) return 0x4c688e;
   if (swapTiles.includes(index)) return 0x927aac;
+  if (stealTiles.includes(index)) return 0x427f63;
   if (boardExits(index).length > 1) return 0xce8065;
   return roadColor(index);
 }
@@ -39,6 +43,7 @@ type BoardProps = {
   activePlayerId?: string;
   forkExits?: readonly number[];
   holdingDice?: boolean;
+  castMode?: boolean;
   onSpike?: () => void;
   onTrophyImage?: (image: string) => void;
 };
@@ -132,8 +137,17 @@ function addBoardFrame(scene: THREE.Scene, grain: THREE.Texture) {
   }
 }
 
+const incomingTiles = new Map<number, number>();
+boardTiles.forEach((_, index) => {
+  for (const next of boardExits(index)) if (!incomingTiles.has(next)) incomingTiles.set(next, index);
+});
+
 function tileRotation(index: number) {
-  return (index % 3 - 1) * .036;
+  const [x, z] = boardTiles[index];
+  const [nextX, nextZ] = boardTiles[boardExits(index)[0]];
+  const previous = incomingTiles.get(index);
+  const [previousX, previousZ] = previous === undefined ? [x, z] : boardTiles[previous];
+  return -Math.atan2(nextZ - previousZ, nextX - previousX);
 }
 
 function makePine(x: number, z: number, scale: number) {
@@ -206,47 +220,64 @@ function colorVariation(x: number, z: number) {
   return Math.floor(Math.abs(x * 17.5 + z * 94));
 }
 
-function addLandmarks(scene: THREE.Scene) {
-  const bridgeFrom = boardTiles[lakeFootbridge[0]];
-  const bridgeTo = boardTiles[lakeFootbridge[1]];
-  const deckHeight = (tileGround[lakeFootbridge[0]] + tileGround[lakeFootbridge[1]]) / 2;
-  const deckLength = Math.hypot(bridgeTo[0] - bridgeFrom[0], bridgeTo[1] - bridgeFrom[1]) - .8;
-  const bridge = new THREE.Group();
-  bridge.position.set((bridgeFrom[0] + bridgeTo[0]) / 2, deckHeight + .15, (bridgeFrom[1] + bridgeTo[1]) / 2);
-  bridge.rotation.y = -Math.atan2(bridgeTo[1] - bridgeFrom[1], bridgeTo[0] - bridgeFrom[0]);
-  for (let index = 0; index < 8; index++) {
-    const board = box(deckLength / 8 - .012, .072, .83, .013, index % 2 ? 0x795133 : 0x996b43);
-    board.position.set((index - 3.5) * deckLength / 8, .03 + .066 * Math.sin((index + .5) / 8 * Math.PI), 0);
-    bridge.add(board);
-  }
-  for (const side of [-1, 1]) {
-    const rail = box(deckLength, .035, .035, .01, 0x855c3b);
-    rail.position.set(0, .31, side * .38);
-    bridge.add(rail);
-    for (const end of [-1, 1]) {
-      const post = box(.067, .52, .075, .012, 0x69452e);
-      post.position.set(end * (deckLength / 2 - .07), .064, side * .38);
-      bridge.add(post);
+function addRiverBridge(scene: THREE.Scene) {
+  for (const [index, tile] of riverFootbridge.entries()) {
+    const [x, z] = boardTiles[tile];
+    const pier = box(1.24, .13, 1.24, .07, 0x785234);
+    pier.position.set(x, bridgeHeight - .065, z);
+    scene.add(pier);
+    const next = riverFootbridge[index + 1];
+    if (next === undefined) break;
+    const [nextX, nextZ] = boardTiles[next];
+    const length = Math.hypot(nextX - x, nextZ - z);
+    const span = new THREE.Group();
+    span.position.set((x + nextX) / 2, bridgeHeight, (z + nextZ) / 2);
+    span.rotation.y = -Math.atan2(nextZ - z, nextX - x);
+    for (let plank = 0; plank < 8; plank++) {
+      const board = box(length / 8 - .009, .09, 1.18, .012, plank % 2 ? 0x856044 : 0xa37952);
+      board.position.set((plank - 3.5) * length / 8, -.046, 0);
+      span.add(board);
     }
+    for (const side of [-1, 1]) {
+      const rail = box(length + .02, .048, .066, .013, 0x8e633c);
+      rail.position.set(0, .34, side * .595);
+      const post = box(.10, .95, .10, .015, 0x68482d);
+      post.position.set(-length / 2 + .10, -.08, side * .595);
+      span.add(rail, post);
+    }
+    scene.add(span);
   }
-  scene.add(bridge);
+}
+
+function addLandmarks(scene: THREE.Scene) {
+  addRiverBridge(scene);
   const trees = [
-    makeTree(-2.08, 2.08, 1.05, 0xb8422d), makeTree(-1.42, 1.53, .81, 0xcf893b),
-    makeTree(-.61, 1.68, .88, 0xb54432), makeTree(-3.81, 3.46, .94, 0xc05731),
+    makeTree(-3.39, 3.75, 1.05, 0xb8422d), makeTree(-2.42, 3.72, .81, 0xcf893b),
+    makeTree(-.90, 3.88, .88, 0xb54432), makeTree(-4.11, 3.46, .94, 0xc05731),
     makePine(-3.80, 1.01, .81), makePine(-5.03, .63, .88), makePine(-6.06, 1.04, 1.13),
-    makePine(-6.85, .47, .77), makePine(-7.51, 1.16, .96), makePine(-9.18, 1.2, 1.1),
-    makePine(-9.01, .12, .89), makePine(-9.37, 2.56, .77), makePine(-10.20, -.53, .71),
-    makePine(-3.68, -1.2, 1.01), makePine(-3.35, -2.04, .77), makePine(-4.26, -1.41, .69),
+    makePine(-9.18, 1.2, 1.1), makePine(-9.01, .12, .89), makePine(-9.37, 2.56, .77),
+    makePine(-12.02, 3.73, .9), makePine(-11.28, 4.60, .77), makePine(-11.46, 5.93, 1.02),
+    makePine(-10.70, 6.37, .83), makePine(-9.81, 6.63, .65), makePine(-9.63, 3.44, .81),
+    makePine(-11.90, -4.20, .65), makePine(-12.13, -4.74, .73), makePine(-9.50, -5.92, .69),
+    makePine(-4.21, -1.27, 1.01), makePine(-4.15, -2.04, .77), makePine(-4.87, -1.41, .69),
+    makePine(-4.99, -2.23, 1.12), makePine(-4.49, -2.67, .87), makePine(-5.59, -2.82, 1.04),
+    makePine(-.62, -2.4, .96), makePine(-1.23, -2.76, .72), makePine(-1.23, -1.98, .85),
     makePine(2.76, -.71, .71), makePine(3.57, -1.78, 1.04), makePine(4.18, -2.43, .7),
     makePine(7.7, -4.44, .86), makePine(8.25, -3.61, .79), makePine(8.94, -2.63, 1.04),
     makePine(10.01, -1.9, .71), makePine(5.45, 2.76, .87), makePine(6.69, 2.61, .72),
     makePine(7.24, 3.45, .68), makePine(3.25, 4.31, .72),
-  ];
+    makePine(8.38, 2.36, 1.12), makePine(9.07, 2.02, .87), makePine(9.61, 2.66, 1.22),
+    makePine(8.93, 3.09, .76), makePine(8.06, 3.16, .91), makePine(10.46, 2.08, .83),
+    makePine(10.14, 1.63, .74), makePine(9.24, 1.38, .90), makePine(11.77, 4.88, 1.14),
+    makePine(11.73, 5.57, .83), makePine(12.57, 3.93, 1.01), makePine(12.59, 4.61, .91),
+    makePine(.4, -3.53, .96), makePine(1.15, -3.82, .74), makePine(1.9, -3.58, .94),
+    makePine(2.55, -3.29, .81), makePine(2, -2.54, .72), makePine(2.9, -2.56, 1.02),
+  ].filter(({ tree }) => routeDistance(tree.position.x, tree.position.z) >= 1.25);
   const stems: THREE.Group[] = [];
   for (const [x, z, height] of [
-    [-1.1, .51, .33], [-1.23, .43, .29], [-.97, .53, .40], [-.84, .59, .24],
-    [1.33, -.09, .23], [1.42, -.16, .33], [1.55, -.19, .28],
-    [-.69, -2.58, .24], [-.72, -2.4, .29], [.52, -2.63, .31], [.62, -2.46, .37],
+    [-2.17, -.8, .33], [-2.04, -.75, .29], [-1.88, -.70, .40], [-1.76, -.66, .24],
+    [-.16, 2.24, .23], [-.12, 2.41, .33], [.02, 2.54, .28],
+    [1.78, 3.65, .24], [1.94, 3.72, .29], [2.14, 3.78, .31], [2.31, 3.85, .37],
   ]) {
     const stem = new THREE.Mesh(new THREE.CylinderGeometry(.010, .016, height, 6), material(0x667b41));
     const seed = new THREE.Mesh(new THREE.CapsuleGeometry(.024, .063, 3, 6), material(0x795128));
@@ -279,7 +310,7 @@ function makeShop(tile: number) {
   const trim = box(1.42, .09, .12, .018, 0x9d734d);
   trim.position.set(0, .06, .59);
   shop.add(trim);
-  const awningColor = tile === shopTiles[0] ? 0xac5140 : 0x487d87;
+  const awningColor = tile === shopTiles[0] ? 0xac5140 : tile === shopTiles[1] ? 0x487d87 : 0x7b6745;
   for (let stripe = 0; stripe < 7; stripe++) {
     const awning = box(.186, .052, .4, .014, stripe % 2 ? 0xf7e6be : awningColor);
     awning.rotation.x = .21;
@@ -287,16 +318,15 @@ function makeShop(tile: number) {
     shop.add(awning);
   }
   const [x, z] = boardTiles[tile];
-  if (tile === finishShopTile) {
-    const shopX = x + 1.78;
-    const shopZ = z - .44;
-    shop.position.set(shopX, groundHeight(shopX, shopZ) - .05, shopZ);
-    shop.rotation.y = -.30;
-  } else {
-    const shopX = x - .39;
-    const shopZ = z + 1.63;
-    shop.position.set(shopX, groundHeight(shopX, shopZ) - .06, shopZ);
-  }
+  const [offsetX, offsetZ] = tile === shopTiles[1] ? [-.48, -1.52]
+    : tile === finishShopTile ? [1.55, -.60] : [1.48, .10];
+  const shopX = x + offsetX;
+  const shopZ = z + offsetZ;
+  shop.position.set(shopX, groundHeight(shopX, shopZ) + .06, shopZ);
+  shop.rotation.y = Math.atan2(-offsetX, -offsetZ);
+  const foundation = box(1.78, .23, 1.46, .06, 0x908479);
+  foundation.position.y = -.108;
+  shop.add(foundation);
   const trophy = makeItemModel("trophy");
   trophy.position.set(0, 1.34, 0.42);
   shop.add(trophy);
@@ -588,13 +618,13 @@ export function BoardScene(props: BoardProps) {
     const atmosphere = addBoardAtmosphere(scene);
     const traps = new Map<number, ReturnType<typeof addTrap>>();
     boardTiles.forEach(([x, z], index) => {
-      const tile = box(1.25, .26, 1.03, index === 0 ? .014 : .085, tileColor(index));
+      const tile = box(1.08, .25, .94, index === 0 ? .014 : .105, tileColor(index));
       tile.position.set(x, tileGround[index] + .12, z);
       tile.castShadow = true;
       tile.receiveShadow = true;
       tile.rotation.y = tileRotation(index);
       if (index === 0) {
-        const surface = new THREE.Mesh(new THREE.PlaneGeometry(1.222, 1.002),
+        const surface = new THREE.Mesh(new THREE.PlaneGeometry(1.052, .912),
           new THREE.MeshStandardMaterial({ map: checkers, roughness: .77 }));
         surface.rotation.x = -Math.PI / 2;
         surface.position.y = .131;
@@ -603,6 +633,15 @@ export function BoardScene(props: BoardProps) {
       }
       if (trapTiles.includes(index)) traps.set(index, addTrap(tile));
       if (swapTiles.includes(index)) addSwap(tile);
+      if (stealTiles.includes(index)) {
+        const geometry = new THREE.CylinderGeometry(.12, .12, .045, 22);
+        const brass = new THREE.MeshStandardMaterial({ color: 0xffd266, metalness: .5, roughness: .35 });
+        for (const offset of [-.28, 0, .28]) {
+          const token = new THREE.Mesh(geometry, brass);
+          token.position.set(offset, .154, 0);
+          tile.add(token);
+        }
+      }
       if (duelTiles.includes(index)) addDuel(tile);
       scene.add(tile);
     });
@@ -613,9 +652,21 @@ export function BoardScene(props: BoardProps) {
         const [nextX, nextZ] = boardTiles[exit];
         const dx = nextX - x;
         const dz = nextZ - z;
-        const marker = box(Math.max(.45, Math.hypot(dx, dz) - .5), .043, .24, .02, roadColor(exit));
+        const angle = -Math.atan2(dz, dx);
+        const span = Math.hypot(dx, dz);
+        const arrow = new THREE.Group();
+        arrow.position.set(x + dx * .27, tileGround[from] + .26, z + dz * .27);
+        arrow.rotation.y = angle;
+        for (const side of [-1, 1]) {
+          const bar = box(.18, .025, .052, .008, 0xffe2ac);
+          bar.rotation.y = side * Math.PI / 4;
+          bar.position.set(-.04, 0, side * .059);
+          arrow.add(bar);
+        }
+        scene.add(arrow);
+        const marker = box(Math.max(.45, span - .5), .043, .24, .02, roadColor(exit));
         marker.position.set(x + dx / 2, (tileGround[from] + tileGround[exit]) / 2 + .22, z + dz / 2);
-        marker.rotation.y = -Math.atan2(dz, dx);
+        marker.rotation.y = angle;
         marker.material.emissive.setHex(roadColor(exit));
         marker.material.emissiveIntensity = .19;
         marker.visible = false;
@@ -655,7 +706,6 @@ export function BoardScene(props: BoardProps) {
 
     const tokens = new Map<string, THREE.Group>();
     let boardDisposed = false;
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.6));
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.08;
     if (snapshot.current.onTrophyImage) snapshot.current.onTrophyImage(renderTrophy(renderer));
@@ -663,7 +713,8 @@ export function BoardScene(props: BoardProps) {
     renderer.shadowMap.autoUpdate = false;
     renderer.shadowMap.needsUpdate = true;
     element.appendChild(renderer.domElement);
-    const resize = new ResizeObserver(() => {
+    let castMode = snapshot.current.castMode;
+    const resizeBoard = () => {
       const { clientWidth: width, clientHeight: height } = element;
       if (!width || !height) return;
       const aspect = width / height;
@@ -673,8 +724,11 @@ export function BoardScene(props: BoardProps) {
       camera.top = vertical;
       camera.bottom = -vertical;
       camera.updateProjectionMatrix();
+      renderer.setPixelRatio(Math.min(devicePixelRatio, 1.6,
+        (castMode ? 1600 : 2560) / width, (castMode ? 900 : 1440) / height));
       renderer.setSize(width, height);
-    });
+    };
+    const resize = new ResizeObserver(resizeBoard);
     resize.observe(element);
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const tiltAxis = new THREE.Vector3(0.35, 0.31, 1).normalize();
@@ -682,10 +736,21 @@ export function BoardScene(props: BoardProps) {
     const reverseRotation = new THREE.Quaternion();
     const target = new THREE.Vector3();
     const pawnTarget = new THREE.Vector3();
+    const horizontalOffset = Math.hypot(cameraOffset.x, cameraOffset.z);
+    const slope = cameraOffset.y / cameraOffset.length();
+    const boardHalfWidth = (terrainWidth * cameraOffset.z + terrainDepth * cameraOffset.x) / (2 * horizontalOffset);
+    const boardHalfHeight = (terrainWidth * cameraOffset.x + terrainDepth * cameraOffset.z) * slope / (2 * horizontalOffset);
     let lastCoinPiles: readonly BoardCoinPile[] | undefined;
     let lastSnares: BoardProps["snares"];
     const snareMarkers = new Map<number, THREE.Group>();
+    let lastFrame = 0;
     renderer.setAnimationLoop((time) => {
+      if (castMode !== snapshot.current.castMode) {
+        castMode = snapshot.current.castMode;
+        resizeBoard();
+      }
+      if (castMode && time - lastFrame < 1000 / 30 - 1) return;
+      lastFrame = time;
       const { players, roll, activePlayerId, forkExits, holdingDice, tileCoins = boardCoinPiles,
         unopenedChests = chestTiles, snares } = snapshot.current;
       const now = Date.now();
@@ -693,7 +758,7 @@ export function BoardScene(props: BoardProps) {
         const angle = unopenedChests.includes(tile) ? 0 : -1.4;
         lid.rotation.x = reduceMotion ? angle : THREE.MathUtils.lerp(lid.rotation.x, angle, .15);
       }
-      if (!reduceMotion) {
+      if (!reduceMotion && !castMode) {
         const seconds = time / 1000;
         scenery.animate(seconds);
         atmosphere.animate(seconds);
@@ -823,8 +888,7 @@ export function BoardScene(props: BoardProps) {
         target.z = (target.z + next.reduce((total, [, z]) => total + z, 0) / next.length * .76) / 2;
       }
       focus.lerp(target, reduceMotion ? 1 : 0.12);
-      const overview = Math.min(camera.right / (terrainWidth * .46 + terrainDepth * .207 + 1),
-        camera.top / (terrainWidth * .122 + terrainDepth * .27 + 1.4));
+      const overview = Math.min(camera.right / (boardHalfWidth + 1), camera.top / (boardHalfHeight + .95));
       const zoom = THREE.MathUtils.lerp(camera.zoom, isChoosingRoad ? .79 : tracked ? 1.06 : overview, reduceMotion ? 1 : 0.06);
       if (Math.abs(zoom - camera.zoom) > 0.0002) {
         camera.zoom = zoom;
@@ -836,7 +900,9 @@ export function BoardScene(props: BoardProps) {
         const drift = time * .00012;
         stars.offset.set(.065 + .0025 * focus.x + .006 * Math.sin(drift), .065 - .0024 * focus.z + .004 * Math.cos(drift));
       }
-      const [originX, originZ] = roll ? boardTiles[roll.from] : [-7.5 * boardScale, .25 * boardDepthScale];
+      const [originX, originZ] = roll
+        ? bridgeTiles.has(roll.from) ? [1.82 * boardScale, 1.18 * boardDepthScale] : boardTiles[roll.from]
+        : [7.1 * boardScale, .53 * boardDepthScale];
       dice.forEach((item, index) => {
         const { die, shadow } = item;
         const face = roll?.faces[index];

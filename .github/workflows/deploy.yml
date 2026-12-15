@@ -27,6 +27,8 @@ jobs:
       - run: npm run build
         env:
           QUIZ_STANDALONE: '1'
+          NEXT_PUBLIC_CAST_APP_ID: ${{ vars.NEXT_PUBLIC_CAST_APP_ID }}
+          NEXT_PUBLIC_MAP_TILE_URL: ${{ vars.NEXT_PUBLIC_MAP_TILE_URL }}
       - name: Package and smoke-test
         shell: bash
         run: |

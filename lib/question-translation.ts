@@ -59,6 +59,7 @@ export function questionText(turn: TriviaTurn | null | undefined): string[] {
     ].filter((text): text is string => !!text))];
   }
   return [...new Set([turn.prompt, ...(turn.stage === "picks" ? turn.choices
+    : turn.stage === "put-in-order" ? turn.options
     : turn.stage === "estimate" && turn.unit ? [turn.unit] : [])])];
 }
 

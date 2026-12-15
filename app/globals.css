@@ -917,6 +917,39 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .phone-inventory .item-miniature { width: 46px; height: 46px; }
 .phone-inventory .item-bag b { position: absolute; right: 4px; bottom: 3px; color: var(--peach); }
 .phone-inventory p { margin: 4px 0 10px; font-size: .9rem; }
+.phone-inventory { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--edge); }
+.item-charge { display: grid; place-items: center; border-radius: 50%; padding: 3px; }
+.item-charge[data-multiple="true"] { --charge-color: #75dcb1; background: conic-gradient(var(--charge-color) var(--charge), #4f5c53 var(--charge)); }
+.item-charge[data-uses="2"] { --charge-color: #ffad67; }
+.item-charge[data-uses="1"] { --charge-color: #ff8278; }
+.item-charge .item-miniature { border-radius: inherit; background: var(--panel); }
+.shop-phone-offer.secondary-button { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; text-align: left; padding: 8px; }
+.shop-phone-offer .item-miniature { width: 54px; height: 54px; }
+.shop-phone-offer small { display: block; margin-top: 4px; color: var(--muted); font-weight: 500; }
+.shop-phone-offer b { color: var(--peach); font-size: .9em; }
+.shop-phone-offer[data-sold="true"], .shop-shelf li[data-sold="true"] { opacity: .55; }
+.shop-title { display: flex; justify-content: space-between; align-items: center; gap: .5em; }
+.shop-title .question-state { margin: 0; text-align: right; }
+.shop-shelf li { padding: .65em; border: 1px solid var(--edge); border-radius: .55em; background: #1b2822; overflow-wrap: anywhere; }
+.tv-full .shop-shelf li { font-size: inherit; }
+.boots-overlay { grid-template-columns: auto minmax(0, 1fr); width: min(91%, 820px); }
+.boots-overlay .item-miniature { width: clamp(64px, 9vw, 125px); height: clamp(64px, 9vw, 125px); }
+.cast-controls { position: relative; z-index: 6; }
+.cast-controls summary { list-style: none; cursor: pointer; }
+.cast-controls summary::-webkit-details-marker { display: none; }
+.cast-menu { position: absolute; inset: calc(100% + 8px) 0 auto auto; width: min(280px, 78vw);
+  display: grid; gap: 10px; padding: 12px; background: var(--panel); border: 1px solid var(--edge); border-radius: 12px; }
+.cast-menu p { margin: 0; font-size: .9rem; }
+.cast-menu label { display: flex; align-items: center; gap: 7px; }
+.cast-menu input { accent-color: var(--mint); }
+.pin-map { height: clamp(220px, 45svh, 420px); border-radius: 12px; background: #263c48; z-index: 0; }
+.pin-map-credit { display: block; margin-top: 4px; color: var(--muted); font-size: .75rem; text-align: right; }
+.order-phone button[aria-pressed] { display: grid; grid-template-columns: 1.75em 1fr; justify-items: start; text-align: left; gap: .5em; }
+.order-phone button[aria-pressed="true"] { border-color: var(--mint); background: #33493f; }
+.order-phone b { color: var(--mint); }
+.order-tv.pick-tv-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11em), 1fr)); }
+.tv-pin-results { min-width: 0; }
+.tv-pin-results .pin-map { height: clamp(200px, 44svh, 900px); }
 .tv-full .question-overlay:has(.tv-clue-image) {
   width: min(95%, 1480px); grid-template-columns: minmax(0, .88fr) minmax(0, 1.52fr);
 }
@@ -1040,4 +1073,17 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
   .tv-full .podium-steps [data-rank="1"] .podium-block { min-height: clamp(230px, 20vh, 420px); }
   .tv-full .podium-steps [data-rank="2"] .podium-block { min-height: clamp(180px, 16vh, 335px); }
   .tv-full .podium-confetti i { width: 12px; height: 20px; top: -24px; }
+}
+
+.tv-full .question-overlay[data-stacked="true"]:has(.tv-clue-image) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(8px, 1.4vh, 28px);
+  text-align: center;
+}
+.tv-full .question-overlay[data-stacked="true"] h2 { font-size: clamp(28px, 5vh, 92px); }
+.tv-full .question-overlay[data-stacked="true"] .tv-clue-image img:not(.trophy-mark) {
+  height: clamp(170px, 43vh, 1050px); max-height: 43vh;
+}
+@media (max-height: 820px) {
+  .tv-full .question-overlay[data-stacked="true"] .tv-clue-image img:not(.trophy-mark) { height: 36vh; }
 }

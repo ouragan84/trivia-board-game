@@ -6,6 +6,7 @@ export const themes = [
   { id: "science", name: "Science & nature", color: "#75d6f2" },
   { id: "arts", name: "Arts & culture", color: "#ffa4bf" },
   { id: "music", name: "Music", color: "#ff8fba" },
+  { id: "general", name: "Everyday Knowledge", color: "#e3d877" },
 ] as const;
 
 export type Theme = (typeof themes)[number]["id"];
@@ -37,6 +38,7 @@ export function nextPlayerColor(takenColors: readonly string[]) {
     ?? `hsl(${(takenColors.length * 137.508) % 360}, 75%, 66%)`;
 }
 export const dieFlightMs = 1080;
+export const luckyBootsDecisionMs = 5000;
 export const boardStepMs = 225;
 export const maxCoins = 20;
 export const trophyPrice = 10;

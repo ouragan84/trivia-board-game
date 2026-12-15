@@ -884,5 +884,752 @@
     "prompt": "The Creation of Adam on the Sistine Chapel ceiling is a fresco by _____.",
     "answer": "Michelangelo",
     "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-269ffbf31a7aaf5e",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In the English-language version of Rio, the blue macaw Blu is voiced by _____.",
+    "answer": "Jesse Eisenberg",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-481510cf8b0743e7",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In the 1971 Willy Wonka & the Chocolate Factory, Wonka is played by _____.",
+    "answer": "Gene Wilder",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-049f1681f997e5b5",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "The director of E.T. the Extra-Terrestrial was _____.",
+    "answer": "Steven Spielberg",
+    "acceptedAnswers": [
+      "Spielberg"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-01522d5e631104af",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "The first Star Wars film released is now subtitled _____.",
+    "answer": "A New Hope",
+    "acceptedAnswers": [
+      "New Hope",
+      "Episode IV A New Hope"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-1ee484e42fa032ac",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "At the end of the 2002 live-action Scooby-Doo, the villain turns out to be Scooby’s nephew, _____.",
+    "answer": "Scrappy Doo",
+    "acceptedAnswers": [
+      "Scrappy"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-235ae8c3dcd258f8",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "Big Hero 6 takes place in the fictional city of _____.",
+    "answer": "San Fransokyo",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-704a63c2369446a7",
+    "theme": "film",
+    "difficulty": "easy",
+    "prompt": "In Tim Burton’s 1989 Batman, Bruce Wayne is played by _____.",
+    "answer": "Michael Keaton",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-57b47d088a45a19d",
+    "theme": "film",
+    "difficulty": "medium",
+    "prompt": "In Speed, the bus’s bomb is set to go off below a speed of _____.",
+    "answer": "50 mph",
+    "acceptedAnswers": [
+      "50",
+      "50 miles per hour",
+      "fifty miles per hour"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-3644cbc42b09fd6f",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "Kirby first gained the ability to copy enemies’ powers in the NES game _____.",
+    "answer": "Kirby's Adventure",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-0d1cde41098a20c9",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "In 2016’s DOOM, the demons call the player character the _____.",
+    "answer": "Doom Slayer",
+    "acceptedAnswers": [
+      "Slayer"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-f6ec9a65a52b3b68",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "For part of Portal 2, GLaDOS is powered by _____.",
+    "answer": "A potato",
+    "acceptedAnswers": [
+      "Potato"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-3300a4c8cb7fe2cc",
+    "theme": "games",
+    "difficulty": "easy",
+    "prompt": "The original Metal Gear Solid first arrived in North America in the year _____.",
+    "answer": "1998",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-91c97da4e773a1c9",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "The first Xbox console launched in North America in the year _____.",
+    "answer": "2001",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-9ba52d9c3ec92fb6",
+    "theme": "games",
+    "difficulty": "medium",
+    "prompt": "In Metal Gear Solid, Solid Snake’s first name is _____.",
+    "answer": "David",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-9c0774b69605f8dd",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Lithuania’s capital city is _____.",
+    "answer": "Vilnius",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-d8200a05f4a7b3e9",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Bangladesh’s capital city is _____.",
+    "answer": "Dhaka",
+    "acceptedAnswers": [
+      "Dacca"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-48764c03dd2dda6d",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "The mountains that form much of the border between France and Spain are the _____.",
+    "answer": "Pyrenees",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-6621e5aa3df4ad03",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "The official language of Costa Rica is _____.",
+    "answer": "Spanish",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-460c86fc5dac7512",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Dracula’s home region in Bram Stoker’s novel is _____.",
+    "answer": "Transylvania",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-a8b594dc10eda68e",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "The South American country bordering both Venezuela and Uruguay is _____.",
+    "answer": "Brazil",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-78b5d3c79751b705",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Before reverting to its original name, _____ was known as Leningrad.",
+    "answer": "Saint Petersburg",
+    "acceptedAnswers": [
+      "St Petersburg"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-1bf640dfe5a282c3",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "The only UK nation whose emblem is absent from the Union Jack is _____.",
+    "answer": "Wales",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-19655c049d552535",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "The Statue of Liberty was a gift to the United States from _____.",
+    "answer": "France",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-7d0dc2981ba81dd4",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "The Boxing Day tsunami in the Indian Ocean occurred in the year _____.",
+    "answer": "2004",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-0da19026869d07c6",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "The 1858 Great Stink happened in _____ when the Thames became especially polluted.",
+    "answer": "London",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-34607b5b11a3212e",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "Alexander the Great was tutored by the Greek philosopher _____.",
+    "answer": "Aristotle",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-650a753f48a2aa11",
+    "theme": "history",
+    "difficulty": "easy",
+    "prompt": "The Great Fire of London began in a bakery in _____ Lane.",
+    "answer": "Pudding",
+    "acceptedAnswers": [
+      "Pudding"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-3557bfad57a8824f",
+    "theme": "history",
+    "difficulty": "medium",
+    "prompt": "The Berlin Wall opened in November of the year _____.",
+    "answer": "1989",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-6904924857f5ff04",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "The Fujita scale rates the intensity of _____.",
+    "answer": "Tornadoes",
+    "acceptedAnswers": [
+      "Tornado",
+      "Twisters"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-4907f7b6d0fdd76a",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "The first artificial satellite was launched by the Soviet Union in 1957. Its name was _____.",
+    "answer": "Sputnik 1",
+    "acceptedAnswers": [
+      "Sputnik",
+      "Sputnik I"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-438955d73b563714",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "The element with seven protons in its nucleus is _____.",
+    "answer": "Nitrogen",
+    "acceptedAnswers": [
+      "N"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-1e851262091aa532",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "Most leaves get their green color from a pigment called _____.",
+    "answer": "Chlorophyll",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-30ffd339cb506079",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "On the periodic table, helium is written as _____.",
+    "answer": "He",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-33e7dd30631d823c",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "The organ that produces insulin is the _____.",
+    "answer": "Pancreas",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-688882e86e11b265",
+    "theme": "science",
+    "difficulty": "easy",
+    "prompt": "A baby kangaroo is called a _____.",
+    "answer": "Joey",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-f82e240a07e8746f",
+    "theme": "science",
+    "difficulty": "medium",
+    "prompt": "The lowest layer of Earth’s atmosphere is the _____.",
+    "answer": "Troposphere",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-dd025f46f4844944",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "The Danish author who wrote The Little Match Girl was _____.",
+    "answer": "Hans Christian Andersen",
+    "acceptedAnswers": [
+      "Andersen",
+      "H C Andersen"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-fb5c198630595c19",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "Green Eggs and Ham was written by _____.",
+    "answer": "Dr. Seuss",
+    "acceptedAnswers": [
+      "Theodor Geisel",
+      "Seuss"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-873d8dc4a0eb967e",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Before arriving in London, Paddington Bear lived in _____.",
+    "answer": "Peru",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-3409fdeee21b0c47",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Eric Blair wrote Animal Farm under the name _____.",
+    "answer": "George Orwell",
+    "acceptedAnswers": [
+      "Orwell"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-b5abc1e031e8810d",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "The author of the Percy Jackson series is _____.",
+    "answer": "Rick Riordan",
+    "acceptedAnswers": [
+      "Riordan"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-5dd63496c5ca8cd8",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "Mary Shelley subtitled her novel _____ “The Modern Prometheus.”",
+    "answer": "Frankenstein",
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-decbdead27c6f525",
+    "theme": "arts",
+    "difficulty": "medium",
+    "prompt": "In Oliver Twist, Jack Dawkins is better known as the _____.",
+    "answer": "The Artful Dodger",
+    "acceptedAnswers": [
+      "Artful Dodger"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "otdb-a3c1dcf55e247aaa",
+    "theme": "arts",
+    "difficulty": "easy",
+    "prompt": "The James Bond novelist who wrote Chitty-Chitty-Bang-Bang was _____.",
+    "answer": "Ian Fleming",
+    "acceptedAnswers": [
+      "Fleming"
+    ],
+    "sourceUrl": "https://opentdb.com/"
+  },
+  {
+    "id": "fill-blank-music-bohemian",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Queen’s song with an opera section and a title ending in “Rhapsody” is _____ Rhapsody.",
+    "answer": "Bohemian",
+    "acceptedAnswers": [
+      "Bohemian Rhapsody"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ"
+  },
+  {
+    "id": "fill-blank-music-rocket",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "The singer of Rocket Man and Tiny Dancer is Elton _____.",
+    "answer": "John",
+    "acceptedAnswers": [
+      "Elton John"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=DtVBCG6ThDk"
+  },
+  {
+    "id": "fill-blank-music-pressure",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Queen recorded Under Pressure with David _____.",
+    "answer": "Bowie",
+    "acceptedAnswers": [
+      "David Bowie"
+    ],
+    "sourceUrl": "https://www.youtube.com/watch?v=a01QQZyl-_I"
+  },
+  {
+    "id": "fill-blank-music-jolene",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "The Dolly Parton song whose title is a woman’s name and was covered by Beyoncé on Cowboy Carter is _____.",
+    "answer": "Jolene",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jolene_(song)"
+  },
+  {
+    "id": "fill-blank-music-ramones",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Joey, Johnny, Dee Dee, and Tommy took the same stage surname in the punk band the _____.",
+    "answer": "Ramones",
+    "acceptedAnswers": [
+      "The Ramones"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ramones"
+  },
+  {
+    "id": "fill-blank-music-prince",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "The Minneapolis musician who starred in the film Purple Rain was _____.",
+    "answer": "Prince",
+    "acceptedAnswers": [
+      "Prince Rogers Nelson"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Purple_Rain_(film)"
+  },
+  {
+    "id": "fill-blank-music-swift",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "The Taylor Swift album that shares its title with her birth year is _____.",
+    "answer": "1989",
+    "acceptedAnswers": [
+      "Nineteen eighty-nine",
+      "1989 Taylor’s Version"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/1989_(Taylor_Swift_album)"
+  },
+  {
+    "id": "fill-blank-music-stromae",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Paul Van Haver released Alors on danse under the stage name _____.",
+    "answer": "Stromae",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alors_on_danse"
+  },
+  {
+    "id": "fill-blank-general-sushi",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "In sushi, the seasoned grain that holds a maki roll together is _____.",
+    "answer": "Rice",
+    "acceptedAnswers": [
+      "sushi rice"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sushi"
+  },
+  {
+    "id": "fill-blank-general-baguette",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The long French loaf with a thin, crisp crust is called a _____.",
+    "answer": "Baguette",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baguette"
+  },
+  {
+    "id": "fill-blank-general-gnocchi",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "Gnocchi di patate are named for their main ingredient, _____.",
+    "answer": "Potatoes",
+    "acceptedAnswers": [
+      "potato"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gnocchi"
+  },
+  {
+    "id": "fill-blank-general-mole",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The Mexican sauce called mole poblano often contains a small amount of unsweetened _____.",
+    "answer": "Chocolate",
+    "acceptedAnswers": [
+      "cocoa",
+      "dark chocolate"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mole_(sauce)"
+  },
+  {
+    "id": "fill-blank-general-feta",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The crumbly, brined Greek cheese often served in a Greek salad is _____.",
+    "answer": "Feta",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Feta"
+  },
+  {
+    "id": "fill-blank-general-tempura",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The Japanese dish of seafood or vegetables dipped in light batter and deep-fried is called _____.",
+    "answer": "Tempura",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tempura"
+  },
+  {
+    "id": "fill-blank-general-tea-oolong",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The tea traditionally oxidized somewhere between green and black tea is _____.",
+    "answer": "Oolong",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oolong"
+  },
+  {
+    "id": "fill-blank-general-baba",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The French dessert baba au rhum is soaked in syrup flavored with _____.",
+    "answer": "Rum",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rum_baba"
+  },
+  {
+    "id": "fill-blank-general-paprika",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "Sweet paprika is made by grinding dried _____.",
+    "answer": "Peppers",
+    "acceptedAnswers": [
+      "red peppers",
+      "red pepper",
+      "bell peppers",
+      "capsicum"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paprika"
+  },
+  {
+    "id": "fill-blank-general-chai",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "In masala chai, the word chai means _____.",
+    "answer": "Tea",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Masala_chai"
+  },
+  {
+    "id": "fill-blank-general-notable-disney",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The animation studio started by Walt and Roy bears their surname, _____.",
+    "answer": "Disney",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company"
+  },
+  {
+    "id": "fill-blank-general-cricket",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The three upright wooden sticks that support the bails in cricket are the _____.",
+    "answer": "Stumps",
+    "acceptedAnswers": [
+      "stump"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stump_(cricket)"
+  },
+  {
+    "id": "fill-blank-general-postmark",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The ink mark on an envelope that records the date and place it entered the mail is a _____.",
+    "answer": "Postmark",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Postmark"
+  },
+  {
+    "id": "fill-blank-town-dijon",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The French city of Dijon is associated with a sharp style of _____.",
+    "answer": "Mustard",
+    "acceptedAnswers": [
+      "Dijon mustard"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dijon_mustard"
+  },
+  {
+    "id": "fill-blank-town-maple",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "Boiling down maple sap makes maple _____.",
+    "answer": "Syrup",
+    "acceptedAnswers": [
+      "maple syrup"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Maple_syrup"
+  },
+  {
+    "id": "fill-blank-town-houmous",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The sesame paste commonly mixed into hummus is called _____.",
+    "answer": "Tahini",
+    "acceptedAnswers": [
+      "tahina"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tahini"
+  },
+  {
+    "id": "fill-blank-town-meringue",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "A meringue is made by whipping sugar with egg _____.",
+    "answer": "Whites",
+    "acceptedAnswers": [
+      "egg whites"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Meringue"
+  },
+  {
+    "id": "fill-blank-town-pasta",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "Pasta cooked until it is still slightly firm is described in Italian as al _____.",
+    "answer": "Dente",
+    "acceptedAnswers": [
+      "al dente"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Al_dente"
+  },
+  {
+    "id": "fill-blank-town-juice",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The leafy herb traditionally muddled in a mojito is _____.",
+    "answer": "Mint",
+    "acceptedAnswers": [
+      "spearmint"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mojito"
+  },
+  {
+    "id": "fill-blank-town-granola",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "Traditional granola commonly uses rolled _____.",
+    "answer": "Oats",
+    "acceptedAnswers": [
+      "oatmeal",
+      "rolled oats"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Granola"
+  },
+  {
+    "id": "fill-blank-town-coffee",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The process of removing most caffeine from coffee is called _____.",
+    "answer": "Decaffeination",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Decaffeination"
+  },
+  {
+    "id": "fill-blank-town-brioche",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The rich French bread called brioche gets its richness from eggs and _____.",
+    "answer": "Butter",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brioche"
+  },
+  {
+    "id": "fill-blank-town-souffle",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The light baked dish whose French name comes from a verb meaning “to blow” is a _____.",
+    "answer": "Soufflé",
+    "acceptedAnswers": [
+      "souffle"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Souffl%C3%A9"
+  },
+  {
+    "id": "fill-blank-town-flange",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "A standard six-sided nut is called a _____ nut.",
+    "answer": "Hex",
+    "acceptedAnswers": [
+      "hexagonal",
+      "hex nut"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nut_(hardware)"
+  },
+  {
+    "id": "fill-blank-town-mail",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "A French postcard might use the word “timbre” for the postage _____.",
+    "answer": "Stamp",
+    "acceptedAnswers": [
+      "postage stamp"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Postage_stamp"
   }
 ]

@@ -4,14 +4,13 @@ import { useCopy } from "./language-controls";
 
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type RefObject } from "react";
 import { loadCoinSprite } from "./board-props";
-import { maxCoins } from "@/lib/game-options";
 import type { PlayerView, RoundAward } from "@/lib/room-view";
 import { boardItems } from "@/lib/board-items";
 import { ItemMiniature } from "./item-miniature";
 import { PawnMiniature } from "./pawn-miniature";
 import { defaultPlayerPawn } from "@/lib/player-pawns";
 
-const coinsPerStack = 7;
+const coinsPerStack = 10;
 const stackPitch = 22;
 const flightTime = 560;
 const stagger = 122;
@@ -20,7 +19,7 @@ const maxFlights = 8;
 function coinPosition(index: number) {
   return {
     left: Math.floor(index / coinsPerStack) * stackPitch,
-    bottom: (index % coinsPerStack) * 4 + 1,
+    bottom: (index % coinsPerStack) * 3 + 1,
   };
 }
 
@@ -69,8 +68,9 @@ export function PlayerPiles({ players, activeId, awards, source, trophy, isAucti
             </div>
             {player.items.length > 0 && <ul className="item-bag tv-item-bag" aria-label={t("{0}’s items", player.name)}>
               {player.items.map(({ kind, uses }, index) => (
-                <li key={`${kind}-${index}`} aria-label={t("{0}, {1} left", t(boardItems[kind].name), uses)} title={boardItems[kind].name}>
-                  <ItemMiniature kind={kind} /><b>{uses}</b>
+                <li key={`${kind}-${index}`} aria-label={kind === "big-purse" ? t(boardItems[kind].name)
+                  : t("{0}, {1} left", t(boardItems[kind].name), uses)} title={boardItems[kind].name}>
+                  <ItemMiniature kind={kind} /><b>{kind === "big-purse" ? "∞" : uses}</b>
                 </li>
               ))}
             </ul>}
@@ -124,7 +124,7 @@ function CoinStack({ coins, source, isAuction }: { coins: number; source: RefObj
   return (
     <div className="pile-count">
       <div className="coin-stack" ref={slot} aria-hidden="true">
-        {Array.from({ length: Math.min(maxCoins, visible) }, (_, index) => (
+        {Array.from({ length: visible }, (_, index) => (
           <span className="coin-disc" key={index} style={coinPosition(index)} />
         ))}
         {motion && Array.from({ length: arrivals }, (_, index) => {

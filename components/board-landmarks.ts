@@ -1,16 +1,14 @@
 import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { boardDepthScale, boardScale } from "@/lib/board";
-import { groundHeight } from "./board-terrain";
+import { groundHeight, routeDistance } from "./board-terrain";
 
 type Placement = { x: number; z: number; size: number; angle?: number; water?: boolean };
 
 const landmarks: Record<string, Placement[]> = {
-  "tower-complete-small": [{ x: 6.55, z: -2.55, size: 2.02, angle: .52 }],
-  "castle-wall": [{ x: 7.62, z: -2.99, size: 1.27, angle: -.28 }, { x: 5.6, z: -2.24, size: 1.18, angle: -.37 }],
-  "structure-platform-dock-small": [{ x: 1.85, z: -.77, size: 1.04, angle: 1.54, water: true }],
-  "ship-small": [{ x: .34, z: -1.36, size: 1.05, angle: -.88, water: true }],
-  "palm-detailed-bend": [{ x: 2.21, z: -.46, size: 1.14, angle: -.64 }, { x: -3.02, z: -.65, size: .83, angle: 1.34 }],
+  "tower-complete-small": [{ x: 7.61, z: -2.83, size: 2.02, angle: .52 }],
+  "castle-wall": [{ x: 8.61, z: -2.68, size: 1.27, angle: -.28 }, { x: 6.80, z: -3.25, size: 1.18, angle: -.37 }],
+  "ship-small": [{ x: 2.30, z: 3.37, size: .73, angle: -.42, water: true }],
   "rocks-a": [{ x: -7.9, z: 2.12, size: .85, angle: .22 }, { x: 8.45, z: -.48, size: 1.04, angle: -1.04 },
     { x: 2.03, z: -2.15, size: .62 }],
   "rocks-b": [{ x: -9.13, z: -1.12, size: .94, angle: .68 }, { x: 9.52, z: .54, size: .87, angle: -.38 },
@@ -51,6 +49,7 @@ export function addImportedLandmarks(scene: THREE.Scene, requestShadowUpdate: ()
         const marker = new THREE.Group();
         const worldX = x * boardScale;
         const worldZ = z * boardDepthScale;
+        if (!water && routeDistance(worldX, worldZ) < .8 + targetSize * .38) continue;
         marker.add(model.clone(true));
         marker.scale.setScalar(targetSize / Math.max(size.x, size.y, size.z));
         marker.rotation.y = angle;

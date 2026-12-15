@@ -1,0 +1,730 @@
+[
+  {
+    "id": "order-spielberg",
+    "theme": "film",
+    "prompt": "Put these Steven Spielberg films in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Jaws",
+      "E.T. the Extra-Terrestrial",
+      "Jurassic Park"
+    ],
+    "answer": "Jaws (1975) → E.T. the Extra-Terrestrial (1982) → Jurassic Park (1993)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Steven_Spielberg_filmography"
+  },
+  {
+    "id": "order-pixar",
+    "theme": "film",
+    "prompt": "Put these Pixar films in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Finding Nemo",
+      "Ratatouille",
+      "Inside Out"
+    ],
+    "answer": "Finding Nemo (2003) → Ratatouille (2007) → Inside Out (2015)",
+    "sourceUrl": "https://www.pixar.com/feature-films"
+  },
+  {
+    "id": "order-animated-disney",
+    "theme": "film",
+    "prompt": "Put these Disney animated films in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "The Little Mermaid",
+      "The Lion King",
+      "Frozen"
+    ],
+    "answer": "The Little Mermaid (1989) → The Lion King (1994) → Frozen (2013)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Walt_Disney_Animation_Studios_films"
+  },
+  {
+    "id": "order-space-films",
+    "theme": "film",
+    "prompt": "Put these space films in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "2001: A Space Odyssey",
+      "Apollo 13",
+      "Interstellar"
+    ],
+    "answer": "2001: A Space Odyssey (1968) → Apollo 13 (1995) → Interstellar (2014)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_films_featuring_space_stations"
+  },
+  {
+    "id": "order-cinema-batman",
+    "theme": "film",
+    "prompt": "Put these live-action Batman films in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Batman (Tim Burton)",
+      "Batman Begins",
+      "The Batman (Matt Reeves)"
+    ],
+    "answer": "Batman (Tim Burton) (1989) → Batman Begins (2005) → The Batman (Matt Reeves) (2022)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Batman_in_film"
+  },
+  {
+    "id": "order-sitcoms",
+    "theme": "film",
+    "prompt": "Put these US sitcoms in order by their first episode, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Cheers",
+      "Friends",
+      "The Office (US)"
+    ],
+    "answer": "Cheers (1982) → Friends (1994) → The Office (US) (2005)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_American_television_series"
+  },
+  {
+    "id": "order-trek",
+    "theme": "film",
+    "prompt": "Put these Star Trek series in premiere order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "The Original Series",
+      "The Next Generation",
+      "Deep Space Nine"
+    ],
+    "answer": "The Original Series (1966) → The Next Generation (1987) → Deep Space Nine (1993)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Star_Trek_television_series"
+  },
+  {
+    "id": "order-muppet-movies",
+    "theme": "film",
+    "prompt": "Put these Muppet films in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "The Muppet Movie",
+      "The Muppet Christmas Carol",
+      "The Muppets"
+    ],
+    "answer": "The Muppet Movie (1979) → The Muppet Christmas Carol (1992) → The Muppets (2011)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_The_Muppets_productions"
+  },
+  {
+    "id": "order-nintendo-systems",
+    "theme": "games",
+    "prompt": "Put these Nintendo home consoles in order by first release anywhere, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Nintendo 64",
+      "GameCube",
+      "Wii"
+    ],
+    "answer": "Nintendo 64 (1996) → GameCube (2001) → Wii (2006)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo_video_game_consoles"
+  },
+  {
+    "id": "order-playstation",
+    "theme": "games",
+    "prompt": "Put these PlayStation consoles in order by first release anywhere, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "PlayStation 2",
+      "PlayStation 3",
+      "PlayStation 4"
+    ],
+    "answer": "PlayStation 2 (2000) → PlayStation 3 (2006) → PlayStation 4 (2013)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/PlayStation"
+  },
+  {
+    "id": "order-zelda",
+    "theme": "games",
+    "prompt": "Put these Zelda games in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Ocarina of Time",
+      "Twilight Princess",
+      "Breath of the Wild"
+    ],
+    "answer": "Ocarina of Time (1998) → Twilight Princess (2006) → Breath of the Wild (2017)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_The_Legend_of_Zelda_media"
+  },
+  {
+    "id": "order-mario-3d",
+    "theme": "games",
+    "prompt": "Put these 3D Mario games in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Super Mario 64",
+      "Super Mario Galaxy",
+      "Super Mario Odyssey"
+    ],
+    "answer": "Super Mario 64 (1996) → Super Mario Galaxy (2007) → Super Mario Odyssey (2017)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Super_Mario"
+  },
+  {
+    "id": "order-handhelds",
+    "theme": "games",
+    "prompt": "Put these Nintendo handhelds in order by first release anywhere, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Game Boy",
+      "Game Boy Advance",
+      "Nintendo DS"
+    ],
+    "answer": "Game Boy (1989) → Game Boy Advance (2001) → Nintendo DS (2004)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nintendo_video_game_consoles"
+  },
+  {
+    "id": "order-game-awards",
+    "theme": "games",
+    "prompt": "Put these games in order by when they won Game of the Year at The Game Awards, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Overwatch",
+      "God of War",
+      "Baldur’s Gate 3"
+    ],
+    "answer": "Overwatch (2016) → God of War (2018) → Baldur’s Gate 3 (2023)",
+    "sourceUrl": "https://thegameawards.com/rewind"
+  },
+  {
+    "id": "order-indies",
+    "theme": "games",
+    "prompt": "Put these indie games in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Braid",
+      "Undertale",
+      "Hollow Knight"
+    ],
+    "answer": "Braid (2008) → Undertale (2015) → Hollow Knight (2017)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_indie_games"
+  },
+  {
+    "id": "order-arcade",
+    "theme": "games",
+    "prompt": "Put these arcade games in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Pong",
+      "Space Invaders",
+      "Pac-Man"
+    ],
+    "answer": "Pong (1972) → Space Invaders (1978) → Pac-Man (1980)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_arcade_video_games"
+  },
+  {
+    "id": "order-beatles",
+    "theme": "music",
+    "prompt": "Put these Beatles studio albums in UK release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Please Please Me",
+      "Rubber Soul",
+      "Abbey Road"
+    ],
+    "answer": "Please Please Me (1963) → Rubber Soul (1965) → Abbey Road (1969)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Beatles_discography"
+  },
+  {
+    "id": "order-swift",
+    "theme": "music",
+    "prompt": "Put the original versions of these Taylor Swift albums in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Fearless",
+      "1989",
+      "Folklore"
+    ],
+    "answer": "Fearless (2008) → 1989 (2014) → Folklore (2020)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taylor_Swift_albums_discography"
+  },
+  {
+    "id": "order-disney-songs",
+    "theme": "music",
+    "prompt": "Put these Disney songs in order by the release of the film they debuted in, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "When You Wish Upon a Star",
+      "Under the Sea",
+      "Let It Go"
+    ],
+    "answer": "When You Wish Upon a Star (1940) → Under the Sea (1989) → Let It Go (2013)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Walt_Disney_Animation_Studios_films"
+  },
+  {
+    "id": "order-mj-albums",
+    "theme": "music",
+    "prompt": "Put these Michael Jackson studio albums in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Off the Wall",
+      "Thriller",
+      "Bad"
+    ],
+    "answer": "Off the Wall (1979) → Thriller (1982) → Bad (1987)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Michael_Jackson_albums_discography"
+  },
+  {
+    "id": "order-adele",
+    "theme": "music",
+    "prompt": "Put these Adele studio albums in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "19",
+      "21",
+      "25"
+    ],
+    "answer": "19 (2008) → 21 (2011) → 25 (2015)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adele_discography"
+  },
+  {
+    "id": "order-pop-debuts",
+    "theme": "music",
+    "prompt": "Put these debut studio albums in release order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "...Baby One More Time",
+      "The Fame",
+      "When We All Fall Asleep, Where Do We Go?"
+    ],
+    "answer": "...Baby One More Time (1999) → The Fame (2008) → When We All Fall Asleep, Where Do We Go? (2019)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_debut_albums"
+  },
+  {
+    "id": "order-communication",
+    "theme": "history",
+    "prompt": "Put these communication milestones in chronological order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Morse sends his Washington–Baltimore telegram",
+      "Bell completes his first successful phone call",
+      "CERN makes the World Wide Web public domain"
+    ],
+    "answer": "Morse sends his Washington–Baltimore telegram (1844) → Bell completes his first successful phone call (1876) → CERN makes the World Wide Web public domain (1993)",
+    "sourceUrl": "https://home.cern/science/computing/birth-web"
+  },
+  {
+    "id": "order-france",
+    "theme": "history",
+    "prompt": "Put these French history events in chronological order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Storming of the Bastille",
+      "Napoleon crowns himself emperor",
+      "Eiffel Tower opens"
+    ],
+    "answer": "Storming of the Bastille (1789) → Napoleon crowns himself emperor (1804) → Eiffel Tower opens (1889)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_French_history"
+  },
+  {
+    "id": "order-spaceflight",
+    "theme": "history",
+    "prompt": "Put these spaceflight milestones in chronological order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Sputnik 1 launches",
+      "Yuri Gagarin orbits Earth",
+      "Apollo 11 lands on the Moon"
+    ],
+    "answer": "Sputnik 1 launches (1957) → Yuri Gagarin orbits Earth (1961) → Apollo 11 lands on the Moon (1969)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_space_exploration"
+  },
+  {
+    "id": "order-modern",
+    "theme": "history",
+    "prompt": "Put these events in chronological order, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "End of World War I",
+      "Founding of the United Nations",
+      "Fall of the Berlin Wall"
+    ],
+    "answer": "End of World War I (1918) → Founding of the United Nations (1945) → Fall of the Berlin Wall (1989)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
+  },
+  {
+    "id": "order-novels",
+    "theme": "arts",
+    "prompt": "Put these English-language novels in order by first publication, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Pride and Prejudice",
+      "Jane Eyre",
+      "Little Women (Part One)"
+    ],
+    "answer": "Pride and Prejudice (1813) → Jane Eyre (1847) → Little Women (Part One) (1868)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_English_literature"
+  },
+  {
+    "id": "order-classics",
+    "theme": "arts",
+    "prompt": "Put these novels in order by first publication, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "Frankenstein",
+      "A Christmas Carol",
+      "The Time Machine"
+    ],
+    "answer": "Frankenstein (1818) → A Christmas Carol (1843) → The Time Machine (1895)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_English_literature"
+  },
+  {
+    "id": "order-books-world",
+    "theme": "arts",
+    "prompt": "Put these books in order by first publication, earliest first.",
+    "difficulty": "medium",
+    "order": [
+      "The Hobbit",
+      "The Little Prince",
+      "Charlie and the Chocolate Factory"
+    ],
+    "answer": "The Hobbit (1937) → The Little Prince (1943) → Charlie and the Chocolate Factory (1964)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_children's_literature"
+  },
+  {
+    "id": "order-planet-distance",
+    "theme": "science",
+    "prompt": "Put these planets in order from nearest to farthest from the Sun.",
+    "difficulty": "medium",
+    "order": [
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "answer": "Venus (2nd) → Earth (3rd) → Mars (4th)",
+    "sourceUrl": "https://science.nasa.gov/solar-system/planets/"
+  },
+  {
+    "id": "order-atmosphere",
+    "theme": "science",
+    "prompt": "Put these layers of Earth’s atmosphere in order from lowest to highest.",
+    "difficulty": "medium",
+    "order": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere"
+    ],
+    "answer": "Troposphere (lowest) → Stratosphere (middle) → Mesosphere (highest)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+  },
+  {
+    "id": "order-light-spectrum",
+    "theme": "science",
+    "prompt": "Put these visible colors in order from longest to shortest wavelength.",
+    "difficulty": "medium",
+    "order": [
+      "Red",
+      "Green",
+      "Violet"
+    ],
+    "answer": "Red (longest) → Green (middle) → Violet (shortest)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Visible_spectrum"
+  },
+  {
+    "id": "order-solar-size",
+    "theme": "science",
+    "prompt": "Put these objects in order by diameter, smallest first.",
+    "difficulty": "medium",
+    "order": [
+      "Moon",
+      "Earth",
+      "Jupiter"
+    ],
+    "answer": "Moon (3,475 km) → Earth (12,742 km) → Jupiter (about 140,000 km)",
+    "sourceUrl": "https://science.nasa.gov/solar-system/facts/"
+  },
+  {
+    "id": "order-north-south-eu",
+    "theme": "geography",
+    "prompt": "Put these European capitals in order from north to south.",
+    "difficulty": "medium",
+    "order": [
+      "Oslo",
+      "Paris",
+      "Rome"
+    ],
+    "answer": "Oslo (60° N) → Paris (49° N) → Rome (42° N)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_national_capitals_in_latitude_order"
+  },
+  {
+    "id": "order-north-south-us",
+    "theme": "geography",
+    "prompt": "Put these US cities in order from north to south.",
+    "difficulty": "medium",
+    "order": [
+      "Seattle",
+      "San Francisco",
+      "San Diego"
+    ],
+    "answer": "Seattle (48° N) → San Francisco (38° N) → San Diego (33° N)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_cities_by_latitude"
+  },
+  {
+    "id": "order-peaks",
+    "theme": "geography",
+    "prompt": "Put these mountains in order by summit height, lowest first.",
+    "difficulty": "medium",
+    "order": [
+      "Ben Nevis",
+      "Mont Blanc",
+      "Mount Everest"
+    ],
+    "answer": "Ben Nevis (1,345 m) → Mont Blanc (about 4,806 m) → Mount Everest (8,849 m)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth"
+  },
+  {
+    "id": "order-brewing",
+    "theme": "general",
+    "prompt": "Put these loose-leaf tea steps in the usual order, first step first.",
+    "difficulty": "medium",
+    "order": [
+      "Add hot water",
+      "Let the leaves steep",
+      "Strain out the leaves"
+    ],
+    "answer": "Add hot water → Let the leaves steep → Strain out the leaves",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tea"
+  },
+  {
+    "id": "order-cycling",
+    "theme": "general",
+    "prompt": "In a standard triathlon, put the three disciplines in race order.",
+    "difficulty": "medium",
+    "order": [
+      "Swimming",
+      "Cycling",
+      "Running"
+    ],
+    "answer": "Swimming → Cycling → Running",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Triathlon"
+  },
+  {
+    "id": "order-score",
+    "theme": "general",
+    "prompt": "Put these tennis scores in order from lowest to highest.",
+    "difficulty": "medium",
+    "order": [
+      "Love",
+      "15",
+      "30"
+    ],
+    "answer": "Love → 15 → 30",
+    "sourceUrl": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html"
+  },
+  {
+    "id": "order-cooking",
+    "theme": "general",
+    "prompt": "Put these preparation steps in their usual order when making mashed potatoes.",
+    "difficulty": "medium",
+    "order": [
+      "Cut the potatoes",
+      "Boil until tender",
+      "Mash the potatoes"
+    ],
+    "answer": "Cut the potatoes → Boil until tender → Mash the potatoes",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mashed_potato"
+  },
+  {
+    "id": "order-town-bread",
+    "theme": "general",
+    "prompt": "Put these steps for a standard yeast loaf in order.",
+    "difficulty": "easy",
+    "order": [
+      "Knead the dough",
+      "Let the dough rise",
+      "Bake the loaf"
+    ],
+    "answer": "Knead the dough → Let the dough rise → Bake the loaf",
+    "sourceUrl": "https://www.kingarthurbaking.com/learn/bread"
+  },
+  {
+    "id": "order-town-lemonade",
+    "theme": "general",
+    "prompt": "Put these steps for making lemonade from fresh lemons in order.",
+    "difficulty": "easy",
+    "order": [
+      "Cut the lemons",
+      "Squeeze out the juice",
+      "Mix the juice with water and sugar"
+    ],
+    "answer": "Cut the lemons → Squeeze out the juice → Mix the juice with water and sugar",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lemonade"
+  },
+  {
+    "id": "order-town-french-toast",
+    "theme": "general",
+    "prompt": "Put these steps for making French toast in order.",
+    "difficulty": "easy",
+    "order": [
+      "Beat eggs and milk together",
+      "Dip the bread in the mixture",
+      "Fry the soaked bread"
+    ],
+    "answer": "Beat eggs and milk together → Dip the bread in the mixture → Fry the soaked bread",
+    "sourceUrl": "https://en.wikipedia.org/wiki/French_toast"
+  },
+  {
+    "id": "order-town-sushi",
+    "theme": "general",
+    "prompt": "Put these maki sushi steps in order.",
+    "difficulty": "easy",
+    "order": [
+      "Spread rice over the seaweed",
+      "Roll it around the fillings",
+      "Slice the roll into pieces"
+    ],
+    "answer": "Spread rice over the seaweed → Roll it around the fillings → Slice the roll into pieces",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sushi"
+  },
+  {
+    "id": "order-town-grilled-cheese",
+    "theme": "general",
+    "prompt": "Put the steps for making a grilled cheese sandwich in order.",
+    "difficulty": "easy",
+    "order": [
+      "Put cheese between the bread slices",
+      "Toast the sandwich in a pan",
+      "Cut the toasted sandwich"
+    ],
+    "answer": "Put cheese between the bread slices → Toast the sandwich in a pan → Cut the toasted sandwich",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grilled_cheese"
+  },
+  {
+    "id": "order-town-pancake",
+    "theme": "general",
+    "prompt": "Put these steps for making a pancake in order.",
+    "difficulty": "easy",
+    "order": [
+      "Mix the batter",
+      "Pour batter into the pan",
+      "Flip the pancake"
+    ],
+    "answer": "Mix the batter → Pour batter into the pan → Flip the pancake",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pancake"
+  },
+  {
+    "id": "order-town-guacamole",
+    "theme": "general",
+    "prompt": "Put these basic guacamole steps in order.",
+    "difficulty": "easy",
+    "order": [
+      "Cut open the avocado",
+      "Scoop out the flesh",
+      "Mash the flesh"
+    ],
+    "answer": "Cut open the avocado → Scoop out the flesh → Mash the flesh",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guacamole"
+  },
+  {
+    "id": "order-town-peanut-butter",
+    "theme": "general",
+    "prompt": "Put these traditional peanut butter production steps in order.",
+    "difficulty": "easy",
+    "order": [
+      "Harvest the peanuts",
+      "Roast the peanuts",
+      "Grind them to a paste"
+    ],
+    "answer": "Harvest the peanuts → Roast the peanuts → Grind them to a paste",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peanut_butter"
+  },
+  {
+    "id": "order-town-post",
+    "theme": "general",
+    "prompt": "Put these stages of mailing an ordinary letter in order.",
+    "difficulty": "easy",
+    "order": [
+      "Put the letter in an addressed envelope",
+      "Post the envelope",
+      "The recipient receives the letter"
+    ],
+    "answer": "Put the letter in an addressed envelope → Post the envelope → The recipient receives the letter",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mail"
+  },
+  {
+    "id": "order-town-paperback",
+    "theme": "general",
+    "prompt": "Put these book production steps in order.",
+    "difficulty": "easy",
+    "order": [
+      "Write the manuscript",
+      "Print the pages",
+      "Bind the printed pages"
+    ],
+    "answer": "Write the manuscript → Print the pages → Bind the printed pages",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bookbinding"
+  },
+  {
+    "id": "order-town-soccer",
+    "theme": "general",
+    "prompt": "Put these milestones in an ordinary football match in order.",
+    "difficulty": "easy",
+    "order": [
+      "Opening kickoff",
+      "Half-time interval",
+      "Final whistle"
+    ],
+    "answer": "Opening kickoff → Half-time interval → Final whistle",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+  },
+  {
+    "id": "order-town-olympics",
+    "theme": "general",
+    "prompt": "Put these Summer Olympics host cities in order, earliest Games first.",
+    "difficulty": "easy",
+    "order": [
+      "Barcelona",
+      "Sydney",
+      "London (2012)"
+    ],
+    "answer": "Barcelona (1992) → Sydney (2000) → London (2012) (2012)",
+    "sourceUrl": "https://www.olympics.com/en/olympic-games"
+  },
+  {
+    "id": "order-town-transport",
+    "theme": "history",
+    "prompt": "Put these flight milestones in order, earliest first.",
+    "difficulty": "easy",
+    "order": [
+      "Wright brothers make their first powered flight",
+      "Apollo 11 lands on the Moon",
+      "Space Shuttle Columbia makes its first flight"
+    ],
+    "answer": "Wright brothers make their first powered flight (1903) → Apollo 11 lands on the Moon (1969) → Space Shuttle Columbia makes its first flight (1981)",
+    "sourceUrl": "https://www.loc.gov/classroom-materials/transportation/"
+  },
+  {
+    "id": "order-town-old-egypt",
+    "theme": "history",
+    "prompt": "Put these events in order, earliest first.",
+    "difficulty": "easy",
+    "order": [
+      "Great Pyramid of Giza is built",
+      "Tutankhamun reigns",
+      "Cleopatra VII reigns"
+    ],
+    "answer": "Great Pyramid of Giza is built (26th century BCE) → Tutankhamun reigns (14th century BCE) → Cleopatra VII reigns (1st century BCE)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chronology_of_ancient_Egypt"
+  },
+  {
+    "id": "order-town-printing",
+    "theme": "history",
+    "prompt": "Put these printing and publishing milestones in order, earliest first.",
+    "difficulty": "easy",
+    "order": [
+      "Gutenberg Bible appears",
+      "Don Quixote, Part One, is published",
+      "First edition of Encyclopædia Britannica begins"
+    ],
+    "answer": "Gutenberg Bible appears (1450s) → Don Quixote, Part One, is published (1605) → First edition of Encyclopædia Britannica begins (1768)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_printing"
+  },
+  {
+    "id": "order-town-france-20",
+    "theme": "history",
+    "prompt": "Put these French landmarks and events in order, earliest first.",
+    "difficulty": "easy",
+    "order": [
+      "Paris presents the Eiffel Tower",
+      "Paris hosts the 1924 Summer Olympics",
+      "The Louvre Pyramid opens"
+    ],
+    "answer": "Paris presents the Eiffel Tower (1889) → Paris hosts the 1924 Summer Olympics (1924) → The Louvre Pyramid opens (1989)",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Timeline_of_Paris"
+  }
+]

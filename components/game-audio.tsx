@@ -58,18 +58,19 @@ function play(context: AudioContext | null, notes: Tone[], volumeMultiplier = so
   }
 }
 
-export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }: {
+export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue, receiver }: {
   room: RoomView;
   secondsLeft: number | null;
   hasAudioClue: boolean;
   playing: boolean;
   spikeCue: number;
+  receiver?: boolean;
 }) {
   const [musicOn, setMusicOn] = useState(true);
   const context = useRef<AudioContext | null>(null);
   const track = useRef<HTMLAudioElement>(null);
   const stage = room.turn?.stage;
-  const auctionId = room.turn?.stage === "auction" || room.turn?.stage === "auction-intro" ? room.turn.id : undefined;
+  const auctionId = room.turn?.stage === "auction" ? room.turn.id : undefined;
   const nextBid = room.turn?.stage === "auction" ? room.turn.nextPrice : undefined;
   const auctionSoldNow = room.turn?.stage === "auction-result" && room.turn.sold;
   const previousAuction = useRef<{ id?: number; price?: number }>({});
@@ -79,6 +80,7 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
   const winners = room.turn?.stage === "reveal" ? room.turn.awards.length + Number(!!room.duel?.winnerId) : 0;
   const coinsEarned = room.turn?.stage === "reveal"
     ? Math.max(0, ...room.turn.coinChanges.map(({ before, after }) => after - before)) : 0;
+  const resumedResult = room.turn?.stage === "reveal" && room.turn.resumed;
   const trophies = room.players.reduce((total, player) => total + player.trophies, 0);
   const lastTrophies = useRef(trophies);
   const lastRoll = useRef(rollSequence);
@@ -90,7 +92,7 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
   const boardCueKey = room.boardEvents.map(({ kind, playerId }) => `${kind}:${playerId}`).join(",");
   const lastBoardCueKey = useRef("");
   const lastSpike = useRef(spikeCue);
-  const thinking = stage === "picks" || stage === "estimate" || stage === "fill-blank";
+  const thinking = stage === "picks" || stage === "estimate" || stage === "fill-blank" || stage === "map-pin" || stage === "put-in-order";
   const shouldPlayMusic = playing && musicOn && !hasAudioClue && !thinking;
 
   useEffect(() => {
@@ -109,14 +111,14 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
     }
     if (shouldPlayMusic) startMusic();
     else audio?.pause();
-    if (navigator.userActivation?.hasBeenActive) unlock();
+    if (receiver || navigator.userActivation?.hasBeenActive) unlock();
     window.addEventListener("click", unlock, true);
     window.addEventListener("keydown", unlock, true);
     return () => {
       window.removeEventListener("click", unlock, true);
       window.removeEventListener("keydown", unlock, true);
     };
-  }, [shouldPlayMusic]);
+  }, [receiver, shouldPlayMusic]);
 
   useEffect(() => {
     if (rollSequence !== null && rollSequence !== lastRoll.current) play(context.current, dice);
@@ -185,12 +187,12 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
 
   useEffect(() => {
     if (stage === "award") { play(context.current, reveal); return; }
-    if (stage !== "reveal") return;
+    if (stage !== "reveal" || resumedResult) return;
     play(context.current, winners ? victory : reveal);
     if (coinsEarned) {
       play(context.current, Array.from({ length: coinsEarned }, (_, index) => [1070 + index * 105, .56 + index * .122, .11, .07]));
     }
-  }, [stage, winners, coinsEarned]);
+  }, [stage, winners, coinsEarned, resumedResult]);
 
   useEffect(() => {
     if (trophies > lastTrophies.current) play(context.current, trophy);

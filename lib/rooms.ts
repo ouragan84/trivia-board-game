@@ -1,18 +1,19 @@
 import { randomBytes, randomInt } from "node:crypto";
-import { boardCoinPiles, boardExits, boardPath, chestReward, chestTiles, duelTiles, isShopTile, shopTiles, swapTiles, trapCost, trapTiles } from "./board";
+import { boardCoinPiles, boardExits, boardPath, chestReward, chestTiles, duelTiles, isShopTile, shopTiles, stealTiles, swapTiles, trapCost, trapTiles } from "./board";
 import {
-  dieFlightMs, maxCoins, nextPlayerColor, rollDuration, roundCountdownMs, themes, trophyGoal,
+  dieFlightMs, luckyBootsDecisionMs, nextPlayerColor, rollDuration, roundCountdownMs, themes, trophyGoal,
   type PlayerColor, type RoomSettings,
 } from "./game-options";
 import {
   answerPartHeading, getAnswer, getClue, markQuestionUsed, pictureCollection, questionPool, questionThemes, type Question,
 } from "./question-bank";
-import { canSkipTurn, type GuessResult, type PlayerStat, type PlayerView, type RoomView, type Seat, type TriviaTurn } from "./room-view";
+import { canSkipTurn, isPhoneQuestion, type GuessResult, type PlayerStat, type PlayerView, type RoomView, type Seat, type TriviaTurn } from "./room-view";
 import { defaultPlayerPawn, type PlayerPawn } from "./player-pawns";
 import { isSpokenRound, pickCoins, roundRules, roundTypes, shoutCoins, splitCoins, type PartCredit } from "./round-rules";
-import { auctionItems, boardItems, duelPrizes, itemLimit, openingBid, priceForTrophy, shopItemKinds, type ItemKind, type ShopItemKind } from "./board-items";
-import { acceptBid, auctionBidMs, auctionIntroMs, closeBidding, dropAuctionItem, finishPurchase } from "./auction";
+import { addHeldItem, auctionItems, coinCapacity, duelPrizes, hasCatchUpDiscount, itemLimit, openingBid, priceForItem, priceForTrophy, shopItemKinds, type ItemKind, type ShopItemKind } from "./board-items";
+import { acceptBid, auctionOpeningMs, closeBidding, dropAuctionItem, finishPurchase } from "./auction";
 import { fetchDeezerPreview, isDeezerTune } from "./deezer-tunes";
+import { distanceKm, isCoordinate, type Coordinate } from "./coordinates";
 
 type Room = {
   view: RoomView;
@@ -23,8 +24,10 @@ type Room = {
   tunePreview?: Blob;
   choosingTune?: boolean;
   used: Set<string>;
-  guesses: Map<string, number | string>;
+  guesses: Map<string, number | string | number[] | Coordinate>;
   shopStock: Map<number, ShopItemKind[]>;
+  shopSales?: Map<number, ("trophy" | ShopItemKind)[]>;
+  afterSwapShop?: Extract<TriviaTurn, { stage: "reveal" }>;
   pendingAuction?: boolean;
   hadBoardAction?: boolean;
   auctionResume?: Extract<TriviaTurn, { stage: "theme" }>;
@@ -58,7 +61,7 @@ function spendItem(player: PlayerView, kind: ItemKind) {
 }
 
 function transferCoins(from: PlayerView, to: PlayerView, amount: number) {
-  const coins = Math.min(from.coins, maxCoins - to.coins, amount);
+  const coins = Math.min(from.coins, coinCapacity(to) - to.coins, amount);
   from.coins -= coins;
   to.coins += coins;
   if (coins > 0) recordStat(to, "coinsCollected", coins);
@@ -93,23 +96,20 @@ export function getRoom(code: string, tokens: string[] = []) {
   if (room.landing && now >= room.landing.endsAt) {
     resolveLanding(room);
   }
+  if (room.view.turn?.stage === "lucky-boots" && now >= room.view.turn.endsAt) {
+    const player = room.view.players.find(({ id }) => id === room.view.activePlayerId);
+    if (player) finishMovement(room, player, 0, true);
+    room.view.revision++;
+  }
   updateAuction(room, now);
   const turn = room.view.turn;
   if (turn?.stage === "countdown" && now >= turn.endsAt) {
     showQuestion(room);
     room.view.revision++;
   }
-  if ((turn?.stage === "picks" || turn?.stage === "estimate") &&
-      (now >= turn.endsAt || allGuessesLocked(room))) {
-    scorePhoneRound(room);
-    room.view.revision++;
-  }
+  if (isPhoneQuestion(turn) && (now >= turn.endsAt || allGuessesLocked(room, turn.skipped))) finishPhoneQuestion(room);
   if (turn?.stage === "shout" && now >= turn.endsAt) {
     showAward(room);
-    room.view.revision++;
-  }
-  if (turn?.stage === "fill-blank" && now >= turn.endsAt) {
-    showAward(room, [...room.guesses].map(([playerId, answer]) => ({ playerId, answer: String(answer) })));
     room.view.revision++;
   }
   return room;
@@ -123,11 +123,10 @@ function updateAuction(room: Room, now: number) {
     if (view.boardPickup || view.boardEvents.length) return;
     room.auctionResume = turn;
     const [item] = sample(auctionItems, 1);
-    view.turn = { stage: "auction-intro", id: view.revision, item, nextPrice: openingBid(item), leaderId: null,
-      bids: [], endsAt: now + auctionIntroMs };
-  } else if (turn?.stage === "auction-intro" && turn.endsAt <= now) {
-    view.turn = { ...turn, stage: "auction", skipped: [], endsAt: now + auctionBidMs };
-  } else if (turn?.stage === "auction" && turn.endsAt <= now) {
+    view.turn = { stage: "auction", id: view.revision, item, nextPrice: openingBid(item), leaderId: null,
+      bids: [], skipped: [], endsAt: now + auctionOpeningMs };
+  } else if (turn?.stage === "auction" && (turn.endsAt <= now || view.players.every((player) =>
+    !player.connected || player.id === turn.leaderId || turn.skipped.includes(player.id)))) {
     view.turn = closeBidding(turn, view.players, now);
     const winner = view.players.find(({ id }) => id === turn.leaderId);
     if (winner) recordStat(winner, "auctionsWon");
@@ -144,7 +143,10 @@ function updateAuction(room: Room, now: number) {
 
 export function bidAtAuction(room: Room, player: PlayerView, lotId: number, price: number) {
   const { turn } = room.view;
-  return turn?.stage === "auction" && turn.id === lotId && acceptBid(turn, player, price, Date.now());
+  const now = Date.now();
+  if (turn?.stage !== "auction" || turn.id !== lotId || !acceptBid(turn, player, price, now)) return false;
+  updateAuction(room, now);
+  return true;
 }
 
 export function skipAuctionPrice(room: Room, player: PlayerView, lotId: number, price: number) {
@@ -152,6 +154,7 @@ export function skipAuctionPrice(room: Room, player: PlayerView, lotId: number, 
   if (turn?.stage !== "auction" || turn.id !== lotId || turn.nextPrice !== price || Date.now() >= turn.endsAt ||
       turn.leaderId === player.id || turn.skipped.includes(player.id)) return false;
   turn.skipped.push(player.id);
+  updateAuction(room, Date.now());
   return true;
 }
 
@@ -171,14 +174,14 @@ function resolveLanding(room: Room) {
   const { tile, player } = landing;
   const pile = view.tileCoins.find((item) => item.tile === tile);
   if (pile) {
-    const coins = Math.min(maxCoins - player.coins, pile.coins);
+    const coins = Math.min(coinCapacity(player) - player.coins, pile.coins);
     player.coins += coins;
     if (coins > 0) recordStat(player, "coinsCollected", coins);
     view.tileCoins = view.tileCoins.filter((item) => item.tile !== tile);
     view.boardPickup = { playerId: player.id, tile, coins };
   }
   if (view.unopenedChests.includes(tile)) {
-    const coins = Math.min(maxCoins - player.coins, chestReward);
+    const coins = Math.min(coinCapacity(player) - player.coins, chestReward);
     player.coins += coins;
     if (coins > 0) recordStat(player, "coinsCollected", coins);
     view.unopenedChests = view.unopenedChests.filter((item) => item !== tile);
@@ -190,7 +193,7 @@ function resolveLanding(room: Room) {
   if (trapTiles.includes(tile)) resolveTrap(room, player);
   if (snareOwner) resolveTrap(room, player, snareOwner);
   const occupants = view.players.filter((other) => other.id !== player.id && other.position === tile);
-  const spiked = player.coins ? occupants.find((other) => other.coins < maxCoins &&
+  const spiked = player.coins ? occupants.find((other) => other.coins < coinCapacity(other) &&
     other.items.some(({ kind }) => kind === "porcupocket")) : undefined;
   if (spiked && spendItem(spiked, "porcupocket")) {
     if (spendItem(player, "mirror-shield")) {
@@ -217,7 +220,7 @@ function resolveLanding(room: Room) {
 }
 
 function resolveTrap(room: Room, player: PlayerView, owner?: PlayerView) {
-  const coins = Math.min(player.coins, owner ? maxCoins - owner.coins : trapCost, trapCost);
+  const coins = Math.min(player.coins, owner ? coinCapacity(owner) - owner.coins : trapCost, trapCost);
   if (coins && spendItem(player, "coin-shield")) {
     room.view.boardEvents.push({ kind: "shield", playerId: player.id, coins });
   } else if (coins && spendItem(player, "mirror-shield")) {
@@ -331,6 +334,8 @@ function passDie(room: Room) {
   view.duel = undefined;
   room.pendingAuction = false;
   room.hadBoardAction = false;
+  room.shopSales = undefined;
+  room.afterSwapShop = undefined;
   view.selectedTheme = null;
   view.boardPickup = null;
   view.boardEvents = [];
@@ -371,22 +376,50 @@ function move(room: Room, player: PlayerView, faces: [number, number], steps: nu
   }
   player.position = segment.tile;
   if (preview) return;
-  if (segment.steps === 0 && segment.path.length > 1 && room.view.roll) {
-    room.landing = { player, tile: segment.tile, endsAt: room.view.roll.endsAt };
+  const previousTile = segment.path.at(-2);
+  if (segment.steps === 0 && previousTile !== undefined && room.view.roll &&
+      player.items.some(({ kind }) => kind === "lucky-boots")) {
+    room.view.turn = { stage: "lucky-boots", previousTile, endsAt: room.view.roll.endsAt + luckyBootsDecisionMs };
+    return;
   }
-  if (segment.path.length > 1 && isShopTile(segment.tile)) {
-    openShop(room, segment.tile, segment.steps);
-  } else if (segment.steps > 0) {
-    room.view.turn = { stage: "fork", exits: boardExits(segment.tile), steps: segment.steps };
-  } else if (segment.path.length > 1 && swapTiles.includes(segment.tile) && room.view.players.length > 1) {
+  finishMovement(room, player, segment.steps, previousTile !== undefined);
+}
+
+function finishMovement(room: Room, player: PlayerView, steps: number, moved: boolean) {
+  const tile = player.position;
+  if (steps === 0 && moved && room.view.roll) {
+    room.landing = { player, tile, endsAt: room.view.roll.endsAt };
+    if (room.landing.endsAt <= Date.now()) resolveLanding(room);
+  }
+  if (moved && isShopTile(tile)) {
+    openShop(room, tile, steps);
+  } else if (steps > 0) {
+    room.view.turn = { stage: "fork", exits: boardExits(tile), steps };
+  } else if (moved && swapTiles.includes(tile) && room.view.players.length > 1) {
     room.view.turn = { stage: "swap" };
+  } else if (moved && stealTiles.includes(tile) && room.view.players.length > 1) {
+    room.view.turn = { stage: "steal" };
   } else {
-    const duelTile = duelTiles.includes(segment.tile);
-    const normalLanding = segment.path.length > 1 && !duelTile && !trapTiles.includes(segment.tile) &&
-      !chestTiles.includes(segment.tile) && !swapTiles.includes(segment.tile) && boardExits(segment.tile).length === 1 &&
-      segment.tile !== 0;
-    prepareTrivia(room, segment.path.length > 1 && duelTile, normalLanding);
+    const duelTile = duelTiles.includes(tile);
+    const normalLanding = moved && !duelTile && !trapTiles.includes(tile) &&
+      !chestTiles.includes(tile) && !swapTiles.includes(tile) && !stealTiles.includes(tile) && boardExits(tile).length === 1 && tile !== 0;
+    prepareTrivia(room, moved && duelTile, normalLanding);
   }
+}
+
+export function decideLuckyBoots(room: Room, player: PlayerView, useBoots: boolean) {
+  const { turn, roll } = room.view;
+  if (turn?.stage !== "lucky-boots" || !roll || !canActOnBoard(room, player) || Date.now() >= turn.endsAt) return false;
+  if (useBoots) {
+    if (!spendItem(player, "lucky-boots")) return false;
+    room.hadBoardAction = true;
+    const from = player.position;
+    player.position = turn.previousTile;
+    room.view.roll = { ...roll, from, path: [from, player.position], showDice: false,
+      sequence: roll.sequence + 1, endsAt: Date.now() + rollDuration(1, 0) };
+  }
+  finishMovement(room, player, 0, true);
+  return true;
 }
 
 export function rollBoardPreview(room: Room, player: PlayerView) {
@@ -404,7 +437,7 @@ export function startTrivia(room: Room) {
 export function rollForTrivia(room: Room, player: PlayerView) {
   if (room.view.turn?.stage !== "roll" || !canActOnBoard(room, player)) return false;
   const faces = rollFaces();
-  if (player.items.some(({ kind }) => kind === "spare-die" || kind === "lucky-boots")) {
+  if (player.items.some(({ kind }) => kind === "spare-die")) {
     showItemRoll(room, player, faces, false);
   } else {
     move(room, player, faces, faces[0] + faces[1], true, false);
@@ -420,7 +453,7 @@ function showItemRoll(room: Room, player: PlayerView, faces: [number, number], r
   room.view.turn = { stage: "adjust-roll", rerolled };
 }
 
-export function adjustRoll(room: Room, player: PlayerView, option: "move" | "boots" | "reroll-first" | "reroll-second") {
+export function adjustRoll(room: Room, player: PlayerView, option: "move" | "reroll-first" | "reroll-second") {
   const { turn, roll } = room.view;
   if (turn?.stage !== "adjust-roll" || !roll || !canActOnBoard(room, player)) return false;
   if (option === "reroll-first" || option === "reroll-second") {
@@ -431,10 +464,7 @@ export function adjustRoll(room: Room, player: PlayerView, option: "move" | "boo
     showItemRoll(room, player, faces, true);
     return true;
   }
-  if (option === "boots" && !spendItem(player, "lucky-boots")) return false;
-  if (option === "boots") room.hadBoardAction = true;
-  const steps = roll.value - (option === "boots" ? 1 : 0);
-  move(room, player, roll.faces, steps, false, false, undefined, steps);
+  move(room, player, roll.faces, roll.value, false, false);
   return true;
 }
 
@@ -447,12 +477,19 @@ export function chooseRoad(room: Room, player: PlayerView, exit: number) {
 
 function openShop(room: Room, tile: number, steps: number, beforeRoll?: true) {
   room.hadBoardAction = true;
-  room.view.turn = { stage: "shop", steps, offers: room.shopStock.get(tile) ?? [], beforeRoll };
+  const sales = room.shopSales ??= new Map();
+  const sold = sales.get(tile) ?? [];
+  sales.set(tile, sold);
+  room.view.turn = { stage: "shop", steps, offers: room.shopStock.get(tile) ?? [], sold, beforeRoll };
 }
 
-export function useBoardItem(room: Room, player: PlayerView, item: "snare-kit" | "switcheroo", targetId?: string) {
+export function useBoardItem(room: Room, player: PlayerView, item: "snare-kit" | "switcheroo" | "swap-ticket", targetId?: string) {
   const view = room.view;
-  if (view.turn?.stage !== "roll" || !canActOnBoard(room, player)) return false;
+  const turn = view.turn;
+  if (!turn || !canActOnBoard(room, player)) return false;
+  if (item === "swap-ticket" ? turn.stage !== "reveal" || view.duel?.claimEndsAt !== undefined : turn.stage !== "roll") {
+    return false;
+  }
   if (item === "snare-kit") {
     if (view.snares?.some(({ tile }) => tile === player.position) || !spendItem(player, item)) return false;
     room.hadBoardAction = true;
@@ -463,17 +500,18 @@ export function useBoardItem(room: Room, player: PlayerView, item: "snare-kit" |
   if (!target || !spendItem(player, item)) return false;
   room.hadBoardAction = true;
   [player.position, target.position] = [target.position, player.position];
-  view.boardEvents.push({ kind: "swap", playerId: target.id });
-  if (isShopTile(player.position)) openShop(room, player.position, 0, true);
+  view.boardEvents.push({ kind: "swap", playerId: target.id, ticket: item === "swap-ticket" ? true : undefined });
+  if (isShopTile(player.position)) {
+    if (turn.stage === "reveal") {
+      room.afterSwapShop = { ...turn, resumed: true };
+      openShop(room, player.position, 0);
+    } else openShop(room, player.position, 0, true);
+  }
   return true;
 }
 
-export function swapPlaces(room: Room, player: PlayerView, targetId: string | null) {
+export function swapPlaces(room: Room, player: PlayerView, targetId: string) {
   if (room.view.turn?.stage !== "swap" || !canActOnBoard(room, player)) return false;
-  if (targetId === null) {
-    prepareTrivia(room);
-    return true;
-  }
   const target = room.view.players.find(({ id }) => id === targetId && id !== player.id);
   if (!target) return false;
   [player.position, target.position] = [target.position, player.position];
@@ -483,11 +521,24 @@ export function swapPlaces(room: Room, player: PlayerView, targetId: string | nu
   return true;
 }
 
+export function stealFromPlayer(room: Room, player: PlayerView, targetId: string) {
+  if (room.view.turn?.stage !== "steal" || !canActOnBoard(room, player)) return false;
+  const target = room.view.players.find(({ id }) => id === targetId && id !== player.id);
+  if (!target) return false;
+  const coins = transferCoins(target, player, 3);
+  room.view.boardEvents.push({ kind: "steal", playerId: player.id, targetId, coins });
+  prepareTrivia(room);
+  return true;
+}
+
 export function visitShop(room: Room, player: PlayerView, selection: "trophy" | "skip" | ShopItemKind, discard?: number) {
   const { turn, roll } = room.view;
-  if (turn?.stage !== "shop" || (!roll && !turn.beforeRoll) || !canActOnBoard(room, player)) return false;
+  if (turn?.stage !== "shop" || (!roll && !turn.beforeRoll && !room.afterSwapShop) || !canActOnBoard(room, player)) return false;
+  if (selection !== "skip" && turn.sold.includes(selection)) return false;
+  const discounted = hasCatchUpDiscount(player.trophies, Math.max(...room.view.players.map(({ trophies }) => trophies)),
+    room.view.settings.trophyGoal ?? trophyGoal);
   if (selection === "trophy") {
-    const price = priceForTrophy(player, Math.max(...room.view.players.map(({ trophies }) => trophies)));
+    const price = priceForTrophy(player, discounted);
     if (player.coins < price) return false;
     player.coins -= price;
     spendItem(player, "trophy-voucher");
@@ -495,18 +546,21 @@ export function visitShop(room: Room, player: PlayerView, selection: "trophy" | 
     if (player.trophies >= (room.view.settings.trophyGoal ?? trophyGoal)) room.view.finalRotation = true;
   } else if (selection !== "skip") {
     if (!turn.offers.includes(selection)) return false;
-    const item = boardItems[selection];
-    if (player.coins < item.price) return false;
-    if (player.items.length >= itemLimit) {
-      if (discard === undefined || !Number.isInteger(discard) || discard < 0 || discard >= player.items.length) return false;
-      player.items.splice(discard, 1);
-    }
-    player.coins -= item.price;
-    player.items.push({ kind: selection, uses: item.uses });
+    const price = priceForItem(selection, discounted);
+    if (player.coins < price) return false;
+    const full = player.items.length >= itemLimit;
+    if (full && (discard === undefined || !Number.isInteger(discard) || discard < 0 || discard >= player.items.length)) return false;
+    player.coins -= price;
+    addHeldItem(player, selection, full ? discard : undefined);
     recordStat(player, "itemsPurchased");
     room.view.shopPurchases = (room.view.shopPurchases ?? 0) + 1;
   }
-  if (turn.beforeRoll) {
+  if (selection !== "skip") {
+    turn.sold.push(selection);
+  } else if (room.afterSwapShop) {
+    room.view.turn = room.afterSwapShop;
+    room.afterSwapShop = undefined;
+  } else if (turn.beforeRoll) {
     room.view.turn = { stage: "roll" };
   } else if (roll) {
     move(room, player, roll.faces, turn.steps, false, false, undefined, roll.value);
@@ -620,24 +674,26 @@ function showQuestion(room: Room) {
   if (isSpokenRound(roundType)) {
     room.view.turn = { stage: "shout", ...clue, endsAt };
   } else if (roundType === "closest-to") {
-    room.view.turn = { stage: "estimate", ...clue, unit: question.unit ?? "", submitted: [], endsAt };
+    room.view.turn = { stage: "estimate", ...clue, unit: question.unit ?? "", submitted: [], skipped: [], endsAt };
   } else if (roundType === "fill-blank") {
-    room.view.turn = { stage: "fill-blank", ...clue, submitted: [], endsAt };
+    room.view.turn = { stage: "fill-blank", ...clue, submitted: [], skipped: [], endsAt };
+  } else if (roundType === "map-pin") {
+    room.view.turn = { stage: "map-pin", ...clue, submitted: [], skipped: [], endsAt };
+  } else if (roundType === "put-in-order" && question.order) {
+    room.view.turn = { stage: "put-in-order", ...clue, options: sample(question.order, 3), submitted: [], skipped: [], endsAt };
   } else if (question.choices) {
     room.view.turn = {
       stage: "picks", ...clue, choices: sample(question.choices, question.choices.length),
-      submitted: [], endsAt,
+      submitted: [], skipped: [], endsAt,
     };
   }
 }
 
 export function revealShout(room: Room, player: PlayerView, skip = false) {
-  const { turn, roundType, moderatorId } = room.view;
+  const { turn, moderatorId } = room.view;
   if (moderatorId !== player.id || turn?.stage !== "shout" || !room.question || Date.now() >= turn.endsAt) return false;
-  if (skip) {
-    if (roundType !== "shout-out") return false;
-    settle(room, new Map());
-  } else showAward(room);
+  if (skip) settle(room, new Map());
+  else showAward(room);
   return true;
 }
 
@@ -668,11 +724,18 @@ export function awardParts(room: Room, player: PlayerView, credits: PartCredit[]
   return true;
 }
 
-export function submitGuess(room: Room, player: PlayerView, value: number | string) {
+export function submitGuess(room: Room, player: PlayerView, value: unknown) {
   const { turn } = room.view;
-  if ((turn?.stage !== "picks" && turn?.stage !== "estimate" && turn?.stage !== "fill-blank") ||
-      Date.now() >= turn.endsAt || room.guesses.has(player.id)) return false;
-  if (turn.stage === "fill-blank") {
+  if (!isPhoneQuestion(turn) || Date.now() >= turn.endsAt || room.guesses.has(player.id) ||
+      turn.skipped.includes(player.id)) return false;
+  if (turn.stage === "put-in-order") {
+    if (!Array.isArray(value) || value.length !== turn.options.length || new Set(value).size !== value.length ||
+      !value.every((index) => Number.isInteger(index) && index >= 0 && index < turn.options.length)) return false;
+    room.guesses.set(player.id, [...value]);
+  } else if (turn.stage === "map-pin") {
+    if (!isCoordinate(value)) return false;
+    room.guesses.set(player.id, { latitude: value.latitude, longitude: value.longitude });
+  } else if (turn.stage === "fill-blank") {
     if (typeof value !== "string" || value.length > 60 || !/[\p{L}\p{N}]/u.test(value)) return false;
     room.guesses.set(player.id, value.trim().replace(/\s+/g, " "));
   } else {
@@ -681,13 +744,31 @@ export function submitGuess(room: Room, player: PlayerView, value: number | stri
     room.guesses.set(player.id, value);
   }
   turn.submitted = [...room.guesses.keys()];
-  if (turn.stage !== "fill-blank" && allGuessesLocked(room)) scorePhoneRound(room);
+  if (allGuessesLocked(room, turn.skipped)) finishPhoneQuestion(room);
   return true;
 }
 
-function allGuessesLocked(room: Room) {
-  return !room.view.duel && room.guesses.size > 0 &&
-    room.view.players.every(({ id, connected }) => !connected || room.guesses.has(id));
+export function skipQuestion(room: Room, player: PlayerView) {
+  const { turn } = room.view;
+  if (!isPhoneQuestion(turn) || Date.now() >= turn.endsAt || room.guesses.has(player.id) ||
+      turn.skipped.includes(player.id)) return false;
+  turn.skipped.push(player.id);
+  if (allGuessesLocked(room, turn.skipped)) finishPhoneQuestion(room);
+  return true;
+}
+
+function allGuessesLocked(room: Room, skipped: string[]) {
+  return (room.guesses.size > 0 || skipped.length > 0) &&
+    room.view.players.every(({ id, connected }) => !connected || room.guesses.has(id) || skipped.includes(id));
+}
+
+function finishPhoneQuestion(room: Room) {
+  if (room.view.turn?.stage === "fill-blank") {
+    const guesses = [...room.guesses].map(([playerId, answer]) => ({ playerId, answer: String(answer) }));
+    if (guesses.length) showAward(room, guesses);
+    else settle(room, new Map(), guesses);
+  } else scorePhoneRound(room);
+  room.view.revision++;
 }
 
 function scorePhoneRound(room: Room) {
@@ -699,6 +780,31 @@ function scorePhoneRound(room: Room) {
     const correct = answers.filter(({ answer }) => answer === question.answer);
     const coins = pickCoins(correct.length);
     settle(room, new Map(correct.map(({ playerId }) => [playerId, coins])), answers);
+  } else if (turn?.stage === "put-in-order" && question.order) {
+    const answer = question.order;
+    const ordered = [...room.guesses].flatMap(([playerId, submission]) => {
+      if (!Array.isArray(submission)) return [];
+      const labels = submission.map((index) => turn.options[index]);
+      const ranks = labels.map((label) => answer.indexOf(label));
+      let distance = 0;
+      for (let i = 0; i < ranks.length; i++) {
+        for (let j = i + 1; j < ranks.length; j++) if (ranks[i] > ranks[j]) distance++;
+      }
+      return [{ playerId, distance, answer: labels.join(" → ") }];
+    }).sort((a, b) => a.distance - b.distance);
+    settleClosest(room, ordered, ordered.map(({ playerId, answer: order, distance }) => ({
+      playerId, answer: order, detail: distance === 0 ? "exact" : undefined,
+    })));
+  } else if (turn?.stage === "map-pin" && question.coordinate) {
+    const answer = question.coordinate;
+    const ordered = [...room.guesses].flatMap(([playerId, coordinate]) => isCoordinate(coordinate)
+      ? [{ playerId, coordinate, distance: Math.round(distanceKm(answer, coordinate) * 1000) }] : [])
+      .sort((a, b) => a.distance - b.distance);
+    const km = new Intl.NumberFormat("en", { maximumFractionDigits: 1 });
+    const guesses = ordered.map(({ playerId, coordinate, distance }) => ({
+      playerId, coordinate, answer: distance < 1000 ? `${distance} m` : `${km.format(distance / 1000)} km`,
+    }));
+    settleClosest(room, ordered, guesses);
   } else if (turn?.stage === "estimate" && question.target !== undefined) {
     const target = question.target;
     const ordered = [...room.guesses].map(([playerId, value]) => ({
@@ -717,7 +823,7 @@ function scorePhoneRound(room: Room) {
       const winner = room.view.players.find(({ id }) => id === winnerId);
       if (winner) recordStat(winner, "duelsWon");
       if (winner && winner.items.length < itemLimit) {
-        grantDuelPrize(winner, room.view.duel.prize);
+        addHeldItem(winner, room.view.duel.prize);
       } else if (winner?.connected) {
         room.view.duel.claimEndsAt = Date.now() + 20_000;
       } else if (winner) {
@@ -728,23 +834,24 @@ function scorePhoneRound(room: Room) {
       settle(room, new Map(), guesses, undefined, credited);
       return;
     }
-    const awards = new Map(first.map(({ playerId }) => [playerId, shoutCoins(first.length)]));
-    const second = new Set<string>();
-    if (first.length === 1 && ordered.length > 1) {
-      const secondDistance = ordered[1].distance;
-      for (const { playerId, distance } of ordered) {
-        if (distance === secondDistance) {
-          awards.set(playerId, 1);
-          second.add(playerId);
-        }
-      }
-    }
-    settle(room, awards, guesses, second);
+    settleClosest(room, ordered, guesses);
   }
 }
 
-function grantDuelPrize(player: PlayerView, prize: ItemKind) {
-  player.items.push({ kind: prize, uses: boardItems[prize].uses });
+function settleClosest(room: Room, ordered: { playerId: string; distance: number }[], guesses: GuessResult[]) {
+  const first = ordered.filter(({ distance }) => distance === ordered[0]?.distance);
+  const awards = new Map(first.map(({ playerId }) => [playerId, shoutCoins(first.length)]));
+  const second = new Set<string>();
+  if (first.length === 1 && ordered.length > 1) {
+    const distanceToBeat = ordered[1].distance;
+    for (const { playerId, distance } of ordered) {
+      if (distance === distanceToBeat) {
+        awards.set(playerId, 1);
+        second.add(playerId);
+      }
+    }
+  }
+  settle(room, awards, guesses, second);
 }
 
 export function claimDuelPrize(room: Room, player: PlayerView, discard: number | null) {
@@ -755,8 +862,7 @@ export function claimDuelPrize(room: Room, player: PlayerView, discard: number |
     duel.declined = true;
   } else {
     if (!Number.isInteger(discard) || discard < 0 || discard >= player.items.length) return false;
-    player.items.splice(discard, 1);
-    grantDuelPrize(player, duel.prize);
+    addHeldItem(player, duel.prize, discard);
   }
   duel.claimEndsAt = undefined;
   return true;
@@ -767,7 +873,7 @@ function settle(room: Room, awards: ReadonlyMap<string, number>, guesses?: Guess
   if (!room.question) return;
   const coinChanges = room.view.players.map((player) => {
     const before = player.coins;
-    const after = Math.max(0, Math.min(maxCoins, before + (awards.get(player.id) ?? 0)));
+    const after = Math.max(0, Math.min(coinCapacity(player), before + (awards.get(player.id) ?? 0)));
     player.coins = after;
     if (credited.has(player.id)) recordStat(player, "questionsRight");
     if (after > before) recordStat(player, "coinsCollected", after - before);

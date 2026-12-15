@@ -5,6 +5,8 @@ export const roundRules = {
   "quick-picks": { name: "Quick Picks", instruction: "Pick one answer on your phone.", durationMs: 20_000 },
   "closest-to": { name: "Closest To", instruction: "Enter your best guess on your phone.", durationMs: 20_000 },
   "fill-blank": { name: "Fill in the Blank", instruction: "Type the missing word or phrase on your phone.", durationMs: 30_000 },
+  "map-pin": { name: "Map Pin", instruction: "Look at the photo, then drop a pin on your phone.", durationMs: 30_000 },
+  "put-in-order": { name: "Put Three in Order", instruction: "Tap all three in the requested order on your phone.", durationMs: 20_000 },
 } as const;
 
 export type RoundType = keyof typeof roundRules;

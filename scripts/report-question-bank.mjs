@@ -41,6 +41,8 @@ try {
     { name: roundRules["name-that-tune"].name, type: "name-that-tune" },
     { name: roundRules["closest-to"].name, type: "closest-to" },
     { name: roundRules["fill-blank"].name, type: "fill-blank" },
+    { name: roundRules["map-pin"].name, type: "map-pin" },
+    { name: roundRules["put-in-order"].name, type: "put-in-order" },
   ].map(({ name, type, includes = () => true }) => ({
     name, type, cards: questionPool(type, defaultSettings, new Set()).filter(includes),
   }));
@@ -73,6 +75,7 @@ try {
   const tuneCards = formats.find(({ type }) => type === "name-that-tune").cards;
   const estimateCards = formats.find(({ type }) => type === "closest-to").cards;
   const fillCards = formats.find(({ type }) => type === "fill-blank").cards;
+  const pinCards = formats.find(({ type }) => type === "map-pin").cards;
   const releaseYearCards = estimateCards.filter(({ id }) => id.startsWith("estimate-song-year-"));
   const withClueAudio = (cards) => idsOf(cards.filter(({ clueAudio }) => !!clueAudio?.url)).size;
   const withRevealArt = (cards) => idsOf(cards.filter(({ image }) => !!image?.url)).size;
@@ -105,6 +108,7 @@ try {
       "Museum and Wikimedia Commons images paired with titles and artists."],
     ["Guess the place", countPrefix(pictureCards, "visual-place-"),
       "Landmark, city, and landscape photos licensed through Wikimedia Commons. Players guess the country or territory with a region hint."],
+    ["Map Pin", idsOf(pinCards).size, "Street photographs linked to exact Panoramax camera coordinates. Players place pins on a map."],
     ["Identify the object", countPrefix(pictureCards, "family-object-"), "Museum exports and open image datasets joined to a curated object list, then reviewed visually."],
     ["New science pictures", countPrefix(pictureCards, "curated-picture-science-"), "NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts."],
     ["New history pictures", countPrefix(pictureCards, "curated-picture-history-"), "NASA and Wikimedia Commons archive photos, portraits, and artifacts."],

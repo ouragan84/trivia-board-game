@@ -2,9 +2,9 @@
 
 import { useEffect, useState } from "react";
 import type { RoomView, Seat } from "./room-view";
-import { roundCountdownMs } from "./game-options";
+import { luckyBootsDecisionMs, roundCountdownMs } from "./game-options";
 import { roundRules } from "./round-rules";
-import { auctionBidMs, auctionClaimMs, auctionIntroMs, auctionResultMs } from "./auction";
+import { auctionBidMs, auctionClaimMs, auctionOpeningMs, auctionResultMs } from "./auction";
 
 export async function roomAction(payload: Record<string, unknown>) {
   const response = await fetch("/api/rooms", {
@@ -95,9 +95,10 @@ export function useRoom(code: string, seatTokens = "") {
   }, [code, seatTokens]);
 
   const turn = room?.turn;
-  const duration = turn?.stage === "auction-intro" ? auctionIntroMs :
-    turn?.stage === "auction" ? auctionBidMs : turn?.stage === "auction-claim" ? auctionClaimMs
+  const duration = turn?.stage === "auction" ? (turn.leaderId ? auctionBidMs : auctionOpeningMs)
+    : turn?.stage === "auction-claim" ? auctionClaimMs
     : turn?.stage === "auction-result" ? auctionResultMs : turn?.stage === "countdown" ? roundCountdownMs
+    : turn?.stage === "lucky-boots" ? luckyBootsDecisionMs
     : room?.roundType ? roundRules[room.roundType].durationMs : 0;
   const deadline = turn && "endsAt" in turn ? turn.endsAt : room?.duel?.claimEndsAt;
   const millisecondsLeft = deadline !== undefined && duration > 0

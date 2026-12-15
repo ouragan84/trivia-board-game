@@ -11,6 +11,10 @@ import places from "../data/place-photo-questions.json";
 import filmmakers from "../data/filmmaker-questions.json";
 import paintings from "../data/paintings-questions.json";
 import fillBlank from "../data/fill-blank-questions.json";
+import mapPin from "../data/map-pin-questions.json";
+import orderedCards from "../data/order-questions.json";
+import familyExpansion from "../data/family-expansion-questions.json";
+import type { Coordinate } from "./coordinates";
 import type { RoomSettings, Theme } from "./game-options";
 import type { RoundType } from "./round-rules";
 import { questionTitleCatalog, revealedQuestionTitles, visibleQuestionTitles } from "./question-titles";
@@ -38,6 +42,7 @@ export type AnswerKey = {
   image?: QuestionImage;
   audio?: QuestionAudio;
   video?: QuestionVideo;
+  coordinate?: Coordinate;
   sourceUrl?: string;
   protectedTitles?: string[];
 };
@@ -51,6 +56,7 @@ export type Question = AnswerKey & {
   clueAudio?: QuestionAudio;
   clueVideo?: QuestionVideo;
   choices?: string[];
+  order?: string[];
   target?: number;
   unit?: string;
 };
@@ -76,14 +82,17 @@ const tuneCards = [...localTunes, ...(media as Question[]).filter((card) =>
   }];
 });
 const decks: Record<RoundType, Question[]> = {
-  "shout-out": [...original, ...reviewed],
+  "shout-out": [...original, ...reviewed, ...familyExpansion.filter((card) => !card.choices)],
   "picture-this": [...(media as Question[]).filter((card) =>
-    card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects, ...(maps as Question[]),
+    card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects.map((card) =>
+      card.id.startsWith("family-object-food-") ? { ...card, theme: "general" } : card), ...(maps as Question[]),
     ...places, ...(filmmakers as Question[]), ...(paintings as Question[])],
   "name-that-tune": tuneCards,
-  "quick-picks": [...choices, ...importedChoices, ...popularMusic],
+  "quick-picks": [...choices, ...importedChoices, ...popularMusic, ...familyExpansion.filter((card) => card.choices)],
   "closest-to": estimates,
   "fill-blank": fillBlank,
+  "map-pin": mapPin,
+  "put-in-order": orderedCards,
 };
 const titles = questionTitleCatalog(Object.values(decks).flat());
 
@@ -111,7 +120,7 @@ export function markQuestionUsed(used: Set<string>, card: Question) {
 
 export function questionPool(type: RoundType, settings: RoomSettings, used: Set<string>) {
   const enabled = new Set<string>(settings.themes);
-  if (settings.questionSet === "media" && type !== "picture-this" && type !== "name-that-tune") return [];
+  if (settings.questionSet === "media" && type !== "picture-this" && type !== "name-that-tune" && type !== "map-pin") return [];
   return decks[type].filter((card) => enabled.has(card.theme) && !keys.get(card.id)?.some((key) => used.has(key)));
 }
 
@@ -129,9 +138,9 @@ export function pictureCollection(card: Question) {
 }
 
 export function getAnswer(question: Question, roomCode?: string): AnswerKey {
-  const { answer, answerParts, acceptedAnswers, explanation, image, clueImage, clueAudio, clueVideo, sourceUrl } = question;
+  const { answer, answerParts, acceptedAnswers, explanation, image, clueImage, clueAudio, clueVideo, coordinate, sourceUrl } = question;
   const audio = clueAudio && { ...clueAudio, url: tuneClipForRoom(clueAudio.url, roomCode) };
-  return { answer, answerParts, acceptedAnswers, explanation, image: image ?? clueImage, audio, video: clueVideo,
+  return { answer, answerParts, acceptedAnswers, explanation, image: image ?? clueImage, audio, video: clueVideo, coordinate,
     sourceUrl, protectedTitles: revealedQuestionTitles(question, titles) };
 }
 

@@ -31,10 +31,16 @@ npm start
 
 Run one Node.js process behind your website's reverse proxy. Rooms live in that process and disappear when it restarts. The bundled [question bank](data/README.md) stays on disk across deployments.
 
-The current playtest covers voiced answers, private self-checking, steals, and coin awards. The [game design](GAME_DESIGN.md) also tracks the shop, trophy finish, and board events.
+The playtest covers spoken moderator scoring, phone questions, and board events. The [game design](GAME_DESIGN.md) also tracks the shop, trophy finish, and board events.
 
 ## Production deployment
 
 The production site at https://quiz.edgarbaudry.dev runs one Next.js process behind Nginx on the IONOS VPS. A push to `main` starts the **Publish quiz build** workflow. GitHub Actions packages the tested Linux build as a release for that commit. The VPS checks `main` about once a minute, verifies the archive checksum, and restarts the app with the new build. If the health check fails, the previous release is restored.
 
 Deployments can end games in progress because rooms live in memory. On the VPS, use `systemctl status trivia-quiz.service trivia-quiz-pull.timer` and `journalctl -u trivia-quiz-pull.service -n 50` to check the running app and release pull. The installed release revision is in `/opt/trivia-quiz/current/REVISION`. The service, timer, release script, and Nginx configuration are kept in `deploy/`.
+
+## Casting the TV view
+
+Use **Cast → Smoother tab casting** on the TV host, then choose the TV from Chrome’s Cast menu. This limits the 3D board to 1600×900 and 30 FPS and holds ambient scenery still. The overlays and text stay at the display's native resolution.
+
+For a direct Cast button, register a Custom Web Receiver in the Google Cast SDK Developer Console with your site's public HTTPS `/cast` URL. Set its application ID as `NEXT_PUBLIC_CAST_APP_ID` when building the site. For the existing production workflow, set the GitHub Actions repository variable of the same name. The receiver loads the TV view from your website and receives the room code from the host. It never receives moderator controls or a player token.

@@ -24,14 +24,14 @@ Living design notes. Updated December 13, 2026.
 ## Current playtest
 
 1. The casting computer opens the room and shows the large join QR. The first phone to join becomes the moderator. The TV host can choose a different moderator, select themes, edit the trophy target, and start. The moderator plays in the same turn order. The active player rolls two dice, and the TV camera follows their token. At forks, the token pauses for a road choice and resumes with the remaining steps.
-2. The Orchard and Lakeside forks offer a short road with fewer coins or a longer scenic route with chest and trap tiles. Both the TV and phones show how many moves remain when a pawn reaches a fork. The forks are farther apart than a single roll. Orchard has a shop farther into the detour, and all roads pass the other shop immediately before Start. Passing or landing pauses movement for a purchase. Each shop carries a trophy and two items, refreshed each rotation. Buying one thing or skipping resumes movement and then trivia.
+2. The Town Gate loop runs east from Start. The lower-right fork offers Orchard or Town Gate. Thirteen spaces up Town Gate, the second fork offers Lakeside or the Shortcut. Orchard rejoins the upper road from the right. Lakeside crosses a river on a short bridge and rejoins farther west. The Shortcut lap takes 54 moves and each shop detour takes 60. The Orchard shop sits on the outer bend, the Lakeside shop sits on the west bank, and all routes pass the west-side shop five moves before Start. The TV and phones show remaining moves at each fork. Passing or landing pauses movement for purchases. Each shop carries a trophy and two items, refreshed each rotation. Buy one of each offer, including at most one trophy, and keep shopping until you choose to leave. Purchased offers show as sold out for that stop. Leaving resumes movement and then trivia.
 3. On landing, offer up to two random themes with fresh questions. The roller picks the theme, then the game draws an available format for it. Picture This can come up in Film & TV, Video games, Geography, History, Science & nature, or Arts & culture. Music mixes spoken questions, Quick Picks, and audio clues. The TV keeps the chosen theme and turn owner visible. The TV tells players when to use their phones, and phones direct the table to look up for shared clues. The format and instructions appear during a **3, 2, 1** countdown.
-4. The TV reveals the answer and identifies the winners in their token colors. Scores, coin piles, and trophies stay visible as coins fly into or out of the same piles. Balances stay between zero and 20. The roller passes the dice after the payoff.
+4. The TV reveals the answer and identifies the winners in their token colors. Scores, coin piles, and trophies stay visible as coins fly into or out of the same piles. The coin cap is 20, or 30 for players holding Big Purse. The roller passes the dice after the payoff.
 5. The first purchase that meets the room's trophy target triggers the end of the current rotation. Finish that rotation and rank everyone by trophies, then remaining coins. Equal scores share a place.
 
 Every podium place shows trophies and coins left. The table below lists every player in rank order. Questions right counts credited answers across all formats, including partial and shared credit. Coins collected counts the coins added to a player's balance during play, excluding refunds. Items purchased counts shop items. Duels and auctions count when a winner is decided, including when that player drops the prize. These stats describe the current game.
 
-Some tiles start with a visible pile of one or two coins. Both detours carry more coins in pickups than their shortcuts. Landing takes the pile off the board and adds the coins, up to the room's 20-coin limit. Passing over it leaves it for another player. The purple Swap tiles on Lakeside and the outer road let the roller exchange positions with any other player or stay put. A roller who swaps to a shop can shop. A swap activates only the destination's shop. Trivia follows on the same turn.
+Some tiles start with a visible pile of one or two coins. Both detours carry more coins in pickups than their shortcuts. Landing takes the pile off the board and adds the coins up to the player's cap. Passing over it leaves it for another player. The purple Swap tiles on Lakeside and the outer road require the roller to exchange positions with another player. A roller who swaps to a shop can shop. A swap activates only the destination's shop. Trivia follows on the same turn.
 
 | Round | Play | Coins |
 | --- | --- | --- |
@@ -41,8 +41,10 @@ Some tiles start with a visible pile of one or two coins. Both detours carry mor
 | **Movie & Director / Game & Studio** | Name either the work or the creator, or both. A short plot clue can stand in for a movie scene. Gameplay images keep names and logos off the clue. | Same as Painting & Artist. |
 | **State & Capital / Country & Capital** | A Picture This map highlights the state or country and marks the capital with an unlabeled dot. Players can name either or both. | Same as Painting & Artist. |
 | **Name That Tune** | Listen to an audio-only recording and name the song and credited artist. Guessing closes after 30 seconds. When an unused clip is available, it has twice the draw weight of each other available Music format. | Two-part scoring. |
-| **Quick Picks** | Select an answer on the phone and change it until you lock it in. Reveal when everyone locks in or after 20 seconds. | A sole correct player earns 3. Multiple correct players earn 2 each. Wrong or missing guesses earn zero. |
-| **Closest To** | Everyone locks in a whole number or year using the phone's number pad. Reveal when everyone locks in or after 20 seconds. | A sole closest player earns 3 and everyone tied for second earns 1 each. If first is tied, split first like Shout Out and skip second-place awards. |
+| **Quick Picks** | Select an answer on the phone and change it until you lock it in. Reveal when everyone locks in or skips, or after 20 seconds. | A sole correct player earns 3. Multiple correct players earn 2 each. Wrong or missing guesses earn zero. |
+| **Closest To** | Everyone locks in a whole number or year using the phone's number pad. Reveal when everyone locks in or skips, or after 20 seconds. | A sole closest player earns 3 and everyone tied for second earns 1 each. If first is tied, split first like Shout Out and skip second-place awards. |
+| **Map Pin** | See a street photo on TV and drop a pin on the phone map. Reveal once everyone locks in or skips, or after 30 seconds. Show the actual point, each pin, and distance on TV. | Same as Closest To, measured by distance to the camera. |
+| **Put Three in Order** | Tap three entries on the phone in the requested order. Change the order until you lock. Reveal once everyone locks or skips, or after 20 seconds. | Same as Closest To. The game measures how many of the three pairs are reversed. |
 
 The spoken timer opens the moderator’s award screen if the moderator has not revealed already. For a two-part clue, tap a player once for one part, twice for both, and a third time to clear. Up to two total credits pay 2 coins for one part or 3 for both. More than two credits pay 1 coin per part. The TV combines the pawn, submitted answer, and actual coin change in one results row. The final standings celebrate the top three finishers on a podium, with a short pawn dance, confetti, and a fanfare.
 
@@ -56,15 +58,16 @@ After a phone has been offline for 30 seconds, the moderator can skip its player
 
 ### Board events and shops
 
-Coin Traps cost up to two coins each time a player lands. Coin Chests start with three coins and stay open after their first pickup. Trophies usually cost 10 coins. Once someone reaches four trophies, every player with fewer than three can buy trophies for 8 coins each.
+Coin Traps cost up to two coins each time a player lands. Coin Chests start with three coins and stay open after their first pickup. Town Gate and the Shortcut offer extra one-time pickups early in the game. Orchard and Lakeside have two traps and three chests on each detour, plus an extra shop stop per lap. A Steal tile lets the roller take up to three coins from a player of their choice, limited by the target's balance and the roller's capacity. Trophies usually cost 10 coins. Once someone is one trophy from the goal, players who are at least three trophies short pay 8 coins for each regular trophy and one coin less per shop item. A half-price voucher still sets the next trophy price to 5 coins.
 
 A player who lands on an occupied space takes one coin from each occupant with a coin, up to the roller’s coin cap. **Porcupocket** costs 2 coins and breaks when it takes up to three coins from the player landing on its owner. When several occupants can use one, the first eligible owner in turn order uses theirs and is protected from the roller’s steal. Other occupants still pay one coin if they can. Players can carry three items and must choose one to discard before buying a fourth.
 
 | Item | Price | Uses | Effect |
 | --- | ---: | ---: | --- |
-| Lucky Boots | 3 | 3 | Stop one space early after seeing your dice. |
+| Lucky Boots | 3 | 3 | After movement, take up to five seconds to step back one space before the tile takes effect. |
 | Spare Die | 5 | 3 | Reroll one die before moving, once per turn. |
-| Coin Shield | 1 | 1 | Block a coin trap that would take your coins. |
+| Coin Shield | 2 | 3 | Block a coin trap that would take your coins. |
+| Swap Ticket | 3 | 1 | After trivia and before passing the dice, trade places with another player. If the roller arrives at a shop, open it and then return to the results. |
 | Porcupocket | 2 | 1 | Take up to three coins when someone lands on you. |
 | Snare Kit | 2 | 1 | Before rolling, leave a one-use trap on your tile. The next other player to land there can pay you up to two coins. |
 
@@ -72,15 +75,16 @@ The shop and inventory use miniature Three.js models for the pieces. The TV rota
 
 ### Duel and future tiles
 
-Each detour has a repeatable Closest To Duel tile, and the outer road has two. The roller picks from up to two random eligible themes. The TV announces the prize with spotlights and a short sound cue before the prompt. Everyone gets the full 20-second timer even when the whole room locks in early. The closest player wins the item or a voucher that prices a trophy at 5 coins. A tie for closest uses a random draw from the tied players. With zero guesses, the prize stays unclaimed. The Duel is the trivia for that turn.
+Each detour has a repeatable Closest To Duel tile, and the outer road has two. The roller picks from up to two random eligible themes. The TV announces the prize with spotlights and a short sound cue before the prompt. Players have up to 20 seconds, and the Duel closes when everyone locks in or skips. The closest player wins the item or a voucher that prices a trophy at 5 coins. A tie for closest uses a random draw from the tied players. With zero guesses, the prize stays unclaimed. The Duel is the trivia for that turn.
 
-The prize pool includes all five shop items and three Duel exclusives. The TV shows every player’s bag. A winner with a full bag has 20 seconds to choose an item to replace or drop the prize. On timeout or disconnect, the game drops the prize and the roller can pass the dice.
+The prize pool is Big Purse, the half-price trophy voucher, Mirror Shield, and Switcheroo. The TV shows every player’s bag. A winner with a full bag has 20 seconds to choose an item to replace or drop the prize. On timeout or disconnect, the game drops the prize and the roller can pass the dice.
 
 | Duel exclusive | Uses | Effect |
 | --- | ---: | --- |
 | Half-price Trophy Voucher | 1 | One trophy costs 5 coins. Each voucher occupies one bag slot, and players can hold multiple vouchers. |
 | Mirror Shield | 3 | Block traps or reflect a steal. A normal collision pays the shield owner one coin. Porcupocket can reverse for up to three coins. |
 | Switcheroo | 1 | Before rolling, trade places with another player. A swap into a shop offers a shop stop before the roll. |
+| Big Purse | Permanent while held | Uses one bag slot and raises the coin cap from 20 to 30. If the last Big Purse is discarded, any coins above 20 are lost. |
 
 The roughly 4:3 tabletop has 78 spaces, including 50 on the main lap. A grass border separates the road from the frame. The landscape has pine groves, fruit trees by the Orchard, a broader lake and stream, a lakeside dock and sailboat, and a stone lookout on the ridge. Spike traps have a 4 × 4 grid of metal cones that sink below the plate while a pawn is on it. The camera shows the full layout before the first roll and follows the active pawn afterward. The stars shift more slowly than the board during camera movement. Texture and model credits are in [the board asset attribution](public/board/ATTRIBUTION.md) and [the model inventory](public/board/models/README.md).
 
@@ -92,9 +96,9 @@ The roughly 4:3 tabletop has 78 spaces, including 50 on the main lap. A grass bo
 
 ### Auction event
 
-After an uneventful landing on a normal space, there is a 1-in-10 chance of a Quick Auction before trivia. Shop stops, Duels, traps, treasures, coin pickups, and other board actions keep their regular flow. The prize pool includes all five shop items plus Mirror Shield and Switcheroo. The opening bid is half the item's reference price, rounded up. Mirror Shield opens at 3 coins and Switcheroo at 2.
+After an uneventful landing on a normal space, there is a 1-in-10 chance of a Quick Auction before trivia. Shop stops, Duels, traps, treasures, coin pickups, and other board actions keep their regular flow. Auctions offer regular shop items. The opening bid is half the item's regular price, rounded up.
 
-The TV announces the surprise auction with a sound and gives everyone 20 seconds to read the item. Then a shared 10-second bid timer opens. The server accepts the first tap for the displayed price. The next bid rises by one coin and the clock resets to 10 seconds. Skip sits out the current price. Everyone can bid again after a raise. Each player's latest bid is held, and their coins fly to the center of the TV. Losing bids return when the auction closes. A winner with a full bag has 20 seconds to replace an item or drop the purchase. The winner pays even if they drop it or time runs out. Trivia resumes after the result.
+The auction opens immediately with a sound and a 20-second clock for its first bid. The server accepts the first tap for the displayed price. That bid immediately starts the next price, one coin higher, with a five-second clock. Skip sits out the current price. The auction closes early once all connected players other than the leader have skipped. Each player's latest bid is held, and their coins fly to the center of the TV. Losing bids return when the auction closes. A winner with a full bag has 20 seconds to replace an item or drop the purchase. The winner pays even if they drop it or time runs out. Trivia resumes after the result.
 - **Picture Duel.** Everyone locks in a choice. A sole correct guess wins. A second picture could break a tie among the correct players.
 - **Price Is Right Duel.** Closest without going over takes the prize. A room that all guesses high leaves the prize unclaimed.
 - **Coin Cache.** A trivia question awards a coin bonus. Put it on a longer route with a nearby shop so an accurate answer can improve the value of the detour.
@@ -217,7 +221,7 @@ The [question bank overview](data/QUESTION_BANK_OVERVIEW.md) shows current playa
 
 Name That Tune plays a blind audio excerpt and asks for the song and artist. The moderator uses the same tap-to-credit buttons as other two-part clues. Quick Picks and Closest To use an original countdown cue.
 
-Fill in the Blank gives everyone 30 seconds to type and lock a short answer. After time expires, the moderator sees the submissions and taps the ones to count. Likely matches ignore capitalization and spacing and highlight card-specific keywords and variants. Use Quick Picks payouts for the answers the moderator accepts.
+Fill in the Blank gives everyone 30 seconds to type and lock a short answer. After everyone locks in or skips, or when time expires, the moderator sees the submissions and taps the ones to count. Likely matches ignore capitalization and spacing and highlight card-specific keywords and variants. Use Quick Picks payouts for the answers the moderator accepts.
 
 ### Themes and formats
 

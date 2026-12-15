@@ -10,8 +10,8 @@ import {
   type Theme,
 } from "@/lib/game-options";
 import {
-  addSeat, adjustRoll, advanceTurn, assignModerator, awardParts, awardShout, bidAtAuction, chooseQuestion, chooseRoad, claimAuctionItem, claimDuelPrize, createRoom, findSeat, getRoom,
-  isTvHost, reclaimSeat, revealShout, rollBoardPreview, rollForTrivia, skipAuctionPrice, skipOfflineTurn, startTrivia, submitGuess, swapPlaces, useBoardItem, visitShop,
+  addSeat, adjustRoll, advanceTurn, assignModerator, awardParts, awardShout, bidAtAuction, chooseQuestion, chooseRoad, claimAuctionItem, claimDuelPrize, createRoom, decideLuckyBoots, findSeat, getRoom,
+  isTvHost, reclaimSeat, revealShout, rollBoardPreview, rollForTrivia, skipAuctionPrice, skipOfflineTurn, skipQuestion, startTrivia, stealFromPlayer, submitGuess, swapPlaces, useBoardItem, visitShop,
 } from "@/lib/rooms";
 
 export const runtime = "nodejs";
@@ -117,8 +117,12 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ room: room.view });
   }
 
-  if (action === "start-trivia" || action === "start-preview" || action === "assign-moderator") {
-    if (!isTvHost(room, token)) return error("Use the original TV host tab to manage the lobby.", 403);
+  if (action === "start-trivia" || action === "start-preview" || action === "assign-moderator" || action === "save-settings") {
+    const host = isTvHost(room, token);
+    const player = findSeat(room, token);
+    if (!host && (action !== "start-trivia" || !player || player.id !== room.view.moderatorId)) {
+      return error("Only the host or moderator can start the game.", 403);
+    }
     if (action === "assign-moderator") {
       const id = "playerId" in body && typeof body.playerId === "string" ? body.playerId : "";
       if (!assignModerator(room, id)) return error("Choose a connected player in the lobby.", 409);
@@ -126,9 +130,11 @@ export async function POST(request: NextRequest) {
       if (room.view.turn || !room.view.activePlayerId || room.view.previewStarted) return error("The board preview is unavailable.", 409);
       room.view.previewStarted = true;
     } else {
-      const settings = "settings" in body ? readSettings(body.settings) : room.view.settings;
+      const settings = host && "settings" in body ? readSettings(body.settings) : room.view.settings;
       if (!settings) return error("Choose themes and a positive trophy goal.", 400);
-      if (!startTrivia(room)) return error("Wait for a player to join before starting.", 409);
+      if (action === "save-settings") {
+        if (room.view.turn || room.view.previewStarted) return error("The game already started.", 409);
+      } else if (!startTrivia(room)) return error("Wait for a player to join before starting.", 409);
       room.view.settings = settings;
     }
     room.view.revision++;
@@ -155,14 +161,21 @@ export async function POST(request: NextRequest) {
     }
   } else if (action === "swap") {
     const target = "target" in body ? body.target : undefined;
-    if ((target !== null && typeof target !== "string") || !swapPlaces(room, player, target)) {
+    if (typeof target !== "string" || !swapPlaces(room, player, target)) {
       return error("That swap is unavailable.", 409);
     }
+  } else if (action === "steal") {
+    const target = "target" in body ? body.target : undefined;
+    if (typeof target !== "string" || !stealFromPlayer(room, player, target)) return error("That steal is unavailable.", 409);
   } else if (action === "roll-option") {
     const option = "option" in body ? body.option : null;
-    if ((option !== "move" && option !== "boots" && option !== "reroll-first" && option !== "reroll-second")
+    if ((option !== "move" && option !== "reroll-first" && option !== "reroll-second")
         || !adjustRoll(room, player, option)) {
       return error("That roll option is unavailable.", 409);
+    }
+  } else if (action === "lucky-boots") {
+    if (!("useBoots" in body) || typeof body.useBoots !== "boolean" || !decideLuckyBoots(room, player, body.useBoots)) {
+      return error("The Lucky Boots decision has closed.", 409);
     }
   } else if (action === "shop") {
     const choice = "choice" in body ? body.choice : "buy" in body && typeof body.buy === "boolean"
@@ -175,7 +188,7 @@ export async function POST(request: NextRequest) {
   } else if (action === "use-board-item") {
     const item = "item" in body ? body.item : undefined;
     const target = "target" in body && typeof body.target === "string" ? body.target : undefined;
-    if ((item !== "snare-kit" && item !== "switcheroo") || !useBoardItem(room, player, item, target)) {
+    if ((item !== "snare-kit" && item !== "switcheroo" && item !== "swap-ticket") || !useBoardItem(room, player, item, target)) {
       return error("That item cannot be used here.", 409);
     }
   } else if (action === "auction-bid" || action === "auction-skip") {
@@ -211,9 +224,11 @@ export async function POST(request: NextRequest) {
       return error("These coin awards are unavailable.", 409);
     }
   } else if (action === "answer") {
-    if (!("value" in body) || (typeof body.value !== "number" && typeof body.value !== "string") || !submitGuess(room, player, body.value)) {
+    if (!("value" in body) || !submitGuess(room, player, body.value)) {
       return error("That answer can’t be submitted.", 409);
     }
+  } else if (action === "skip-question") {
+    if (!skipQuestion(room, player)) return error("That question can’t be skipped.", 409);
   } else if (action === "skip-offline") {
     if (!skipOfflineTurn(room, player)) return error("This turn can’t be skipped yet.", 409);
   } else if (action === "next") {

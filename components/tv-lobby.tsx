@@ -24,6 +24,10 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
   const [error, setError] = useState("");
   const connected = room.players.filter((player) => player.connected);
   const validGoal = Number.isSafeInteger(Number(goal)) && Number(goal) > 0;
+  const settings = { ...room.settings, trophyGoal: Number(goal), themes: selected, translateQuestions: translate };
+  const unsaved = settings.trophyGoal !== (room.settings.trophyGoal ?? trophyGoal) ||
+    settings.translateQuestions !== !!room.settings.translateQuestions ||
+    selected.length !== room.settings.themes.length || selected.some((id) => !room.settings.themes.includes(id));
 
   async function manage(action: string, data: Record<string, unknown> = {}) {
     setBusy(true);
@@ -55,7 +59,7 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
           <form onSubmit={(event) => {
             event.preventDefault();
             if (translate) prepareTranslation();
-            void manage("start-trivia", { settings: { ...room.settings, trophyGoal: Number(goal), themes: selected, translateQuestions: translate } });
+            void manage("start-trivia", { settings });
           }}>
             <div className="tv-lobby-fields">
               <label className="field">{t("Moderator")}
@@ -87,6 +91,8 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
             </label>
             <div className="tv-lobby-actions">
               <button className="primary-button" disabled={busy || !connected.length || !selected.length || !validGoal}>{t("Start game")}</button>
+              {unsaved && <button type="button" className="secondary-button" disabled={busy || !selected.length || !validGoal}
+                onClick={() => void manage("save-settings", { settings })}>{t("Save for phone start")}</button>}
               {embedded && <button type="button" className="secondary-button" disabled={busy || !connected.length}
                 onClick={() => void manage("start-preview")}>{t("Board preview")}</button>}
             </div>

@@ -1,19 +1,20 @@
 # Question bank overview
 
-**7,561 unique playable cards** across 7 themes. The bundled question files contain 7,261 unique IDs. 175 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
+**8,096 unique playable cards** across 8 themes. The bundled question files contain 7,796 unique IDs. 175 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
 
 ## Playable questions by theme and format
 
-| Theme | Shout Out | Quick Picks | Picture This | Name That Tune | Closest To | Fill in the Blank | Unique cards |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Film & TV | 809 | 644 | 402 | 0 | 14 | 15 | 1,821 |
-| Video games | 262 | 422 | 164 | 0 | 16 | 13 | 828 |
-| Geography | 100 | 651 | 359 | 0 | 14 | 13 | 1,075 |
-| History | 102 | 642 | 87 | 0 | 14 | 13 | 794 |
-| Science & nature | 103 | 643 | 135 | 0 | 23 | 13 | 857 |
-| Arts & culture | 161 | 654 | 334 | 0 | 15 | 12 | 1,108 |
-| Music | 221 | 310 | 0 | 499 | 38 | 10 | 1,078 |
-| **All themes** | 1,758 | 3,966 | 1,481 | 499 | 134 | 89 | 7,561 |
+| Theme | Shout Out | Quick Picks | Picture This | Name That Tune | Closest To | Fill in the Blank | Map Pin | Put Three in Order | Unique cards |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Film & TV | 809 | 644 | 402 | 0 | 14 | 23 | 0 | 8 | 1,829 |
+| Video games | 269 | 427 | 164 | 0 | 16 | 19 | 0 | 8 | 848 |
+| Geography | 100 | 651 | 359 | 0 | 14 | 21 | 320 | 3 | 1,398 |
+| History | 111 | 662 | 87 | 0 | 14 | 19 | 0 | 8 | 831 |
+| Science & nature | 110 | 653 | 135 | 0 | 23 | 21 | 0 | 4 | 878 |
+| Arts & culture | 175 | 655 | 281 | 0 | 15 | 20 | 0 | 3 | 1,073 |
+| Music | 221 | 310 | 0 | 499 | 38 | 18 | 0 | 6 | 1,092 |
+| Everyday Knowledge | 15 | 38 | 53 | 0 | 0 | 25 | 0 | 16 | 147 |
+| **All themes** | 1,810 | 4,040 | 1,481 | 499 | 134 | 166 | 320 | 56 | 8,096 |
 
 Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.
 
@@ -31,11 +32,12 @@ Picture This includes still images and clips. Name That Tune counts 475 Deezer l
 | Identify the art | 202 | Museum open-access collections and Wikimedia Commons, with era, place, artist, or story hints for harder clues. |
 | Painting & Artist | 63 | Museum and Wikimedia Commons images paired with titles and artists. |
 | Guess the place | 134 | Landmark, city, and landscape photos licensed through Wikimedia Commons. Players guess the country or territory with a region hint. |
+| Map Pin | 320 | Street photographs linked to exact Panoramax camera coordinates. Players place pins on a map. |
 | Identify the object | 267 | Museum exports and open image datasets joined to a curated object list, then reviewed visually. |
 | New science pictures | 29 | NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts. |
 | New history pictures | 28 | NASA and Wikimedia Commons archive photos, portraits, and artifacts. |
 | Name That Tune | 499 | Recognizable song excerpts with two-part credits for the song and artist, and album artwork on the reveal where available. |
-| Fill in the Blank | 89 | Short-answer statements across all seven themes. Includes selected Open Trivia Database adaptations and original clues with card-level sources. |
+| Fill in the Blank | 166 | Short-answer statements across all seven themes. Includes selected Open Trivia Database adaptations and original clues with card-level sources. |
 | Local Name That Tune clips | 0 | A private pack built from supplied audio files. Only available clips enter the draw. |
 | Song release year | 22 | Closest To questions on the first release year of the credited recording. Each answer links to its release source. |
 | Popular music Quick Picks | 310 | Curated artists and tracks with chart-matched watch pages and distractors from the catalog. |
@@ -58,6 +60,8 @@ Verified title-answer coverage combines Picture This with the new title-answer S
 | Name That Tune | 499 | 17 |
 | Closest To | 22 | 17 |
 | Fill in the Blank | 0 | 0 |
+| Map Pin | 0 | 0 |
+| Put Three in Order | 0 | 0 |
 | Song release year (Closest To) | 22 | 17 |
 
 These counts reflect media attached to playable card data. Reveal art is an image stored separately from the clue.
@@ -99,13 +103,14 @@ Object photos come from open collection and image datasets. The spoken questions
 
 | Theme | Easy | Medium | Hard |
 | --- | --- | --- | --- |
-| Film & TV | 859 | 936 | 35 |
-| Video games | 267 | 512 | 60 |
-| Geography | 137 | 863 | 86 |
-| History | 64 | 695 | 50 |
-| Science & nature | 100 | 715 | 48 |
-| Arts & culture | 233 | 790 | 97 |
-| Music | 364 | 711 | 3 |
+| Film & TV | 859 | 944 | 35 |
+| Video games | 272 | 527 | 60 |
+| Geography | 137 | 1,186 | 86 |
+| History | 71 | 725 | 50 |
+| Science & nature | 110 | 726 | 48 |
+| Arts & culture | 181 | 807 | 97 |
+| Music | 372 | 717 | 3 |
+| Everyday Knowledge | 128 | 19 | 0 |
 
 Difficulty labels are retained for editorial review. The game draws across the whole bank. OpenTriviaQA has no source difficulty ratings, so the importer labels those cards Medium.
 
@@ -258,6 +263,48 @@ Difficulty labels are retained for editorial review. The game draws across the w
     "Emerald City"
   ],
   "sourceUrl": "https://www.themoviedb.org/movie/630-the-wizard-of-oz"
+}
+```
+
+### Map Pin
+
+```json
+{
+  "id": "pin-panoramax-8d579f51-24c2-436f-85b0-731799f37822",
+  "theme": "geography",
+  "difficulty": "medium",
+  "prompt": "Where was this photo taken?",
+  "answer": "Nantes, France",
+  "coordinate": {
+    "latitude": 47.214989335,
+    "longitude": -1.556016264
+  },
+  "sourceUrl": "https://api.panoramax.xyz/api/collections/ab28be69-cc16-4afe-9f3e-903ac10e3532/items/8d579f51-24c2-436f-85b0-731799f37822",
+  "clueImage": {
+    "url": "https://panoramax.openstreetmap.fr/derivates/8d/57/9f/51/24c2-436f-85b0-731799f37822/sd.jpg",
+    "alt": "Street-level view of the mystery location.",
+    "credit": "Carto'Cité · Panoramax · CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://api.panoramax.xyz/api/collections/ab28be69-cc16-4afe-9f3e-903ac10e3532/items/8d579f51-24c2-436f-85b0-731799f37822"
+  }
+}
+```
+
+### Put Three in Order
+
+```json
+{
+  "id": "order-spielberg",
+  "theme": "film",
+  "prompt": "Put these Steven Spielberg films in release order, earliest first.",
+  "difficulty": "medium",
+  "order": [
+    "Jaws",
+    "E.T. the Extra-Terrestrial",
+    "Jurassic Park"
+  ],
+  "answer": "Jaws (1975) → E.T. the Extra-Terrestrial (1982) → Jurassic Park (1993)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Steven_Spielberg_filmography"
 }
 ```
 
@@ -520,13 +567,16 @@ Difficulty labels are retained for editorial review. The game draws across the w
 | File | Rows on disk |
 | --- | --- |
 | [estimate-questions.json](estimate-questions.json) | 134 |
-| [fill-blank-questions.json](fill-blank-questions.json) | 89 |
+| [family-expansion-questions.json](family-expansion-questions.json) | 126 |
+| [fill-blank-questions.json](fill-blank-questions.json) | 166 |
 | [filmmaker-questions.json](filmmaker-questions.json) | 84 |
+| [map-pin-questions.json](map-pin-questions.json) | 320 |
 | [map-questions.json](map-questions.json) | 175 |
 | [media-questions.json](media-questions.json) | 987 |
 | [object-questions.json](object-questions.json) | 267 |
 | [open-trivia-db.json](open-trivia-db.json) | 660 |
 | [open-trivia-qa.json](open-trivia-qa.json) | 2,996 |
+| [order-questions.json](order-questions.json) | 56 |
 | [original-questions.json](original-questions.json) | 1,412 |
 | [paintings-questions.json](paintings-questions.json) | 33 |
 | [place-photo-questions.json](place-photo-questions.json) | 134 |

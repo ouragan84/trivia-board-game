@@ -1,8 +1,8 @@
-import { boardItems, itemLimit, type AuctionItem } from "./board-items";
+import { addHeldItem, coinCapacity, itemLimit, type AuctionItem } from "./board-items";
 import type { PlayerView } from "./room-view";
 
-export const auctionIntroMs = 20_000;
-export const auctionBidMs = 10_000;
+export const auctionOpeningMs = 20_000;
+export const auctionBidMs = 5_000;
 export const auctionClaimMs = 20_000;
 export const auctionResultMs = 2_600;
 
@@ -15,7 +15,6 @@ type AuctionLot = {
 };
 
 export type AuctionTurn = AuctionLot & (
-  | { stage: "auction-intro"; nextPrice: number }
   | { stage: "auction"; nextPrice: number; skipped: string[] }
   | { stage: "auction-claim" }
   | { stage: "auction-result"; sold: boolean }
@@ -41,7 +40,7 @@ export function closeBidding(auction: AuctionTurn, players: PlayerView[], now: n
   for (const { playerId, coins } of auction.bids) {
     if (playerId === auction.leaderId) continue;
     const player = players.find(({ id }) => id === playerId);
-    if (player) player.coins += coins;
+    if (player) player.coins = Math.min(coinCapacity(player), player.coins + coins);
   }
   const winner = players.find(({ id }) => id === auction.leaderId);
   if (!winner) return auctionResult(auction, false, now);
@@ -51,8 +50,7 @@ export function closeBidding(auction: AuctionTurn, players: PlayerView[], now: n
 }
 
 export function finishPurchase(auction: AuctionTurn, player: PlayerView, now: number, discard?: number) {
-  if (discard !== undefined) player.items.splice(discard, 1);
-  player.items.push({ kind: auction.item, uses: boardItems[auction.item].uses });
+  addHeldItem(player, auction.item, discard);
   return auctionResult(auction, true, now);
 }
 

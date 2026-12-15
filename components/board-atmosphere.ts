@@ -4,8 +4,8 @@ import { groundHeight } from "./board-terrain";
 
 export function addBoardAtmosphere(scene: THREE.Scene) {
   const mill = new THREE.Group();
-  const millX = -6.5 * boardScale;
-  const millZ = 3.9 * boardDepthScale;
+  const millX = -5.05 * boardScale;
+  const millZ = -1.9 * boardDepthScale;
   mill.position.set(millX, groundHeight(millX, millZ) - .04, millZ);
   mill.rotation.y = .32;
   scene.add(mill);
@@ -28,7 +28,11 @@ export function addBoardAtmosphere(scene: THREE.Scene) {
   mill.add(tower, cap, door, window);
 
   const rotor = new THREE.Group();
-  rotor.position.set(0, 1.10, .48);
+  const axle = new THREE.Mesh(new THREE.CylinderGeometry(.047, .047, .32, 12), timber);
+  axle.rotation.x = Math.PI / 2;
+  axle.position.set(0, 1.10, .56);
+  mill.add(axle);
+  rotor.position.set(0, 1.10, .72);
   const hub = new THREE.Mesh(new THREE.SphereGeometry(.10, 12, 8), timber);
   rotor.add(hub);
   for (let index = 0; index < 4; index++) {

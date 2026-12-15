@@ -153,6 +153,20 @@ function snare(group: THREE.Group) {
 const buildModel: Record<ItemModelKind, (group: THREE.Group) => void> = {
   trophy, "lucky-boots": boots, "spare-die": die, "coin-shield": shield, porcupocket: porcupine,
   "trophy-voucher": voucher, "mirror-shield": (group) => shield(group, true), switcheroo, "snare-kit": snare,
+  "swap-ticket": (group) => {
+    switcheroo(group);
+    part(group, block(.49, .045, .29, .024), paint(0x8e4135), 0, .019);
+    part(group, block(.44, .014, .245, .018), paint(0xf1b061), 0, .045);
+  },
+  "big-purse": (group) => {
+    const leather = paint(0x8d4935);
+    const clasp = paint(0xf4c66e, .45);
+    const bag = part(group, new THREE.SphereGeometry(.285, 14, 10), leather, 0, .23);
+    bag.scale.set(1.06, .84, .66);
+    part(group, block(.48, .1, .16, .035), clasp, 0, .428);
+    part(group, new THREE.SphereGeometry(.065, 9, 6), clasp, -.04, .51);
+    part(group, new THREE.SphereGeometry(.065, 9, 6), clasp, .055, .51);
+  },
 };
 
 export function makeItemModel(kind: ItemModelKind) {
