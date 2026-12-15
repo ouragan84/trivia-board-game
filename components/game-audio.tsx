@@ -7,6 +7,9 @@ import { boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
 
 type Tone = [frequency: number, offset: number, length: number, volume: number, wave?: OscillatorType];
 
+const soundEffectVolumeMultiplier = 2;
+const musicVolumeMultiplier = 1.5;
+
 const dice: Tone[] = [[155, 0, .06, .15, "triangle"], [110, .08, .06, .13, "triangle"],
   [182, .22, .05, .1, "triangle"], [104, .43, .08, .14, "triangle"], [135, .68, .05, .075, "triangle"]];
 const victory: Tone[] = [[523, 0, .14, .11], [659, .09, .18, .12], [784, .18, .23, .10], [1047, .27, .33, .08]];
@@ -37,17 +40,18 @@ const podium: Tone[] = [[262, 0, .34, .09], [392, .16, .28, .09], [523, .33, .28
   [659, .47, .50, .10], [784, .6, .73, .087], [1047, .75, .75, .073], [523, .76, .8, .067]];
 const thinkNotes = [392, 0, 494, 440, 0, 294, 330, 0, 523, 494, 0, 392, 440, 0, 330, 0];
 
-function play(context: AudioContext | null, notes: Tone[]) {
+function play(context: AudioContext | null, notes: Tone[], volumeMultiplier = soundEffectVolumeMultiplier) {
   if (context?.state !== "running") return;
+  const floor = .001 * volumeMultiplier;
   for (const [frequency, offset, length, volume, wave] of notes) {
     const oscillator = context.createOscillator();
     const gain = context.createGain();
     const start = context.currentTime + offset;
     oscillator.type = wave ?? "sine";
     oscillator.frequency.value = frequency;
-    gain.gain.setValueAtTime(.001, start);
-    gain.gain.exponentialRampToValueAtTime(volume, start + .013);
-    gain.gain.exponentialRampToValueAtTime(.001, start + length);
+    gain.gain.setValueAtTime(floor, start);
+    gain.gain.exponentialRampToValueAtTime(volume * volumeMultiplier, start + .013);
+    gain.gain.exponentialRampToValueAtTime(floor, start + length);
     oscillator.connect(gain).connect(context.destination);
     oscillator.start(start);
     oscillator.stop(start + length);
@@ -93,7 +97,7 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
     const audio = track.current;
     function startMusic() {
       if (!audio || !shouldPlayMusic || !audio.paused) return;
-      audio.volume = .16;
+      audio.volume = .16 * musicVolumeMultiplier;
       void audio.play().catch(() => {});
     }
     function unlock() {
@@ -140,8 +144,8 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue }
     let beat = 0;
     const tick = () => {
       const pitch = thinkNotes[beat++ % thinkNotes.length];
-      if (pitch) play(context.current, [[pitch, 0, .26, .043, "triangle"]]);
-      if (beat % 4 === 1) play(context.current, [[196, 0, .16, .03]]);
+      if (pitch) play(context.current, [[pitch, 0, .26, .043, "triangle"]], musicVolumeMultiplier);
+      if (beat % 4 === 1) play(context.current, [[196, 0, .16, .03]], musicVolumeMultiplier);
     };
     tick();
     const timer = window.setInterval(tick, 310);
