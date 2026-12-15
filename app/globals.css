@@ -949,7 +949,7 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
   border-color: #b8975c; isolation: isolate; transform: translate(-50%, -50%);
 }
 .tv-full .winner-podium h2 { font-size: clamp(29px, 4.7vw, 75px); color: #ffe3a0; }
-.tv-full .question-overlay.winner-podium { --overlay-top: 52px; }
+.tv-full .question-overlay.winner-podium { --overlay-top: 52px; transform: translateX(-50%); }
 .podium-steps {
   display: grid; grid-template-columns: repeat(var(--podium-columns), minmax(0, 1fr));
   align-items: end; gap: 8px; list-style: none; margin: 0; padding: 0;
@@ -980,3 +980,46 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
   .phone-inventory .item-miniature { width: 42px; height: 42px; }
 }
 @media (prefers-reduced-motion: reduce) { .podium-confetti, .podium-dance, .tv-full .auction-overlay { animation: none; } .podium-confetti { display: none; } }
+
+@media (min-width: 900px) and (min-height: 680px) {
+  .tv-full:has(.tv-layout) { display: flex; flex-direction: column; height: 100svh; }
+  .tv-full .tv-audio-frame { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  .tv-full .tv-layout { height: auto; flex: 1; }
+}
+
+@media (min-width: 2400px) and (min-height: 1200px) {
+  .tv-full .tv-heading { max-width: min(80%, 1440px); }
+  .tv-full .tv-heading h1 { font-size: clamp(68px, 2.6vw, 100px); }
+  .tv-full .tv-heading > span, .tv-full .tv-turn-owner, .tv-full .tv-phone-cue {
+    font-size: clamp(30px, 1.13vw, 44px);
+  }
+  .tv-full .tv-layout:has(.tv-question-card) .tv-heading h1 { font-size: clamp(47px, 1.8vw, 72px); }
+  .tv-full .question-overlay {
+    --overlay-top: clamp(185px, 17%, 320px);
+    width: min(82%, 2300px); padding: clamp(28px, 1.23vw, 46px);
+    font-size: clamp(29px, 1.28vw, 48px);
+  }
+  .tv-full .question-overlay h2,
+  .tv-full .question-overlay.has-image h2 { font-size: clamp(53px, 2.35vw, 90px); }
+  .tv-full .question-overlay.tv-question-card { --overlay-top: clamp(190px, 16%, 310px); }
+  .tv-full .question-overlay[data-dense="true"] .pick-tv-grid li,
+  .tv-full .tv-responses li > div > span { font-size: clamp(27px, 1.08vw, 42px); }
+  .tv-full .question-overlay[data-dense="true"] h2 { font-size: clamp(50px, 2.15vw, 82px); }
+  .tv-full .question-overlay:has(.tv-clue-image),
+  .tv-full .question-overlay.map-clue:not([data-long="true"]) { width: min(90%, 2660px); }
+  .tv-full .question-overlay .tv-clue-image img:not(.trophy-mark) { height: min(53vh, 1140px); }
+  .tv-full .tv-responses { --result-pawn: clamp(58px, 2.3vw, 88px); }
+  .tv-full .tv-piles { justify-content: center; }
+  .tv-full .tv-pile { --score-pawn: clamp(60px, 2.35vw, 90px); max-width: 430px; padding: 12px 18px; }
+  .tv-full .pile-name { font-size: clamp(30px, 1.23vw, 47px); }
+  .tv-full .pile-balance, .tv-full .pile-trophies b { font-size: clamp(38px, 1.53vw, 59px); }
+  .tv-full .pile-trophies .trophy-mark { width: 56px; height: 56px; }
+  .tv-full .question-overlay.auction-overlay { width: min(82%, 1950px); }
+  .tv-full .question-overlay.winner-podium { --overlay-top: 12%; width: min(82%, 2100px); }
+  .tv-full .winner-podium h2 { font-size: clamp(75px, 3vw, 116px); }
+  .tv-full .podium-dance { width: clamp(157px, 7vw, 270px); }
+  .tv-full .podium-block { min-height: clamp(146px, 12vh, 260px); }
+  .tv-full .podium-steps [data-rank="1"] .podium-block { min-height: clamp(230px, 20vh, 420px); }
+  .tv-full .podium-steps [data-rank="2"] .podium-block { min-height: clamp(180px, 16vh, 335px); }
+  .tv-full .podium-confetti i { width: 12px; height: 20px; top: -24px; }
+}
