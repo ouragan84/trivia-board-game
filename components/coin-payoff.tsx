@@ -70,25 +70,27 @@ export function PlayerPiles({ players, activeId, awards, source, trophy, isAucti
             data-active={player.id === activeId}
             data-winner={award?.placement === 1}
             style={{ "--player-color": player.color } as CSSProperties}>
-            <div className="pile-name">
-              <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size="var(--score-pawn, 28px)" />
-              <strong>{player.name}</strong>
-            </div>
-            <div className="pile-totals">
+            <div className="pile-activity">
+              <div className="pile-name">
+                <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size="var(--score-pawn, 28px)" />
+                <strong>{player.name}</strong>
+              </div>
               <CoinStack coins={player.coins} source={source} isAuction={isAuction} />
+            </div>
+            <div className="pile-collection">
+              {player.items.length > 0 && <ul className="item-bag tv-item-bag" aria-label={t("{0}’s items", player.name)}>
+                {player.items.map(({ kind, uses }, index) => (
+                  <li key={`${kind}-${index}`} aria-label={kind === "big-purse" ? t(boardItems[kind].name)
+                    : t("{0}, {1} left", t(boardItems[kind].name), uses)} title={boardItems[kind].name}>
+                    <ItemMiniature kind={kind} /><b>{kind === "big-purse" ? "∞" : uses}</b>
+                  </li>
+                ))}
+              </ul>}
               <div className="pile-trophies">
                 <span className="pile-stat-label" aria-hidden="true">{t("Trophies")}</span>
                 <TrophyCount count={player.trophies} image={trophy} />
               </div>
             </div>
-            {player.items.length > 0 && <ul className="item-bag tv-item-bag" aria-label={t("{0}’s items", player.name)}>
-              {player.items.map(({ kind, uses }, index) => (
-                <li key={`${kind}-${index}`} aria-label={kind === "big-purse" ? t(boardItems[kind].name)
-                  : t("{0}, {1} left", t(boardItems[kind].name), uses)} title={boardItems[kind].name}>
-                  <ItemMiniature kind={kind} /><b>{kind === "big-purse" ? "∞" : uses}</b>
-                </li>
-              ))}
-            </ul>}
           </li>
         );
       })}

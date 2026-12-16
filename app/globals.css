@@ -440,8 +440,8 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .tv-pile[data-winner="true"] { border-color: var(--player-color); }
 .pile-name { display: flex; gap: 6px; align-items: center; font-size: 13px; }
 .pile-name strong { overflow-wrap: anywhere; }
-.pile-totals, .pile-count, .pile-trophies, .rank-trophies { display: flex; align-items: end; gap: 5px; }
-.pile-totals { justify-content: space-between; gap: 7px; font-variant-numeric: tabular-nums; }
+.pile-count, .pile-trophies, .rank-trophies { display: flex; align-items: end; gap: 5px; }
+.pile-count { font-variant-numeric: tabular-nums; }
 .pile-balance, .pile-trophies b { color: #ffe4ad; font: 800 19px/1.1 var(--heading); }
 .pile-trophies, .rank-trophies { align-items: center; gap: 0; }
 .trophy-mark { display: block; width: 29px; height: 29px; object-fit: contain; }

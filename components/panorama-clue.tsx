@@ -59,7 +59,7 @@ export function PanoramaClue({ url, detailUrl, alt }: { url: string; detailUrl?:
       const { clientWidth: width, clientHeight: height } = element;
       camera.aspect = width / height;
       const halfWidth = Math.tan(THREE.MathUtils.degToRad(49));
-      camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(halfWidth / Math.max(1.25, camera.aspect)));
+      camera.fov = Math.min(50, THREE.MathUtils.radToDeg(2 * Math.atan(halfWidth / Math.max(1.25, camera.aspect))));
       camera.updateProjectionMatrix();
       renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5, 2400 / width, 1200 / height));
       renderer.setSize(width, height, false);

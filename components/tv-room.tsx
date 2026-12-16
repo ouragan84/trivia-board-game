@@ -55,6 +55,7 @@ export function TvDisplay({
   const frenchLine = (original: string) => <FrenchLine original={original} translated={frenchQuestionText(room, original)} />;
   const [qr, setQr] = useState("");
   const [trophy, setTrophy] = useState<string>();
+  const [photoRatio, setPhotoRatio] = useState<{ url: string; ratio: number }>();
   const [spikeCue, setSpikeCue] = useState(0);
   const [castLite, setCastLite] = useState(false);
   const [casting, setCasting] = useState(false);
@@ -369,6 +370,8 @@ export function TvDisplay({
                 data-dense={turn.stage === "picks" && turn.choices.some((choice) => choice.length > 92)}
                 data-map-pin={turn.stage === "map-pin"}
                 data-photo-clue={largePhoto}
+                style={largePhoto && photoRatio && photoRatio.url === image?.url
+                  ? { "--clue-photo-ratio": photoRatio.ratio } as CSSProperties : undefined}
                 data-stacked={!!image && (turn.stage === "shout" || turn.stage === "map-pin")}
                 key={turn.stage === "reveal" ? "result" : "clue"}>
                 <div>
@@ -432,7 +435,10 @@ export function TvDisplay({
                     {pinResults ? <PinMap results={pinResults} />
                       : turn.stage === "map-pin" && image.panorama ? (
                         <PanoramaClue key={image.url} url={image.url} detailUrl={image.panorama.detailUrl} alt={image.alt} />
-                      ) : <img src={image.url} alt={image.alt} />}
+                      ) : <img src={image.url} alt={image.alt} onLoad={(event) => {
+                        const { naturalWidth, naturalHeight } = event.currentTarget;
+                        if (largePhoto && naturalHeight) setPhotoRatio({ url: image.url, ratio: naturalWidth / naturalHeight });
+                      }} />}
                     {exposed && turn.key.image?.credit && <figcaption>
                       <a href={turn.key.image.sourceUrl} target="_blank" rel="noreferrer">{turn.key.image.credit}</a>
                       {turn.key.image.licenseUrl && <> · <a href={turn.key.image.licenseUrl} target="_blank" rel="noreferrer">{t("License")}</a></>}
