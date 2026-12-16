@@ -21,6 +21,7 @@
 .tv-full[data-playing="true"] .board-scene { border: 0; border-radius: 0; }
 .tv-full[data-playing="true"] .tv-heading { top: clamp(62px, 7.2vh, 92px); left: clamp(16px, 2.4vw, 46px); }
 .tv-full .tv-heading[hidden] { display: none; }
+.tv-full:has(.tv-options[open]) .tv-heading { visibility: hidden; }
 .tv-full[data-playing="true"] .tv-theme-options { top: clamp(208px, 23vh, 300px); }
 .tv-full[data-playing="true"] .tv-board-pickup { top: 72px; }
 .tv-full[data-playing="true"] .tv-board-events, .tv-full[data-playing="true"] .tv-result { bottom: 16px; }
