@@ -316,7 +316,8 @@ export function isTvHost(room: Room, token: string) {
 
 export function assignModerator(room: Room, id: string) {
   const { view } = room;
-  if (view.turn || view.previewStarted || !view.players.some((player) => player.id === id && player.connected)) return false;
+  if (view.turn?.stage === "finished" || view.previewStarted ||
+      !view.players.some((player) => player.id === id && player.connected)) return false;
   view.assignedModeratorId = id;
   view.moderatorId = id;
   return true;

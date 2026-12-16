@@ -138,7 +138,10 @@ function switcheroo(group: THREE.Group) {
     part(group, new THREE.SphereGeometry(.064, 10, 7), paint(color), x, .17);
   }
   part(group, tube([[-.24, .24, 0], [-.12, .39, 0], [.12, .39, 0], [.24, .24, 0]], .020), brass);
-  part(group, new THREE.ConeGeometry(.047, .11, 6), brass, .23, .26).rotation.z = 2.62;
+  const tipDirection = new THREE.Vector3(.12, -.15, 0).normalize();
+  const arrowhead = part(group, new THREE.ConeGeometry(.047, .11, 6), brass,
+    .24 + tipDirection.x * .035, .24 + tipDirection.y * .035);
+  arrowhead.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), tipDirection);
 }
 
 function snare(group: THREE.Group) {

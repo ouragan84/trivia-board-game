@@ -70,7 +70,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
   }
 
   return (
-    <main lang={language} className="page">
+    <main lang={language} className="page home-page" data-mode={mode}>
       <header className="topbar"><Brand /><div className="language-header">
         <LanguageSelect label={t("Language")} language={language} onChange={selectLanguage} />
         <Link className="secondary-button" href="/playtest">{t("Playtest")}</Link></div></header>

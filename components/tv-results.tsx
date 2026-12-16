@@ -3,7 +3,7 @@
 import type { CSSProperties } from "react";
 import { defaultPlayerPawn } from "@/lib/player-pawns";
 import { rankedPlayers, type PlayerStat, type PlayerView, type TriviaTurn } from "@/lib/room-view";
-import { TrophyMark } from "./coin-payoff";
+import { TrophyCount } from "./coin-payoff";
 import { useCopy } from "./language-controls";
 import { PawnMiniature } from "./pawn-miniature";
 
@@ -59,7 +59,7 @@ export function WinnerPodium({ players, trophy }: { players: PlayerView[]; troph
         </div>
         <div className="podium-block">
           <b>#{rank}</b><strong>{player.name}</strong>
-          <span className="rank-trophies"><TrophyMark image={trophy} /> {t(player.trophies === 1 ? "{0} trophy" : "{0} trophies", player.trophies)}</span>
+          <span className="rank-trophies"><TrophyCount count={player.trophies} image={trophy} /></span>
           <small className="podium-coins">{t(player.coins === 1 ? "{0} coin" : "{0} coins", player.coins)}</small>
         </div>
       </li>)}

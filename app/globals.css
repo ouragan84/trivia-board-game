@@ -464,10 +464,6 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .winner-chip[data-place="2"] { border: 1px solid var(--player-color); background: #25253e; color: var(--player-color); }
 .winner-chip i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
 .tv-audio-frame { position: relative; display: flow-root; }
-.game-audio { position: absolute; z-index: 5; top: 10px; right: 11px; }
-.tv-full .game-audio { top: 18px; }
-.game-audio .audio-toggle { min-height: 34px; padding: 4px 11px; font-size: 13px; background: #18251e; }
-.game-audio audio { display: none; }
 .tv-heading { max-width: calc(100% - 122px); }
 .roll-button:active:not(:disabled), .pick-button:active:not(:disabled) { transform: translateY(3px) scale(.96) rotate(-1deg); }
 
@@ -548,7 +544,7 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .embedded-lobby { grid-template-columns: 1fr; min-height: 0; padding: 12px; gap: 12px; }
 .embedded-lobby .tv-join-card h1 { font-size: 30px; }
 .embedded-lobby .tv-join-card strong { font-size: 29px; }
-.tv-turn-owner, .tv-phone-cue { margin: 6px 0; font-size: clamp(16px, 1.55vw, 28px); font-weight: 800; }
+.tv-phone-cue { margin: 6px 0; font-size: clamp(16px, 1.55vw, 28px); font-weight: 800; }
 .tv-phone-cue { display: inline-block; padding: 4px 10px; border-radius: 8px; background: #18251e; color: var(--peach); }
 .tv-full .tv-heading h1 { font-size: clamp(42px, 5.6vw, 100px); }
 .tv-full .tv-heading > span { font-size: clamp(16px, 1.9vw, 32px); }
@@ -598,7 +594,6 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .rejoin-options { display: grid; gap: 8px; margin: 9px 0; }
 .rejoin-options p { margin: 4px 0; }
 .skip-offline { margin-top: 12px; }
-.trophy-balance { white-space: nowrap; color: #ffdf90; font-size: .86em; }
 .round-phone-label, .phone-question { margin: 0 0 12px; line-height: 1.35; }
 .phone-countdown { display: block; font: 800 42px/1 var(--heading); color: var(--peach); }
 .round-countdown { text-align: center; gap: 8px; }
@@ -668,7 +663,6 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .shop-shelf li { display: grid; align-content: end; justify-items: center; gap: 4px; min-width: 0; text-align: center; font-size: clamp(.8rem, 1.6vw, 1.45rem); }
 .item-miniature { display: inline-grid; place-items: center; width: 42px; height: 42px; flex-shrink: 0; }
 .item-miniature canvas { width: 100%; height: 100%; }
-.shop-shelf .item-miniature { width: clamp(54px, 9vw, 126px); height: clamp(54px, 9vw, 126px); }
 .shop-shelf b, .trophy-voucher { color: var(--peach); }
 .turn-buttons { display: grid; gap: 8px; margin-top: 8px; }
 .turn-buttons .item-offer { display: grid; grid-template-columns: 46px 1fr; justify-items: start; text-align: left; padding: 5px 9px; }
@@ -923,14 +917,8 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 .item-charge[data-uses="2"] { --charge-color: #ffad67; }
 .item-charge[data-uses="1"] { --charge-color: #ff8278; }
 .item-charge .item-miniature { border-radius: inherit; background: var(--panel); }
-.shop-phone-offer.secondary-button { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; text-align: left; padding: 8px; }
-.shop-phone-offer .item-miniature { width: 54px; height: 54px; }
-.shop-phone-offer small { display: block; margin-top: 4px; color: var(--muted); font-weight: 500; }
-.shop-phone-offer b { color: var(--peach); font-size: .9em; }
-.shop-phone-offer[data-sold="true"], .shop-shelf li[data-sold="true"] { opacity: .55; }
 .shop-title { display: flex; justify-content: space-between; align-items: center; gap: .5em; }
-.shop-title .question-state { margin: 0; text-align: right; }
-.shop-shelf li { padding: .65em; border: 1px solid var(--edge); border-radius: .55em; background: #1b2822; overflow-wrap: anywhere; }
+.shop-shelf li { padding: .65em; overflow-wrap: anywhere; }
 .tv-full .shop-shelf li { font-size: inherit; }
 .boots-overlay { grid-template-columns: auto minmax(0, 1fr); width: min(91%, 820px); }
 .boots-overlay .item-miniature { width: clamp(64px, 9vw, 125px); height: clamp(64px, 9vw, 125px); }
@@ -1041,7 +1029,7 @@ legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 750; }
 @media (min-width: 2400px) and (min-height: 1200px) {
   .tv-full .tv-heading { max-width: min(80%, 1440px); }
   .tv-full .tv-heading h1 { font-size: clamp(68px, 2.6vw, 100px); }
-  .tv-full .tv-heading > span, .tv-full .tv-turn-owner, .tv-full .tv-phone-cue {
+  .tv-full .tv-heading > span, .tv-full .tv-phone-cue {
     font-size: clamp(30px, 1.13vw, 44px);
   }
   .tv-full .tv-layout:has(.tv-question-card) .tv-heading h1 { font-size: clamp(47px, 1.8vw, 72px); }

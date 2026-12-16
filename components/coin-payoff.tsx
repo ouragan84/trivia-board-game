@@ -29,6 +29,20 @@ export function TrophyMark({ image }: { image?: string }) {
     : <span className="trophy-mark trophy-fallback" aria-hidden="true">🏆</span>;
 }
 
+export function TrophyCount({ count, image, goal }: { count: number; image?: string; goal?: number }) {
+  const t = useCopy();
+  return <span className="score-trophies" role="img" aria-label={goal === undefined
+    ? t(count === 1 ? "{0} trophy" : "{0} trophies", count)
+    : t("{0} of {1} trophies", count, goal)}>
+    <span className="score-trophy-models" aria-hidden="true">
+      {Array.from({ length: Math.min(count, 5) }, (_, index) => (
+        image ? <TrophyMark image={image} key={index} /> : <ItemMiniature kind="trophy" key={index} />
+      ))}
+    </span>
+    <b key={count} className="trophy-pop" aria-hidden="true">{goal === undefined ? count : `${count}/${goal}`}</b>
+  </span>;
+}
+
 export function PlayerPiles({ players, activeId, awards, source, trophy, isAuction = false }: {
   players: PlayerView[];
   activeId?: string;
@@ -61,9 +75,9 @@ export function PlayerPiles({ players, activeId, awards, source, trophy, isAucti
             </div>
             <div className="pile-totals">
               <CoinStack coins={player.coins} source={source} isAuction={isAuction} />
-              <div className="pile-trophies" aria-label={t("{0} trophies", player.trophies)}>
-                <TrophyMark image={trophy} />
-                <b key={player.trophies} className="trophy-pop">{player.trophies}</b>
+              <div className="pile-trophies">
+                <span className="pile-stat-label" aria-hidden="true">{t("Trophies")}</span>
+                <TrophyCount count={player.trophies} image={trophy} />
               </div>
             </div>
             {player.items.length > 0 && <ul className="item-bag tv-item-bag" aria-label={t("{0}’s items", player.name)}>
@@ -141,7 +155,10 @@ function CoinStack({ coins, source, isAuction }: { coins: number; source: RefObj
           );
         })}
       </div>
-      <strong className="pile-balance" aria-label={t("{0} coins", coins)}>{visible}</strong>
+      <div>
+        <span className="pile-stat-label" aria-hidden="true">{t("Coins")}</span>
+        <strong className="pile-balance" aria-label={t(coins === 1 ? "{0} coin" : "{0} coins", coins)}>{visible}</strong>
+      </div>
     </div>
   );
 }
