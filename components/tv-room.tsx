@@ -6,7 +6,7 @@ import QRCode from "qrcode";
 import { BoardScene } from "./board-scene";
 import { Brand } from "./brand";
 import { PlayerPiles } from "./coin-payoff";
-import { RoundResults, WinnerPodium } from "./tv-results";
+import { RoundResults, WinnerConfetti, WinnerPodium } from "./tv-results";
 import { GameAudio } from "./game-audio";
 import { TvLobby } from "./tv-lobby";
 import { CluePlayer } from "./clue-player";
@@ -62,9 +62,11 @@ export function TvDisplay({
   const [optionsError, setOptionsError] = useState("");
   const [changingModerator, setChangingModerator] = useState(false);
   const stageRef = useRef<HTMLElement>(null);
+  const sidebarRef = useRef<HTMLElement>(null);
   const auctionPot = useRef<HTMLDivElement>(null);
   const active = room?.players.find(({ id }) => id === room.activePlayerId);
   const turn = room?.turn;
+  const playing = !!turn || !!room?.previewStarted;
   const round = room?.roundType ? roundRules[room.roundType] : null;
   const exposed = turn?.stage === "award" || turn?.stage === "reveal";
   const image = exposed ? turn.key.image : turn && "clueImage" in turn ? turn.clueImage : undefined;
@@ -115,6 +117,17 @@ export function TvDisplay({
     return () => document.removeEventListener("fullscreenchange", sync);
   }, [embedded]);
 
+  useEffect(() => {
+    const stage = stageRef.current;
+    const sidebar = sidebarRef.current;
+    if (embedded || !playing || !stage || !sidebar) return;
+    const reserveScores = () => stage.style.setProperty("--tv-score-space", `${sidebar.offsetHeight}px`);
+    const observer = new ResizeObserver(reserveScores);
+    observer.observe(sidebar);
+    reserveScores();
+    return () => observer.disconnect();
+  }, [embedded, playing]);
+
   async function toggleFullScreen() {
     setOptionsError("");
     try {
@@ -145,7 +158,7 @@ export function TvDisplay({
         <section className="controller-card">
           <h1>{error ? t("Room unavailable") : t("Opening room…")}</h1>
           {error && <p className="error" role="alert">{t(error)}</p>}
-          {error && <Link className="secondary-button" href="/">{t("Back to Game Night")}</Link>}
+          {error && <Link className="secondary-button" href="/">{t("Back to Trivia Time")}</Link>}
         </section>
       </div>
     );
@@ -346,11 +359,12 @@ export function TvDisplay({
                 <strong role="timer" key={secondsLeft}>{secondsLeft || 1}</strong>
               </article>
             )}
-            {turn?.stage === "finished" && <WinnerPodium players={room.players} trophy={trophy} />}
+            {turn?.stage === "finished" && <><WinnerConfetti /><WinnerPodium players={room.players} trophy={trophy} /></>}
             {turn && "prompt" in turn && (
               <article className={`question-overlay tv-question-card ${image || video ? "has-image" : ""} ${mapClue ? "map-clue" : ""}`}
                 data-long={(exposed ? turn.key.answer : turn.prompt).length > 95}
                 data-dense={turn.stage === "picks" && turn.choices.some((choice) => choice.length > 92)}
+                data-map-pin={turn.stage === "map-pin"}
                 data-stacked={!!image && (turn.stage === "shout" || turn.stage === "map-pin")}
                 key={turn.stage === "reveal" ? "result" : "clue"}>
                 <div>
@@ -384,8 +398,8 @@ export function TvDisplay({
                   {exposed && !("guesses" in turn && turn.guesses?.length) && turn.key.sourceUrl && <p className="clue-source">
                     <a href={turn.key.sourceUrl} target="_blank" rel="noreferrer">{t("Question source")}</a>
                   </p>}
-                  {turn.stage === "picks" && <ol className="pick-tv-grid" aria-label={t("Answer choices")}>
-                    {turn.choices.map((choice, index) => <li key={index}><b>{"ABCD"[index]}</b>
+                  {turn.stage === "picks" && <ol className="pick-tv-grid tv-answer-choices" aria-label={t("Answer choices")}>
+                    {turn.choices.map((choice, index) => <li key={index}><b className="tv-choice-letter">{"ABCD"[index]}</b>
                       <span><span lang="en">{choice}</span>{frenchLine(choice)}</span></li>)}
                   </ol>}
                   {turn.stage === "put-in-order" && <ul className="pick-tv-grid order-tv" aria-label={t("Put Three in Order")}>
@@ -420,7 +434,7 @@ export function TvDisplay({
             )}
           </section>
         </div>
-        <aside className="tv-sidebar">
+        <aside className="tv-sidebar" ref={sidebarRef}>
           <PlayerPiles players={room.players} source={auction ? auctionPot : stageRef} isAuction={!!auction} trophy={trophy} awards={awards}
             activeId={turn?.stage !== "finished" && (room.previewStarted || turn) ? active?.id : undefined} />
         </aside>

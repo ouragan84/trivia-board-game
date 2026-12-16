@@ -17,6 +17,7 @@ export type PlayerView = {
   items: HeldItem[];
   connected: boolean;
   stats?: Partial<Record<PlayerStat, number>>;
+  categoryPicks?: Partial<Record<Theme, number>>;
 };
 
 export type PlayerStat = "questionsRight" | "coinsCollected" | "itemsPurchased" | "duelsWon" | "auctionsWon";

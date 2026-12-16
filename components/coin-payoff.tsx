@@ -31,11 +31,12 @@ export function TrophyMark({ image }: { image?: string }) {
 
 export function TrophyCount({ count, image, goal }: { count: number; image?: string; goal?: number }) {
   const t = useCopy();
+  const visible = Math.min(count, 5);
   return <span className="score-trophies" role="img" aria-label={goal === undefined
     ? t(count === 1 ? "{0} trophy" : "{0} trophies", count)
     : t("{0} of {1} trophies", count, goal)}>
-    <span className="score-trophy-models" aria-hidden="true">
-      {Array.from({ length: Math.min(count, 5) }, (_, index) => (
+    <span className="score-trophy-models" data-count={visible} aria-hidden="true">
+      {Array.from({ length: visible }, (_, index) => (
         image ? <TrophyMark image={image} key={index} /> : <ItemMiniature kind="trophy" key={index} />
       ))}
     </span>

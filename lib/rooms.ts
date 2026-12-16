@@ -652,6 +652,8 @@ export async function chooseQuestion(room: Room, player: PlayerView, theme: stri
     card = sample(collection, 1)[0];
   }
   card ??= sample(pool.cards, 1)[0];
+  const categoryPicks = player.categoryPicks ??= {};
+  categoryPicks[selected] = (categoryPicks[selected] ?? 0) + 1;
   room.view.roundType = pool.type;
   room.view.selectedTheme = selected;
   room.question = card;

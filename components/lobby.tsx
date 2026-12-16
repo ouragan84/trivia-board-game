@@ -77,7 +77,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
       <div className="lobby-layout">
         <section className="lobby-intro" aria-labelledby="lobby-title">
           <div className="intro-line"><span aria-hidden="true" /> {t("Family trivia")}</div>
-          <h1 id="lobby-title">Game <em>Night.</em></h1>
+          <h1 id="lobby-title">Trivia <em>Time</em></h1>
           <p>{t("One TV. Everyone gets a turn.")}</p>
           <BoardPreview />
         </section>

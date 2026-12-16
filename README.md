@@ -1,4 +1,4 @@
-# Game Night
+# Trivia Time
 
 A family trivia prototype for a shared TV and player phones, built with Next.js, TypeScript, React, and Three.js.
 

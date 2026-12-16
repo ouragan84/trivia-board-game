@@ -20,6 +20,7 @@ import { questionPartHeading, uiCopy } from "@/lib/ui-language";
 import type { Coordinate } from "@/lib/coordinates";
 import { PinMap } from "./pin-map";
 import { TrophyCount } from "./coin-payoff";
+import { WinnerConfetti } from "./tv-results";
 
 export function PhoneRoom({ code }: { code: string }) {
   const seat = useSeat(code);
@@ -352,29 +353,31 @@ export function PhoneController({
             </div>}
               {moderating && turn?.stage !== "finished" && <small>{player.id === room.assignedModeratorId ? t("Moderator") : t("Acting moderator")}</small>}
           </div>
-          {turn ? triviaControl() : room.previewStarted ? rollControl() : (
-            <>
-              <h1>{t("You’re in.")}</h1>
-              <figure className="phone-lobby-pawn">
-                <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size={112} />
-                <figcaption>{t(playerPawns[player.pawn ?? defaultPlayerPawn].name)}</figcaption>
-              </figure>
-              {!embedded && <ul className="seat-list" aria-label={t("Players")}>
-                {room.players.map((item) => <li key={item.id}><i aria-hidden="true" style={{ background: item.color }} />{item.name}</li>)}
-              </ul>}
-              {moderating ? <button className="primary-button" disabled={busy} onClick={() => perform("start-trivia")}>{t("Start game")}</button>
-                : <p className="muted" role="status">{t("Look up at the TV · waiting for the host")}</p>}
-            </>
-          )}
-          {skipTarget && <button className="secondary-button skip-offline" disabled={busy}
-            onClick={() => perform("skip-offline")}>{t("Skip {0}’s turn", skipTarget.name)}</button>}
-          {(error || actionError) && <p className="error" role="alert">{t(actionError || error)}</p>}
-          {previewToast && <div className="tune-error-toast" role="alert">
-            <strong>{t(previewToast.pickTheme ? "Deezer preview failed. Pick another category." : "Deezer preview failed.")}</strong>
-            <div>{previewToast.errors.map((reason) => t(reason)).join(" · ")}</div>
-          </div>}
-          {room.translationUnavailable && <p className="language-note" role="status">
-            {t("Question translation is unavailable on the host screen.")}</p>}
+          <div className="controller-body">
+            {turn ? triviaControl() : room.previewStarted ? rollControl() : (
+              <>
+                <h1>{t("You’re in.")}</h1>
+                <figure className="phone-lobby-pawn">
+                  <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size={112} />
+                  <figcaption>{t(playerPawns[player.pawn ?? defaultPlayerPawn].name)}</figcaption>
+                </figure>
+                {!embedded && <ul className="seat-list" aria-label={t("Players")}>
+                  {room.players.map((item) => <li key={item.id}><i aria-hidden="true" style={{ background: item.color }} />{item.name}</li>)}
+                </ul>}
+                {moderating ? <button className="primary-button" disabled={busy} onClick={() => perform("start-trivia")}>{t("Start game")}</button>
+                  : <p className="muted" role="status">{t("Look up at the TV · waiting for the host")}</p>}
+              </>
+            )}
+            {skipTarget && <button className="secondary-button skip-offline" disabled={busy}
+              onClick={() => perform("skip-offline")}>{t("Skip {0}’s turn", skipTarget.name)}</button>}
+            {(error || actionError) && <p className="error" role="alert">{t(actionError || error)}</p>}
+            {previewToast && <div className="tune-error-toast" role="alert">
+              <strong>{t(previewToast.pickTheme ? "Deezer preview failed. Pick another category." : "Deezer preview failed.")}</strong>
+              <div>{previewToast.errors.map((reason) => t(reason)).join(" · ")}</div>
+            </div>}
+            {room.translationUnavailable && <p className="language-note" role="status">
+              {t("Question translation is unavailable on the host screen.")}</p>}
+          </div>
           {!!player.items.length && <PhoneInventory player={player} />}
         </>
       )}
@@ -383,7 +386,8 @@ export function PhoneController({
   if (embedded) return <LanguageContext.Provider value={language}>{card}</LanguageContext.Provider>;
   return (
     <LanguageContext.Provider value={language}>
-    <main lang={language} className="page controller-page">
+    <main lang={language} className="page controller-page" data-playing={!!turn && !!player && !reclaimed}>
+      {turn?.stage === "finished" && player && !reclaimed && <WinnerConfetti />}
       <header className="topbar"><Brand /><div className="language-header">{languageSelect}<span className="room-tag">{code}</span></div></header>
       {card}
     </main>

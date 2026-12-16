@@ -71,9 +71,9 @@ A player who lands on an occupied space takes one coin from each occupant with a
 | Porcupocket | 2 | 1 | Take up to three coins when someone lands on you. |
 | Snare Kit | 2 | 1 | Before rolling, leave a one-use trap on your tile. The next other player to land there can pay you up to two coins. |
 
-The phone shop uses circular item previews. Select an offer to see its model, effect, and price before buying. Both screens show sold offers, and the shopper can leave after buying any combination of different offers. The TV rotates available shop models. Score displays show up to five physical trophies and always show the full numeric count.
+The phone shop uses circular item previews. Select an offer to see its model, effect, and price before buying. Both screens show sold offers, and the shopper can leave after buying any combination of different offers. The TV rotates available shop models. Score displays group up to five physical trophies and always show the full numeric count. TV player cards and their inventories sit over the board, and phone inventories sit below the turn controls.
 
-During play the TV fills the display with the board and score strip, with the room code in one corner and Options in the other. The TV host can hand moderator duties immediately to any connected player. This includes open questions and coin awards.
+During play the TV fills the display with the board, with the room code in one corner and Options in the other. The TV host can hand moderator duties immediately to any connected player. This includes open questions and coin awards. The final standings show each player's most picked category based on selections that started a question.
 
 ### Duel and future tiles
 
