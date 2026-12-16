@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useId, useState, type CSSProperties, type ReactNode } from "react";
 import { roadArrowAngle, roadName, roadPerks } from "@/lib/board";
 import { boardItems, duelPrizeName, hasCatchUpDiscount, itemLimit, priceForItem, priceForTrophy, type ShopItemKind } from "@/lib/board-items";
 import { ItemMiniature } from "./item-miniature";
@@ -10,7 +10,7 @@ import { themes, trophyGoal } from "@/lib/game-options";
 import type { AnswerPart } from "@/lib/question-bank";
 import { matchesBlankAnswer, pickCoins, roundRules, shoutCoins, splitCoins, type PartCredit } from "@/lib/round-rules";
 import { useRoom, useSeat, roomAction } from "@/lib/room-client";
-import { canSkipTurn, isPhoneQuestion, type GuessResult, type PlayerView, type Seat } from "@/lib/room-view";
+import { canSkipTurn, isPhoneQuestion, rankedPlayers, type GuessResult, type PlayerView, type Seat } from "@/lib/room-view";
 import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
 import { Brand } from "./brand";
 import { QuestionTimer } from "./question-timer";
@@ -19,6 +19,8 @@ import { frenchQuestionText } from "@/lib/question-translation";
 import { questionPartHeading, uiCopy } from "@/lib/ui-language";
 import type { Coordinate } from "@/lib/coordinates";
 import { PinMap } from "./pin-map";
+import { TrophyCount } from "./coin-payoff";
+import { WinnerConfetti } from "./tv-results";
 
 export function PhoneRoom({ code }: { code: string }) {
   const seat = useSeat(code);
@@ -44,11 +46,13 @@ export function PhoneController({
   const [actionError, setActionError] = useState("");
   const [previewToast, setPreviewToast] = useState<{ errors: string[]; pickTheme: boolean }>();
   const [busy, setBusy] = useState(false);
-  const [choosingSwap, setChoosingSwap] = useState(false);
+  const [swapPrompt, setSwapPrompt] = useState<{ kind: "switcheroo" | "swap-ticket"; turnKey: string }>();
   const player = room?.players.find(({ id }) => id === seat?.playerId);
   const active = room?.players.find(({ id }) => id === room.activePlayerId);
   const isTurn = !!player && active?.id === player.id;
   const turn = room?.turn;
+  const turnKey = `${room?.activePlayerId ?? ""}:${turn?.stage ?? ""}:${room?.roll?.sequence ?? 0}`;
+  const choosingSwap = swapPrompt?.turnKey === turnKey ? swapPrompt.kind : undefined;
   const round = room?.roundType ? roundRules[room.roundType] : null;
   const timer = secondsLeft !== null && timeFraction !== null
     ? <QuestionTimer seconds={secondsLeft} fraction={timeFraction} /> : null;
@@ -81,29 +85,32 @@ export function PhoneController({
 
   function swapTargets(item: "switcheroo" | "swap-ticket") {
     return <><h1>{t(boardItems[item].name)}</h1>
+      <div className="phone-item-preview"><ItemMiniature kind={item} /><p>{t(boardItems[item].detail)}</p></div>
       <div className="theme-buttons">{room?.players.filter(({ id }) => id !== player?.id).map((target) => (
         <button key={target.id} className="secondary-button" disabled={busy} onClick={() => {
-          setChoosingSwap(false);
+          setSwapPrompt(undefined);
           void perform("use-board-item", { item, target: target.id });
         }}><i aria-hidden="true" style={{ background: target.color }} />{target.name}</button>
       ))}</div>
-      <button className="secondary-button" onClick={() => setChoosingSwap(false)}>{t("Back")}</button>
+      <button className="secondary-button" onClick={() => setSwapPrompt(undefined)}>{t("Back")}</button>
     </>;
   }
 
   function rollControl() {
-    if (!rolling && isTurn && player && choosingSwap && turn?.stage === "roll") return swapTargets("switcheroo");
+    if (!rolling && isTurn && player && choosingSwap === "switcheroo" && turn?.stage === "roll") return swapTargets("switcheroo");
     return (
       <><h1>{rolling ? t("Moving…") : isTurn ? t("Your roll") : t("{0}’s roll", active?.name ?? t("Next player"))}</h1>
         {isTurn && !rolling && <button className="roll-button" onClick={() => perform("roll")} disabled={busy}>
           <span aria-hidden="true">⚄</span> {t("Roll the dice")}
         </button>}
         {!rolling && isTurn && turn?.stage === "roll" && player?.items.some(({ kind }) => kind === "snare-kit") &&
-          <button className="secondary-button" disabled={busy || room?.snares?.some(({ tile }) => tile === player.position)}
-            onClick={() => perform("use-board-item", { item: "snare-kit" })}>{t("Set Snare Kit")}</button>}
+          <button className="secondary-button phone-item-action" disabled={busy || room?.snares?.some(({ tile }) => tile === player.position)}
+            onClick={() => perform("use-board-item", { item: "snare-kit" })}><ItemMiniature kind="snare-kit" />
+            <span><strong>{t("Set Snare Kit")}</strong><small>{t(boardItems["snare-kit"].detail)}</small></span></button>}
         {!rolling && isTurn && turn?.stage === "roll" && (room?.players.length ?? 0) > 1 &&
           player?.items.some(({ kind }) => kind === "switcheroo") &&
-          <button className="secondary-button" disabled={busy} onClick={() => setChoosingSwap(true)}>{t("Use Switcheroo")}</button>}
+          <button className="secondary-button" disabled={busy}
+            onClick={() => setSwapPrompt({ kind: "switcheroo", turnKey })}>{t("Use Switcheroo")}</button>}
       </>
     );
   }
@@ -164,6 +171,8 @@ export function PhoneController({
       );
     }
     if (turn.stage === "lucky-boots") return <><h1>{t("Lucky Boots")}</h1>{timer}
+      <div className="phone-item-preview"><ItemMiniature kind="lucky-boots" />
+        <p>{t(boardItems["lucky-boots"].detail)}</p></div>
       {isTurn ? <div className="turn-buttons">
         <button className="primary-button" disabled={busy} onClick={() => perform("lucky-boots", { useBoots: true })}>{t("Step back one space")}</button>
         <button className="secondary-button" disabled={busy} onClick={() => perform("lucky-boots", { useBoots: false })}>{t("Stay here")}</button>
@@ -237,9 +246,9 @@ export function PhoneController({
     }
     if (turn.stage === "shout") {
       return (
-        <><h1>{turn.partHeading ? questionPartHeading(language, turn.partHeading) : t(round?.instruction ?? "")}</h1>
+        <><h1>{turn.partHeading ? questionPartHeading(language, turn.partHeading) : t(round?.name ?? "")}</h1>
           {timer}
-          <p className="muted">{t("Look up at the TV")}</p>
+          <p className="muted">{turn.partHeading ? t("Shout either answer or both.") : t(round?.instruction ?? "")}</p>
           {!turn.clueImage && !turn.clueAudio && !turn.clueVideo && <p className="phone-question">
             <span lang="en">{turn.prompt}</span>{frenchLine(turn.prompt)}</p>}
           {moderating && <div className="ruling-buttons">
@@ -291,7 +300,7 @@ export function PhoneController({
         </>;
       }
       const hasSwapTicket = isTurn && room.players.length > 1 && player.items.some(({ kind }) => kind === "swap-ticket");
-      if (hasSwapTicket && choosingSwap) return swapTargets("swap-ticket");
+      if (hasSwapTicket && choosingSwap === "swap-ticket") return swapTargets("swap-ticket");
       const change = turn.coinChanges.find(({ playerId }) => playerId === player.id);
       const delta = change ? change.after - change.before : 0;
       return (
@@ -303,18 +312,27 @@ export function PhoneController({
           {room.duel?.winnerId === player.id && <p className="trophy-voucher">
             {room.duel.declined ? t("Prize dropped") : t("You won {0}", t(duelPrizeName(room.duel.prize)))}
           </p>}
-          {hasSwapTicket && <button className="secondary-button" disabled={busy}
-            onClick={() => setChoosingSwap(true)}>{t("Use Swap Ticket")}</button>}
+          {hasSwapTicket && <button className="secondary-button phone-item-action" disabled={busy}
+            onClick={() => setSwapPrompt({ kind: "swap-ticket", turnKey })}><ItemMiniature kind="swap-ticket" />
+            <span><strong>{t("Use Swap Ticket")}</strong><small>{t(boardItems["swap-ticket"].detail)}</small></span></button>}
           {isTurn ? <button className="primary-button" onClick={() => perform("next")} disabled={busy}>{t("Pass the dice")}</button>
             : <p className="muted">{t("Look up at the TV")}</p>}
         </>
       );
     }
-    return <h1>{t("Final standings on TV")}</h1>;
+    return <><h1>{t("Final standings")}</h1>
+      <ol className="phone-standings">
+        {rankedPlayers(room.players).map(({ player: entry, rank }) => <li key={entry.id} data-local={entry.id === player.id}>
+          <b>#{rank}</b><PawnMiniature pawn={entry.pawn ?? defaultPlayerPawn} color={entry.color} size={38} />
+          <span><strong>{entry.name}</strong><small>{t(entry.coins === 1 ? "{0} coin" : "{0} coins", entry.coins)}</small></span>
+          <TrophyCount count={entry.trophies} />
+        </li>)}
+      </ol>
+    </>;
   }
 
   const card = (
-    <section lang={language} className="controller-card" aria-label={embedded ? player?.name : undefined}>
+    <section lang={language} className="controller-card" data-stage={turn?.stage} aria-label={embedded ? player?.name : undefined}>
       {embedded && <div className="controller-language">{languageSelect}</div>}
       {!room || !player || reclaimed ? (
         <>
@@ -328,35 +346,38 @@ export function PhoneController({
           <div className="controller-name">
             <i style={{ background: player.color }} aria-hidden="true" />
             <span>{player.name}</span>
-            {turn && <span className="coin-balance">{player.coins} {t(player.coins === 1 ? "coin" : "coins")}</span>}
-            {turn && <span className="trophy-balance" aria-label={t("{0} of {1} trophies", player.trophies, room.settings.trophyGoal ?? trophyGoal)}>
-              <span aria-hidden="true">🏆</span> {player.trophies}/{room.settings.trophyGoal ?? trophyGoal}
-            </span>}
-              {moderating && <small>{player.id === room.assignedModeratorId ? t("Moderator") : t("Acting moderator")}</small>}
+            {turn && <div className="controller-score">
+              <span className="coin-balance"><i className="score-coin" aria-hidden="true" />
+                {t(player.coins === 1 ? "{0} coin" : "{0} coins", player.coins)}</span>
+              <TrophyCount count={player.trophies} goal={turn.stage === "finished" ? undefined : room.settings.trophyGoal ?? trophyGoal} />
+            </div>}
+              {moderating && turn?.stage !== "finished" && <small>{player.id === room.assignedModeratorId ? t("Moderator") : t("Acting moderator")}</small>}
           </div>
-          {turn ? triviaControl() : room.previewStarted ? rollControl() : (
-            <>
-              <h1>{t("You’re in.")}</h1>
-              <figure style={{ margin: "0 0 14px" }}>
-                <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size={144} />
-                <figcaption>{t(playerPawns[player.pawn ?? defaultPlayerPawn].name)}</figcaption>
-              </figure>
-              {!embedded && <ul className="seat-list" aria-label={t("Players")}>
-                {room.players.map((item) => <li key={item.id}><i aria-hidden="true" style={{ background: item.color }} />{item.name}</li>)}
-              </ul>}
-              {moderating ? <button className="primary-button" disabled={busy} onClick={() => perform("start-trivia")}>{t("Start game")}</button>
-                : <p className="muted" role="status">{t("Look up at the TV · waiting for the host")}</p>}
-            </>
-          )}
-          {skipTarget && <button className="secondary-button skip-offline" disabled={busy}
-            onClick={() => perform("skip-offline")}>{t("Skip {0}’s turn", skipTarget.name)}</button>}
-          {(error || actionError) && <p className="error" role="alert">{t(actionError || error)}</p>}
-          {previewToast && <div className="tune-error-toast" role="alert">
-            <strong>{t(previewToast.pickTheme ? "Deezer preview failed. Pick another category." : "Deezer preview failed.")}</strong>
-            <div>{previewToast.errors.map((reason) => t(reason)).join(" · ")}</div>
-          </div>}
-          {room.translationUnavailable && <p className="language-note" role="status">
-            {t("Question translation is unavailable on the host screen.")}</p>}
+          <div className="controller-body">
+            {turn ? triviaControl() : room.previewStarted ? rollControl() : (
+              <>
+                <h1>{t("You’re in.")}</h1>
+                <figure className="phone-lobby-pawn">
+                  <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size={112} />
+                  <figcaption>{t(playerPawns[player.pawn ?? defaultPlayerPawn].name)}</figcaption>
+                </figure>
+                {!embedded && <ul className="seat-list" aria-label={t("Players")}>
+                  {room.players.map((item) => <li key={item.id}><i aria-hidden="true" style={{ background: item.color }} />{item.name}</li>)}
+                </ul>}
+                {moderating ? <button className="primary-button" disabled={busy} onClick={() => perform("start-trivia")}>{t("Start game")}</button>
+                  : <p className="muted" role="status">{t("Look up at the TV · waiting for the host")}</p>}
+              </>
+            )}
+            {skipTarget && <button className="secondary-button skip-offline" disabled={busy}
+              onClick={() => perform("skip-offline")}>{t("Skip {0}’s turn", skipTarget.name)}</button>}
+            {(error || actionError) && <p className="error" role="alert">{t(actionError || error)}</p>}
+            {previewToast && <div className="tune-error-toast" role="alert">
+              <strong>{t(previewToast.pickTheme ? "Deezer preview failed. Pick another category." : "Deezer preview failed.")}</strong>
+              <div>{previewToast.errors.map((reason) => t(reason)).join(" · ")}</div>
+            </div>}
+            {room.translationUnavailable && <p className="language-note" role="status">
+              {t("Question translation is unavailable on the host screen.")}</p>}
+          </div>
           {!!player.items.length && <PhoneInventory player={player} />}
         </>
       )}
@@ -365,7 +386,8 @@ export function PhoneController({
   if (embedded) return <LanguageContext.Provider value={language}>{card}</LanguageContext.Provider>;
   return (
     <LanguageContext.Provider value={language}>
-    <main lang={language} className="page controller-page">
+    <main lang={language} className="page controller-page" data-playing={!!turn && !!player && !reclaimed}>
+      {turn?.stage === "finished" && player && !reclaimed && <WinnerConfetti />}
       <header className="topbar"><Brand /><div className="language-header">{languageSelect}<span className="room-tag">{code}</span></div></header>
       {card}
     </main>
@@ -382,33 +404,52 @@ function ShopControl({ offers, sold, player, discounted, busy, onChoice }: {
   onChoice: (choice: ShopItemKind | "trophy" | "skip", discard?: number) => void;
 }) {
   const t = useCopy();
+  const detailId = useId();
   const [replacement, setReplacement] = useState<ShopItemKind>();
+  const [selection, setSelection] = useState<ShopItemKind | "trophy">("trophy");
+  const kind = selection === "trophy" || offers.includes(selection) ? selection : "trophy";
+  const item = kind === "trophy" ? null : boardItems[kind];
+  const cost = kind === "trophy" ? priceForTrophy(player, discounted) : priceForItem(kind, discounted);
+  const purchased = sold.includes(kind);
+  const priceLabel = (price: number) => t(price === 1 ? "{0} coin" : "{0} coins", price);
   return (
     <>
-      <h1>{replacement ? t("Replace which item?") : t("Shop")}</h1>
+      <h1 className="phone-shop-title">{replacement ? t("Replace which item?") : t("Shop")}</h1>
       {replacement ? <div className="turn-buttons">
         <ReplaceItemButtons player={player} busy={busy} onReplace={(index) => {
           onChoice(replacement, index);
           setReplacement(undefined);
         }} />
         <button className="secondary-button" onClick={() => setReplacement(undefined)} disabled={busy}>{t("Back to shop")}</button>
-      </div> : <div className="turn-buttons shop-phone">
+      </div> : <div className="shop-phone">
         {discounted && <p className="shop-discount">{t("Catch-up discount")}</p>}
-        {(["trophy", ...offers] as const).map((kind) => {
-          const item = kind === "trophy" ? null : boardItems[kind];
-          const cost = kind === "trophy" ? priceForTrophy(player, discounted) : priceForItem(kind, discounted);
-          const purchased = sold.includes(kind);
-          return <button className="secondary-button shop-phone-offer" key={kind} data-sold={purchased}
-            disabled={busy || purchased || player.coins < cost} onClick={() => {
+        <div className="shop-choices" role="group" aria-label={t("Shop offers")}>
+          {(["trophy", ...offers] as const).map((offer) => {
+            const isSold = sold.includes(offer);
+            const offerPrice = offer === "trophy" ? priceForTrophy(player, discounted) : priceForItem(offer, discounted);
+            return <button className="shop-choice" type="button" key={offer} data-sold={isSold}
+              aria-pressed={offer === kind} onClick={() => setSelection(offer)}>
+              <span className="shop-item-art" data-kind={offer}><ItemMiniature kind={offer} /></span>
+              <strong>{t(offer === "trophy" ? "Trophy" : boardItems[offer].name)}</strong>
+              <small>{isSold ? t("Sold out") : priceLabel(offerPrice)}</small>
+            </button>;
+          })}
+        </div>
+        <section className="shop-detail" data-sold={purchased} aria-labelledby={detailId}>
+          <span className="shop-item-art" data-kind={kind}><ItemMiniature kind={kind} turns={!purchased} /></span>
+          <h2 id={detailId}>{t(item?.name ?? "Trophy")}</h2>
+          <p>{t(item?.detail ?? "Counts toward your trophy goal.")}</p>
+          <button className="primary-button shop-buy" type="button" disabled={busy || purchased || player.coins < cost}
+            onClick={() => {
               if (kind !== "trophy" && player.items.length >= itemLimit) setReplacement(kind);
               else onChoice(kind);
             }}>
-            <ItemMiniature kind={kind} />
-            <span><strong>{t(item?.name ?? "Trophy")}</strong>{item && <small>{t(item.detail)}</small>}</span>
-            <b>{purchased ? t("Sold out") : t(cost === 1 ? "{0} coin" : "{0} coins", cost)}</b>
-          </button>;
-        })}
-        <button className="primary-button" disabled={busy} onClick={() => onChoice("skip")}>{t(sold.length ? "Leave shop" : "Skip shop")}</button>
+            {purchased ? t("Sold out") : player.coins < cost ? t("Not enough coins") : t("Buy · {0}", priceLabel(cost))}
+          </button>
+        </section>
+        <button className="secondary-button shop-skip" type="button" disabled={busy} onClick={() => onChoice("skip")}>
+          {t(sold.length ? "Leave shop" : "Skip shop")}
+        </button>
       </div>}
     </>
   );

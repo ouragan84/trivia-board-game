@@ -126,7 +126,7 @@ export async function POST(request: NextRequest) {
     }
     if (action === "assign-moderator") {
       const id = "playerId" in body && typeof body.playerId === "string" ? body.playerId : "";
-      if (!assignModerator(room, id)) return error("Choose a connected player in the lobby.", 409);
+      if (!assignModerator(room, id)) return error("Choose a connected player.", 409);
     } else if (action === "start-preview") {
       if (room.view.turn || !room.view.activePlayerId || room.view.previewStarted) return error("The board preview is unavailable.", 409);
       room.view.previewStarted = true;

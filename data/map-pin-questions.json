@@ -15,7 +15,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Carto'Cité · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/ab28be69-cc16-4afe-9f3e-903ac10e3532/items/8d579f51-24c2-436f-85b0-731799f37822"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/ab28be69-cc16-4afe-9f3e-903ac10e3532/items/8d579f51-24c2-436f-85b0-731799f37822",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/8d/57/9f/51/24c2-436f-85b0-731799f37822.jpg"
+      }
     }
   },
   {
@@ -34,7 +37,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "barnes38 · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/19d8b488-be08-4078-a6fa-868f95ef6c21/items/1c289bde-d3ce-42db-acd7-0fd4e4919cfe"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/19d8b488-be08-4078-a6fa-868f95ef6c21/items/1c289bde-d3ce-42db-acd7-0fd4e4919cfe",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/1c/28/9b/de/d3ce-42db-acd7-0fd4e4919cfe.jpg"
+      }
     }
   },
   {
@@ -110,7 +116,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "eurométropole de strasbourg · Panoramax · etalab-2.0",
       "licenseUrl": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/a90dbd22-56dd-4813-baa1-32db3cd2a90f/items/50435dc2-e877-4b8f-98a4-aa1020b4b1b3"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/a90dbd22-56dd-4813-baa1-32db3cd2a90f/items/50435dc2-e877-4b8f-98a4-aa1020b4b1b3",
+      "panorama": {
+        "detailUrl": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/50/43/5d/c2/e877-4b8f-98a4-aa1020b4b1b3.jpg"
+      }
     }
   },
   {
@@ -281,7 +290,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "motocultrice · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/89d64ca0-5d2a-4a59-87e1-36650a32aac6/items/09ee00ae-1b2b-43bd-8375-f6f95ef663a6"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/89d64ca0-5d2a-4a59-87e1-36650a32aac6/items/09ee00ae-1b2b-43bd-8375-f6f95ef663a6",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/09/ee/00/ae/1b2b-43bd-8375-f6f95ef663a6.jpg"
+      }
     }
   },
   {
@@ -300,7 +312,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Panoramax Test-NL · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/83820f6d-6ba1-4cca-92b9-d125bfc575cb/items/2ac8cce8-4099-4394-a035-f60366ed689f"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/83820f6d-6ba1-4cca-92b9-d125bfc575cb/items/2ac8cce8-4099-4394-a035-f60366ed689f",
+      "panorama": {
+        "detailUrl": "https://nl.panoramax.xyz/images/2a/c8/cc/e8/4099-4394-a035-f60366ed689f.jpg"
+      }
     }
   },
   {
@@ -319,7 +334,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Peter Bremer · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/47b5b8d4-7cf7-48da-80c8-3f4e163ed6f7/items/c0cc06df-e35c-4f9c-8bd6-dc24d7f86272"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/47b5b8d4-7cf7-48da-80c8-3f4e163ed6f7/items/c0cc06df-e35c-4f9c-8bd6-dc24d7f86272",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/c0/cc/06/df/e35c-4f9c-8bd6-dc24d7f86272.jpg"
+      }
     }
   },
   {
@@ -1193,7 +1211,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "amcrepin · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/118ff6c8-9e49-486c-a795-a907534d2b26/items/b2e48aaa-4c7d-460f-b4d7-03c0bbffd5aa"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/118ff6c8-9e49-486c-a795-a907534d2b26/items/b2e48aaa-4c7d-460f-b4d7-03c0bbffd5aa",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/b2/e4/8a/aa/4c7d-460f-b4d7-03c0bbffd5aa.jpg"
+      }
     }
   },
   {
@@ -1573,7 +1594,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "ZX Streetview · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/050e53be-0cbb-4cb6-8230-c984832763af/items/29eb083a-a34a-4dbe-bd51-162a52d5b746"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/050e53be-0cbb-4cb6-8230-c984832763af/items/29eb083a-a34a-4dbe-bd51-162a52d5b746",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/29/eb/08/3a/a34a-4dbe-bd51-162a52d5b746.jpg"
+      }
     }
   },
   {
@@ -1725,7 +1749,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Pierre Beyssac · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/fb28b91a-3e04-47c9-9e02-38d8e6e476cb/items/62f1a0a8-be90-4a63-b1de-f75f7a17c028"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/fb28b91a-3e04-47c9-9e02-38d8e6e476cb/items/62f1a0a8-be90-4a63-b1de-f75f7a17c028",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/62/f1/a0/a8/be90-4a63-b1de-f75f7a17c028.jpg"
+      }
     }
   },
   {
@@ -1820,7 +1847,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Philippe Sampont · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://spdx.org/licenses/CC-BY-SA-4.0.html",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/bb26b4c1-8f2d-44cd-a7d6-6b96611b877c/items/2251733b-3414-4d2e-8eb8-d578dcf03548"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/bb26b4c1-8f2d-44cd-a7d6-6b96611b877c/items/2251733b-3414-4d2e-8eb8-d578dcf03548",
+      "panorama": {
+        "detailUrl": "https://images.panoramax.osm.be/permanent/22/51/73/3b/3414-4d2e-8eb8-d578dcf03548.jpg"
+      }
     }
   },
   {
@@ -1915,7 +1945,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "nave88 · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/a447be14-db72-4db8-8fb0-04300d676704/items/9e3213ad-f622-4d95-b7cc-8af22bfb1b3b"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/a447be14-db72-4db8-8fb0-04300d676704/items/9e3213ad-f622-4d95-b7cc-8af22bfb1b3b",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/9e/32/13/ad/f622-4d95-b7cc-8af22bfb1b3b.jpg"
+      }
     }
   },
   {
@@ -2029,7 +2062,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "OSM MapperCZ · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/c33ea255-f150-47f6-b0a3-89102aa6a854/items/f3241582-598f-4c04-9edd-dfe080dd5be7"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/c33ea255-f150-47f6-b0a3-89102aa6a854/items/f3241582-598f-4c04-9edd-dfe080dd5be7",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/f3/24/15/82/598f-4c04-9edd-dfe080dd5be7.jpg"
+      }
     }
   },
   {
@@ -2371,7 +2407,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Bastian Greshake Tzovaras · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://spdx.org/licenses/CC-BY-SA-4.0.html",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/6bfeb6eb-55c8-4b89-abe0-005535c90a6a/items/5d165a3e-ba74-454e-bd64-e487534781d5"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/6bfeb6eb-55c8-4b89-abe0-005535c90a6a/items/5d165a3e-ba74-454e-bd64-e487534781d5",
+      "panorama": {
+        "detailUrl": "https://panoramax.libre.net.ar/permanent/5d/16/5a/3e/ba74-454e-bd64-e487534781d5.jpg"
+      }
     }
   },
   {
@@ -2580,7 +2619,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "gds · Panoramax · etalab-2.0",
       "licenseUrl": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/51b6f415-d388-40a5-b49a-b04bd479abfc/items/fe3971bf-7038-4b7c-9305-0ae7e3070453"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/51b6f415-d388-40a5-b49a-b04bd479abfc/items/fe3971bf-7038-4b7c-9305-0ae7e3070453",
+      "panorama": {
+        "detailUrl": "https://panoramax.ign.fr/api/pictures/fe3971bf-7038-4b7c-9305-0ae7e3070453/hd.jpg"
+      }
     }
   },
   {
@@ -2694,7 +2736,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "aurelien.panthou@ign.fr · Panoramax · etalab-2.0",
       "licenseUrl": "https://alliance.numerique.gouv.fr/licence-ouverte-open-licence/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/2f469962-a119-4002-9f50-cd1106693447/items/31f70772-8965-4237-9be8-aa45145552cd"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/2f469962-a119-4002-9f50-cd1106693447/items/31f70772-8965-4237-9be8-aa45145552cd",
+      "panorama": {
+        "detailUrl": "https://panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net/main-pictures/31/f7/07/72/8965-4237-9be8-aa45145552cd.jpg"
+      }
     }
   },
   {
@@ -2713,7 +2758,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "MONT DORE · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/b0ad9e66-3368-4143-9358-43ca5bc9a942/items/4011b679-f070-43c8-abef-37808b44c809"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/b0ad9e66-3368-4143-9358-43ca5bc9a942/items/4011b679-f070-43c8-abef-37808b44c809",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/40/11/b6/79/f070-43c8-abef-37808b44c809.jpg"
+      }
     }
   },
   {
@@ -2884,7 +2932,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "burakonder · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://spdx.org/licenses/CC-BY-SA-4.0.html",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/632939cb-84fd-4742-9807-d0703963d226/items/9e6349c6-26d9-4980-909f-ba9508c4b72f"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/632939cb-84fd-4742-9807-d0703963d226/items/9e6349c6-26d9-4980-909f-ba9508c4b72f",
+      "panorama": {
+        "detailUrl": "https://panoramax.burakonder.net/permanent/9e/63/49/c6/26d9-4980-909f-ba9508c4b72f.jpg"
+      }
     }
   },
   {
@@ -2960,7 +3011,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Niruta Neeupane · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/0c72e286-0d18-45fb-9f0f-854149356e3d/items/3a7969d3-5062-44d4-8c4e-d78d2df81bd8"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/0c72e286-0d18-45fb-9f0f-854149356e3d/items/3a7969d3-5062-44d4-8c4e-d78d2df81bd8",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/3a/79/69/d3/5062-44d4-8c4e-d78d2df81bd8.jpg"
+      }
     }
   },
   {
@@ -3112,7 +3166,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Pivertd · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/6065b4f2-18ca-4d2f-9d9e-63bdb3ca3cff/items/55c3cb0f-8288-4a14-94a7-c50049ebe005"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/6065b4f2-18ca-4d2f-9d9e-63bdb3ca3cff/items/55c3cb0f-8288-4a14-94a7-c50049ebe005",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/55/c3/cb/0f/8288-4a14-94a7-c50049ebe005.jpg"
+      }
     }
   },
   {
@@ -3340,7 +3397,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Right Brace · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/41ea18d0-af45-46c4-9a9e-c1679bf54a3a/items/bb508428-b668-4087-96a5-1c6f7887349d"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/41ea18d0-af45-46c4-9a9e-c1679bf54a3a/items/bb508428-b668-4087-96a5-1c6f7887349d",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/bb/50/84/28/b668-4087-96a5-1c6f7887349d.jpg"
+      }
     }
   },
   {
@@ -3416,7 +3476,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Hopen111 · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://api.panoramax.xyz/api/collections/59d7dcc6-8cf0-460d-9a05-8f6eef49d94a/items/89e37c0e-e92f-47d8-9e95-a3b542480a2c"
+      "sourceUrl": "https://api.panoramax.xyz/api/collections/59d7dcc6-8cf0-460d-9a05-8f6eef49d94a/items/89e37c0e-e92f-47d8-9e95-a3b542480a2c",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/images/89/e3/7c/0e/e92f-47d8-9e95-a3b542480a2c.jpg"
+      }
     }
   },
   {
@@ -4404,7 +4467,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "b-unicycling · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://panoramax.openstreetmap.fr/api/collections/53d26efb-1f11-49dd-9f23-619e00a1b3f0/items/d0fd9a74-4d12-4447-885c-f261399c85a7"
+      "sourceUrl": "https://panoramax.openstreetmap.fr/api/collections/53d26efb-1f11-49dd-9f23-619e00a1b3f0/items/d0fd9a74-4d12-4447-885c-f261399c85a7",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/api/pictures/d0fd9a74-4d12-4447-885c-f261399c85a7/hd.jpg"
+      }
     }
   },
   {
@@ -5107,7 +5173,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Bastian Greshake Tzovaras · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://panoramax.openstreetmap.fr/api/collections/d7a4fbd8-7b0c-4642-8cc2-6728aeb26db6/items/2a4e2efd-5e50-406f-a8e5-da395f826475"
+      "sourceUrl": "https://panoramax.openstreetmap.fr/api/collections/d7a4fbd8-7b0c-4642-8cc2-6728aeb26db6/items/2a4e2efd-5e50-406f-a8e5-da395f826475",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/api/pictures/2a4e2efd-5e50-406f-a8e5-da395f826475/hd.jpg"
+      }
     }
   },
   {
@@ -5259,7 +5328,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Túllio · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://panoramax.openstreetmap.fr/api/collections/c0b1f0ba-1c96-4804-8335-dca7bf1ec2dd/items/c0532e1b-c723-4c2c-8066-2763b66a5abc"
+      "sourceUrl": "https://panoramax.openstreetmap.fr/api/collections/c0b1f0ba-1c96-4804-8335-dca7bf1ec2dd/items/c0532e1b-c723-4c2c-8066-2763b66a5abc",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/api/pictures/c0532e1b-c723-4c2c-8066-2763b66a5abc/hd.jpg"
+      }
     }
   },
   {
@@ -6038,7 +6110,10 @@
       "alt": "Street-level view of the mystery location.",
       "credit": "Aradrin · Panoramax · CC-BY-SA-4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "sourceUrl": "https://panoramax.openstreetmap.fr/api/collections/c5fe91a2-a93c-470c-aef0-5f543672f6be/items/308763c4-ef80-4c8b-9556-d7487cb90a0d"
+      "sourceUrl": "https://panoramax.openstreetmap.fr/api/collections/c5fe91a2-a93c-470c-aef0-5f543672f6be/items/308763c4-ef80-4c8b-9556-d7487cb90a0d",
+      "panorama": {
+        "detailUrl": "https://panoramax.openstreetmap.fr/api/pictures/308763c4-ef80-4c8b-9556-d7487cb90a0d/hd.jpg"
+      }
     }
   },
   {

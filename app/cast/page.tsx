@@ -27,6 +27,6 @@ export default function CastReceiverPage() {
   return <>
     <audio className="castMediaElement" hidden />
     <Script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js" onLoad={connectReceiver} />
-    {code ? <TvRoom code={code} receiver /> : <main className="page"><h1>Game Night</h1><p>Waiting for a room…</p></main>}
+    {code ? <TvRoom code={code} receiver /> : <main className="page"><h1>Trivia Time</h1><p>Waiting for a room…</p></main>}
   </>;
 }

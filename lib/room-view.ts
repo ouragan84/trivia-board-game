@@ -17,6 +17,7 @@ export type PlayerView = {
   items: HeldItem[];
   connected: boolean;
   stats?: Partial<Record<PlayerStat, number>>;
+  categoryPicks?: Partial<Record<Theme, number>>;
 };
 
 export type PlayerStat = "questionsRight" | "coinsCollected" | "itemsPurchased" | "duelsWon" | "auctionsWon";
@@ -70,7 +71,7 @@ type PublicClue = {
   prompt: string;
   protectedTitles?: string[];
   partHeading?: string;
-  clueImage?: Pick<QuestionImage, "url" | "alt">;
+  clueImage?: Pick<QuestionImage, "url" | "alt" | "panorama">;
   clueAudio?: Pick<QuestionAudio, "url" | "startSeconds" | "clipSeconds">;
   clueVideo?: QuestionVideo;
 };

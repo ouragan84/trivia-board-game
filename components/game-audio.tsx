@@ -1,7 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { useCopy } from "./language-controls";
+import { useEffect, useRef } from "react";
 import type { BoardEvent, RoomView } from "@/lib/room-view";
 import { boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
 
@@ -58,15 +57,15 @@ function play(context: AudioContext | null, notes: Tone[], volumeMultiplier = so
   }
 }
 
-export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue, receiver }: {
+export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue, receiver, musicOn }: {
   room: RoomView;
   secondsLeft: number | null;
   hasAudioClue: boolean;
   playing: boolean;
   spikeCue: number;
   receiver?: boolean;
+  musicOn: boolean;
 }) {
-  const [musicOn, setMusicOn] = useState(true);
   const context = useRef<AudioContext | null>(null);
   const track = useRef<HTMLAudioElement>(null);
   const stage = room.turn?.stage;
@@ -229,14 +228,5 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue, 
     context.current = null;
   }, []);
 
-  const t = useCopy();
-  return (
-    <div className="game-audio">
-      {playing && <button className="secondary-button audio-toggle" aria-pressed={musicOn}
-        onClick={() => setMusicOn(!musicOn)}>
-        <span aria-hidden="true">{musicOn ? "♪" : "♩"}</span> {t(musicOn ? "Music on" : "Music off")}
-      </button>}
-      <audio ref={track} loop preload="none" src="/audio/board-loop.mp3" />
-    </div>
-  );
+  return <audio hidden ref={track} loop preload="none" src="/audio/board-loop.mp3" />;
 }

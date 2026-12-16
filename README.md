@@ -1,4 +1,4 @@
-# Game Night
+# Trivia Time
 
 A family trivia prototype for a shared TV and player phones, built with Next.js, TypeScript, React, and Three.js.
 
@@ -9,7 +9,7 @@ npm ci
 npm run dev
 ```
 
-Open the app on the screen everyone will watch and choose **Host game**, then **Create room**. The host tab becomes the TV view. Players scan the QR code or choose **Join game** and enter the room code on their phones. The first player to join starts as moderator and plays in the same turn order. The TV’s **Music** toggle controls the background track. Game sound effects are always enabled after the browser allows audio.
+Open the app on the screen everyone will watch and choose **Host game**, then **Create room**. The host tab becomes the TV view. Players scan the QR code or choose **Join game** and enter the room code on their phones. The first player to join starts as moderator and plays in the same turn order. The TV’s **Options** panel contains **Full screen**, **Music**, language, and casting controls. The host can also hand moderator duties to any connected player during play. Game sound effects are always enabled after the browser allows audio.
 
 For a solo smoke test, open **Playtest**, then select **3 players** or **4 players**. The TV and real phone controls share a fresh room on one screen. Player 1 is the moderator and picks the round type.
 
@@ -41,6 +41,6 @@ Deployments can end games in progress because rooms live in memory. On the VPS, 
 
 ## Casting the TV view
 
-Use **Cast → Smoother tab casting** on the TV host, then choose the TV from Chrome’s Cast menu. This limits the 3D board to 1600×900 and 30 FPS and holds ambient scenery still. The overlays and text stay at the display's native resolution.
+Use **Options → Cast → Smoother tab casting** on the TV host, then choose the TV from Chrome’s Cast menu. This limits the 3D board to 1600×900 and 30 FPS and holds ambient scenery still. The overlays and text stay at the display's native resolution.
 
 For a direct Cast button, register a Custom Web Receiver in the Google Cast SDK Developer Console with your site's public HTTPS `/cast` URL. Set its application ID as `NEXT_PUBLIC_CAST_APP_ID` when building the site. For the existing production workflow, set the GitHub Actions repository variable of the same name. The receiver loads the TV view from your website and receives the room code from the host. It never receives moderator controls or a player token.

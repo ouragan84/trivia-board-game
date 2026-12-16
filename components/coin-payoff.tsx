@@ -29,6 +29,21 @@ export function TrophyMark({ image }: { image?: string }) {
     : <span className="trophy-mark trophy-fallback" aria-hidden="true">🏆</span>;
 }
 
+export function TrophyCount({ count, image, goal }: { count: number; image?: string; goal?: number }) {
+  const t = useCopy();
+  const visible = Math.min(count, 5);
+  return <span className="score-trophies" role="img" aria-label={goal === undefined
+    ? t(count === 1 ? "{0} trophy" : "{0} trophies", count)
+    : t("{0} of {1} trophies", count, goal)}>
+    <span className="score-trophy-models" data-count={visible} aria-hidden="true">
+      {Array.from({ length: visible }, (_, index) => (
+        image ? <TrophyMark image={image} key={index} /> : <ItemMiniature kind="trophy" key={index} />
+      ))}
+    </span>
+    <b key={count} className="trophy-pop" aria-hidden="true">{goal === undefined ? count : `${count}/${goal}`}</b>
+  </span>;
+}
+
 export function PlayerPiles({ players, activeId, awards, source, trophy, isAuction = false }: {
   players: PlayerView[];
   activeId?: string;
@@ -55,25 +70,27 @@ export function PlayerPiles({ players, activeId, awards, source, trophy, isAucti
             data-active={player.id === activeId}
             data-winner={award?.placement === 1}
             style={{ "--player-color": player.color } as CSSProperties}>
-            <div className="pile-name">
-              <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size="var(--score-pawn, 28px)" />
-              <strong>{player.name}</strong>
-            </div>
-            <div className="pile-totals">
+            <div className="pile-activity">
+              <div className="pile-name">
+                <PawnMiniature pawn={player.pawn ?? defaultPlayerPawn} color={player.color} size="var(--score-pawn, 28px)" />
+                <strong>{player.name}</strong>
+              </div>
               <CoinStack coins={player.coins} source={source} isAuction={isAuction} />
-              <div className="pile-trophies" aria-label={t("{0} trophies", player.trophies)}>
-                <TrophyMark image={trophy} />
-                <b key={player.trophies} className="trophy-pop">{player.trophies}</b>
+            </div>
+            <div className="pile-collection">
+              {player.items.length > 0 && <ul className="item-bag tv-item-bag" aria-label={t("{0}’s items", player.name)}>
+                {player.items.map(({ kind, uses }, index) => (
+                  <li key={`${kind}-${index}`} aria-label={kind === "big-purse" ? t(boardItems[kind].name)
+                    : t("{0}, {1} left", t(boardItems[kind].name), uses)} title={boardItems[kind].name}>
+                    <ItemMiniature kind={kind} /><b>{kind === "big-purse" ? "∞" : uses}</b>
+                  </li>
+                ))}
+              </ul>}
+              <div className="pile-trophies">
+                <span className="pile-stat-label" aria-hidden="true">{t("Trophies")}</span>
+                <TrophyCount count={player.trophies} image={trophy} />
               </div>
             </div>
-            {player.items.length > 0 && <ul className="item-bag tv-item-bag" aria-label={t("{0}’s items", player.name)}>
-              {player.items.map(({ kind, uses }, index) => (
-                <li key={`${kind}-${index}`} aria-label={kind === "big-purse" ? t(boardItems[kind].name)
-                  : t("{0}, {1} left", t(boardItems[kind].name), uses)} title={boardItems[kind].name}>
-                  <ItemMiniature kind={kind} /><b>{kind === "big-purse" ? "∞" : uses}</b>
-                </li>
-              ))}
-            </ul>}
           </li>
         );
       })}
@@ -141,7 +158,10 @@ function CoinStack({ coins, source, isAuction }: { coins: number; source: RefObj
           );
         })}
       </div>
-      <strong className="pile-balance" aria-label={t("{0} coins", coins)}>{visible}</strong>
+      <div>
+        <span className="pile-stat-label" aria-hidden="true">{t("Coins")}</span>
+        <strong className="pile-balance" aria-label={t(coins === 1 ? "{0} coin" : "{0} coins", coins)}>{visible}</strong>
+      </div>
     </div>
   );
 }

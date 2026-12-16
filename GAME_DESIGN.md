@@ -43,7 +43,7 @@ Some tiles start with a visible pile of one or two coins. Both detours carry mor
 | **Name That Tune** | Listen to an audio-only recording and name the song and credited artist. Guessing closes after 30 seconds. When an unused clip is available, it has twice the draw weight of each other available Music format. | Two-part scoring. |
 | **Quick Picks** | Select an answer on the phone and change it until you lock it in. Reveal when everyone locks in or skips, or after 20 seconds. | A sole correct player earns 3. Multiple correct players earn 2 each. Wrong or missing guesses earn zero. |
 | **Closest To** | Everyone locks in a whole number or year using the phone's number pad. Reveal when everyone locks in or skips, or after 20 seconds. | A sole closest player earns 3 and everyone tied for second earns 1 each. If first is tied, split first like Shout Out and skip second-place awards. |
-| **Map Pin** | See a street photo on TV and drop a pin on the phone map. Reveal once everyone locks in or skips, or after 30 seconds. Show the actual point, each pin, and distance on TV. | Same as Closest To, measured by distance to the camera. |
+| **Map Pin** | See a street photo on TV and drop a pin on the phone map. The TV slowly turns inside a 360° panorama and displays regular photos flat. Reveal once everyone locks in or skips, or after 30 seconds. Show the actual point, each pin, and distance on TV. | Same as Closest To, measured by distance to the camera. |
 | **Put Three in Order** | Tap three entries on the phone in the requested order. Change the order until you lock. Reveal once everyone locks or skips, or after 20 seconds. | Same as Closest To. The game measures how many of the three pairs are reversed. |
 
 The spoken timer opens the moderator’s award screen if the moderator has not revealed already. For a two-part clue, tap a player once for one part, twice for both, and a third time to clear. Up to two total credits pay 2 coins for one part or 3 for both. More than two credits pay 1 coin per part. The TV combines the pawn, submitted answer, and actual coin change in one results row. The final standings celebrate the top three finishers on a podium, with a short pawn dance, confetti, and a fanfare.
@@ -71,7 +71,9 @@ A player who lands on an occupied space takes one coin from each occupant with a
 | Porcupocket | 2 | 1 | Take up to three coins when someone lands on you. |
 | Snare Kit | 2 | 1 | Before rolling, leave a one-use trap on your tile. The next other player to land there can pay you up to two coins. |
 
-The shop and inventory use miniature Three.js models for the pieces. The TV rotates the shop models, and the trophy uses the same connected model on the board and score display.
+The phone shop uses circular item previews. Select an offer to see its model, effect, and price before buying. Both screens show sold offers, and the shopper can leave after buying any combination of different offers. The TV rotates available shop models. Score displays group up to five physical trophies and always show the full numeric count. TV player cards and their inventories sit over the board, and phone inventories sit below the turn controls.
+
+During play the TV fills the display with the board, with the room code in one corner and Options in the other. The TV host can hand moderator duties immediately to any connected player. This includes open questions and coin awards. The final standings show each player's most picked category based on selections that started a question.
 
 ### Duel and future tiles
 

@@ -71,14 +71,14 @@ export function Lobby({ initialCode }: { initialCode: string }) {
   }
 
   return (
-    <main lang={language} className="page">
+    <main lang={language} className="page home-page" data-mode={mode}>
       <header className="topbar"><Brand /><div className="language-header">
         <LanguageSelect label={t("Language")} language={language} onChange={selectLanguage} />
         <Link className="secondary-button" href="/playtest">{t("Playtest")}</Link></div></header>
       <div className="lobby-layout">
         <section className="lobby-intro" aria-labelledby="lobby-title">
           <div className="intro-line"><span aria-hidden="true" /> {t("Family trivia")}</div>
-          <h1 id="lobby-title">Game <em>Night.</em></h1>
+          <h1 id="lobby-title">Trivia <em>Time</em></h1>
           <p>{t("One TV. Everyone gets a turn.")}</p>
           <BoardPreview />
         </section>

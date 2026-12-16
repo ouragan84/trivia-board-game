@@ -6,14 +6,14 @@ import QRCode from "qrcode";
 import { BoardScene } from "./board-scene";
 import { Brand } from "./brand";
 import { PlayerPiles } from "./coin-payoff";
-import { RoundResults, WinnerPodium } from "./tv-results";
+import { RoundResults, WinnerConfetti, WinnerPodium } from "./tv-results";
 import { GameAudio } from "./game-audio";
 import { TvLobby } from "./tv-lobby";
 import { CluePlayer } from "./clue-player";
 import { VideoClue } from "./video-clue";
 import { QuestionTimer } from "./question-timer";
 import { roadArrowAngle, roadColor, roadName, roadPerks } from "@/lib/board";
-import { useRoom, useTvHost } from "@/lib/room-client";
+import { roomAction, useRoom, useTvHost } from "@/lib/room-client";
 import { canSkipTurn, isPhoneQuestion } from "@/lib/room-view";
 import { roundRules } from "@/lib/round-rules";
 import { themes, trophyGoal } from "@/lib/game-options";
@@ -26,6 +26,7 @@ import { frenchQuestionText } from "@/lib/question-translation";
 import { useHostTranslation } from "./host-translation";
 import { CastControls } from "./cast-controls";
 import { PinMap } from "./pin-map";
+import { PanoramaClue } from "./panorama-clue";
 
 const eventTitles = { chest: "Coin Chest", trap: "Coin Trap", steal: "Coin Steal", shield: "Coin Shield",
   "mirror-shield": "Mirror Shield", porcupocket: "Porcupocket", swap: "Swap", snare: "Snare Kit" };
@@ -54,16 +55,25 @@ export function TvDisplay({
   const frenchLine = (original: string) => <FrenchLine original={original} translated={frenchQuestionText(room, original)} />;
   const [qr, setQr] = useState("");
   const [trophy, setTrophy] = useState<string>();
+  const [photoRatio, setPhotoRatio] = useState<{ url: string; ratio: number }>();
   const [spikeCue, setSpikeCue] = useState(0);
   const [castLite, setCastLite] = useState(false);
   const [casting, setCasting] = useState(false);
+  const [musicOn, setMusicOn] = useState(true);
+  const [fullScreen, setFullScreen] = useState(false);
+  const [optionsError, setOptionsError] = useState("");
+  const [changingModerator, setChangingModerator] = useState(false);
   const stageRef = useRef<HTMLElement>(null);
+  const sidebarRef = useRef<HTMLElement>(null);
   const auctionPot = useRef<HTMLDivElement>(null);
   const active = room?.players.find(({ id }) => id === room.activePlayerId);
   const turn = room?.turn;
+  const playing = !!turn || !!room?.previewStarted;
   const round = room?.roundType ? roundRules[room.roundType] : null;
   const exposed = turn?.stage === "award" || turn?.stage === "reveal";
   const image = exposed ? turn.key.image : turn && "clueImage" in turn ? turn.clueImage : undefined;
+  const largePhoto = !!image && !exposed && !embedded;
+  const readyCount = isPhoneQuestion(turn) ? turn.submitted.length + turn.skipped.length : undefined;
   const audio = exposed ? turn.key.audio : turn && "clueAudio" in turn ? turn.clueAudio : undefined;
   const video = exposed ? turn.key.video : turn && "clueVideo" in turn ? turn.clueVideo : undefined;
   const audioCue = audio ? `${audio.url}:${turn && "endsAt" in turn ? turn.endsAt : turn?.stage}` : "";
@@ -71,7 +81,8 @@ export function TvDisplay({
     turn && "partHeading" in turn ? turn.partHeading : undefined;
   const format = room?.duel && round ? t("Closest To Duel")
     : partHeading ? questionPartHeading(language, partHeading) : t(round?.name ?? "");
-  const instruction = partHeading ? t("Shout either answer or both.") : t(round?.instruction ?? "");
+  const instruction = partHeading ? t("Shout either answer or both.") : room?.roundType === "picture-this"
+    ? t("Shout the answer.") : t(round?.instruction ?? "");
   const mapClue = image?.url.startsWith("/clues/maps/");
   const pinResults = turn?.stage === "reveal" && turn.key.coordinate ? {
     answer: turn.key.coordinate,
@@ -102,6 +113,48 @@ export function TvDisplay({
     return () => { mounted = false; };
   }, [code, embedded]);
 
+  useEffect(() => {
+    if (embedded) return;
+    const sync = () => setFullScreen(!!document.fullscreenElement);
+    sync();
+    document.addEventListener("fullscreenchange", sync);
+    return () => document.removeEventListener("fullscreenchange", sync);
+  }, [embedded]);
+
+  useEffect(() => {
+    const stage = stageRef.current;
+    const sidebar = sidebarRef.current;
+    if (embedded || !playing || !stage || !sidebar) return;
+    const reserveScores = () => stage.style.setProperty("--tv-score-space", `${sidebar.offsetHeight}px`);
+    const observer = new ResizeObserver(reserveScores);
+    observer.observe(sidebar);
+    reserveScores();
+    return () => observer.disconnect();
+  }, [embedded, playing]);
+
+  async function toggleFullScreen() {
+    setOptionsError("");
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await document.documentElement.requestFullscreen();
+    } catch {
+      setOptionsError("Full screen is unavailable.");
+    }
+  }
+
+  async function changeModerator(playerId: string) {
+    setOptionsError("");
+    setChangingModerator(true);
+    try {
+      const { room: updated } = await roomAction({ action: "assign-moderator", code, token: hostToken, playerId });
+      setRoom((previous) => previous && previous.revision > updated.revision ? previous : updated);
+    } catch (failure) {
+      setOptionsError(failure instanceof Error ? failure.message : "Try again.");
+    } finally {
+      setChangingModerator(false);
+    }
+  }
+
   if (!room) {
     return (
       <div lang={language} className={embedded ? "" : "page controller-page"}>
@@ -109,7 +162,7 @@ export function TvDisplay({
         <section className="controller-card">
           <h1>{error ? t("Room unavailable") : t("Opening room…")}</h1>
           {error && <p className="error" role="alert">{t(error)}</p>}
-          {error && <Link className="secondary-button" href="/">{t("Back to Game Night")}</Link>}
+          {error && <Link className="secondary-button" href="/">{t("Back to Trivia Time")}</Link>}
         </section>
       </div>
     );
@@ -132,6 +185,7 @@ export function TvDisplay({
   const heading = turn?.stage === "finished" ? t("Final standings")
     : rolling ? t("{0} is moving", (room.players.find(({ id }) => id === room.roll?.playerId) ?? active)?.name)
     : active && !active.connected && canSkipTurn(turn ?? null) ? t("Waiting for {0}", active.name)
+    : turn && "prompt" in turn && format ? format
     : turn?.stage === "shop" ? t("Shop")
     : turn?.stage === "fork" ? t("{0}, choose a road", active?.name)
     : turn?.stage === "swap" ? t("{0}, swap places?", active?.name)
@@ -142,37 +196,64 @@ export function TvDisplay({
   const missingTranslation = hostToken ? translation.status === "unavailable" : !!room.translationUnavailable;
   const canPrepare = translation.status === "idle" || (translation.status === "unavailable"
     && typeof window !== "undefined" && "Translator" in window);
+  const musicControl = <button type="button" className="secondary-button" aria-pressed={musicOn}
+    onClick={() => setMusicOn(!musicOn)}>{t(musicOn ? "Music on" : "Music off")}</button>;
 
   return (
     <LanguageContext.Provider value={language}>
-    <div lang={language} className={embedded ? "tv-page" : "page tv-page tv-full"}>
-      <header className={embedded ? "tv-embedded-settings" : "topbar"}>
-        {!embedded && <Brand />}
-        {settings}
-        {!embedded && !receiver && hostToken && <CastControls code={code} lite={castLite} setLite={setCastLite} onCasting={setCasting} />}
-        {!embedded && !waiting && <span className="room-tag">{code}</span>}
-      </header>
+    <div lang={language} className={embedded ? "tv-page" : "page tv-page tv-full"} data-playing={!waiting}>
+      {embedded ? <header className="tv-embedded-settings">{settings}{!waiting && musicControl}</header> :
+        <header className="tv-room-chrome">
+          <details className="tv-options" onKeyDown={(event) => {
+            if (event.key === "Escape" && event.currentTarget.open) {
+              event.currentTarget.open = false;
+              event.currentTarget.querySelector("summary")?.focus();
+              event.stopPropagation();
+            }
+          }}>
+            <summary>{t("Options")}</summary>
+            <div className="tv-options-panel">
+              {settings}
+              {hostToken && turn && turn.stage !== "finished" && <label className="tv-moderator-field">
+                {t("Moderator")}
+                <select value={room.moderatorId ?? ""} disabled={changingModerator || !room.players.some(({ connected }) => connected)}
+                  onChange={(event) => void changeModerator(event.target.value)}>
+                  {!room.moderatorId && <option value="" disabled>{t("Waiting for players")}</option>}
+                  {room.players.map(({ id, name, connected }) => <option key={id} value={id} disabled={!connected}>{name}</option>)}
+                </select>
+              </label>}
+              {!waiting && musicControl}
+              {!receiver && hostToken && <CastControls code={code} lite={castLite} setLite={setCastLite} onCasting={setCasting} />}
+              {typeof document !== "undefined" && document.fullscreenEnabled &&
+                <button type="button" className="secondary-button" onClick={() => void toggleFullScreen()}>
+                  {t(fullScreen ? "Exit full screen" : "Full screen")}
+                </button>}
+              {optionsError && <p className="error" role="alert">{t(optionsError)}</p>}
+            </div>
+          </details>
+          {!waiting && <span className="room-tag" aria-label={t("Room code {0}", code)}>{code}</span>}
+        </header>}
       {missingTranslation && <p role="status" className="language-note">{t("Question translation is unavailable. Try Google Chrome over HTTPS or on localhost.")}</p>}
       {hostToken && translation.status === "loading" && <p role="status" className="language-note">{t("Loading French translation…")}</p>}
       {hostToken && room.settings.translateQuestions && canPrepare
         && <button type="button" className="secondary-button language-retry" onClick={translation.prepare}>{t("Prepare French translation")}</button>}
       <div className="tv-audio-frame">
       {!casting && <GameAudio room={room} secondsLeft={secondsLeft} hasAudioClue={!!(audio || video)} playing={!waiting}
-        spikeCue={spikeCue} receiver={receiver} />}
+        spikeCue={spikeCue} receiver={receiver} musicOn={musicOn} />}
       {waiting ? <TvLobby room={room} qr={qr} hostToken={hostToken} embedded={embedded}
         prepareTranslation={translation.prepare}
         onRoom={(next) => setRoom((previous) => previous && previous.revision > next.revision ? previous : next)} /> : (
       <div className="tv-layout" data-finished={turn?.stage === "finished"}>
         <div className="tv-content">
           <section className="tv-stage" ref={stageRef}>
-            <div className="tv-heading">
+            <div className="tv-heading" hidden={largePhoto || !rolling && (turn?.stage === "shop" || turn?.stage === "countdown" ||
+              turn?.stage === "lucky-boots" || !!auction)}>
               <span>{[
                 room.finalRotation && turn?.stage !== "finished" ? t("Final rotation") : null,
                 theme ? t(theme.name) : null,
-                !rolling ? format || (room.duel ? t("Closest To Duel") : null) : null,
+                !rolling && !(turn && "prompt" in turn) ? format || (room.duel ? t("Closest To Duel") : null) : null,
               ].filter(Boolean).join(" · ") || (room.previewStarted ? t("Board preview") : t("First to {0} trophies", room.settings.trophyGoal ?? trophyGoal))}</span>
               <h1 aria-live="polite">{heading}</h1>
-              {turn?.stage === "shop" && active && <p className="tv-turn-owner">{t("{0}’s turn", active.name)}</p>}
               {phoneCue && !(turn && "prompt" in turn) && <p className="tv-phone-cue">{phoneCue}</p>}
               {turn?.stage === "fork" && !rolling && active && (
                 <><p className="fork-moves">{t(turn.steps === 1 ? "{0} move left" : "{0} moves left", turn.steps)}</p>
@@ -247,7 +328,8 @@ export function TvDisplay({
             </article>}
             {turn?.stage === "shop" && !rolling && active && (
               <article className="question-overlay shop-overlay">
-                <div className="shop-title"><h2>{t("Shop")}</h2><p className="question-state">{active.name} · {t(active.coins === 1 ? "{0} coin" : "{0} coins", active.coins)}</p></div>
+                <div className="shop-title"><div><h2>{t("Shop")}</h2><p>{t("{0} · use your phone", active.name)}</p></div>
+                  <span className="shop-tv-balance"><i className="score-coin" aria-hidden="true" />{t(active.coins === 1 ? "{0} coin" : "{0} coins", active.coins)}</span></div>
                 {shopDiscount && <p className="shop-discount">{t("Catch-up discount")}</p>}
                 <ul className="shop-shelf" aria-label={t("Shop offers")}>
                   {(["trophy", ...turn.offers] as const).map((kind) => {
@@ -255,7 +337,8 @@ export function TvDisplay({
                     const sold = turn.sold.includes(kind);
                     const cost = kind === "trophy" ? priceForTrophy(active, shopDiscount) : priceForItem(kind, shopDiscount);
                     return <li key={kind} data-sold={sold}>
-                      <ItemMiniature kind={kind} turns={!sold} /><strong>{t(item?.name ?? "Trophy")}</strong>
+                      <span className="shop-item-art" data-kind={kind}><ItemMiniature kind={kind} turns={!sold} /></span>
+                      <strong>{t(item?.name ?? "Trophy")}</strong>
                       <b>{sold ? t("Sold out") : t(cost === 1 ? "{0} coin" : "{0} coins", cost)}</b>
                     </li>;
                   })}
@@ -280,18 +363,25 @@ export function TvDisplay({
                 <strong role="timer" key={secondsLeft}>{secondsLeft || 1}</strong>
               </article>
             )}
-            {turn?.stage === "finished" && <WinnerPodium players={room.players} trophy={trophy} />}
+            {turn?.stage === "finished" && <><WinnerConfetti /><WinnerPodium players={room.players} trophy={trophy} /></>}
             {turn && "prompt" in turn && (
               <article className={`question-overlay tv-question-card ${image || video ? "has-image" : ""} ${mapClue ? "map-clue" : ""}`}
                 data-long={(exposed ? turn.key.answer : turn.prompt).length > 95}
                 data-dense={turn.stage === "picks" && turn.choices.some((choice) => choice.length > 92)}
+                data-map-pin={turn.stage === "map-pin"}
+                data-photo-clue={largePhoto}
+                style={largePhoto && photoRatio && photoRatio.url === image?.url
+                  ? { "--clue-photo-ratio": photoRatio.ratio } as CSSProperties : undefined}
                 data-stacked={!!image && (turn.stage === "shout" || turn.stage === "map-pin")}
                 key={turn.stage === "reveal" ? "result" : "clue"}>
                 <div>
                   <div className="question-status">
+                    {largePhoto && format && <p className="photo-round-label">{format}</p>}
                     <p className="question-state" role="status">
                       {turn.stage === "award" ? t("Moderator is awarding coins") : turn.stage === "reveal" ? partHeading ? t("Answers") : t("Answer") : instruction}
                     </p>
+                    {largePhoto && readyCount !== undefined &&
+                      <p className="lock-count">{t("{0} / {1} ready", readyCount, room.players.length)}</p>}
                   </div>
                   {"endsAt" in turn && secondsLeft !== null && timeFraction !== null
                     && <QuestionTimer seconds={secondsLeft} fraction={timeFraction} />}
@@ -318,15 +408,15 @@ export function TvDisplay({
                   {exposed && !("guesses" in turn && turn.guesses?.length) && turn.key.sourceUrl && <p className="clue-source">
                     <a href={turn.key.sourceUrl} target="_blank" rel="noreferrer">{t("Question source")}</a>
                   </p>}
-                  {turn.stage === "picks" && <ol className="pick-tv-grid" aria-label={t("Answer choices")}>
-                    {turn.choices.map((choice, index) => <li key={index}><b>{"ABCD"[index]}</b>
+                  {turn.stage === "picks" && <ol className="pick-tv-grid tv-answer-choices" aria-label={t("Answer choices")}>
+                    {turn.choices.map((choice, index) => <li key={index}><b className="tv-choice-letter">{"ABCD"[index]}</b>
                       <span><span lang="en">{choice}</span>{frenchLine(choice)}</span></li>)}
                   </ol>}
                   {turn.stage === "put-in-order" && <ul className="pick-tv-grid order-tv" aria-label={t("Put Three in Order")}>
                     {turn.options.map((option) => <li key={option}><span lang="en">{option}{frenchLine(option)}</span></li>)}
                   </ul>}
-                  {isPhoneQuestion(turn) && <p className="lock-count">
-                    {t("{0} / {1} ready", turn.submitted.length + turn.skipped.length, room.players.length)}
+                  {!largePhoto && readyCount !== undefined && <p className="lock-count">
+                    {t("{0} / {1} ready", readyCount, room.players.length)}
                   </p>}
                   {audio && !casting && (
                     <figure className="question-audio">
@@ -342,7 +432,13 @@ export function TvDisplay({
                 </div>
                 {image && (
                   <figure className={pinResults ? "tv-pin-results" : "tv-clue-image"}>
-                    {pinResults ? <PinMap results={pinResults} /> : <img src={image.url} alt={image.alt} />}
+                    {pinResults ? <PinMap results={pinResults} />
+                      : turn.stage === "map-pin" && image.panorama ? (
+                        <PanoramaClue key={image.url} url={image.url} detailUrl={image.panorama.detailUrl} alt={image.alt} />
+                      ) : <img src={image.url} alt={image.alt} onLoad={(event) => {
+                        const { naturalWidth, naturalHeight } = event.currentTarget;
+                        if (largePhoto && naturalHeight) setPhotoRatio({ url: image.url, ratio: naturalWidth / naturalHeight });
+                      }} />}
                     {exposed && turn.key.image?.credit && <figcaption>
                       <a href={turn.key.image.sourceUrl} target="_blank" rel="noreferrer">{turn.key.image.credit}</a>
                       {turn.key.image.licenseUrl && <> · <a href={turn.key.image.licenseUrl} target="_blank" rel="noreferrer">{t("License")}</a></>}
@@ -354,7 +450,7 @@ export function TvDisplay({
             )}
           </section>
         </div>
-        <aside className="tv-sidebar">
+        <aside className="tv-sidebar" ref={sidebarRef}>
           <PlayerPiles players={room.players} source={auction ? auctionPot : stageRef} isAuction={!!auction} trophy={trophy} awards={awards}
             activeId={turn?.stage !== "finished" && (room.previewStarted || turn) ? active?.id : undefined} />
         </aside>

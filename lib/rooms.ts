@@ -316,7 +316,8 @@ export function isTvHost(room: Room, token: string) {
 
 export function assignModerator(room: Room, id: string) {
   const { view } = room;
-  if (view.turn || view.previewStarted || !view.players.some((player) => player.id === id && player.connected)) return false;
+  if (view.turn?.stage === "finished" || view.previewStarted ||
+      !view.players.some((player) => player.id === id && player.connected)) return false;
   view.assignedModeratorId = id;
   view.moderatorId = id;
   return true;
@@ -651,6 +652,8 @@ export async function chooseQuestion(room: Room, player: PlayerView, theme: stri
     card = sample(collection, 1)[0];
   }
   card ??= sample(pool.cards, 1)[0];
+  const categoryPicks = player.categoryPicks ??= {};
+  categoryPicks[selected] = (categoryPicks[selected] ?? 0) + 1;
   room.view.roundType = pool.type;
   room.view.selectedTheme = selected;
   room.question = card;
