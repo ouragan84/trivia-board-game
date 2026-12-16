@@ -1,0 +1,1996 @@
+[
+  {
+    "id": "french-film-amelie",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A shy Montmartre waitress secretly improves strangers' lives after finding a tin of childhood treasures.",
+    "answer": "Amélie",
+    "acceptedAnswers": [
+      "Le Fabuleux Destin d'Amélie Poulain"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Am%C3%A9lie"
+  },
+  {
+    "id": "french-film-the-intouchables",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Driss takes a job as a live-in caregiver for a wealthy man who uses a wheelchair.",
+    "answer": "The Intouchables",
+    "acceptedAnswers": [
+      "Intouchables"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Intouchables"
+  },
+  {
+    "id": "french-film-la-haine",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Vinz, Saïd and Hubert spend a tense day together after a riot in their Paris suburb.",
+    "answer": "La Haine",
+    "acceptedAnswers": [
+      "Hate"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Haine"
+  },
+  {
+    "id": "french-film-the-chorus",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A new supervisor starts a choir at a boys' boarding school.",
+    "answer": "The Chorus",
+    "acceptedAnswers": [
+      "Les Choristes"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Chorus_(2004_film)"
+  },
+  {
+    "id": "french-film-the-dinner-game",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A publisher invites a matchstick model enthusiast to a dinner where guests secretly compete to bring the biggest fool.",
+    "answer": "The Dinner Game",
+    "acceptedAnswers": [
+      "Le Dîner de cons"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Dinner_Game"
+  },
+  {
+    "id": "french-film-bienvenue-chez-les-ch-tis",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A postal worker is transferred to northern France and discovers that his new neighbors defy his prejudices.",
+    "answer": "Bienvenue chez les Ch'tis",
+    "acceptedAnswers": [
+      "Welcome to the Sticks"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bienvenue_chez_les_Ch'tis"
+  },
+  {
+    "id": "french-film-asterix-obelix-mission-cleopatra",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Cleopatra gives an architect a deadline to build a palace for Caesar, so the architect enlists two Gauls.",
+    "answer": "Asterix & Obelix: Mission Cleopatra",
+    "acceptedAnswers": [
+      "Astérix & Obélix : Mission Cléopâtre"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asterix_%26_Obelix%3A_Mission_Cleopatra"
+  },
+  {
+    "id": "french-film-asterix-and-obelix-vs-caesar",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Roberto Benigni plays a Roman officer trying to steal the Gauls' magic potion in this 1999 live-action adventure.",
+    "answer": "Asterix and Obelix vs. Caesar",
+    "acceptedAnswers": [
+      "Astérix et Obélix contre César"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asterix_and_Obelix_vs._Caesar"
+  },
+  {
+    "id": "french-film-the-twelve-tasks-of-asterix",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Caesar challenges two Gauls to complete a dozen trials to prove that their villagers are gods.",
+    "answer": "The Twelve Tasks of Asterix",
+    "acceptedAnswers": [
+      "Les Douze Travaux d'Astérix"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Twelve_Tasks_of_Asterix"
+  },
+  {
+    "id": "french-film-asterix-the-mansions-of-the-gods",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Caesar builds a Roman housing development outside the Gaulish village to try to assimilate its residents.",
+    "answer": "Asterix: The Mansions of the Gods",
+    "acceptedAnswers": [
+      "Astérix : Le Domaine des dieux"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Asterix%3A_The_Mansions_of_the_Gods"
+  },
+  {
+    "id": "french-film-the-triplets-of-belleville",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A grandmother and a trio of aging singers try to rescue a kidnapped Tour de France cyclist.",
+    "answer": "The Triplets of Belleville",
+    "acceptedAnswers": [
+      "Les Triplettes de Belleville"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Triplets_of_Belleville"
+  },
+  {
+    "id": "french-film-the-red-balloon",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A red balloon follows a schoolboy through the streets of Paris.",
+    "answer": "The Red Balloon",
+    "acceptedAnswers": [
+      "Le Ballon rouge"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Red_Balloon"
+  },
+  {
+    "id": "french-film-kirikou-and-the-sorceress",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A tiny boy born already able to speak sets out to learn why the sorceress Karaba terrorizes his village.",
+    "answer": "Kirikou and the Sorceress",
+    "acceptedAnswers": [
+      "Kirikou et la Sorcière"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kirikou_and_the_Sorceress"
+  },
+  {
+    "id": "french-film-ernest-celestine",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A bear and a mouse become unlikely friends in an animated film about two worlds that fear each other.",
+    "answer": "Ernest & Celestine",
+    "acceptedAnswers": [
+      "Ernest et Célestine"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ernest_%26_Celestine"
+  },
+  {
+    "id": "french-film-the-painting",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Finished, half-painted and sketched characters live in separate groups until some of them climb out of their canvas to find the painter.",
+    "answer": "The Painting",
+    "acceptedAnswers": [
+      "Le Tableau"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Painting_(2011_film)"
+  },
+  {
+    "id": "french-film-a-cat-in-paris",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A Parisian cat spends its days with a little girl and its nights helping a burglar.",
+    "answer": "A Cat in Paris",
+    "acceptedAnswers": [
+      "Une vie de chat"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/A_Cat_in_Paris"
+  },
+  {
+    "id": "french-film-the-king-and-the-mockingbird",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A shepherdess and a chimney sweep escape from their paintings and are pursued by a tyrannical king.",
+    "answer": "The King and the Mockingbird",
+    "acceptedAnswers": [
+      "Le Roi et l'Oiseau"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_King_and_the_Mockingbird"
+  },
+  {
+    "id": "french-film-fantastic-planet",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Tiny humans called Oms live on a planet ruled by giant blue beings known as Draags.",
+    "answer": "Fantastic Planet",
+    "acceptedAnswers": [
+      "La Planète sauvage"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fantastic_Planet"
+  },
+  {
+    "id": "french-film-azur-asmar",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Two boys raised together set out to free the Djinn Fairy after growing up on opposite sides of the sea.",
+    "answer": "Azur & Asmar",
+    "acceptedAnswers": [
+      "Azur et Asmar"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Azur_%26_Asmar%3A_The_Princes'_Quest"
+  },
+  {
+    "id": "french-film-april-and-the-extraordinary-world",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A girl and her talking cat investigate the disappearance of scientists in an alternate, steam-powered world.",
+    "answer": "April and the Extraordinary World",
+    "acceptedAnswers": [
+      "Avril et le Monde truqué"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/April_and_the_Extraordinary_World"
+  },
+  {
+    "id": "french-film-i-lost-my-body",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A severed hand escapes a lab and crosses Paris looking for the young man it belonged to.",
+    "answer": "I Lost My Body",
+    "acceptedAnswers": [
+      "J'ai perdu mon corps"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/I_Lost_My_Body"
+  },
+  {
+    "id": "french-film-persepolis",
+    "theme": "film",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A young Iranian girl grows up around the 1979 revolution in this animated adaptation of Marjane Satrapi's graphic novel.",
+    "answer": "Persepolis",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Persepolis_(film)"
+  },
+  {
+    "id": "french-film-the-400-blows",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Young Antoine Doinel skips school and gets into trouble in François Truffaut's feature debut.",
+    "answer": "The 400 Blows",
+    "acceptedAnswers": [
+      "Les Quatre Cents Coups"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_400_Blows"
+  },
+  {
+    "id": "french-film-breathless",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A car thief on the run asks an American student selling newspapers in Paris to flee with him.",
+    "answer": "Breathless",
+    "acceptedAnswers": [
+      "À bout de souffle"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Breathless_(1960_film)"
+  },
+  {
+    "id": "french-film-jules-and-jim",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Two friends fall in love with Catherine, played by Jeanne Moreau, in a film by François Truffaut.",
+    "answer": "Jules and Jim",
+    "acceptedAnswers": [
+      "Jules et Jim"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jules_and_Jim"
+  },
+  {
+    "id": "french-film-cleo-from-5-to-7",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A singer wanders through Paris while waiting for the results of a medical test.",
+    "answer": "Cléo from 5 to 7",
+    "acceptedAnswers": [
+      "Cléo de 5 à 7"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cl%C3%A9o_from_5_to_7"
+  },
+  {
+    "id": "french-film-the-umbrellas-of-cherbourg",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Catherine Deneuve plays a young woman working in an umbrella shop in this entirely sung romance.",
+    "answer": "The Umbrellas of Cherbourg",
+    "acceptedAnswers": [
+      "Les Parapluies de Cherbourg"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Umbrellas_of_Cherbourg"
+  },
+  {
+    "id": "french-film-the-young-girls-of-rochefort",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Real-life sisters Catherine Deneuve and Françoise Dorléac play musical twins in a seaside town.",
+    "answer": "The Young Girls of Rochefort",
+    "acceptedAnswers": [
+      "Les Demoiselles de Rochefort"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Young_Girls_of_Rochefort"
+  },
+  {
+    "id": "french-film-donkey-skin",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A princess disguises herself with the hide of a magical donkey in this Jacques Demy fairy tale.",
+    "answer": "Donkey Skin",
+    "acceptedAnswers": [
+      "Peau d'âne"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Donkey_Skin_(1970_film)"
+  },
+  {
+    "id": "french-film-beauty-and-the-beast",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Jean Cocteau's fairy-tale film features human arms holding candles in a castle hallway.",
+    "answer": "Beauty and the Beast",
+    "acceptedAnswers": [
+      "La Belle et la Bête"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1946_film)"
+  },
+  {
+    "id": "french-film-the-wages-of-fear",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Four truck drivers take on the job of transporting unstable nitroglycerin over treacherous roads.",
+    "answer": "The Wages of Fear",
+    "acceptedAnswers": [
+      "Le Salaire de la peur"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Wages_of_Fear"
+  },
+  {
+    "id": "french-film-diabolique",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. The wife and mistress of a cruel headmaster plot to kill him, but his body disappears.",
+    "answer": "Diabolique",
+    "acceptedAnswers": [
+      "Les Diaboliques"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Les_Diaboliques_(film)"
+  },
+  {
+    "id": "french-film-rififi",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A team drills through the floor above a jewelry shop in an extended heist sequence with almost no sound or dialogue.",
+    "answer": "Rififi",
+    "acceptedAnswers": [
+      "Du rififi chez les hommes"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rififi"
+  },
+  {
+    "id": "french-film-le-samourai",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Alain Delon plays a solitary hitman named Jef Costello who lives with a caged bird.",
+    "answer": "Le Samouraï",
+    "acceptedAnswers": [
+      "The Samurai"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Le_Samoura%C3%AF"
+  },
+  {
+    "id": "french-film-le-cercle-rouge",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. An escaped prisoner, a recently released convict, and a former policeman plan a jewel robbery in Jean-Pierre Melville's film.",
+    "answer": "Le Cercle Rouge",
+    "acceptedAnswers": [
+      "The Red Circle"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Le_Cercle_Rouge"
+  },
+  {
+    "id": "french-film-army-of-shadows",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Jean-Pierre Melville follows a small group of French Resistance members through betrayals and escapes during World War II.",
+    "answer": "Army of Shadows",
+    "acceptedAnswers": [
+      "L'Armée des ombres"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Army_of_Shadows"
+  },
+  {
+    "id": "french-film-children-of-paradise",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A mime named Baptiste falls for Garance amid the theaters and street performers of 19th-century Paris.",
+    "answer": "Children of Paradise",
+    "acceptedAnswers": [
+      "Les Enfants du paradis"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Children_of_Paradise"
+  },
+  {
+    "id": "french-film-grand-illusion",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Jean Renoir follows French prisoners of war trying to escape German camps during World War I.",
+    "answer": "Grand Illusion",
+    "acceptedAnswers": [
+      "La Grande Illusion"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Grande_Illusion"
+  },
+  {
+    "id": "french-film-the-rules-of-the-game",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A country-house hunting party exposes the affairs and rivalries of aristocrats and servants in a Jean Renoir comedy.",
+    "answer": "The Rules of the Game",
+    "acceptedAnswers": [
+      "La Règle du jeu"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Rules_of_the_Game"
+  },
+  {
+    "id": "french-film-mr-hulot-s-holiday",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Jacques Tati's pipe-smoking character turns a quiet seaside vacation into a series of mishaps.",
+    "answer": "Mr. Hulot's Holiday",
+    "acceptedAnswers": [
+      "Les Vacances de Monsieur Hulot"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monsieur_Hulot's_Holiday"
+  },
+  {
+    "id": "french-film-mon-oncle",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Jacques Tati's Monsieur Hulot visits a comically modern house whose owners are proud of a fish-shaped fountain.",
+    "answer": "Mon Oncle",
+    "acceptedAnswers": [
+      "My Uncle"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mon_Oncle"
+  },
+  {
+    "id": "french-film-playtime",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Monsieur Hulot gets lost among glass-walled offices, an exhibition, and a malfunctioning new restaurant.",
+    "answer": "Playtime",
+    "acceptedAnswers": [
+      "Play Time"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Playtime"
+  },
+  {
+    "id": "french-film-la-grande-vadrouille",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A conductor and a house painter help British airmen evade the Germans in occupied France.",
+    "answer": "La Grande Vadrouille",
+    "acceptedAnswers": [
+      "Don't Look Now... We're Being Shot At!"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Grande_Vadrouille"
+  },
+  {
+    "id": "french-film-the-mad-adventures-of-rabbi-jacob",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A businessman played by Louis de Funès disguises himself as a rabbi and joins a celebratory street dance.",
+    "answer": "The Mad Adventures of Rabbi Jacob",
+    "acceptedAnswers": [
+      "Les Aventures de Rabbi Jacob"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Mad_Adventures_of_Rabbi_Jacob"
+  },
+  {
+    "id": "french-film-the-visitors",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A medieval knight and his servant are accidentally sent to the 1990s, where a hotel occupies their old castle.",
+    "answer": "The Visitors",
+    "acceptedAnswers": [
+      "Les Visiteurs"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Les_Visiteurs"
+  },
+  {
+    "id": "french-film-the-gendarme-of-saint-tropez",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Louis de Funès plays a police officer transferred to a Riviera resort where he tries to catch nudists.",
+    "answer": "The Gendarme of Saint-Tropez",
+    "acceptedAnswers": [
+      "Le Gendarme de Saint-Tropez"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Le_Gendarme_de_Saint-Tropez"
+  },
+  {
+    "id": "french-film-delicatessen",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A former clown takes a job in a post-apocalyptic apartment building run by a butcher with an alarming meat supply.",
+    "answer": "Delicatessen",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Delicatessen_(1991_film)"
+  },
+  {
+    "id": "french-film-the-city-of-lost-children",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A scientist who cannot dream kidnaps children to steal theirs.",
+    "answer": "The City of Lost Children",
+    "acceptedAnswers": [
+      "La Cité des enfants perdus"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_City_of_Lost_Children"
+  },
+  {
+    "id": "french-film-micmacs",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A man with a bullet lodged in his head enlists junkyard friends to pit two arms manufacturers against each other.",
+    "answer": "Micmacs",
+    "acceptedAnswers": [
+      "Micmacs à tire-larigot"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Micmacs_(film)"
+  },
+  {
+    "id": "french-film-a-very-long-engagement",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Audrey Tautou plays a woman investigating whether her fiancé survived World War I after being sent into no-man's-land.",
+    "answer": "A Very Long Engagement",
+    "acceptedAnswers": [
+      "Un long dimanche de fiançailles"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/A_Very_Long_Engagement"
+  },
+  {
+    "id": "french-film-la-vie-en-rose",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Marion Cotillard plays Édith Piaf in a biopic known in France by one of the singer's nicknames.",
+    "answer": "La Vie en Rose",
+    "acceptedAnswers": [
+      "La Môme"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Vie_en_Rose_(film)"
+  },
+  {
+    "id": "french-film-coco-before-chanel",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Audrey Tautou plays Gabrielle Chanel as she goes from café singer and seamstress to designer.",
+    "answer": "Coco Before Chanel",
+    "acceptedAnswers": [
+      "Coco avant Chanel"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coco_Before_Chanel"
+  },
+  {
+    "id": "french-film-the-artist",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A silent-screen star's career fades as talking pictures arrive, while a younger performer named Peppy Miller rises.",
+    "answer": "The Artist",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Artist_(film)"
+  },
+  {
+    "id": "french-film-the-diving-bell-and-the-butterfly",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. An editor with locked-in syndrome dictates a memoir by blinking one eye.",
+    "answer": "The Diving Bell and the Butterfly",
+    "acceptedAnswers": [
+      "Le Scaphandre et le Papillon"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Diving_Bell_and_the_Butterfly_(film)"
+  },
+  {
+    "id": "french-film-welcome",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A swimming instructor in Calais helps a Kurdish teenager who hopes to cross the English Channel.",
+    "answer": "Welcome",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Welcome_(2009_film)"
+  },
+  {
+    "id": "french-film-the-class",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. François Bégaudeau plays a teacher working with a class of adolescents in a Paris middle school.",
+    "answer": "The Class",
+    "acceptedAnswers": [
+      "Entre les murs"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Class_(2008_film)"
+  },
+  {
+    "id": "french-film-to-be-and-to-have",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A documentary follows Georges Lopez as he teaches children of different ages in a one-room rural school.",
+    "answer": "To Be and to Have",
+    "acceptedAnswers": [
+      "Être et avoir"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/To_Be_and_to_Have"
+  },
+  {
+    "id": "french-film-hiroshima-mon-amour",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A French actress and a Japanese architect meet in Hiroshima while she is working on a film about peace.",
+    "answer": "Hiroshima mon amour",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hiroshima_mon_amour"
+  },
+  {
+    "id": "french-film-last-year-at-marienbad",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. At an ornate hotel, a man insists he met a woman there the year before, while she denies remembering him.",
+    "answer": "Last Year at Marienbad",
+    "acceptedAnswers": [
+      "L'Année dernière à Marienbad"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Last_Year_at_Marienbad"
+  },
+  {
+    "id": "french-film-the-green-ray",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A lonely woman travels during her summer vacation and eventually waits to see a rare flash at sunset.",
+    "answer": "The Green Ray",
+    "acceptedAnswers": [
+      "Le Rayon vert",
+      "Summer"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Green_Ray_(film)"
+  },
+  {
+    "id": "french-film-pauline-at-the-beach",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A teenager and her older cousin spend a summer holiday on the Normandy coast in an Éric Rohmer film.",
+    "answer": "Pauline at the Beach",
+    "acceptedAnswers": [
+      "Pauline à la plage"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pauline_at_the_Beach"
+  },
+  {
+    "id": "french-film-a-summer-s-tale",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A young musician vacations in Dinard and ends up trying to juggle plans with three women.",
+    "answer": "A Summer's Tale",
+    "acceptedAnswers": [
+      "Conte d'été"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/A_Summer's_Tale_(1996_film)"
+  },
+  {
+    "id": "french-film-jean-de-florette",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Two neighbors block the spring on a hunchbacked newcomer's farm so they can buy his land cheaply.",
+    "answer": "Jean de Florette",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jean_de_Florette"
+  },
+  {
+    "id": "french-film-manon-of-the-spring",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A shepherdess takes revenge after discovering what her neighbors did to the water supply on her father's farm.",
+    "answer": "Manon of the Spring",
+    "acceptedAnswers": [
+      "Manon des sources"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manon_des_Sources_(1986_film)"
+  },
+  {
+    "id": "french-film-my-father-s-glory",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Young Marcel spends a summer in the hills above Marseille and watches his schoolteacher father try hunting.",
+    "answer": "My Father's Glory",
+    "acceptedAnswers": [
+      "La Gloire de mon père"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/My_Father's_Glory_(film)"
+  },
+  {
+    "id": "french-film-my-mother-s-castle",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. In this sequel about Marcel Pagnol's childhood, his family shortens the walk to its holiday home by crossing private estates.",
+    "answer": "My Mother's Castle",
+    "acceptedAnswers": [
+      "Le Château de ma mère"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/My_Mother's_Castle"
+  },
+  {
+    "id": "french-film-the-horseman-on-the-roof",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. An Italian officer moves through cholera-stricken Provence and tries to help a young woman find her husband.",
+    "answer": "The Horseman on the Roof",
+    "acceptedAnswers": [
+      "Le Hussard sur le toit"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Horseman_on_the_Roof_(film)"
+  },
+  {
+    "id": "french-film-queen-margot",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Isabelle Adjani plays the sister of a French king whose marriage to Henry of Navarre precedes the St. Bartholomew's Day massacre.",
+    "answer": "Queen Margot",
+    "acceptedAnswers": [
+      "La Reine Margot"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Queen_Margot_(1994_film)"
+  },
+  {
+    "id": "french-film-cyrano-de-bergerac",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Gérard Depardieu plays a swordsman who supplies another man's love poetry to Roxane.",
+    "answer": "Cyrano de Bergerac",
+    "acceptedAnswers": [
+      "Cyrano"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(1990_film)"
+  },
+  {
+    "id": "french-film-ridicule",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A provincial nobleman seeks royal help with draining a swamp and discovers that clever insults are a form of currency at Versailles.",
+    "answer": "Ridicule",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ridicule"
+  },
+  {
+    "id": "french-film-the-last-metro",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A Jewish theater director hides in the cellar while his wife runs their theater in Nazi-occupied Paris.",
+    "answer": "The Last Metro",
+    "acceptedAnswers": [
+      "Le Dernier Métro"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_Metro"
+  },
+  {
+    "id": "french-film-au-revoir-les-enfants",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A boy at a Catholic boarding school befriends a classmate who is secretly being sheltered from the Nazis.",
+    "answer": "Au revoir les enfants",
+    "acceptedAnswers": [
+      "Goodbye, Children"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Au_revoir_les_enfants"
+  },
+  {
+    "id": "french-film-the-lacemaker",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Isabelle Huppert plays a quiet hairdresser's apprentice who meets a literature student on vacation.",
+    "answer": "The Lacemaker",
+    "acceptedAnswers": [
+      "La Dentellière"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Lacemaker_(film)"
+  },
+  {
+    "id": "french-film-portrait-of-a-lady-on-fire",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A painter is hired to make a wedding portrait of a woman who refuses to pose, so she observes her during walks by the sea.",
+    "answer": "Portrait of a Lady on Fire",
+    "acceptedAnswers": [
+      "Portrait de la jeune fille en feu"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_on_Fire"
+  },
+  {
+    "id": "french-film-petite-maman",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A girl visits her grandmother's house and meets another child in the woods who turns out to be her mother at the same age.",
+    "answer": "Petite Maman",
+    "acceptedAnswers": [
+      "Petite maman"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Petite_Maman"
+  },
+  {
+    "id": "french-film-girlhood",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A Paris-suburb teenager joins a group of girls and adopts the nickname Vic in this Céline Sciamma film.",
+    "answer": "Girlhood",
+    "acceptedAnswers": [
+      "Bande de filles"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Girlhood_(film)"
+  },
+  {
+    "id": "french-film-tomboy",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. After a family moves to a new neighborhood, a child introduces themself to the local children as Mickaël.",
+    "answer": "Tomboy",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tomboy_(2011_film)"
+  },
+  {
+    "id": "french-film-anatomy-of-a-fall",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A novelist goes on trial after her husband falls to his death, and her visually impaired son becomes a key witness.",
+    "answer": "Anatomy of a Fall",
+    "acceptedAnswers": [
+      "Anatomie d'une chute"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anatomy_of_a_Fall"
+  },
+  {
+    "id": "french-film-saint-omer",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A novelist attends the trial of a woman accused of leaving her daughter on a beach to drown.",
+    "answer": "Saint Omer",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Omer_(film)"
+  },
+  {
+    "id": "french-film-the-taste-of-things",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Juliette Binoche plays a cook whose long partnership with a gourmet unfolds through elaborate meals.",
+    "answer": "The Taste of Things",
+    "acceptedAnswers": [
+      "La Passion de Dodin Bouffant"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Taste_of_Things"
+  },
+  {
+    "id": "french-film-a-prophet",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A young prisoner named Malik builds his own network after being drawn into a Corsican gang.",
+    "answer": "A Prophet",
+    "acceptedAnswers": [
+      "Un prophète"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/A_Prophet"
+  },
+  {
+    "id": "french-film-dheepan",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Three Tamil refugees pretend to be a family so they can flee Sri Lanka and settle in France.",
+    "answer": "Dheepan",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dheepan"
+  },
+  {
+    "id": "french-film-rust-and-bone",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A struggling father develops a relationship with an orca trainer who loses her legs in an accident.",
+    "answer": "Rust and Bone",
+    "acceptedAnswers": [
+      "De rouille et d'os"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rust_and_Bone"
+  },
+  {
+    "id": "french-film-the-beat-that-my-heart-skipped",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A man in his father's property business gets a chance to return to classical piano.",
+    "answer": "The Beat That My Heart Skipped",
+    "acceptedAnswers": [
+      "De battre mon cœur s'est arrêté"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Beat_That_My_Heart_Skipped"
+  },
+  {
+    "id": "french-film-a-self-made-hero",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A man reinvents himself as a Resistance hero after World War II by studying real veterans' stories.",
+    "answer": "A Self-Made Hero",
+    "acceptedAnswers": [
+      "Un héros très discret"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/A_Self_Made_Hero"
+  },
+  {
+    "id": "french-film-read-my-lips",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A secretary who lip-reads recruits an ex-convict as her assistant, and the pair become involved in a theft.",
+    "answer": "Read My Lips",
+    "acceptedAnswers": [
+      "Sur mes lèvres"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Read_My_Lips_(film)"
+  },
+  {
+    "id": "french-film-tell-no-one",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Years after his wife's apparent murder, a doctor sees a woman who looks like her in footage sent by email.",
+    "answer": "Tell No One",
+    "acceptedAnswers": [
+      "Ne le dis à personne"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tell_No_One_(2006_film)"
+  },
+  {
+    "id": "french-film-little-white-lies",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Friends head to a seaside vacation home after one of their group is hospitalized following a scooter crash.",
+    "answer": "Little White Lies",
+    "acceptedAnswers": [
+      "Les Petits Mouchoirs"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Little_White_Lies_(2010_film)"
+  },
+  {
+    "id": "french-film-love-me-if-you-dare",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Two childhood friends use a tin box to keep a lifelong game of dares going.",
+    "answer": "Love Me If You Dare",
+    "acceptedAnswers": [
+      "Jeux d'enfants"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Love_Me_If_You_Dare_(film)"
+  },
+  {
+    "id": "french-film-priceless",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A hotel bartender is mistaken for a wealthy guest by a woman who dates rich men on the Riviera.",
+    "answer": "Priceless",
+    "acceptedAnswers": [
+      "Hors de prix"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Priceless_(film)"
+  },
+  {
+    "id": "french-film-heartbreaker",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A professional boyfriend-breaker takes a job to stop a wedding in Monaco and learns to dance like the lead in Dirty Dancing.",
+    "answer": "Heartbreaker",
+    "acceptedAnswers": [
+      "L'Arnacœur"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Heartbreaker_(2010_film)"
+  },
+  {
+    "id": "french-film-oss-117-cairo-nest-of-spies",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Jean Dujardin plays a clueless French secret agent sent to 1950s Egypt to investigate a colleague's disappearance.",
+    "answer": "OSS 117: Cairo, Nest of Spies",
+    "acceptedAnswers": [
+      "OSS 117 : Le Caire, nid d'espions"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/OSS_117%3A_Cairo,_Nest_of_Spies"
+  },
+  {
+    "id": "french-film-oss-117-lost-in-rio",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. In a spy spoof set in 1967, a French agent is sent to Brazil to recover a list of wartime collaborators.",
+    "answer": "OSS 117: Lost in Rio",
+    "acceptedAnswers": [
+      "OSS 117 : Rio ne répond plus"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/OSS_117%3A_Lost_in_Rio"
+  },
+  {
+    "id": "french-film-taxi",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A Marseille cab driver with a modified Peugeot helps a policeman pursue a gang of bank robbers.",
+    "answer": "Taxi",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taxi_(1998_film)"
+  },
+  {
+    "id": "french-film-taxi-2",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A Marseille cab driver and a policeman try to rescue a visiting Japanese defense minister from kidnappers.",
+    "answer": "Taxi 2",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taxi_2"
+  },
+  {
+    "id": "french-film-district-b13",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A police officer and a parkour expert enter a walled Paris district to stop a bomb from detonating.",
+    "answer": "District B13",
+    "acceptedAnswers": [
+      "Banlieue 13"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/District_13"
+  },
+  {
+    "id": "french-film-brotherhood-of-the-wolf",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A naturalist and his companion investigate a creature blamed for attacks in 18th-century Gévaudan.",
+    "answer": "Brotherhood of the Wolf",
+    "acceptedAnswers": [
+      "Le Pacte des loups"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brotherhood_of_the_Wolf"
+  },
+  {
+    "id": "french-film-the-crimson-rivers",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Two detectives investigate a murder at a university and a desecrated grave, which turn out to be connected.",
+    "answer": "The Crimson Rivers",
+    "acceptedAnswers": [
+      "Les Rivières pourpres"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Crimson_Rivers"
+  },
+  {
+    "id": "french-film-the-connection",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Jean Dujardin plays a Marseille magistrate fighting a heroin trafficking network in the 1970s.",
+    "answer": "The Connection",
+    "acceptedAnswers": [
+      "La French"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Connection_(2014_film)"
+  },
+  {
+    "id": "french-film-les-miserables",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A drone records an incident involving police and a boy in Montfermeil in Ladj Ly's modern drama.",
+    "answer": "Les Misérables",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(2019_film)"
+  },
+  {
+    "id": "french-film-athena",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. An opening raid on a police station sends three brothers into a confrontation centered on their housing estate.",
+    "answer": "Athena",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Athena_(2022_film)"
+  },
+  {
+    "id": "french-film-divines",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A teenager named Dounia tries to make money by working with a drug dealer while befriending a dancer.",
+    "answer": "Divines",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Divines_(film)"
+  },
+  {
+    "id": "french-film-cuties",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. An 11-year-old named Amy joins a dance group while negotiating expectations at home in Maïmouna Doucouré's debut.",
+    "answer": "Cuties",
+    "acceptedAnswers": [
+      "Mignonnes"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cuties"
+  },
+  {
+    "id": "french-film-the-worst-ones",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A movie crew casts young people from a housing estate in Boulogne-sur-Mer to play characters in its film.",
+    "answer": "The Worst Ones",
+    "acceptedAnswers": [
+      "Les Pires"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Worst_Ones_(film)"
+  },
+  {
+    "id": "french-film-the-family-belier",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A hearing teenager from a Deaf farming family has to decide whether to leave home to study singing.",
+    "answer": "The Family Bélier",
+    "acceptedAnswers": [
+      "La Famille Bélier"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Famille_B%C3%A9lier"
+  },
+  {
+    "id": "french-film-frantz",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. After World War I, a young German woman meets a Frenchman who visits her fiancé's grave.",
+    "answer": "Frantz",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Frantz_(film)"
+  },
+  {
+    "id": "french-film-potiche",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Catherine Deneuve plays a woman who takes over an umbrella factory after her husband is taken hostage by striking workers.",
+    "answer": "Potiche",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Potiche"
+  },
+  {
+    "id": "french-film-8-women",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. Eight women are snowed in at a country house and sing as they investigate the murder of its owner.",
+    "answer": "8 Women",
+    "acceptedAnswers": [
+      "8 Femmes"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/8_Women"
+  },
+  {
+    "id": "french-film-swimming-pool",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A British crime novelist retreats to a villa in France, where her publisher's daughter disrupts her work.",
+    "answer": "Swimming Pool",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swimming_Pool_(2003_film)"
+  },
+  {
+    "id": "french-film-the-crime-is-mine",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A struggling actress claims to have killed a producer and becomes a celebrity after her trial.",
+    "answer": "The Crime Is Mine",
+    "acceptedAnswers": [
+      "Mon crime"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Crime_Is_Mine"
+  },
+  {
+    "id": "french-film-the-round-up",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. The story of the 1942 Vel' d'Hiv roundup follows a Jewish boy and a nurse in occupied Paris.",
+    "answer": "The Round Up",
+    "acceptedAnswers": [
+      "La Rafle"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Round_Up_(2010_film)"
+  },
+  {
+    "id": "french-film-sarah-s-key",
+    "theme": "film",
+    "difficulty": "hard",
+    "frenchTrivia": true,
+    "prompt": "Name the film. A journalist investigating the 1942 Paris roundup uncovers the story of a girl who locked her brother in a cupboard.",
+    "answer": "Sarah's Key",
+    "acceptedAnswers": [
+      "Elle s'appelait Sarah"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sarah's_Key_(film)"
+  },
+  {
+    "id": "french-culture-baguette",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which long, narrow French loaf is usually sliced crosswise when making a jambon-beurre sandwich?",
+    "answer": "Baguette",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baguette"
+  },
+  {
+    "id": "french-culture-croissant",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which French breakfast pastry is named for its crescent shape?",
+    "answer": "Croissant",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Croissant"
+  },
+  {
+    "id": "french-culture-pain-au-chocolat",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What French pastry has bars of chocolate wrapped inside laminated dough?",
+    "answer": "Pain au chocolat",
+    "acceptedAnswers": [
+      "Chocolatine"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pain_au_chocolat"
+  },
+  {
+    "id": "french-culture-croque-monsieur",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What French café sandwich is made with ham and cheese and served hot, sometimes with béchamel?",
+    "answer": "Croque monsieur",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Croque_monsieur"
+  },
+  {
+    "id": "french-culture-croque-madame",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What is a croque monsieur called when it comes topped with a fried egg?",
+    "answer": "Croque madame",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Croque_monsieur"
+  },
+  {
+    "id": "french-culture-galette-des-rois",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "During Epiphany in France, what is the name of the pastry that hides a small charm for someone to find?",
+    "answer": "Galette des rois",
+    "acceptedAnswers": [
+      "King cake"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Galette_des_rois"
+  },
+  {
+    "id": "french-culture-madeleine",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What shell-shaped French cake is famously dipped in tea in a novel by Marcel Proust?",
+    "answer": "Madeleine",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Madeleine_(cake)"
+  },
+  {
+    "id": "french-culture-canele",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What small Bordeaux pastry has a dark caramelized crust and a soft rum-and-vanilla center?",
+    "answer": "Canelé",
+    "acceptedAnswers": [
+      "Cannelé"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canel%C3%A9"
+  },
+  {
+    "id": "french-culture-kouign-amann",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What Breton pastry is made by folding butter and sugar into dough so the layers caramelize in the oven?",
+    "answer": "Kouign-amann",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kouign-amann",
+    "choices": [
+      "Kouign-amann",
+      "Canelé",
+      "Paris–Brest",
+      "Tarte Tatin"
+    ]
+  },
+  {
+    "id": "french-culture-paris-brest",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What ring-shaped French pastry filled with praline cream is named for a bicycle race between two cities?",
+    "answer": "Paris–Brest",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paris%E2%80%93Brest"
+  },
+  {
+    "id": "french-culture-tarte-tatin",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What caramelized apple tart is baked upside down, with the pastry on top of the fruit?",
+    "answer": "Tarte Tatin",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tarte_Tatin"
+  },
+  {
+    "id": "french-culture-clafoutis",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What baked French dessert from Limousin traditionally sets cherries in a custard-like batter?",
+    "answer": "Clafoutis",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clafoutis"
+  },
+  {
+    "id": "french-culture-mille-feuille",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What French pastry alternates puff-pastry layers with pastry cream and has a name meaning “a thousand leaves”?",
+    "answer": "Mille-feuille",
+    "acceptedAnswers": [
+      "Napoleon"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mille-feuille"
+  },
+  {
+    "id": "french-culture-profiteroles",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What choux pastry puffs are commonly served with cream or ice cream inside and chocolate sauce on top?",
+    "answer": "Profiteroles",
+    "acceptedAnswers": [
+      "Profiterole"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Profiterole"
+  },
+  {
+    "id": "french-culture-creme-brulee",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What custard dessert is finished by caramelizing sugar into a hard layer you can crack with a spoon?",
+    "answer": "Crème brûlée",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cr%C3%A8me_br%C3%BBl%C3%A9e"
+  },
+  {
+    "id": "french-culture-ile-flottante",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What French dessert gets its name from meringue served floating in a pool of custard?",
+    "answer": "Île flottante",
+    "acceptedAnswers": [
+      "Floating island",
+      "Œufs à la neige"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Floating_island_(dessert)",
+    "choices": [
+      "Île flottante",
+      "Crème brûlée",
+      "Clafoutis",
+      "Bûche de Noël"
+    ]
+  },
+  {
+    "id": "french-culture-buche-de-noel",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What French Christmas cake is rolled and decorated to resemble a log?",
+    "answer": "Bûche de Noël",
+    "acceptedAnswers": [
+      "Yule log"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yule_log_(cake)"
+  },
+  {
+    "id": "french-culture-bouillabaisse",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What fish stew associated with Marseille is traditionally served with rouille?",
+    "answer": "Bouillabaisse",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bouillabaisse"
+  },
+  {
+    "id": "french-culture-ratatouille",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What Provençal vegetable dish combines ingredients such as zucchini, eggplant, tomatoes, and peppers?",
+    "answer": "Ratatouille",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ratatouille"
+  },
+  {
+    "id": "french-culture-soupe-a-l-oignon",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What French soup is often served under a slice of bread and a melted cheese crust?",
+    "answer": "Soupe à l'oignon",
+    "acceptedAnswers": [
+      "French onion soup"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/French_onion_soup"
+  },
+  {
+    "id": "french-culture-tartiflette",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What Alpine dish bakes potatoes and bacon with Reblochon cheese?",
+    "answer": "Tartiflette",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tartiflette",
+    "choices": [
+      "Tartiflette",
+      "Cassoulet",
+      "Ratatouille",
+      "Soupe à l'oignon"
+    ]
+  },
+  {
+    "id": "french-culture-cassoulet",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What slow-cooked southwestern French dish combines white beans with meats such as sausage and duck confit?",
+    "answer": "Cassoulet",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cassoulet"
+  },
+  {
+    "id": "french-culture-b-uf-bourguignon",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What French beef stew takes its name from Burgundy and is typically braised in red wine?",
+    "answer": "Bœuf bourguignon",
+    "acceptedAnswers": [
+      "Beef bourguignon"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beef_bourguignon"
+  },
+  {
+    "id": "french-culture-coq-au-vin",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What French dish takes its name from chicken braised in wine?",
+    "answer": "Coq au vin",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coq_au_vin"
+  },
+  {
+    "id": "french-culture-pissaladiere",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What savory tart from Nice is topped with slowly cooked onions, anchovies, and olives?",
+    "answer": "Pissaladière",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pissaladi%C3%A8re",
+    "choices": [
+      "Pissaladière",
+      "Quiche Lorraine",
+      "Tartiflette",
+      "Socca"
+    ]
+  },
+  {
+    "id": "french-culture-socca",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What is the name used in Nice for the thin, hot flatbread made from chickpea flour?",
+    "answer": "Socca",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Farinata",
+    "choices": [
+      "Socca",
+      "Pissaladière",
+      "Crêpe Suzette",
+      "Pain perdu"
+    ]
+  },
+  {
+    "id": "french-culture-quiche-lorraine",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What egg-and-cream tart made with lardons takes its name from Lorraine?",
+    "answer": "Quiche Lorraine",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Quiche_Lorraine"
+  },
+  {
+    "id": "french-culture-crepes-suzette",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What dessert pairs thin pancakes with an orange sauce and is often flambéed?",
+    "answer": "Crêpes Suzette",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cr%C3%AApes_Suzette"
+  },
+  {
+    "id": "french-culture-roquefort",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What French blue cheese made from sheep's milk is aged in the caves of Roquefort-sur-Soulzon?",
+    "answer": "Roquefort",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roquefort"
+  },
+  {
+    "id": "french-culture-comte",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What cow's milk cheese from the Jura mountains shares part of its name with the former region Franche-Comté?",
+    "answer": "Comté",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Comt%C3%A9_cheese",
+    "choices": [
+      "Comté",
+      "Roquefort",
+      "Camembert",
+      "Reblochon"
+    ]
+  },
+  {
+    "id": "french-culture-camembert",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What soft cow's milk cheese takes its name from a village in Normandy?",
+    "answer": "Camembert",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Camembert"
+  },
+  {
+    "id": "french-culture-dijon-mustard",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which type of mustard is named after the capital of Burgundy?",
+    "answer": "Dijon mustard",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dijon_mustard"
+  },
+  {
+    "id": "french-culture-herbes-de-provence",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What herb mixture named after a region in southeastern France commonly includes thyme, rosemary, and savory?",
+    "answer": "Herbes de Provence",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Herbes_de_Provence"
+  },
+  {
+    "id": "french-culture-fleur-de-sel",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What is the French name for the delicate sea salt crystals skimmed from the surface of salt ponds?",
+    "answer": "Fleur de sel",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fleur_de_sel"
+  },
+  {
+    "id": "french-culture-pistou",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What Provençal basil-and-garlic sauce gives its name to a vegetable soup?",
+    "answer": "Pistou",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pistou",
+    "choices": [
+      "Pistou",
+      "Rouille",
+      "Tapenade",
+      "Persillade"
+    ]
+  },
+  {
+    "id": "french-culture-calisson",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What almond-shaped sweet from Aix-en-Provence traditionally combines ground almonds and candied melon?",
+    "answer": "Calisson",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Calisson",
+    "choices": [
+      "Calisson",
+      "Madeleine",
+      "Macaron",
+      "Profiterole"
+    ]
+  },
+  {
+    "id": "french-culture-nougat-de-montelimar",
+    "theme": "general",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which French confection from Montélimar is traditionally made with honey, egg whites, and almonds?",
+    "answer": "Nougat de Montélimar",
+    "acceptedAnswers": [
+      "Nougat"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nougat"
+  },
+  {
+    "id": "french-culture-mont-saint-michel",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which tidal island and abbey rise above a bay on the Normandy coast?",
+    "answer": "Mont-Saint-Michel",
+    "acceptedAnswers": [
+      "Mont Saint-Michel"
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/80/"
+  },
+  {
+    "id": "french-culture-pont-du-gard",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which three-tier Roman aqueduct bridge crosses the Gardon River in southern France?",
+    "answer": "Pont du Gard",
+    "sourceUrl": "https://whc.unesco.org/en/list/344/"
+  },
+  {
+    "id": "french-culture-carcassonne",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which fortified city in southern France is known for double ramparts and dozens of towers?",
+    "answer": "Carcassonne",
+    "sourceUrl": "https://whc.unesco.org/en/list/345/"
+  },
+  {
+    "id": "french-culture-chateau-de-chambord",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which Loire Valley château built for Francis I is famous for a double-helix staircase?",
+    "answer": "Château de Chambord",
+    "acceptedAnswers": [
+      "Chambord"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord",
+    "choices": [
+      "Château de Chambord",
+      "Château de Chenonceau",
+      "Château d'Amboise",
+      "Château de Cheverny"
+    ]
+  },
+  {
+    "id": "french-culture-palace-of-versailles",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which royal palace outside Paris contains the Hall of Mirrors?",
+    "answer": "Palace of Versailles",
+    "acceptedAnswers": [
+      "Versailles",
+      "Château de Versailles"
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/83/"
+  },
+  {
+    "id": "french-culture-arc-de-triomphe",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which monument stands at the western end of the Champs-Élysées and shelters France's Tomb of the Unknown Soldier?",
+    "answer": "Arc de Triomphe",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+  },
+  {
+    "id": "french-culture-sainte-chapelle",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which Gothic chapel on the Île de la Cité is known for its tall stained-glass windows?",
+    "answer": "Sainte-Chapelle",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sainte-Chapelle"
+  },
+  {
+    "id": "french-culture-sacre-c-ur",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which white-domed basilica overlooks Paris from the top of Montmartre?",
+    "answer": "Sacré-Cœur",
+    "acceptedAnswers": [
+      "Basilica of the Sacred Heart"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur,_Paris"
+  },
+  {
+    "id": "french-culture-louvre-pyramid",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which glass structure designed by I. M. Pei serves as the main entrance to a Paris museum?",
+    "answer": "Louvre Pyramid",
+    "acceptedAnswers": [
+      "The pyramid at the Louvre"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Louvre_Pyramid"
+  },
+  {
+    "id": "french-culture-millau-viaduct",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which cable-stayed bridge crosses the Tarn valley near the town of Millau?",
+    "answer": "Millau Viaduct",
+    "acceptedAnswers": [
+      "Viaduc de Millau"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Millau_Viaduct"
+  },
+  {
+    "id": "french-culture-dune-of-pilat",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which giant sand dune near Arcachon stands between the Atlantic coast and a pine forest?",
+    "answer": "Dune of Pilat",
+    "acceptedAnswers": [
+      "Dune du Pilat",
+      "Dune du Pyla"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dune_of_Pilat",
+    "choices": [
+      "Dune of Pilat",
+      "Mont-Saint-Michel",
+      "Cap Blanc-Nez",
+      "Pointe du Raz"
+    ]
+  },
+  {
+    "id": "french-culture-chateau-d-if",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which island fortress off Marseille serves as the prison in The Count of Monte Cristo?",
+    "answer": "Château d'If",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_d'If"
+  },
+  {
+    "id": "french-culture-palace-of-the-popes",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which fortified palace in Avignon was home to popes in the 14th century?",
+    "answer": "Palace of the Popes",
+    "acceptedAnswers": [
+      "Palais des Papes"
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/228/",
+    "choices": [
+      "Palace of the Popes",
+      "Palace of Versailles",
+      "Château de Fontainebleau",
+      "Château de Chambord"
+    ]
+  },
+  {
+    "id": "french-culture-lascaux",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which cave complex in the Dordogne is known for a chamber called the Hall of the Bulls?",
+    "answer": "Lascaux",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lascaux"
+  },
+  {
+    "id": "french-culture-chauvet-cave",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which prehistoric cave in the Ardèche, discovered in 1994, is famous for paintings of lions and other animals?",
+    "answer": "Chauvet Cave",
+    "acceptedAnswers": [
+      "Grotte Chauvet"
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/1426/",
+    "choices": [
+      "Chauvet Cave",
+      "Lascaux",
+      "Cosquer Cave",
+      "Grotte de Niaux"
+    ]
+  },
+  {
+    "id": "french-culture-chartres-cathedral",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which cathedral southwest of Paris is famous for blue medieval stained glass and a labyrinth in its floor?",
+    "answer": "Chartres Cathedral",
+    "acceptedAnswers": [
+      "Notre-Dame de Chartres"
+    ],
+    "sourceUrl": "https://whc.unesco.org/en/list/81/"
+  },
+  {
+    "id": "french-culture-viaduct-of-garabit",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which red railway bridge in the Cantal was built by Gustave Eiffel's company to cross the Truyère?",
+    "answer": "Viaduct of Garabit",
+    "acceptedAnswers": [
+      "Garabit Viaduct",
+      "Viaduc de Garabit"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Garabit_viaduct",
+    "choices": [
+      "Viaduct of Garabit",
+      "Millau Viaduct",
+      "Pont du Gard",
+      "Pont de Normandie"
+    ]
+  },
+  {
+    "id": "french-culture-notre-dame-de-la-garde",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which basilica topped by a golden statue watches over Marseille's Old Port?",
+    "answer": "Notre-Dame de la Garde",
+    "acceptedAnswers": [
+      "Bonne Mère"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_la_Garde"
+  },
+  {
+    "id": "french-culture-promenade-des-anglais",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What is the name of the waterfront boulevard that runs along the Bay of Angels in Nice?",
+    "answer": "Promenade des Anglais",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Promenade_des_Anglais"
+  },
+  {
+    "id": "french-culture-canal-du-midi",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "What 17th-century canal runs from Toulouse to the Mediterranean side of southern France near Sète?",
+    "answer": "Canal du Midi",
+    "sourceUrl": "https://whc.unesco.org/en/list/770/"
+  },
+  {
+    "id": "french-culture-mont-blanc",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which mountain above Chamonix is the highest peak in the Alps?",
+    "answer": "Mont Blanc",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mont_Blanc"
+  },
+  {
+    "id": "french-culture-verdon-gorge",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which deep canyon in southeastern France cuts through limestone between Castellane and the Lake of Sainte-Croix?",
+    "answer": "Verdon Gorge",
+    "acceptedAnswers": [
+      "Gorges du Verdon"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Verdon_Gorge"
+  },
+  {
+    "id": "french-culture-pantheon",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which domed monument in Paris's Latin Quarter contains the tombs of Voltaire and Victor Hugo?",
+    "answer": "Panthéon",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Panth%C3%A9on"
+  },
+  {
+    "id": "french-culture-eiffel-tower",
+    "theme": "geography",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "prompt": "Which iron tower was constructed for the 1889 world's fair in Paris?",
+    "answer": "Eiffel Tower",
+    "acceptedAnswers": [
+      "Tour Eiffel"
+    ],
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  }
+]

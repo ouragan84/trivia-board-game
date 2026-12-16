@@ -1,0 +1,1727 @@
+[
+  {
+    "id": "picture-french-region-11",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Île-de-France",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-11.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-24",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Centre-Val de Loire",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-24.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-27",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Bourgogne-Franche-Comté",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-27.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-28",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Normandie",
+    "acceptedAnswers": [
+      "Normandy"
+    ],
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-28.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-32",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Hauts-de-France",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-32.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-44",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Grand Est",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-44.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-52",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Pays de la Loire",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-52.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-53",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Bretagne",
+    "acceptedAnswers": [
+      "Brittany"
+    ],
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-53.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-75",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Nouvelle-Aquitaine",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-75.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-76",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Occitanie",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-76.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-84",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Auvergne-Rhône-Alpes",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-84.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-93",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Provence-Alpes-Côte d'Azur",
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-93.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-region-94",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which region of France is highlighted?",
+    "answer": "Corse",
+    "acceptedAnswers": [
+      "Corsica"
+    ],
+    "sourceUrl": "https://github.com/gregoiredavid/france-geojson",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-region-94.webp",
+      "alt": "Unlabeled map of France with one region highlighted.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://github.com/gregoiredavid/france-geojson"
+    }
+  },
+  {
+    "id": "picture-french-city-01",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Paris",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-01.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-02",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Marseille",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-02.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-03",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Lyon",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-03.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-04",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Toulouse",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-04.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-05",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Nice",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-05.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-06",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Nantes",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-06.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-07",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Strasbourg",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-07.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-08",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Montpellier",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-08.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-09",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Bordeaux",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-09.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-10",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Lille",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-10.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-11",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Rennes",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-11.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-12",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Reims",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-12.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-13",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Toulon",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-13.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-14",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Grenoble",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-14.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-15",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Dijon",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-15.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-16",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Angers",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-16.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-17",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Brest",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-17.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-18",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Amiens",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-18.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-19",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Tours",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-19.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-20",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Clermont-Ferrand",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-20.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-21",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Aix-en-Provence",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-21.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-22",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Rouen",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-22.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-23",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Caen",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-23.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-24",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Ajaccio",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-24.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-25",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Limoges",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-25.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-26",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Metz",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-26.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-27",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Orléans",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-27.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-28",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Perpignan",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-28.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-29",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Besançon",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-29.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-30",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Le Havre",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-30.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-31",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Calais",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-31.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-french-city-32",
+    "frenchTrivia": true,
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which French city is marked by the dot?",
+    "answer": "Versailles",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-french-city-32.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth and IGN Admin Express data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-01",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "New York",
+    "acceptedAnswers": [
+      "New York City",
+      "NYC"
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-01.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-02",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Los Angeles",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-02.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-03",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Chicago",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-03.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-04",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Houston",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-04.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-05",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Phoenix",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-05.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-06",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Philadelphia",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-06.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-07",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "San Antonio",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-07.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-08",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "San Diego",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-08.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-09",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Dallas",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-09.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-10",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Austin",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-10.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-11",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "San Francisco",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-11.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-12",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Seattle",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-12.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-13",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Denver",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-13.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-14",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Boston",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-14.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-15",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Nashville",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-15.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-16",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Detroit",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-16.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-17",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Las Vegas",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-17.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-18",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Portland",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-18.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-19",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Memphis",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-19.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-20",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Atlanta",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-20.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-21",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Miami",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-21.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-22",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "New Orleans",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-22.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-23",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Kansas City",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-23.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-24",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "St. Louis",
+    "acceptedAnswers": [
+      "Saint Louis"
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-24.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-25",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Minneapolis",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-25.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-26",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Baltimore",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-26.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-27",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Milwaukee",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-27.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-28",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Pittsburgh",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-28.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-29",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Cleveland",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-29.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-30",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Salt Lake City",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-30.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-31",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Albuquerque",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-31.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-32",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Indianapolis",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-32.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-33",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Orlando",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-33.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-34",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Tampa",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-34.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-35",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Honolulu",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-35.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-36",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Anchorage",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-36.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-us-city-37",
+    "theme": "geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. city is marked by the dot?",
+    "answer": "Washington, D.C.",
+    "acceptedAnswers": [
+      "Washington DC",
+      "Washington",
+      "D.C."
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-us-city-37.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-01",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "London",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-01.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-02",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Rome",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-02.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-03",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Venice",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-03.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-04",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Barcelona",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-04.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-05",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Madrid",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-05.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-06",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Lisbon",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-06.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-07",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Berlin",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-07.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-08",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Amsterdam",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-08.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-09",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Athens",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-09.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-10",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Istanbul",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-10.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-11",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Moscow",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-11.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-12",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Cairo",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-12.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-13",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Cape Town",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-13.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-14",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Nairobi",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-14.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-15",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Dubai",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-15.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-16",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Mumbai",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-16.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-17",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "New Delhi",
+    "acceptedAnswers": [
+      "Delhi"
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-17.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-18",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Bangkok",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-18.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-19",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Singapore",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-19.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-20",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Beijing",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-20.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-21",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Shanghai",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-21.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-22",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Hong Kong",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-22.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-23",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Tokyo",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-23.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-24",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Seoul",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-24.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-25",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Sydney",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-25.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-26",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Auckland",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-26.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-27",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Toronto",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-27.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-28",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Vancouver",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-28.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-29",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Mexico City",
+    "acceptedAnswers": [
+      "Ciudad de México",
+      "CDMX"
+    ],
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-29.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-30",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Havana",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-30.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-31",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Rio de Janeiro",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-31.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-32",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Buenos Aires",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-32.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-33",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Lima",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-33.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-34",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Bogotá",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-34.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-35",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Santiago",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-35.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  },
+  {
+    "id": "picture-world-city-36",
+    "theme": "geography",
+    "difficulty": "easy",
+    "prompt": "Which city is marked by the dot?",
+    "answer": "Casablanca",
+    "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "clueImage": {
+      "url": "/clues/city-maps/picture-world-city-36.webp",
+      "alt": "Unlabeled map with a dot marking the mystery city.",
+      "credit": "Game Night map · Natural Earth data",
+      "sourceUrl": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+    }
+  }
+]

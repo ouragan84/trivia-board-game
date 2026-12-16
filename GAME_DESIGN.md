@@ -215,6 +215,10 @@ The earlier board ideas stay here for reference. The current direction uses dice
 
 ## Question bank
 
+The room setup offers an optional French Trivia pack. It starts disabled. Enabling it adds English-language questions about French films, food, landmarks, regions, and cities to their regular themes, alongside clips of songs sung in French. Song selection follows the language of the recording regardless of the performer's nationality. French Trivia uses the room's ordinary format and question draws and is independent of question translation.
+
+City-dot clues are Geography rounds played as Picture This. Players say the city name after seeing a dot on an unlabeled map. U.S. and world cities are part of the default bank, and the world collection favors internationally recognizable cities. The French pack adds French city dots and maps with a French region highlighted.
+
 The [question bank overview](data/QUESTION_BANK_OVERVIEW.md) shows current playable counts, a theme-by-format breakdown, the stored fields, and real cards.
 
 ### Audio and short-answer formats

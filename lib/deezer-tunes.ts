@@ -3,25 +3,39 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { Question } from "./question-bank";
 
-const csv = readFileSync(resolve(process.cwd(), "data/local-tune-selection.csv"), "utf8");
-const catalog = new Map<string, { artist: string; title: string; asset: string }>(csv.trim().split(/\r?\n/).slice(1).map((line) => {
-  const [artist, title] = [...line.matchAll(/"((?:[^"]|"")*)"/g)].map((match) => match[1].replaceAll('""', '"'));
-  const asset = createHash("sha256").update(JSON.stringify(["deezer", artist, title])).digest("hex");
-  return [`deezer-tune-${asset}`, { artist, title, asset }] as const;
-}));
+type TuneSelection = { artist: string; title: string; asset: string; trackId?: string; frenchTrivia: boolean };
 
-export const deezerTunes: Question[] = Array.from(catalog, ([id, { artist, title, asset }]) => ({
+function readSelection(file: string, frenchTrivia = false): [string, TuneSelection][] {
+  const csv = readFileSync(resolve(process.cwd(), "data", file), "utf8");
+  return csv.trim().split(/\r?\n/).slice(1).map((line) => {
+    const [artist, title] = [...line.matchAll(/"((?:[^"]|"")*)"/g)].map((match) => match[1].replaceAll('""', '"'));
+    const trackId = line.match(/,(\d+)$/)?.[1];
+    const asset = createHash("sha256").update(JSON.stringify(["deezer", artist, title])).digest("hex");
+    return [`deezer-tune-${asset}`, { artist, title, asset, trackId, frenchTrivia }] as const;
+  });
+}
+
+const catalog = new Map([
+  ...readSelection("french-tune-selection.csv", true),
+  ...readSelection("local-tune-selection.csv"),
+]);
+
+export const deezerTunes: Question[] = Array.from(catalog, ([id, { artist, title, asset, trackId, frenchTrivia }]) => ({
   id,
   theme: "music",
   difficulty: "medium",
   prompt: "Name this song.",
   answer: title,
   explanation: `${title} · ${artist}`,
+  frenchTrivia,
+  sourceUrl: trackId ? `https://www.deezer.com/track/${trackId}` : undefined,
   clueAudio: { url: `/api/tune-clips/${asset}`, recording: true, startSeconds: 0, clipSeconds: 30 },
 }));
 
 type DeezerTrack = {
   title?: string;
+  title_short?: string;
+  title_version?: string;
   artist?: { name?: string };
   link?: string;
   preview?: string;
@@ -41,19 +55,26 @@ export async function fetchDeezerPreview(question: Question): Promise<DeezerPrev
   const song = catalog.get(question.id);
   if (!song) return { error: "Song missing from the selection" };
 
-  const search = new URL("https://api.deezer.com/search");
-  search.searchParams.set("q", `artist:"${song.artist}" track:"${song.title}"`);
-  search.searchParams.set("limit", "15");
+  const search = new URL(song.trackId ? `https://api.deezer.com/track/${song.trackId}` : "https://api.deezer.com/search");
+  if (!song.trackId) {
+    search.searchParams.set("q", `artist:"${song.artist}" track:"${song.title}"`);
+    search.searchParams.set("limit", "15");
+  }
   const signal = AbortSignal.timeout(4_000);
 
   try {
     const result = await fetch(search, { signal, cache: "no-store" });
     if (!result.ok) return { error: `Search HTTP ${result.status} ${result.statusText}`.trim() };
-    const { data, error } = await result.json() as { data?: DeezerTrack[]; error?: { code?: number } };
+    const payload = await result.json() as DeezerTrack & { data?: DeezerTrack[]; error?: { code?: number } };
+    const { error } = payload;
     if (typeof error?.code === "number") return { error: `Deezer API error ${error.code}` };
+    const data = song.trackId ? [payload] : payload.data;
     if (!Array.isArray(data)) return { error: "Invalid search response" };
     const track = data.find((entry) => typeof entry?.title === "string" && typeof entry.artist?.name === "string" &&
-      normalize(entry.title) === normalize(song.title) && normalize(entry.artist.name) === normalize(song.artist) &&
+      (normalize(entry.title) === normalize(song.title) ||
+        (song.trackId && entry.title_short && normalize(entry.title_short) === normalize(song.title) &&
+          /^(?:\(radio edit\)|\(single version\))$/i.test(entry.title_version ?? ""))) &&
+      normalize(entry.artist.name) === normalize(song.artist) &&
       typeof entry.preview === "string" && entry.preview.length > 0 && typeof entry.link === "string");
     if (!track?.preview || !track.link) return { error: "No matching preview" };
 

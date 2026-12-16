@@ -1,5 +1,173 @@
 [
   {
+    "id": "general-news-world-cup-2026",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "Which country won the 2026 men's FIFA World Cup?",
+    "answer": "Spain",
+    "choices": [
+      "Spain",
+      "Argentina",
+      "France",
+      "England"
+    ],
+    "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/2026/articles/final-tournament-standings"
+  },
+  {
+    "id": "general-news-world-cup-2026-hosts",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "The United States and Canada co-hosted the 2026 men's FIFA World Cup. Which country was the third host?",
+    "answer": "Mexico",
+    "choices": [
+      "Mexico",
+      "Costa Rica",
+      "Brazil",
+      "Panama"
+    ],
+    "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/2026/articles/knockout-stage-match-schedule-bracket"
+  },
+  {
+    "id": "general-news-artemis-ii",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "In April 2026, NASA's Artemis II astronauts flew around which celestial body?",
+    "answer": "The Moon",
+    "choices": [
+      "The Moon",
+      "Mars",
+      "Venus",
+      "An asteroid"
+    ],
+    "sourceUrl": "https://www.nasa.gov/blogs/missions/2026/04/11/artemis-ii-astronauts-back-in-houston-reunite-with-families/"
+  },
+  {
+    "id": "general-news-artemis-ii-orion",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "What was the name of the spacecraft that carried the Artemis II crew around the Moon in 2026?",
+    "answer": "Orion",
+    "choices": [
+      "Orion",
+      "Discovery",
+      "Gemini",
+      "Endeavour"
+    ],
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+  },
+  {
+    "id": "general-news-ski-mountaineering",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "Which sport, in which racers climb slopes on skis before skiing downhill, made its Olympic debut at Milano Cortina 2026?",
+    "answer": "Ski mountaineering",
+    "choices": [
+      "Ski mountaineering",
+      "Ski cross",
+      "Nordic combined",
+      "Snowboard slalom"
+    ],
+    "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Milano-Cortina-2026/IOC-Marketing-Report%20Milano%20Cortina%202026.pdf"
+  },
+  {
+    "id": "general-news-eurovision-2025",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "Which country won Eurovision in 2025 with JJ's song “Wasted Love”?",
+    "answer": "Austria",
+    "choices": [
+      "Austria",
+      "Switzerland",
+      "Sweden",
+      "Italy"
+    ],
+    "sourceUrl": "https://www.eurovision.com/stories/austrias-jj-wins-the-eurovision-song-contest-2025/"
+  },
+  {
+    "id": "general-news-cop30-host",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "Which country hosted the COP30 UN climate conference in Belém in 2025?",
+    "answer": "Brazil",
+    "choices": [
+      "Brazil",
+      "Colombia",
+      "Portugal",
+      "Peru"
+    ],
+    "sourceUrl": "https://unfccc.int/process/bodies/supreme-bodies/conference-of-the-parties-cop"
+  },
+  {
+    "id": "general-news-cop29-host",
+    "theme": "general",
+    "difficulty": "hard",
+    "prompt": "The COP29 UN climate conference took place in Baku in 2024. Which country hosted it?",
+    "answer": "Azerbaijan",
+    "choices": [
+      "Azerbaijan",
+      "Georgia",
+      "Türkiye",
+      "Kazakhstan"
+    ],
+    "sourceUrl": "https://unfccc.int/process/bodies/supreme-bodies/conference-of-the-parties-cop"
+  },
+  {
+    "id": "general-news-eu-elected-body",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "Which of these European Union bodies is directly elected by voters?",
+    "answer": "European Parliament",
+    "choices": [
+      "European Parliament",
+      "European Commission",
+      "European Council",
+      "European Central Bank"
+    ],
+    "sourceUrl": "https://www.europarl.europa.eu/about-parliament/en"
+  },
+  {
+    "id": "general-news-uk-two-houses",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "The UK Parliament has a House of Lords and what other chamber?",
+    "answer": "House of Commons",
+    "choices": [
+      "House of Commons",
+      "House of Representatives",
+      "Senate",
+      "National Assembly"
+    ],
+    "sourceUrl": "https://www.parliament.uk/about/how/role/system//index/"
+  },
+  {
+    "id": "general-news-us-senators-per-state",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "California and Wyoming have the same number of U.S. senators. How many does each state have?",
+    "answer": "Two",
+    "choices": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "sourceUrl": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/two-senators-per-state.htm"
+  },
+  {
+    "id": "general-news-eu-election-interval",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "How often are regular elections for the European Parliament held?",
+    "answer": "Every five years",
+    "choices": [
+      "Every five years",
+      "Every two years",
+      "Every three years",
+      "Every four years"
+    ],
+    "sourceUrl": "https://www.europarl.europa.eu/news/en/faq/18/what-are-the-european-parliament-s-powers"
+  },
+  {
     "id": "new-family-hummus",
     "theme": "general",
     "difficulty": "easy",

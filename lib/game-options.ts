@@ -16,6 +16,7 @@ export type RoomSettings = {
   trophyGoal?: number;
   questionSet?: "media";
   translateQuestions?: boolean;
+  frenchTrivia?: boolean;
 };
 
 export const defaultSettings: RoomSettings = {

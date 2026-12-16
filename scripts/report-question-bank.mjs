@@ -47,6 +47,9 @@ try {
     name, type, cards: questionPool(type, defaultSettings, new Set()).filter(includes),
   }));
   const playable = formats.flatMap(({ cards }) => cards);
+  const frenchSettings = { ...defaultSettings, frenchTrivia: true };
+  const frenchCards = formats.flatMap(({ type }) =>
+    questionPool(type, frenchSettings, new Set()).filter((card) => card.frenchTrivia));
   const counts = themes.map(({ id, name }) => {
     const columns = formats.map(({ cards }) => idsOf(cards.filter((card) => card.theme === id)).size);
     return [name, ...columns, idsOf(playable.filter((card) => card.theme === id)).size];
@@ -57,7 +60,8 @@ try {
     .map((name) => ({ name, cards: JSON.parse(readFileSync(join(dataPath, name), "utf8")) }))
     .filter(({ cards }) => Array.isArray(cards) && cards.every((card) => typeof card.id === "string"));
   const bundledIds = idsOf(listed.flatMap(({ cards }) => cards));
-  const unplayed = [...bundledIds].filter((id) => !playableIds.has(id)).length;
+  const availableIds = idsOf([...playable, ...frenchCards]);
+  const unplayed = [...bundledIds].filter((id) => !availableIds.has(id)).length;
   const tableOfFormats = table(
     ["Theme", ...formats.map(({ name }) => name), "Unique cards"],
     [...counts, ["**All themes**", ...formats.map(({ cards }) => idsOf(cards).size), playableIds.size]],
@@ -161,11 +165,18 @@ try {
 
   const report = [
     "# Question bank overview",
-    `**${number.format(playableIds.size)} unique playable cards** across ${themes.length} themes. The bundled question files contain ${number.format(bundledIds.size)} unique IDs. ${number.format(unplayed)} bundled cards are outside the current draw. The live count includes ${number.format(localTuneIds.size)} local clips from the configured pack.`,
+    `**${number.format(playableIds.size)} unique playable cards** across ${themes.length} themes with default settings. The bundled question files contain ${number.format(bundledIds.size)} unique IDs. ${number.format(unplayed)} bundled cards are outside the default and French Trivia draws. The default count includes ${number.format(localTuneIds.size)} local clips from the configured pack.`,
     "## Playable questions by theme and format",
     tableOfFormats,
     "Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.",
     `Picture This includes still images and clips. Name That Tune counts ${number.format(deezerTuneCount)} Deezer lookup candidates. A candidate can play when Deezer returns a matching preview.`,
+    "## Optional French Trivia",
+    table(["Theme", "Added cards"], [
+      ...themes.filter(({ id }) => frenchCards.some((card) => card.theme === id))
+        .map(({ id, name }) => [name, idsOf(frenchCards.filter((card) => card.theme === id)).size]),
+      ["**All themes**", idsOf(frenchCards).size],
+    ]),
+    "French Trivia adds English-language questions about French culture and French-language songs. Its songs require Deezer previews at play time.",
     "## Media collections",
     subjectTable,
     "Verified title-answer coverage combines Picture This with the new title-answer Shout Out cards and collapses matching titles across both formats.",

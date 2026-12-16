@@ -1,6 +1,6 @@
 # Question bank overview
 
-**8,096 unique playable cards** across 8 themes. The bundled question files contain 7,796 unique IDs. 175 bundled cards are outside the current draw. The live count includes 0 local clips from the configured pack.
+**8,187 unique playable cards** across 8 themes with default settings. The bundled question files contain 8,105 unique IDs. 175 bundled cards are outside the default and French Trivia draws. The default count includes 0 local clips from the configured pack.
 
 ## Playable questions by theme and format
 
@@ -8,17 +8,29 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Film & TV | 809 | 644 | 402 | 0 | 14 | 23 | 0 | 8 | 1,829 |
 | Video games | 269 | 427 | 164 | 0 | 16 | 19 | 0 | 8 | 848 |
-| Geography | 100 | 651 | 359 | 0 | 14 | 21 | 320 | 3 | 1,398 |
-| History | 111 | 662 | 87 | 0 | 14 | 19 | 0 | 8 | 831 |
-| Science & nature | 110 | 653 | 135 | 0 | 23 | 21 | 0 | 4 | 878 |
-| Arts & culture | 175 | 655 | 281 | 0 | 15 | 20 | 0 | 3 | 1,073 |
+| Geography | 100 | 651 | 432 | 0 | 14 | 21 | 320 | 3 | 1,471 |
+| History | 111 | 662 | 84 | 0 | 14 | 19 | 0 | 8 | 828 |
+| Science & nature | 110 | 653 | 113 | 0 | 23 | 21 | 0 | 4 | 856 |
+| Arts & culture | 175 | 655 | 226 | 0 | 15 | 20 | 0 | 3 | 1,018 |
 | Music | 221 | 310 | 0 | 499 | 38 | 18 | 0 | 6 | 1,092 |
-| Everyday Knowledge | 15 | 38 | 53 | 0 | 0 | 25 | 0 | 16 | 147 |
-| **All themes** | 1,810 | 4,040 | 1,481 | 499 | 134 | 166 | 320 | 56 | 8,096 |
+| Everyday Knowledge | 15 | 50 | 133 | 0 | 6 | 25 | 0 | 16 | 245 |
+| **All themes** | 1,810 | 4,052 | 1,554 | 499 | 140 | 166 | 320 | 56 | 8,187 |
 
 Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.
 
 Picture This includes still images and clips. Name That Tune counts 475 Deezer lookup candidates. A candidate can play when Deezer returns a matching preview.
+
+## Optional French Trivia
+
+| Theme | Added cards |
+| --- | --- |
+| Film & TV | 112 |
+| Geography | 69 |
+| Music | 140 |
+| Everyday Knowledge | 37 |
+| **All themes** | 358 |
+
+French Trivia adds English-language questions about French culture and French-language songs. Its songs require Deezer previews at play time.
 
 ## Media collections
 
@@ -105,12 +117,12 @@ Object photos come from open collection and image datasets. The spoken questions
 | --- | --- | --- | --- |
 | Film & TV | 859 | 944 | 35 |
 | Video games | 272 | 527 | 60 |
-| Geography | 137 | 1,186 | 86 |
-| History | 71 | 725 | 50 |
-| Science & nature | 110 | 726 | 48 |
-| Arts & culture | 181 | 807 | 97 |
+| Geography | 185 | 1,211 | 86 |
+| History | 71 | 722 | 50 |
+| Science & nature | 110 | 704 | 48 |
+| Arts & culture | 126 | 807 | 97 |
 | Music | 372 | 717 | 3 |
-| Everyday Knowledge | 128 | 19 | 0 |
+| Everyday Knowledge | 189 | 55 | 1 |
 
 Difficulty labels are retained for editorial review. The game draws across the whole bank. OpenTriviaQA has no source difficulty ratings, so the importer labels those cards Medium.
 
@@ -238,15 +250,14 @@ Difficulty labels are retained for editorial review. The game draws across the w
 
 ```json
 {
-  "id": "estimate-first-moon-landing",
-  "theme": "history",
-  "difficulty": "easy",
-  "prompt": "In what year did Apollo 11 land on the Moon?",
-  "answer": "1969",
-  "target": 1969,
-  "unit": "year",
-  "explanation": "The lunar module landed on July 20.",
-  "sourceUrl": "https://www.nasa.gov/mission/apollo-11/"
+  "id": "estimate-general-mile-feet",
+  "theme": "general",
+  "difficulty": "medium",
+  "prompt": "If you walked exactly one mile, how many feet did you walk?",
+  "target": 5280,
+  "unit": "feet",
+  "answer": "5,280 feet",
+  "sourceUrl": "https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors"
 }
 ```
 
@@ -566,10 +577,12 @@ Difficulty labels are retained for editorial review. The game draws across the w
 
 | File | Rows on disk |
 | --- | --- |
-| [estimate-questions.json](estimate-questions.json) | 134 |
-| [family-expansion-questions.json](family-expansion-questions.json) | 126 |
+| [city-map-questions.json](city-map-questions.json) | 118 |
+| [estimate-questions.json](estimate-questions.json) | 140 |
+| [family-expansion-questions.json](family-expansion-questions.json) | 138 |
 | [fill-blank-questions.json](fill-blank-questions.json) | 166 |
 | [filmmaker-questions.json](filmmaker-questions.json) | 84 |
+| [french-trivia-questions.json](french-trivia-questions.json) | 173 |
 | [map-pin-questions.json](map-pin-questions.json) | 320 |
 | [map-questions.json](map-questions.json) | 175 |
 | [media-questions.json](media-questions.json) | 987 |

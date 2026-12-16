@@ -64,6 +64,10 @@ The `town-otqa-` cards are hand-selected and rewritten from the downloaded [Open
 
 `map-pin-questions.json` contains street-level photos from the [Panoramax catalog](https://docs.panoramax.fr/federated-catalog/overview/) with individual creator credit, photo license, image URL, and camera coordinates. Keep coordinates and the place label on the server until the reveal. Run `node scripts/expand-map-pin-deck.mjs <target count>` to find new photos near distinct [Natural Earth populated places](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/). The script keeps existing cards and checks each new image link.
 
+`city-map-questions.json` contains Picture This clues rendered from Natural Earth country and state outlines and populated places, plus [French regional boundaries derived from IGN Admin Express](https://github.com/gregoiredavid/france-geojson). To rebuild, run `node scripts/build-city-maps.mjs <source-directory>` with `ne_110m_admin_0_countries.geojson`, `ne_50m_admin_1_states_provinces_lakes.geojson`, `ne_10m_populated_places_simple.geojson`, and `regions-version-simplifiee.geojson` saved in that directory as `countries.geojson`, `states.geojson`, `places.geojson`, and `french-regions.geojson`, respectively. The region clues cover the 13 metropolitan regions.
+
+`french-trivia-questions.json` and `french-tune-selection.csv` supply the optional French Trivia pack along with the French maps. The text cards have individual references and accept alternate film titles where recorded. The song CSV records the exact Deezer catalog entry for each recording. Preview availability is checked again during play.
+
 Add optional `explanation` text for the answer reveal. An optional `image` contains `url`, `alt`, and, when available, `credit`, `licenseUrl`, and `sourceUrl`. Use an image on the reveal if it would give the answer away. The app shares reveal media with the TV after the ruling.
 
 To extend the imported bank, run `node scripts/import-opentdb.mjs` with network access. It observes the provider's request interval and appends new question IDs to the local file.

@@ -6,6 +6,7 @@ import choices from "../data/open-trivia-db.json";
 import importedChoices from "../data/open-trivia-qa.json";
 import popularMusic from "../data/popular-music-questions.json";
 import maps from "../data/map-questions.json";
+import cityMaps from "../data/city-map-questions.json";
 import estimates from "../data/estimate-questions.json";
 import places from "../data/place-photo-questions.json";
 import filmmakers from "../data/filmmaker-questions.json";
@@ -14,6 +15,7 @@ import fillBlank from "../data/fill-blank-questions.json";
 import mapPin from "../data/map-pin-questions.json";
 import orderedCards from "../data/order-questions.json";
 import familyExpansion from "../data/family-expansion-questions.json";
+import frenchTrivia from "../data/french-trivia-questions.json";
 import type { Coordinate } from "./coordinates";
 import type { RoomSettings, Theme } from "./game-options";
 import type { RoundType } from "./round-rules";
@@ -59,9 +61,47 @@ export type Question = AnswerKey & {
   order?: string[];
   target?: number;
   unit?: string;
+  frenchTrivia?: boolean;
 };
 
 const localTunes = loadLocalTunes();
+const everydayObjects = new Set([
+  "family-object-tech-floppy-disk",
+  "family-object-tech-vhs-cassette",
+  "family-object-tech-vinyl-record",
+  "family-object-tech-computer-mouse",
+  "family-object-tech-compact-disc",
+  "family-object-tech-television",
+  "family-object-tech-remote-control",
+  "family-object-tech-computer-keyboard",
+  "family-object-heritage-sewing-machine",
+  "family-object-heritage-shoehorn",
+  "family-object-heritage-wheelbarrow",
+  "family-object-tools-claw-hammer",
+  "family-object-tools-screwdriver",
+  "family-object-tools-allen-key",
+  "family-object-tools-tape-measure",
+  "family-object-tools-garden-trowel",
+  "family-object-tools-garden-fork",
+  "family-object-tools-flashlight",
+  "family-object-tools-scissors",
+  "family-object-tools-stapler",
+  "family-object-tools-hole-punch",
+  "family-object-tools-pencil-sharpener",
+  "family-object-tools-calculator",
+  "family-object-tools-paintbrush",
+  "family-object-tools-squeegee",
+  "family-object-toys-yo-yo",
+  "family-object-toys-slinky",
+  "family-object-toys-jump-rope",
+  "family-object-toys-kite",
+  "family-object-toys-paper-airplane",
+  "family-object-toys-marbles",
+  "family-object-toys-jigsaw-puzzle",
+  "family-object-toys-lego-bricks",
+  "family-object-toys-teddy-bear",
+  "family-object-toys-paper-fortune-teller",
+]);
 const localTuneCredits = new Set(localTunes.map((card) => normalized(card.explanation ?? "")));
 const tuneCards = [...localTunes, ...(media as Question[]).filter((card) =>
   card.theme === "music" && card.clueAudio?.recording && !card.clueVideo && !localTuneCredits.has(normalized(card.explanation ?? ""))),
@@ -82,13 +122,17 @@ const tuneCards = [...localTunes, ...(media as Question[]).filter((card) =>
   }];
 });
 const decks: Record<RoundType, Question[]> = {
-  "shout-out": [...original, ...reviewed, ...familyExpansion.filter((card) => !card.choices)],
+  "shout-out": [...original, ...reviewed, ...familyExpansion.filter((card) => !card.choices),
+    ...frenchTrivia.filter((card) => !card.choices)],
   "picture-this": [...(media as Question[]).filter((card) =>
     card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects.map((card) =>
-      card.id.startsWith("family-object-food-") ? { ...card, theme: "general" } : card), ...(maps as Question[]),
+      /^family-object-(?:food|kitchen)-/.test(card.id) || everydayObjects.has(card.id)
+        ? { ...card, theme: "general" } : card), ...(maps as Question[]),
+    ...cityMaps,
     ...places, ...(filmmakers as Question[]), ...(paintings as Question[])],
   "name-that-tune": tuneCards,
-  "quick-picks": [...choices, ...importedChoices, ...popularMusic, ...familyExpansion.filter((card) => card.choices)],
+  "quick-picks": [...choices, ...importedChoices, ...popularMusic, ...familyExpansion.filter((card) => card.choices),
+    ...frenchTrivia.filter((card) => card.choices)],
   "closest-to": estimates,
   "fill-blank": fillBlank,
   "map-pin": mapPin,
@@ -121,7 +165,8 @@ export function markQuestionUsed(used: Set<string>, card: Question) {
 export function questionPool(type: RoundType, settings: RoomSettings, used: Set<string>) {
   const enabled = new Set<string>(settings.themes);
   if (settings.questionSet === "media" && type !== "picture-this" && type !== "name-that-tune" && type !== "map-pin") return [];
-  return decks[type].filter((card) => enabled.has(card.theme) && !keys.get(card.id)?.some((key) => used.has(key)));
+  return decks[type].filter((card) => enabled.has(card.theme) && (!card.frenchTrivia || settings.frenchTrivia) &&
+    !keys.get(card.id)?.some((key) => used.has(key)));
 }
 
 export function questionThemes(type: RoundType, settings: RoomSettings, used: Set<string>): Theme[] {

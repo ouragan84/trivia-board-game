@@ -69,6 +69,7 @@ const french: Record<string, string> = {
   "Language": "Langue",
   "TV language": "Langue de la télé",
   "Translate questions and answers": "Traduire les questions et les réponses",
+  "Include French Trivia": "Ajouter les questions sur la culture francophone",
   "Question translation is unavailable. Try Google Chrome over HTTPS or on localhost.": "La traduction des questions est indisponible. Essayez Google Chrome en HTTPS ou sur localhost.",
   "Question translation is unavailable on the host screen.": "La traduction des questions est indisponible sur l’écran hôte.",
   "Loading French translation…": "Chargement de la traduction française…",

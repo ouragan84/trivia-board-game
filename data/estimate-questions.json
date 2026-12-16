@@ -1,5 +1,65 @@
 [
   {
+    "id": "estimate-general-mile-feet",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "If you walked exactly one mile, how many feet did you walk?",
+    "target": 5280,
+    "unit": "feet",
+    "answer": "5,280 feet",
+    "sourceUrl": "https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors"
+  },
+  {
+    "id": "estimate-general-nba-rim",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "How high is the top of a regulation NBA basketball rim above the court?",
+    "target": 10,
+    "unit": "feet",
+    "answer": "10 feet",
+    "sourceUrl": "https://official.nba.com/rule-no-1-court-dimensions-equipment/"
+  },
+  {
+    "id": "estimate-general-nba-court",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "How long is an NBA court from one end line to the other?",
+    "target": 94,
+    "unit": "feet",
+    "answer": "94 feet",
+    "sourceUrl": "https://jr.nba.com/interactive-court/"
+  },
+  {
+    "id": "estimate-general-mlb-basepaths",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "In Major League Baseball, how long is one side of the square formed by the bases and home plate?",
+    "target": 90,
+    "unit": "feet",
+    "answer": "90 feet",
+    "sourceUrl": "https://www.mlb.com/official-information/basics/field"
+  },
+  {
+    "id": "estimate-general-nhl-rink",
+    "theme": "general",
+    "difficulty": "medium",
+    "prompt": "How long is a regulation NHL ice rink?",
+    "target": 200,
+    "unit": "feet",
+    "answer": "200 feet",
+    "sourceUrl": "https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf#page=12"
+  },
+  {
+    "id": "estimate-general-nhl-period",
+    "theme": "general",
+    "difficulty": "easy",
+    "prompt": "How many minutes of playing time are on the clock at the start of each NHL regulation period?",
+    "target": 20,
+    "unit": "minutes",
+    "answer": "20 minutes",
+    "sourceUrl": "https://records.nhl.com/history/historical-rule-changes"
+  },
+  {
     "id": "estimate-first-moon-landing",
     "theme": "history",
     "difficulty": "easy",

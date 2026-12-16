@@ -35,6 +35,7 @@ function readSettings(value: unknown): RoomSettings | null {
     themes: enabled as Theme[],
     trophyGoal: goal,
     translateQuestions: "translateQuestions" in value && value.translateQuestions === true,
+    frenchTrivia: "frenchTrivia" in value && value.frenchTrivia === true,
     ...("questionSet" in value && value.questionSet === "media" ? { questionSet: "media" as const } : {}),
   };
 }

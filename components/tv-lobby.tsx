@@ -18,15 +18,17 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
 }) {
   const t = useCopy();
   const [translate, setTranslate] = useState(!!room.settings.translateQuestions);
+  const [frenchTrivia, setFrenchTrivia] = useState(!!room.settings.frenchTrivia);
   const [selected, setSelected] = useState(room.settings.themes);
   const [goal, setGoal] = useState(String(room.settings.trophyGoal ?? trophyGoal));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const connected = room.players.filter((player) => player.connected);
   const validGoal = Number.isSafeInteger(Number(goal)) && Number(goal) > 0;
-  const settings = { ...room.settings, trophyGoal: Number(goal), themes: selected, translateQuestions: translate };
+  const settings = { ...room.settings, trophyGoal: Number(goal), themes: selected, translateQuestions: translate, frenchTrivia };
   const unsaved = settings.trophyGoal !== (room.settings.trophyGoal ?? trophyGoal) ||
     settings.translateQuestions !== !!room.settings.translateQuestions ||
+    settings.frenchTrivia !== !!room.settings.frenchTrivia ||
     selected.length !== room.settings.themes.length || selected.some((id) => !room.settings.themes.includes(id));
 
   async function manage(action: string, data: Record<string, unknown> = {}) {
@@ -82,6 +84,10 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
                 </label>)}
               </div>
             </fieldset>
+            <label className="game-setting-check">
+              <input type="checkbox" checked={frenchTrivia} onChange={(event) => setFrenchTrivia(event.target.checked)} />
+              {t("Include French Trivia")}
+            </label>
             <label className="game-setting-check">
               <input type="checkbox" checked={translate} onChange={(event) => {
                 setTranslate(event.target.checked);
