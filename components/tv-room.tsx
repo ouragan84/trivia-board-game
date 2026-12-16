@@ -26,6 +26,7 @@ import { frenchQuestionText } from "@/lib/question-translation";
 import { useHostTranslation } from "./host-translation";
 import { CastControls } from "./cast-controls";
 import { PinMap } from "./pin-map";
+import { PanoramaClue } from "./panorama-clue";
 
 const eventTitles = { chest: "Coin Chest", trap: "Coin Trap", steal: "Coin Steal", shield: "Coin Shield",
   "mirror-shield": "Mirror Shield", porcupocket: "Porcupocket", swap: "Swap", snare: "Snare Kit" };
@@ -70,6 +71,8 @@ export function TvDisplay({
   const round = room?.roundType ? roundRules[room.roundType] : null;
   const exposed = turn?.stage === "award" || turn?.stage === "reveal";
   const image = exposed ? turn.key.image : turn && "clueImage" in turn ? turn.clueImage : undefined;
+  const largePhoto = !!image && !exposed && !embedded;
+  const readyCount = isPhoneQuestion(turn) ? turn.submitted.length + turn.skipped.length : undefined;
   const audio = exposed ? turn.key.audio : turn && "clueAudio" in turn ? turn.clueAudio : undefined;
   const video = exposed ? turn.key.video : turn && "clueVideo" in turn ? turn.clueVideo : undefined;
   const audioCue = audio ? `${audio.url}:${turn && "endsAt" in turn ? turn.endsAt : turn?.stage}` : "";
@@ -242,7 +245,7 @@ export function TvDisplay({
       <div className="tv-layout" data-finished={turn?.stage === "finished"}>
         <div className="tv-content">
           <section className="tv-stage" ref={stageRef}>
-            <div className="tv-heading" hidden={!rolling && (turn?.stage === "shop" || turn?.stage === "countdown" ||
+            <div className="tv-heading" hidden={largePhoto || !rolling && (turn?.stage === "shop" || turn?.stage === "countdown" ||
               turn?.stage === "lucky-boots" || !!auction)}>
               <span>{[
                 room.finalRotation && turn?.stage !== "finished" ? t("Final rotation") : null,
@@ -365,13 +368,17 @@ export function TvDisplay({
                 data-long={(exposed ? turn.key.answer : turn.prompt).length > 95}
                 data-dense={turn.stage === "picks" && turn.choices.some((choice) => choice.length > 92)}
                 data-map-pin={turn.stage === "map-pin"}
+                data-photo-clue={largePhoto}
                 data-stacked={!!image && (turn.stage === "shout" || turn.stage === "map-pin")}
                 key={turn.stage === "reveal" ? "result" : "clue"}>
                 <div>
                   <div className="question-status">
+                    {largePhoto && format && <p className="photo-round-label">{format}</p>}
                     <p className="question-state" role="status">
                       {turn.stage === "award" ? t("Moderator is awarding coins") : turn.stage === "reveal" ? partHeading ? t("Answers") : t("Answer") : instruction}
                     </p>
+                    {largePhoto && readyCount !== undefined &&
+                      <p className="lock-count">{t("{0} / {1} ready", readyCount, room.players.length)}</p>}
                   </div>
                   {"endsAt" in turn && secondsLeft !== null && timeFraction !== null
                     && <QuestionTimer seconds={secondsLeft} fraction={timeFraction} />}
@@ -405,8 +412,8 @@ export function TvDisplay({
                   {turn.stage === "put-in-order" && <ul className="pick-tv-grid order-tv" aria-label={t("Put Three in Order")}>
                     {turn.options.map((option) => <li key={option}><span lang="en">{option}{frenchLine(option)}</span></li>)}
                   </ul>}
-                  {isPhoneQuestion(turn) && <p className="lock-count">
-                    {t("{0} / {1} ready", turn.submitted.length + turn.skipped.length, room.players.length)}
+                  {!largePhoto && readyCount !== undefined && <p className="lock-count">
+                    {t("{0} / {1} ready", readyCount, room.players.length)}
                   </p>}
                   {audio && !casting && (
                     <figure className="question-audio">
@@ -422,7 +429,10 @@ export function TvDisplay({
                 </div>
                 {image && (
                   <figure className={pinResults ? "tv-pin-results" : "tv-clue-image"}>
-                    {pinResults ? <PinMap results={pinResults} /> : <img src={image.url} alt={image.alt} />}
+                    {pinResults ? <PinMap results={pinResults} />
+                      : turn.stage === "map-pin" && image.panorama ? (
+                        <PanoramaClue key={image.url} url={image.url} detailUrl={image.panorama.detailUrl} alt={image.alt} />
+                      ) : <img src={image.url} alt={image.alt} />}
                     {exposed && turn.key.image?.credit && <figcaption>
                       <a href={turn.key.image.sourceUrl} target="_blank" rel="noreferrer">{turn.key.image.credit}</a>
                       {turn.key.image.licenseUrl && <> · <a href={turn.key.image.licenseUrl} target="_blank" rel="noreferrer">{t("License")}</a></>}

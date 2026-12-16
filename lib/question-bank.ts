@@ -28,7 +28,7 @@ type QuestionMedia = {
   sourceUrl?: string;
 };
 
-export type QuestionImage = QuestionMedia & { alt: string };
+export type QuestionImage = QuestionMedia & { alt: string; panorama?: { detailUrl?: string } };
 export type QuestionAudio = QuestionMedia & { recording?: boolean; startSeconds?: number; clipSeconds?: number };
 export type QuestionVideo = { videoId: string; startSeconds: number; clipSeconds: number };
 
@@ -155,7 +155,7 @@ export function getClue(question: Question, showChoices: boolean, roomCode?: str
   return {
     prompt: question.prompt,
     partHeading: answerPartHeading(question.answerParts),
-    clueImage: image && { url: image.url, alt: image.alt },
+    clueImage: image && { url: image.url, alt: image.alt, panorama: image.panorama },
     clueAudio: audio && { url: tuneClipForRoom(audio.url, roomCode), startSeconds: audio.startSeconds, clipSeconds: audio.clipSeconds },
     clueVideo: question.clueVideo,
     protectedTitles: visibleQuestionTitles(question, [question.prompt, ...choices], titles, choices),

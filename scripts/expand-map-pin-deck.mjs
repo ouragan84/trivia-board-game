@@ -35,10 +35,16 @@ function availablePhotos({ features = [] }) {
     const creator = photo.properties?.["geovisio:producer"];
     if (!url || !sourceUrl || !licenseUrl || !creator || !licenses.has(license?.toLowerCase()) ||
         photo.geometry?.type !== "Point") return [];
+    const detailUrl = photo.assets?.hd?.href;
+    const detailSize = photo.properties["original_file:size"];
+    const panorama = photo.properties["pers:interior_orientation"]?.field_of_view === 360 ? {
+      detailUrl: detailUrl && Number.isFinite(detailSize) && detailSize <= 12_000_000 &&
+        new URL(detailUrl).origin === new URL(url).origin ? detailUrl : undefined,
+    } : undefined;
     return [{ id: `pin-panoramax-${photo.id}`, url, sourceUrl, licenseUrl, license, creator,
       coordinate: { latitude: photo.geometry.coordinates[1], longitude: photo.geometry.coordinates[0] },
-      panorama: photo.properties["pers:interior_orientation"]?.field_of_view === 360 }];
-  }).sort((a, b) => Number(a.panorama) - Number(b.panorama));
+      panorama }];
+  }).sort((a, b) => Number(!!a.panorama) - Number(!!b.panorama));
 }
 
 async function findCard(place, ids) {
@@ -60,7 +66,8 @@ async function findCard(place, ids) {
         id: photo.id, theme: "geography", difficulty: "medium", prompt: "Where was this photo taken?",
         answer: `${NAME}, ${regions.of(ISO_A2)}`, coordinate: photo.coordinate, sourceUrl: photo.sourceUrl,
         clueImage: { url: photo.url, alt: "Street-level view of the mystery location.",
-          credit: `${photo.creator} · Panoramax · ${photo.license}`, licenseUrl: photo.licenseUrl, sourceUrl: photo.sourceUrl },
+          credit: `${photo.creator} · Panoramax · ${photo.license}`, licenseUrl: photo.licenseUrl, sourceUrl: photo.sourceUrl,
+          panorama: photo.panorama },
       };
     }
   }
