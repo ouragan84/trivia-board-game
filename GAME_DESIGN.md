@@ -35,7 +35,7 @@ Some tiles start with a visible pile of one or two coins. Both detours carry mor
 
 | Round | Play | Coins |
 | --- | --- | --- |
-| **Shout Out** | Everyone guesses aloud, including the moderator. The moderator can reveal and award an answer, or skip. Guessing closes after 20 seconds. | One winner earns 3. Two earn 2 each. Three or more earn 1 each. No deduction for misses. |
+| **Shout Out** | Everyone guesses aloud, including the moderator. Revealing the answer opens scoring on the moderator's phone, where they credit players or confirm no winner. Guessing closes after 20 seconds. | One winner earns 3. Two earn 2 each. Three or more earn 1 each. No deduction for misses. |
 | **Picture This** | Shout Out with a picture on the TV, such as a country map, flag, film still, artwork, landmark, or space photo. Guessing closes after 30 seconds. | Same as Shout Out. |
 | **Painting & Artist** | A Picture This card asks for the painting’s title, its artist, or both. The moderator assigns credit for each answer after the reveal. | One part earns 2 coins. Two people who get one part each earn 2 each. One player who gets both earns 3. |
 | **Movie & Director / Game & Studio** | Name either the work or the creator, or both. A short plot clue can stand in for a movie scene. Gameplay images keep names and logos off the clue. | Same as Painting & Artist. |

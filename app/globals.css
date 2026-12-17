@@ -50,7 +50,8 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .language-select:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; }
 .game-setting-check { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
 .game-setting-check input { margin: 0; accent-color: var(--mint); }
-.tv-lobby-controls .game-setting-check { margin-top: 12px; }
+.tv-lobby-checks { display: grid; justify-items: start; gap: 10px; margin-top: 16px; }
+.tv-lobby-checks input { flex: none; }
 .language-note { margin: 8px 0; color: var(--muted); font-size: .9rem; }
 .language-retry { margin-bottom: 8px; }
 .controller-language { display: flex; justify-content: flex-end; margin-bottom: 8px; }

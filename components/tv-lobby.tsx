@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { themes, trophyGoal, type Theme } from "@/lib/game-options";
+import { useRef, useState } from "react";
+import { themes, trophyGoal, type RoomSettings, type Theme } from "@/lib/game-options";
 import { roomAction } from "@/lib/room-client";
 import type { RoomView } from "@/lib/room-view";
 import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
@@ -23,13 +23,32 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
   const [goal, setGoal] = useState(String(room.settings.trophyGoal ?? trophyGoal));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState("");
+  const saveQueue = useRef<Promise<void>>(Promise.resolve());
   const connected = room.players.filter((player) => player.connected);
   const validGoal = Number.isSafeInteger(Number(goal)) && Number(goal) > 0;
   const settings = { ...room.settings, trophyGoal: Number(goal), themes: selected, translateQuestions: translate, frenchTrivia };
-  const unsaved = settings.trophyGoal !== (room.settings.trophyGoal ?? trophyGoal) ||
-    settings.translateQuestions !== !!room.settings.translateQuestions ||
-    settings.frenchTrivia !== !!room.settings.frenchTrivia ||
-    selected.length !== room.settings.themes.length || selected.some((id) => !room.settings.themes.includes(id));
+  const canStart = !busy && !saving && connected.length > 0 && selected.length > 0 && validGoal;
+
+  function saveSettings(change: Partial<RoomSettings>) {
+    const next = { ...settings, ...change };
+    if (!next.themes.length || !Number.isSafeInteger(next.trophyGoal) || (next.trophyGoal ?? 0) < 1) return;
+    setSaving(true);
+    setSaveError("");
+    const save = saveQueue.current.then(async () => {
+      if (saveQueue.current !== save) return;
+      try {
+        const response = await roomAction({ action: "save-settings", code: room.code, token: hostToken, settings: next });
+        onRoom(response.room);
+      } catch (failure) {
+        if (saveQueue.current === save) setSaveError(failure instanceof Error ? failure.message : "Try again.");
+      } finally {
+        if (saveQueue.current === save) setSaving(false);
+      }
+    });
+    saveQueue.current = save;
+  }
 
   async function manage(action: string, data: Record<string, unknown> = {}) {
     setBusy(true);
@@ -45,7 +64,9 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
   }
 
   function toggle(id: Theme) {
-    setSelected((previous) => previous.includes(id) ? previous.filter((item) => item !== id) : [...previous, id]);
+    const next = selected.includes(id) ? selected.filter((item) => item !== id) : [...selected, id];
+    setSelected(next);
+    saveSettings({ themes: next });
   }
 
   return (
@@ -60,6 +81,7 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
         {hostToken ? (
           <form onSubmit={(event) => {
             event.preventDefault();
+            if (!canStart) return;
             if (translate) prepareTranslation();
             void manage("start-trivia", { settings });
           }}>
@@ -72,7 +94,11 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
                 </select>
               </label>
               <label className="field">{t("Trophies to win")}
-                <input type="number" inputMode="numeric" value={goal} min="1" required onChange={(event) => setGoal(event.target.value)} />
+                <input type="number" inputMode="numeric" value={goal} min="1" required onChange={(event) => {
+                  const value = event.target.value;
+                  setGoal(value);
+                  saveSettings({ trophyGoal: Number(value) });
+                }} />
               </label>
             </div>
             <fieldset>
@@ -84,24 +110,32 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
                 </label>)}
               </div>
             </fieldset>
-            <label className="game-setting-check">
-              <input type="checkbox" checked={frenchTrivia} onChange={(event) => setFrenchTrivia(event.target.checked)} />
-              {t("Include French Trivia")}
-            </label>
-            <label className="game-setting-check">
-              <input type="checkbox" checked={translate} onChange={(event) => {
-                setTranslate(event.target.checked);
-                if (event.target.checked) prepareTranslation();
-              }} />
-              {t("Translate questions and answers")}
-            </label>
+            <div className="tv-lobby-checks">
+              <label className="game-setting-check">
+                <input type="checkbox" checked={frenchTrivia} onChange={(event) => {
+                  const checked = event.target.checked;
+                  setFrenchTrivia(checked);
+                  saveSettings({ frenchTrivia: checked });
+                }} />
+                {t("Include French Trivia")}
+              </label>
+              <label className="game-setting-check">
+                <input type="checkbox" checked={translate} onChange={(event) => {
+                  const checked = event.target.checked;
+                  setTranslate(checked);
+                  saveSettings({ translateQuestions: checked });
+                  if (checked) prepareTranslation();
+                }} />
+                {t("Translate questions and answers")}
+              </label>
+            </div>
             <div className="tv-lobby-actions">
-              <button className="primary-button" disabled={busy || !connected.length || !selected.length || !validGoal}>{t("Start game")}</button>
-              {unsaved && <button type="button" className="secondary-button" disabled={busy || !selected.length || !validGoal}
-                onClick={() => void manage("save-settings", { settings })}>{t("Save for phone start")}</button>}
-              {embedded && <button type="button" className="secondary-button" disabled={busy || !connected.length}
+              <button className="primary-button" disabled={!canStart}>{t("Start game")}</button>
+              {embedded && <button type="button" className="secondary-button" disabled={busy || saving || !connected.length}
                 onClick={() => void manage("start-preview")}>{t("Board preview")}</button>}
             </div>
+            {saving && <p className="language-note" role="status">{t("Saving settings…")}</p>}
+            {saveError && <p className="error" role="alert">{t(saveError)}</p>}
           </form>
         ) : <p>{t("Waiting for the host to start")}</p>}
         <ul className="tv-lobby-seats" aria-label={t("Joined players")}>

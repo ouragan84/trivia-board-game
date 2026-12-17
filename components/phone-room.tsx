@@ -251,13 +251,9 @@ export function PhoneController({
           <p className="muted">{turn.partHeading ? t("Shout either answer or both.") : t(round?.instruction ?? "")}</p>
           {!turn.clueImage && !turn.clueAudio && !turn.clueVideo && <p className="phone-question">
             <span lang="en">{turn.prompt}</span>{frenchLine(turn.prompt)}</p>}
-          {moderating && <div className="ruling-buttons">
-            <button className="primary-button" onClick={() => perform("reveal")} disabled={busy}>
-              {turn.partHeading ? t("Reveal answers") : t("Reveal answer")}
-            </button>
-            <button className="secondary-button" disabled={busy}
-              onClick={() => perform("reveal", { skip: true })}>{t("Skip to answer")}</button>
-          </div>}
+          {moderating && <button className="primary-button" onClick={() => perform("reveal")} disabled={busy}>
+            {turn.partHeading ? t("Reveal answers") : t("Reveal answer")}
+          </button>}
         </>
       );
     }

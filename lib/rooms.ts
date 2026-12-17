@@ -692,11 +692,10 @@ function showQuestion(room: Room) {
   }
 }
 
-export function revealShout(room: Room, player: PlayerView, skip = false) {
+export function revealShout(room: Room, player: PlayerView) {
   const { turn, moderatorId } = room.view;
   if (moderatorId !== player.id || turn?.stage !== "shout" || !room.question || Date.now() >= turn.endsAt) return false;
-  if (skip) settle(room, new Map());
-  else showAward(room);
+  showAward(room);
   return true;
 }
 
