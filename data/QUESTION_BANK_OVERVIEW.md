@@ -296,7 +296,10 @@ Difficulty labels are retained for editorial review. The game draws across the w
     "alt": "Street-level view of the mystery location.",
     "credit": "Carto'Cité · Panoramax · CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://api.panoramax.xyz/api/collections/ab28be69-cc16-4afe-9f3e-903ac10e3532/items/8d579f51-24c2-436f-85b0-731799f37822"
+    "sourceUrl": "https://api.panoramax.xyz/api/collections/ab28be69-cc16-4afe-9f3e-903ac10e3532/items/8d579f51-24c2-436f-85b0-731799f37822",
+    "panorama": {
+      "detailUrl": "https://panoramax.openstreetmap.fr/images/8d/57/9f/51/24c2-436f-85b0-731799f37822.jpg"
+    }
   }
 }
 ```

@@ -47,7 +47,7 @@ jobs:
             fi
             sleep 1
           done
-          grep -q 'Game Night' "$RUNNER_TEMP/quiz.html"
+          grep -Fq '<title>Trivia Time</title>' "$RUNNER_TEMP/quiz.html"
           curl -fsS http://127.0.0.1:5010/clues/flag-01.png -o /dev/null
           tar -C "$bundle" -czf quiz-linux-x64.tar.gz .
           sha256sum quiz-linux-x64.tar.gz > quiz-linux-x64.tar.gz.sha256
