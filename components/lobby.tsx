@@ -30,7 +30,6 @@ export function Lobby({ initialCode }: { initialCode: string }) {
   const [color, setColor] = useState<PlayerColor | "">("");
   const [pawn, setPawn] = useState<PlayerPawn>(defaultPlayerPawn);
   const [busy, setBusy] = useState(false);
-  const [frenchTrivia, setFrenchTrivia] = useState(false);
   const [error, setError] = useState("");
 
   const seat = useSeat(code);
@@ -49,7 +48,7 @@ export function Lobby({ initialCode }: { initialCode: string }) {
     if (inProgress) return;
     await enterRoom(mode === "join"
       ? { action: "join", name, code, color: selectedColor || undefined, pawn }
-      : { action: "create", settings: { ...defaultSettings, frenchTrivia } });
+      : { action: "create", settings: defaultSettings });
   }
 
   async function enterRoom(action: Record<string, unknown>) {
@@ -140,10 +139,6 @@ export function Lobby({ initialCode }: { initialCode: string }) {
               </fieldset>
             )}
             {mode === "host" && <p className="muted">{t("Create a room on the screen everyone will watch. Players join on their phones.")}</p>}
-            {mode === "host" && <label className="game-setting-check">
-              <input type="checkbox" checked={frenchTrivia} onChange={(event) => setFrenchTrivia(event.target.checked)} />
-              {t("Include French Trivia")}
-            </label>}
             {inProgress && (
               <div className="rejoin-options">
                 {!!disconnected.length && <strong>{t("Were you already playing?")}</strong>}

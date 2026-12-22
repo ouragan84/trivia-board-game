@@ -13,6 +13,7 @@ export type Theme = (typeof themes)[number]["id"];
 
 export type RoomSettings = {
   themes: Theme[];
+  buzzer?: boolean;
   trophyGoal?: number;
   questionSet?: "media";
   translateQuestions?: boolean;

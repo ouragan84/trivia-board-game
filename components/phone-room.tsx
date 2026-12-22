@@ -8,9 +8,10 @@ import { ItemMiniature } from "./item-miniature";
 import { PawnMiniature } from "./pawn-miniature";
 import { themes, trophyGoal } from "@/lib/game-options";
 import type { AnswerPart } from "@/lib/question-bank";
-import { matchesBlankAnswer, pickCoins, roundRules, shoutCoins, splitCoins, type PartCredit } from "@/lib/round-rules";
+import { BuzzPhone } from "./buzzer";
+import { isSpokenRound, matchesBlankAnswer, pickCoins, roundRules, shoutCoins, splitCoins, type PartCredit } from "@/lib/round-rules";
 import { useRoom, useSeat, roomAction } from "@/lib/room-client";
-import { canSkipTurn, isPhoneQuestion, rankedPlayers, type GuessResult, type PlayerView, type Seat } from "@/lib/room-view";
+import { canSkipTurn, isPhoneQuestion, rankedPlayers, type PrivateAnswer, type GuessResult, type PlayerView, type Seat } from "@/lib/room-view";
 import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
 import { Brand } from "./brand";
 import { QuestionTimer } from "./question-timer";
@@ -43,6 +44,7 @@ export function PhoneController({
   const t = uiCopy(language);
   const languageSelect = <LanguageSelect label={t("Language")} language={language} onChange={selectLanguage} />;
   const frenchLine = (original: string) => <FrenchLine original={original} translated={frenchQuestionText(room, original)} />;
+  const [checked, setChecked] = useState<{ id: number; answer: PrivateAnswer }>();
   const [actionError, setActionError] = useState("");
   const [previewToast, setPreviewToast] = useState<{ errors: string[]; pickTheme: boolean }>();
   const [busy, setBusy] = useState(false);
@@ -72,6 +74,9 @@ export function PhoneController({
     setActionError("");
     try {
       const next = await roomAction({ code, action, token: seat.token, ...fields });
+      if (next.privateAnswer && typeof fields.roundId === "number") {
+        setChecked({ id: fields.roundId, answer: next.privateAnswer });
+      }
       setRoom((previous) => previous?.code === next.room.code && previous.revision > next.room.revision ? previous : next.room);
       if (next.previewErrors?.length) {
         setPreviewToast({ errors: [...new Set(next.previewErrors)], pickTheme: next.room.turn?.stage === "theme" });
@@ -239,10 +244,25 @@ export function PhoneController({
       );
     }
     if (turn.stage === "countdown") {
-      if (room.duel) return <><h1>{t("Closest To Duel")}</h1><p className="muted">{t("Look up to see the prize")}</p></>;
+      if (room.duel) return <><h1>{t("Closest To Duel")}</h1><p className="muted">{t("Look up to see the prize")}</p>
+        <strong className="phone-countdown">{secondsLeft || 1}</strong></>;
+      if (room.settings.buzzer && room.roundType && isSpokenRound(room.roundType)) return <div className="buzz-phone">
+        <h1>{turn.partHeading ? questionPartHeading(language, turn.partHeading) : t(room.roundType === "shout-out" ? "Buzzer" : round?.name ?? "")}</h1>
+        <p>{t("Buzz first. Wait for your turn to speak.")}</p>
+        <strong key={secondsLeft} className="phone-countdown">{secondsLeft || 1}</strong>
+      </div>;
       return <><h1>{turn.partHeading ? questionPartHeading(language, turn.partHeading) : t(round?.name ?? "")}</h1>
         <p className="muted">{turn.partHeading ? t("Shout either answer or both.") : t(round?.instruction ?? "")}</p>
         <strong className="phone-countdown">{secondsLeft || 1}</strong></>;
+    }
+    if (turn.stage === "shout" && turn.buzzer) {
+      const buzz = turn.buzzer;
+      return <BuzzPhone buzz={buzz} player={player} players={room.players} timer={timer} busy={busy}
+        answer={checked?.id === buzz.id ? checked.answer : undefined}
+        move={move => perform("buzzer", { roundId: buzz.id, move })}>
+        {!turn.clueImage && !turn.clueAudio && !turn.clueVideo && <p className="phone-question">
+          <span lang="en">{turn.prompt}</span>{frenchLine(turn.prompt)}</p>}
+      </BuzzPhone>;
     }
     if (turn.stage === "shout") {
       return (
@@ -260,9 +280,9 @@ export function PhoneController({
     if (turn.stage === "award") {
       if (!moderating) return <h1><span lang="en">{turn.key.answer}</span>{frenchLine(turn.key.answer)}</h1>;
       return turn.key.answerParts
-        ? <AwardAnswerParts parts={turn.key.answerParts} players={room.players} busy={busy} frenchLine={frenchLine}
+        ? <AwardAnswerParts winners={turn.buzzWinners} parts={turn.key.answerParts} players={room.players} busy={busy} frenchLine={frenchLine}
           onSubmit={(credits) => perform("award-parts", { credits })} />
-        : <AwardCoins answer={turn.key.answer} variants={turn.key.acceptedAnswers} players={room.players} frenchLine={frenchLine}
+        : <AwardCoins winners={turn.buzzWinners} answer={turn.key.answer} variants={turn.key.acceptedAnswers} players={room.players} frenchLine={frenchLine}
           guesses={turn.guesses} busy={busy} onSubmit={(ids) => perform("award", { ids })} />;
     }
     if (isPhoneQuestion(turn)) {
@@ -496,7 +516,8 @@ function PickInput({ choices, frenchLine, busy, onSubmit }: {
   </div>;
 }
 
-function AwardAnswerParts({ parts, players, busy, onSubmit, frenchLine }: {
+function AwardAnswerParts({ winners = [], parts, players, busy, onSubmit, frenchLine }: {
+  winners?: string[];
   parts: [AnswerPart, AnswerPart];
   players: PlayerView[];
   busy: boolean;
@@ -504,7 +525,9 @@ function AwardAnswerParts({ parts, players, busy, onSubmit, frenchLine }: {
   frenchLine: (original: string) => ReactNode;
 }) {
   const t = useCopy();
-  const [credits, setCredits] = useState<PartCredit[]>([]);
+  const [credits, setCredits] = useState<PartCredit[]>(() => [...new Set(winners)].map(playerId => ({
+    playerId, parts: winners.length === 2 && winners[0] === winners[1] ? 2 : 1,
+  })));
   const total = credits.reduce((sum, credit) => sum + credit.parts, 0);
   return (
     <form className="part-awards" onSubmit={(event) => {
@@ -599,8 +622,9 @@ function OrderInput({ options, frenchLine, busy, onSubmit }: {
   </div>;
 }
 
-function AwardCoins({ answer, variants, players, guesses, busy, onSubmit, frenchLine }: {
+function AwardCoins({ winners = [], answer, variants, players, guesses, busy, onSubmit, frenchLine }: {
   answer: string;
+  winners?: string[];
   variants?: string[];
   players: PlayerView[];
   guesses?: GuessResult[];
@@ -609,7 +633,7 @@ function AwardCoins({ answer, variants, players, guesses, busy, onSubmit, french
   frenchLine: (original: string) => ReactNode;
 }) {
   const t = useCopy();
-  const [ids, setIds] = useState<string[]>([]);
+  const [ids, setIds] = useState<string[]>(winners);
   const entries = guesses ? new Map(guesses.map(({ playerId, answer: guess }) => [playerId, guess])) : undefined;
   const eligible = entries ? players.filter(({ id }) => entries.has(id)) : players;
   return (

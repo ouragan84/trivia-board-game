@@ -78,6 +78,18 @@ type PublicClue = {
 
 type PhoneClue = PublicClue & { submitted: string[]; skipped: string[]; endsAt: number };
 
+export type Buzzer = {
+  id: number;
+  queue: string[];
+  done: string[];
+  remainingMs: number;
+  phase: "answer" | "reminder" | "review";
+  labels: string[];
+  winners: (string | null)[];
+};
+
+export type PrivateAnswer = Pick<AnswerKey, "answer" | "answerParts" | "acceptedAnswers">;
+
 export type TriviaTurn =
   | AuctionTurn
   | { stage: "roll" }
@@ -89,13 +101,13 @@ export type TriviaTurn =
   | { stage: "steal" }
   | { stage: "theme"; choices: Theme[] }
   | { stage: "countdown"; endsAt: number; partHeading?: string }
-  | (PublicClue & { stage: "shout"; endsAt: number })
+  | (PublicClue & { stage: "shout"; endsAt: number; buzzer?: Buzzer })
   | (PhoneClue & { stage: "picks"; choices: string[] })
   | (PhoneClue & { stage: "estimate"; unit: string })
   | (PhoneClue & { stage: "fill-blank" })
   | (PhoneClue & { stage: "map-pin" })
   | (PhoneClue & { stage: "put-in-order"; options: string[] })
-  | { stage: "award"; prompt: string; key: AnswerKey; guesses?: GuessResult[] }
+  | { stage: "award"; buzzWinners?: string[]; prompt: string; key: AnswerKey; guesses?: GuessResult[] }
   | { stage: "reveal"; prompt: string; key: AnswerKey; coinChanges: CoinChange[]; awards: RoundAward[]; guesses?: GuessResult[]; resumed?: true }
   | { stage: "finished" };
 

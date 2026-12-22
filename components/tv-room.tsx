@@ -15,7 +15,8 @@ import { QuestionTimer } from "./question-timer";
 import { roadArrowAngle, roadColor, roadName, roadPerks } from "@/lib/board";
 import { roomAction, useRoom, useTvHost } from "@/lib/room-client";
 import { canSkipTurn, isPhoneQuestion } from "@/lib/room-view";
-import { roundRules } from "@/lib/round-rules";
+import { BuzzLine } from "./buzzer";
+import { buzzWindowMs, isSpokenRound, roundRules } from "@/lib/round-rules";
 import { themes, trophyGoal } from "@/lib/game-options";
 import { boardItems, duelPrizeName, hasCatchUpDiscount, priceForItem, priceForTrophy } from "@/lib/board-items";
 import { ItemMiniature } from "./item-miniature";
@@ -76,12 +77,16 @@ export function TvDisplay({
   const readyCount = isPhoneQuestion(turn) ? turn.submitted.length + turn.skipped.length : undefined;
   const audio = exposed ? turn.key.audio : turn && "clueAudio" in turn ? turn.clueAudio : undefined;
   const video = exposed ? turn.key.video : turn && "clueVideo" in turn ? turn.clueVideo : undefined;
-  const audioCue = audio ? `${audio.url}:${turn && "endsAt" in turn ? turn.endsAt : turn?.stage}` : "";
+  const buzz = turn?.stage === "shout" ? turn.buzzer : undefined;
+  // The answering player's countdown is separate from the shared clue clock.
+  const clueSeconds = buzz?.queue.length ? buzz.remainingMs / 1000 : secondsLeft ?? 30;
+  const buzzerMode = room?.settings.buzzer && room.roundType && isSpokenRound(room.roundType);
+  const audioCue = buzz ? String(buzz.id) : audio ? `${audio.url}:${turn && "endsAt" in turn ? turn.endsAt : turn?.stage}` : "";
   const partHeading = exposed ? turn.key.answerParts?.map(({ label }) => label).join(" & ") :
     turn && "partHeading" in turn ? turn.partHeading : undefined;
   const format = room?.duel && round ? t("Closest To Duel")
-    : partHeading ? questionPartHeading(language, partHeading) : t(round?.name ?? "");
-  const instruction = partHeading ? t("Shout either answer or both.") : room?.roundType === "picture-this"
+    : partHeading ? questionPartHeading(language, partHeading) : t(buzzerMode && room?.roundType === "shout-out" ? "Buzzer" : round?.name ?? "");
+  const instruction = buzzerMode ? t("Buzz first. Wait for your turn to speak.") : partHeading ? t("Shout either answer or both.") : room?.roundType === "picture-this"
     ? t("Shout the answer.") : t(round?.instruction ?? "");
   const mapClue = image?.url.startsWith("/clues/maps/");
   const pinResults = turn?.stage === "reveal" && turn.key.coordinate ? {
@@ -351,6 +356,7 @@ export function TvDisplay({
               <article className="question-overlay duel-spotlight" aria-label={t("Duel prize")}>
                 <div className="duel-lights" aria-hidden="true" />
                 <p className="question-state">{t("Closest To Duel")}</p>
+                <strong role="timer">{secondsLeft || 1}</strong>
                 <ItemMiniature kind={room.duel.prize} turns />
                 <h2>{t(duelPrizeName(room.duel.prize))}</h2>
                 {room.duel.prize === "trophy-voucher" && <p>{t("Next trophy · 5 coins")}</p>}
@@ -364,10 +370,12 @@ export function TvDisplay({
               </article>
             )}
             {turn?.stage === "finished" && <><WinnerConfetti /><WinnerPodium players={room.players} trophy={trophy} /></>}
+            {buzz && <BuzzLine buzz={buzz} players={room.players} seconds={secondsLeft ?? 0} />}
             {turn && "prompt" in turn && (
               <article className={`question-overlay tv-question-card ${image || video ? "has-image" : ""} ${mapClue ? "map-clue" : ""}`}
                 data-long={(exposed ? turn.key.answer : turn.prompt).length > 95}
                 data-dense={turn.stage === "picks" && turn.choices.some((choice) => choice.length > 92)}
+                data-buzzer={!!buzz}
                 data-map-pin={turn.stage === "map-pin"}
                 data-photo-clue={largePhoto}
                 style={largePhoto && photoRatio && photoRatio.url === image?.url
@@ -378,13 +386,16 @@ export function TvDisplay({
                   <div className="question-status">
                     {largePhoto && format && <p className="photo-round-label">{format}</p>}
                     <p className="question-state" role="status">
-                      {turn.stage === "award" ? t("Moderator is awarding coins") : turn.stage === "reveal" ? partHeading ? t("Answers") : t("Answer") : instruction}
+                      {turn.stage === "award" ? t("Moderator is awarding coins") : turn.stage === "reveal" ? partHeading ? t("Answers") : t("Answer")
+                        : buzz ? buzz.winners.some(Boolean) ? t("{0} still open", t(buzz.labels[buzz.winners.indexOf(null)]))
+                          : t("Buzz in on your phone") : instruction}
                     </p>
                     {largePhoto && readyCount !== undefined &&
                       <p className="lock-count">{t("{0} / {1} ready", readyCount, room.players.length)}</p>}
                   </div>
                   {"endsAt" in turn && secondsLeft !== null && timeFraction !== null
-                    && <QuestionTimer seconds={secondsLeft} fraction={timeFraction} />}
+                    && <QuestionTimer seconds={Math.ceil(clueSeconds)}
+                      fraction={buzz?.queue.length ? buzz.remainingMs / buzzWindowMs : timeFraction} />}
                   <h2><span lang="en">{exposed ? turn.key.answer : turn.prompt}</span>
                     {frenchLine(exposed ? turn.key.answer : turn.prompt)}</h2>
                   {turn.stage === "reveal" && duel && <div className="duel-result" aria-label={t("Duel result")}>

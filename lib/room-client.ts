@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { RoomView, Seat } from "./room-view";
+import type { PrivateAnswer, RoomView, Seat } from "./room-view";
 import { luckyBootsDecisionMs, roundCountdownMs } from "./game-options";
-import { roundRules } from "./round-rules";
+import { buzzReminderMs, buzzReviewMs, buzzTurnMs, buzzWindowMs, roundRules } from "./round-rules";
 import { auctionBidMs, auctionClaimMs, auctionOpeningMs, auctionResultMs } from "./auction";
 
 export async function roomAction(payload: Record<string, unknown>) {
@@ -14,7 +14,7 @@ export async function roomAction(payload: Record<string, unknown>) {
   });
   const data = await response.json();
   if (!response.ok) throw new Error(data.error);
-  return data as { room: RoomView; seat?: Seat; hostToken?: string; previewErrors?: string[] };
+  return data as { room: RoomView; privateAnswer?: PrivateAnswer; seat?: Seat; hostToken?: string; previewErrors?: string[] };
 }
 
 export function rememberSeat(code: string, seat: Seat) {
@@ -95,10 +95,13 @@ export function useRoom(code: string, seatTokens = "") {
   }, [code, seatTokens]);
 
   const turn = room?.turn;
+  const buzz = turn?.stage === "shout" ? turn.buzzer : undefined;
   const duration = turn?.stage === "auction" ? (turn.leaderId ? auctionBidMs : auctionOpeningMs)
     : turn?.stage === "auction-claim" ? auctionClaimMs
     : turn?.stage === "auction-result" ? auctionResultMs : turn?.stage === "countdown" ? roundCountdownMs
     : turn?.stage === "lucky-boots" ? luckyBootsDecisionMs
+    : buzz ? !buzz.queue.length ? buzzWindowMs : buzz.phase === "reminder" ? buzzReminderMs
+      : buzz.phase === "review" ? buzzReviewMs : buzzTurnMs
     : room?.roundType ? roundRules[room.roundType].durationMs : 0;
   const deadline = turn && "endsAt" in turn ? turn.endsAt : room?.duel?.claimEndsAt;
   const millisecondsLeft = deadline !== undefined && duration > 0

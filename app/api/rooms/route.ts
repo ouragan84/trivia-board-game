@@ -11,7 +11,7 @@ import {
 } from "@/lib/game-options";
 import {
   addSeat, adjustRoll, advanceTurn, assignModerator, awardParts, awardShout, bidAtAuction, chooseQuestion, chooseRoad, claimAuctionItem, claimDuelPrize, createRoom, decideLuckyBoots, findSeat, getRoom,
-  isTvHost, reclaimSeat, revealShout, rollBoardPreview, rollForTrivia, skipAuctionPrice, skipOfflineTurn, skipQuestion, startTrivia, stealFromPlayer, submitGuess, swapPlaces, useBoardItem, visitShop,
+  isTvHost, playBuzzer, reclaimSeat, revealShout, rollBoardPreview, rollForTrivia, skipAuctionPrice, skipOfflineTurn, skipQuestion, startTrivia, stealFromPlayer, submitGuess, swapPlaces, useBoardItem, visitShop,
 } from "@/lib/rooms";
 
 export const runtime = "nodejs";
@@ -34,6 +34,7 @@ function readSettings(value: unknown): RoomSettings | null {
   return {
     themes: enabled as Theme[],
     trophyGoal: goal,
+    buzzer: "buzzer" in value && value.buzzer === true,
     translateQuestions: "translateQuestions" in value && value.translateQuestions === true,
     frenchTrivia: "frenchTrivia" in value && value.frenchTrivia === true,
     ...("questionSet" in value && value.questionSet === "media" ? { questionSet: "media" as const } : {}),
@@ -144,6 +145,12 @@ export async function POST(request: NextRequest) {
 
   const player = findSeat(room, token);
   if (!player) return error("Join this room on your phone first.", 403);
+  if (action === "buzzer") {
+    const result = playBuzzer(room, player, "roundId" in body && body.roundId, "move" in body && body.move);
+    if (!result) return error("That buzzer turn has closed.", 409);
+    room.view.revision++;
+    return NextResponse.json({ room: room.view, ...result }, { headers: { "Cache-Control": "no-store" } });
+  }
   if (action === "roll") {
     if (room.view.activePlayerId !== player.id || (room.view.roll?.endsAt ?? 0) > Date.now()) {
       return error("Wait for your turn to roll.", 409);

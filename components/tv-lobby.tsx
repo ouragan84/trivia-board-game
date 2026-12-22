@@ -17,6 +17,7 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
   prepareTranslation: () => void;
 }) {
   const t = useCopy();
+  const [buzzer, setBuzzer] = useState(!!room.settings.buzzer);
   const [translate, setTranslate] = useState(!!room.settings.translateQuestions);
   const [frenchTrivia, setFrenchTrivia] = useState(!!room.settings.frenchTrivia);
   const [selected, setSelected] = useState(room.settings.themes);
@@ -28,7 +29,7 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
   const saveQueue = useRef<Promise<void>>(Promise.resolve());
   const connected = room.players.filter((player) => player.connected);
   const validGoal = Number.isSafeInteger(Number(goal)) && Number(goal) > 0;
-  const settings = { ...room.settings, trophyGoal: Number(goal), themes: selected, translateQuestions: translate, frenchTrivia };
+  const settings = { ...room.settings, buzzer, trophyGoal: Number(goal), themes: selected, translateQuestions: translate, frenchTrivia };
   const canStart = !busy && !saving && connected.length > 0 && selected.length > 0 && validGoal;
 
   function saveSettings(change: Partial<RoomSettings>) {
@@ -110,7 +111,16 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
                 </label>)}
               </div>
             </fieldset>
-            <div className="tv-lobby-checks">
+            <fieldset className="tv-lobby-checks">
+              <legend>{t("Settings")}</legend>
+              <label className="game-setting-check">
+                <input type="checkbox" checked={buzzer} onChange={(event) => {
+                  const checked = event.target.checked;
+                  setBuzzer(checked);
+                  saveSettings({ buzzer: checked });
+                }} />
+                {t("Buzzer mode")}
+              </label>
               <label className="game-setting-check">
                 <input type="checkbox" checked={frenchTrivia} onChange={(event) => {
                   const checked = event.target.checked;
@@ -128,7 +138,7 @@ export function TvLobby({ room, hostToken, qr, embedded, onRoom, prepareTranslat
                 }} />
                 {t("Translate questions and answers")}
               </label>
-            </div>
+            </fieldset>
             <div className="tv-lobby-actions">
               <button className="primary-button" disabled={!canStart}>{t("Start game")}</button>
               {embedded && <button type="button" className="secondary-button" disabled={busy || saving || !connected.length}

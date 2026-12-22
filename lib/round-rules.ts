@@ -1,3 +1,8 @@
+export const buzzWindowMs = 30_000;
+export const buzzTurnMs = 10_000;
+export const buzzReminderMs = 6_000;
+export const buzzReviewMs = 10_000;
+
 export const roundRules = {
   "shout-out": { name: "Shout Out", instruction: "Say the answer out loud.", durationMs: 20_000 },
   "picture-this": { name: "Picture This", instruction: "Look at the TV. Shout the answer.", durationMs: 30_000 },

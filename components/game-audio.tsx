@@ -69,6 +69,10 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue, 
   const context = useRef<AudioContext | null>(null);
   const track = useRef<HTMLAudioElement>(null);
   const stage = room.turn?.stage;
+  const answering = room.turn?.stage === "shout" ? room.turn.buzzer?.queue[0] : undefined;
+  useEffect(() => {
+    if (answering) play(context.current, [[660, 0, .11, .09, "triangle"], [990, .085, .27, .09, "triangle"]]);
+  }, [answering]);
   const auctionId = room.turn?.stage === "auction" ? room.turn.id : undefined;
   const nextBid = room.turn?.stage === "auction" ? room.turn.nextPrice : undefined;
   const auctionSoldNow = room.turn?.stage === "auction-result" && room.turn.sold;
