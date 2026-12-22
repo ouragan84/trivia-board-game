@@ -27,6 +27,7 @@ import { frenchQuestionText } from "@/lib/question-translation";
 import { useHostTranslation } from "./host-translation";
 import { CastControls } from "./cast-controls";
 import { PinMap } from "./pin-map";
+import { PixelClue } from "./pixel-clue";
 import { PanoramaClue } from "./panorama-clue";
 
 const eventTitles = { chest: "Coin Chest", trap: "Coin Trap", steal: "Coin Steal", shield: "Coin Shield",
@@ -80,6 +81,10 @@ export function TvDisplay({
   const buzz = turn?.stage === "shout" ? turn.buzzer : undefined;
   // The answering player's countdown is separate from the shared clue clock.
   const clueSeconds = buzz?.queue.length ? buzz.remainingMs / 1000 : secondsLeft ?? 30;
+  const openingPrompt = turn?.stage === "shout" && clueSeconds > 20
+    ? room?.roundType === "in-focus" ? t("Who is this?")
+      : room?.roundType === "guess-album" ? t("Name this album.") : null
+    : null;
   const buzzerMode = room?.settings.buzzer && room.roundType && isSpokenRound(room.roundType);
   const audioCue = buzz ? String(buzz.id) : audio ? `${audio.url}:${turn && "endsAt" in turn ? turn.endsAt : turn?.stage}` : "";
   const partHeading = exposed ? turn.key.answerParts?.map(({ label }) => label).join(" & ") :
@@ -396,8 +401,10 @@ export function TvDisplay({
                   {"endsAt" in turn && secondsLeft !== null && timeFraction !== null
                     && <QuestionTimer seconds={Math.ceil(clueSeconds)}
                       fraction={buzz?.queue.length ? buzz.remainingMs / buzzWindowMs : timeFraction} />}
-                  <h2><span lang="en">{exposed ? turn.key.answer : turn.prompt}</span>
-                    {frenchLine(exposed ? turn.key.answer : turn.prompt)}</h2>
+                  <h2>{openingPrompt ?? <>
+                    <span lang="en">{exposed ? turn.key.answer : turn.prompt}</span>
+                    {frenchLine(exposed ? turn.key.answer : turn.prompt)}
+                  </>}</h2>
                   {turn.stage === "reveal" && duel && <div className="duel-result" aria-label={t("Duel result")}>
                     {duelWinner && !duel.declined ? (
                       <span className="winner-chip" style={{ "--player-color": duelWinner.color } as CSSProperties}>
@@ -412,9 +419,9 @@ export function TvDisplay({
                   </div>}
                   {turn.stage === "reveal" && (!duel || !!turn.guesses?.length) &&
                     <RoundResults result={turn} players={room.players} duelWinner={duel?.winnerId ?? undefined}
-                      showGuesses={!!pinResults || room.roundType === "closest-to" || room.roundType === "quick-picks" ||
+                      showGuesses={!!pinResults || room.roundType === "closest-to" || room.roundType === "song-year" || room.roundType === "quick-picks" ||
                         room.roundType === "fill-blank" || room.roundType === "put-in-order"} />}
-                  {exposed && !("guesses" in turn && turn.guesses?.length) && turn.key.explanation && <p><span lang="en">{turn.key.explanation}</span>
+                  {exposed && (room.roundType === "song-year" || !("guesses" in turn && turn.guesses?.length)) && turn.key.explanation && <p><span lang="en">{turn.key.explanation}</span>
                     {frenchLine(turn.key.explanation)}</p>}
                   {exposed && !("guesses" in turn && turn.guesses?.length) && turn.key.sourceUrl && <p className="clue-source">
                     <a href={turn.key.sourceUrl} target="_blank" rel="noreferrer">{t("Question source")}</a>
@@ -444,7 +451,11 @@ export function TvDisplay({
                 {image && (
                   <figure className={pinResults ? "tv-pin-results" : "tv-clue-image"}>
                     {pinResults ? <PinMap results={pinResults} />
-                      : turn.stage === "map-pin" && image.panorama ? (
+                      : turn.stage === "shout" && image.pixelated ? (
+                        <PixelClue key={image.url} url={image.url} alt={image.alt}
+                          seconds={clueSeconds}
+                          onRatio={ratio => setPhotoRatio({ url: image.url, ratio })} />
+                      ) : turn.stage === "map-pin" && image.panorama ? (
                         <PanoramaClue key={image.url} url={image.url} detailUrl={image.panorama.detailUrl} alt={image.alt} />
                       ) : <img src={image.url} alt={image.alt} onLoad={(event) => {
                         const { naturalWidth, naturalHeight } = event.currentTarget;

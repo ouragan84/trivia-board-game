@@ -39,6 +39,9 @@ try {
     { name: roundRules["quick-picks"].name, type: "quick-picks" },
     { name: roundRules["picture-this"].name, type: "picture-this" },
     { name: roundRules["name-that-tune"].name, type: "name-that-tune" },
+    { name: roundRules["song-year"].name, type: "song-year" },
+    { name: roundRules["guess-album"].name, type: "guess-album" },
+    { name: roundRules["in-focus"].name, type: "in-focus" },
     { name: roundRules["closest-to"].name, type: "closest-to" },
     { name: roundRules["fill-blank"].name, type: "fill-blank" },
     { name: roundRules["map-pin"].name, type: "map-pin" },
@@ -77,10 +80,10 @@ try {
   const spokenCards = formats.find(({ type }) => type === "shout-out").cards;
   const pickCards = formats.find(({ type }) => type === "quick-picks").cards;
   const tuneCards = formats.find(({ type }) => type === "name-that-tune").cards;
-  const estimateCards = formats.find(({ type }) => type === "closest-to").cards;
+  const releaseYearCards = formats.find(({ type }) => type === "song-year").cards;
   const fillCards = formats.find(({ type }) => type === "fill-blank").cards;
   const pinCards = formats.find(({ type }) => type === "map-pin").cards;
-  const releaseYearCards = estimateCards.filter(({ id }) => id.startsWith("estimate-song-year-"));
+
   const withClueAudio = (cards) => idsOf(cards.filter(({ clueAudio }) => !!clueAudio?.url)).size;
   const withRevealArt = (cards) => idsOf(cards.filter(({ image }) => !!image?.url)).size;
   const countPrefix = (cards, prefix) => idsOf(cards.filter(({ id }) => id.startsWith(prefix))).size;
@@ -105,6 +108,10 @@ try {
     ["Movie & Director", pictureCards.filter(({ answerParts }) => answerParts?.[0].label === "Movie").length,
       "Still-image clues with a plot or character hint and a verified director byline."],
     ["Name the TV show", countPrefix(pictureCards, "visual-tv-title-"), "TMDB backdrops with a premise or character clue."],
+    ["Guess the Album", formats.find(f => f.type === "guess-album").cards.length,
+      "Deezer album art. Selected easy covers start pixelated. A track hint appears after ten seconds."],
+    ["In Focus", new Set(formats.find(f => f.type === "in-focus").cards.map(c => c.clueImage.url)).size,
+      "Distinct portraits grouped by theme. A short hint appears after ten seconds."],
     ["Name the actor", countPrefix(pictureCards, "visual-actor-"), "Wikimedia Commons portraits paired with a role or career clue."],
     ["Name the game", countPrefix(pictureCards, "visual-game-title-"), "Publisher-supplied Steam and Nintendo screenshots."],
     ["Identify the art", idsOf(pictureCards.filter(({ id }) => /^visual-(?:art[s]?-|painting-|paired-painting-)/.test(id))).size, "Museum open-access collections and Wikimedia Commons, with era, place, artist, or story hints for harder clues."],
@@ -112,19 +119,18 @@ try {
       "Museum and Wikimedia Commons images paired with titles and artists."],
     ["Guess the place", countPrefix(pictureCards, "visual-place-"),
       "Landmark, city, and landscape photos licensed through Wikimedia Commons. Players guess the country or territory with a region hint."],
-    ["Map Pin", idsOf(pinCards).size, "Street photographs linked to exact Panoramax camera coordinates. Players place pins on a map."],
+    ["Map Pin", idsOf(pinCards).size, "Street photos use Panoramax camera coordinates. Landmark photos use the landmark location."],
     ["Identify the object", countPrefix(pictureCards, "family-object-"), "Museum exports and open image datasets joined to a curated object list, then reviewed visually."],
     ["New science pictures", countPrefix(pictureCards, "curated-picture-science-"), "NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts."],
     ["New history pictures", countPrefix(pictureCards, "curated-picture-history-"), "NASA and Wikimedia Commons archive photos, portraits, and artifacts."],
     ["Name That Tune", idsOf(tuneCards).size, "Recognizable song excerpts with two-part credits for the song and artist, and album artwork on the reveal where available."],
     ["Fill in the Blank", idsOf(fillCards).size, "Short-answer statements across all seven themes. Includes selected Open Trivia Database adaptations and original clues with card-level sources."],
     ["Local Name That Tune clips", localTuneIds.size, "A private pack built from supplied audio files. Only available clips enter the draw."],
-    ["Song release year", idsOf(releaseYearCards).size, "Closest To questions on the first release year of the credited recording. Each answer links to its release source."],
+    ["Song release year", idsOf(releaseYearCards).size, "Drop the Year questions on the first release year of the credited recording. Each answer links to its release source."],
     ["Popular music Quick Picks", countPrefix(pickCards, "popular-music-"), "Curated artists and tracks with chart-matched watch pages and distractors from the catalog."],
   ]);
   const audioTable = table(["Format or collection", "Cards with clue audio", "Cards with separate reveal art"], [
     ...formats.map(({ name, cards }) => [name, withClueAudio(cards), withRevealArt(cards)]),
-    ["Song release year (Closest To)", withClueAudio(releaseYearCards), withRevealArt(releaseYearCards)],
   ]);
   const familyPacks = [
     ["Picture This", pictureCards, "family-object-", [
@@ -168,8 +174,8 @@ try {
     `**${number.format(playableIds.size)} unique playable cards** across ${themes.length} themes with default settings. The bundled question files contain ${number.format(bundledIds.size)} unique IDs. ${number.format(unplayed)} bundled cards are outside the default and French Trivia draws. The default count includes ${number.format(localTuneIds.size)} local clips from the configured pack.`,
     "## Playable questions by theme and format",
     tableOfFormats,
-    "Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.",
-    `Picture This includes still images and clips. Name That Tune counts ${number.format(deezerTuneCount)} Deezer lookup candidates. A candidate can play when Deezer returns a matching preview.`,
+    "Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching images, audio, prompts or named answers.",
+    `Picture This includes still images and clips. Name That Tune counts ${number.format(deezerTuneCount)} Deezer lookup candidates. Film & TV reuses soundtrack songs from Music. A candidate can play when Deezer returns a matching preview.`,
     "## Optional French Trivia",
     table(["Theme", "Added cards"], [
       ...themes.filter(({ id }) => frenchCards.some((card) => card.theme === id))
@@ -177,6 +183,7 @@ try {
       ["**All themes**", idsOf(frenchCards).size],
     ]),
     "French Trivia adds English-language questions about French culture and French-language songs. Its songs require Deezer previews at play time.",
+    `French Trivia also adds ${frenchCards.filter(card => card.id.startsWith("focus-")).length} In Focus portraits and ${frenchCards.filter(card => card.id.startsWith("album-")).length} Guess the Album covers.`,
     "## Media collections",
     subjectTable,
     "Verified title-answer coverage combines Picture This with the new title-answer Shout Out cards and collapses matching titles across both formats.",

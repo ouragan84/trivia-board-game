@@ -14,6 +14,7 @@ import { addHeldItem, auctionItems, coinCapacity, duelPrizes, hasCatchUpDiscount
 import { acceptBid, auctionOpeningMs, closeBidding, dropAuctionItem, finishPurchase } from "./auction";
 import { fetchDeezerPreview, isDeezerTune } from "./deezer-tunes";
 import { distanceKm, isCoordinate, type Coordinate } from "./coordinates";
+import { afterQuestion, weightedPools, type QuestionHistory } from "./question-mix";
 
 type Room = {
   view: RoomView;
@@ -24,6 +25,7 @@ type Room = {
   tunePreview?: Blob;
   choosingTune?: boolean;
   used: Set<string>;
+  history?: QuestionHistory;
   guesses: Map<string, number | string | number[] | Coordinate>;
   shopStock: Map<number, ShopItemKind[]>;
   shopSales?: Map<number, ("trophy" | ShopItemKind)[]>;
@@ -606,14 +608,18 @@ export async function chooseQuestion(room: Room, player: PlayerView, theme: stri
   const pools = formats.map((type) => ({
     type, cards: questionPool(type, drawSettings, room.used),
   })).filter(({ cards }) => cards.length > 0);
-  const tune = pools.find(({ type }) => type === "name-that-tune");
-  let [pool] = sample(tune ? [...pools, tune] : pools, 1);
+  const history = room.history ?? { nonMedia: 0 };
+  let [pool] = sample(weightedPools(pools, history), 1);
   if (!pool) return false;
-  const deezerCards = pool.type === "name-that-tune" ? pool.cards.filter(isDeezerTune) : [];
+  const deezerCards = pool.cards.filter(isDeezerTune);
   let card: Question | undefined;
   let tunePreview: Blob | undefined;
   const previewErrors: string[] = [];
-  if (deezerCards.length) {
+  if (pool.type === "song-year") {
+    const [candidate] = sample(pool.cards, 1);
+    if (!isDeezerTune(candidate)) card = candidate;
+  }
+  if (!card && deezerCards.length) {
     room.choosingTune = true;
     try {
       for (const candidate of sample(deezerCards, 3)) {
@@ -632,7 +638,12 @@ export async function chooseQuestion(room: Room, player: PlayerView, theme: stri
     }
     if (!card) {
       [card] = sample(pool.cards.filter((candidate) => !isDeezerTune(candidate)), 1);
-      if (!card) [pool] = sample(pools.filter(({ type }) => type !== "name-that-tune"), 1);
+      if (!card) {
+        // A second audio format can also require a preview. Only draw ready cards here.
+        const fallback = pools.map(other => ({ ...other, cards: other.cards.filter(c => !isDeezerTune(c)) }))
+          .filter(other => other.cards.length);
+        [pool] = sample(weightedPools(fallback, history), 1);
+      }
     }
   }
   if (!pool) {
@@ -658,6 +669,7 @@ export async function chooseQuestion(room: Room, player: PlayerView, theme: stri
   card ??= sample(pool.cards, 1)[0];
   const categoryPicks = player.categoryPicks ??= {};
   categoryPicks[selected] = (categoryPicks[selected] ?? 0) + 1;
+  room.history = afterQuestion(history, pool.type);
   room.view.roundType = pool.type;
   room.view.selectedTheme = selected;
   room.question = card;
@@ -687,7 +699,7 @@ function showQuestion(room: Room) {
           phase: "answer", labels, winners: labels.length ? [null, null] : [null] },
       };
     } else room.view.turn = { stage: "shout", ...clue, endsAt };
-  } else if (roundType === "closest-to") {
+  } else if (roundType === "closest-to" || roundType === "song-year") {
     room.view.turn = { stage: "estimate", ...clue, unit: question.unit ?? "", submitted: [], skipped: [], endsAt };
   } else if (roundType === "fill-blank") {
     room.view.turn = { stage: "fill-blank", ...clue, submitted: [], skipped: [], endsAt };
@@ -882,7 +894,7 @@ function scorePhoneRound(room: Room) {
     const first = ordered.filter(({ distance }) => distance === ordered[0]?.distance);
     const format = new Intl.NumberFormat("en");
     const guesses = ordered.map(({ playerId, value, distance }) => ({
-      playerId, answer: format.format(value), detail: distance === 0 ? "exact" : `${format.format(distance)} off`,
+      playerId, answer: question.unit === "year" ? String(value) : format.format(value), detail: distance === 0 ? "exact" : `${format.format(distance)} off`,
     }));
     if (room.view.duel) {
       const winnerId = sample(first, 1)[0]?.playerId ?? null;

@@ -1,0 +1,1251 @@
+[
+  {
+    "id": "album-12047952",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which album by The Beatles features “Here Comes the Sun”?",
+    "answer": "Abbey Road",
+    "explanation": "The Beatles",
+    "sourceUrl": "https://www.deezer.com/album/12047952",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/aa94ab293730bb7845d2aa8c672b2c29/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "pixelated": true,
+      "credit": "The Beatles · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/12047952"
+    }
+  },
+  {
+    "id": "album-12114240",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which album by Pink Floyd features “Money”?",
+    "answer": "The Dark Side of the Moon",
+    "explanation": "Pink Floyd",
+    "sourceUrl": "https://www.deezer.com/album/12114240",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/e635a8510c1a74bc089b3566ebbb9cb8/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "pixelated": true,
+      "credit": "Pink Floyd · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/12114240"
+    }
+  },
+  {
+    "id": "album-12114242",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Pink Floyd features “Shine On You Crazy Diamond”?",
+    "answer": "Wish You Were Here",
+    "explanation": "Pink Floyd",
+    "sourceUrl": "https://www.deezer.com/album/12114242",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/cb029c785b8d0cd624ddee9d4127ceff/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Pink Floyd · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/12114242"
+    }
+  },
+  {
+    "id": "album-12114246",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Pink Floyd features “Dogs”?",
+    "answer": "Animals",
+    "explanation": "Pink Floyd",
+    "sourceUrl": "https://www.deezer.com/album/12114246",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/ede2e11516199af680b415cd42d42c28/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Pink Floyd · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/12114246"
+    }
+  },
+  {
+    "id": "album-11591214",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Led Zeppelin features “Stairway to Heaven”?",
+    "answer": "Led Zeppelin IV",
+    "acceptedAnswers": [
+      "IV",
+      "Led Zeppelin 4",
+      "Untitled",
+      "Four Symbols",
+      "Zoso"
+    ],
+    "explanation": "Led Zeppelin",
+    "sourceUrl": "https://www.deezer.com/album/11591214",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/2047754dc07232def42ec26a9a854544/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Led Zeppelin · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/11591214"
+    }
+  },
+  {
+    "id": "album-299821",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Coldplay features “The Scientist”?",
+    "answer": "A Rush of Blood to the Head",
+    "explanation": "Coldplay",
+    "sourceUrl": "https://www.deezer.com/album/299821",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/5ba1787e1ec36dbbca38ff01fea8fb21/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Coldplay · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/299821"
+    }
+  },
+  {
+    "id": "album-300328",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Coldplay features “Fix You”?",
+    "answer": "X&Y",
+    "explanation": "Coldplay",
+    "sourceUrl": "https://www.deezer.com/album/300328",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/8a1a3e7c5e46b5f763328d95431ac19a/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Coldplay · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/300328"
+    }
+  },
+  {
+    "id": "album-11898198",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Coldplay features “Adventure of a Lifetime”?",
+    "answer": "A Head Full of Dreams",
+    "explanation": "Coldplay",
+    "sourceUrl": "https://www.deezer.com/album/11898198",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/5df065fdcbaffd0f83d09789bad9d2db/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Coldplay · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/11898198"
+    }
+  },
+  {
+    "id": "album-192713912",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which album by Adele features “Hello”?",
+    "answer": "25",
+    "explanation": "Adele",
+    "sourceUrl": "https://www.deezer.com/album/192713912",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/eaeadce7932a97533fe495881d2fcd7a/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "pixelated": true,
+      "credit": "Adele · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/192713912"
+    }
+  },
+  {
+    "id": "album-273425942",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Adele features “Easy on Me”?",
+    "answer": "30",
+    "explanation": "Adele",
+    "sourceUrl": "https://www.deezer.com/album/273425942",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/bfaa6999939ce7236b339f875a132f62/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Adele · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/273425942"
+    }
+  },
+  {
+    "id": "album-122664252",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Harry Styles features “Watermelon Sugar”?",
+    "answer": "Fine Line",
+    "explanation": "Harry Styles",
+    "sourceUrl": "https://www.deezer.com/album/122664252",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/346c524c15ecccbc4a8a78e8972a352c/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Harry Styles · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/122664252"
+    }
+  },
+  {
+    "id": "album-319924157",
+    "theme": "music",
+    "difficulty": "easy",
+    "prompt": "Which album by Harry Styles features “As It Was”?",
+    "answer": "Harry's House",
+    "explanation": "Harry Styles",
+    "sourceUrl": "https://www.deezer.com/album/319924157",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/7ca460e8c5b01391f1bdb316aff7419f/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "pixelated": true,
+      "credit": "Harry Styles · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/319924157"
+    }
+  },
+  {
+    "id": "album-91598612",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Billie Eilish features “bad guy”?",
+    "answer": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+    "explanation": "Billie Eilish",
+    "sourceUrl": "https://www.deezer.com/album/91598612",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Billie Eilish · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/91598612"
+    }
+  },
+  {
+    "id": "album-586786102",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Billie Eilish features “Birds of a Feather”?",
+    "answer": "HIT ME HARD AND SOFT",
+    "explanation": "Billie Eilish",
+    "sourceUrl": "https://www.deezer.com/album/586786102",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Billie Eilish · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/586786102"
+    }
+  },
+  {
+    "id": "album-137272602",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by The Weeknd features “Blinding Lights”?",
+    "answer": "After Hours",
+    "explanation": "The Weeknd",
+    "sourceUrl": "https://www.deezer.com/album/137272602",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/f520bf0be2e3cfc476824e75d20a164a/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "The Weeknd · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/137272602"
+    }
+  },
+  {
+    "id": "album-285757552",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by The Weeknd features “Take My Breath”?",
+    "answer": "Dawn FM",
+    "explanation": "The Weeknd",
+    "sourceUrl": "https://www.deezer.com/album/285757552",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/a2bad973a4002e46109ff36b91fbcfd7/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "The Weeknd · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/285757552"
+    }
+  },
+  {
+    "id": "album-162683632",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Taylor Swift features “cardigan”?",
+    "answer": "folklore",
+    "explanation": "Taylor Swift",
+    "sourceUrl": "https://www.deezer.com/album/162683632",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/290abe93bdda84bb8b170f30a4998c4c/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Taylor Swift · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/162683632"
+    }
+  },
+  {
+    "id": "album-192580112",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Taylor Swift features “willow”?",
+    "answer": "evermore",
+    "explanation": "Taylor Swift",
+    "sourceUrl": "https://www.deezer.com/album/192580112",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/5bced293f3a0568a5f5111f92cbca47f/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Taylor Swift · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/192580112"
+    }
+  },
+  {
+    "id": "album-9896728",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Kendrick Lamar features “Alright”?",
+    "answer": "To Pimp a Butterfly",
+    "explanation": "Kendrick Lamar",
+    "sourceUrl": "https://www.deezer.com/album/9896728",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/00dd0da365a94b1829302d6b7fec70e6/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Kendrick Lamar · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/9896728"
+    }
+  },
+  {
+    "id": "album-322019377",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Kendrick Lamar features “N95”?",
+    "answer": "Mr. Morale & The Big Steppers",
+    "explanation": "Kendrick Lamar",
+    "sourceUrl": "https://www.deezer.com/album/322019377",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/412361ce41f0bd2595978dbf0e035ad3/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Kendrick Lamar · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/322019377"
+    }
+  },
+  {
+    "id": "album-6899610",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Arctic Monkeys features “Do I Wanna Know?”?",
+    "answer": "AM",
+    "explanation": "Arctic Monkeys",
+    "sourceUrl": "https://www.deezer.com/album/6899610",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Arctic Monkeys · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/6899610"
+    }
+  },
+  {
+    "id": "album-302127",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Daft Punk features “One More Time”?",
+    "answer": "Discovery",
+    "explanation": "Daft Punk",
+    "sourceUrl": "https://www.deezer.com/album/302127",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Daft Punk · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/302127"
+    }
+  },
+  {
+    "id": "album-42886601",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Lorde features “Green Light”?",
+    "answer": "Melodrama",
+    "explanation": "Lorde",
+    "sourceUrl": "https://www.deezer.com/album/42886601",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/0c424dbe627530cd06a6fd408baba3f3/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Lorde · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/42886601"
+    }
+  },
+  {
+    "id": "album-151092632",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Lady Gaga features “Rain on Me”?",
+    "answer": "Chromatica",
+    "explanation": "Lady Gaga",
+    "sourceUrl": "https://www.deezer.com/album/151092632",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/81572deeede9e5f691e4b1889b828197/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Lady Gaga · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/151092632"
+    }
+  },
+  {
+    "id": "album-415407217",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by David Bowie features “Lazarus”?",
+    "answer": "Blackstar",
+    "explanation": "David Bowie",
+    "sourceUrl": "https://www.deezer.com/album/415407217",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/e7f5c20601c7c30cd34968ab44e6f55c/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "David Bowie · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/415407217"
+    }
+  },
+  {
+    "id": "album-383703577",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by SZA features “Kill Bill”?",
+    "answer": "SOS",
+    "explanation": "SZA",
+    "sourceUrl": "https://www.deezer.com/album/383703577",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/328d68300e654b21831b261e413780e0/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "SZA · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/383703577"
+    }
+  },
+  {
+    "id": "album-316164367",
+    "theme": "music",
+    "difficulty": "medium",
+    "prompt": "Which album by Bad Bunny features “Tití Me Preguntó”?",
+    "answer": "Un Verano Sin Ti",
+    "explanation": "Bad Bunny",
+    "sourceUrl": "https://www.deezer.com/album/316164367",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/b29d1070377b784384c2456093f96a66/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Bad Bunny · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/316164367"
+    }
+  },
+  {
+    "id": "album-12114254",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "The Division Bell",
+    "explanation": "Pink Floyd",
+    "sourceUrl": "https://www.deezer.com/album/12114254",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/360dd6e6c37f0afe43d9d8621aff99f6/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Pink Floyd · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/12114254"
+    },
+    "prompt": "Which album by Pink Floyd features “High Hopes”?"
+  },
+  {
+    "id": "album-1007451811",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "News of the World",
+    "explanation": "Queen",
+    "sourceUrl": "https://www.deezer.com/album/1007451811",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Queen · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/1007451811"
+    },
+    "prompt": "Which album by Queen features “We Will Rock You”?"
+  },
+  {
+    "id": "album-1007454351",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Made in Heaven",
+    "explanation": "Queen",
+    "sourceUrl": "https://www.deezer.com/album/1007454351",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/578ab4a026dcf47daa9faf17975eba51/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Queen · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/1007454351"
+    },
+    "prompt": "Which album by Queen features “Heaven for Everyone”?"
+  },
+  {
+    "id": "album-1441212",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Dangerous",
+    "explanation": "Michael Jackson",
+    "sourceUrl": "https://www.deezer.com/album/1441212",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/d61de6d2173124f6cc53328a4668a3de/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Michael Jackson · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/1441212"
+    },
+    "prompt": "Which album by Michael Jackson features “Black or White”?"
+  },
+  {
+    "id": "album-81934",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "True Blue",
+    "explanation": "Madonna",
+    "sourceUrl": "https://www.deezer.com/album/81934",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/43a8e2b1b035391f58b0927cf1040bc4/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Madonna · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/81934"
+    },
+    "prompt": "Which album by Madonna features “La Isla Bonita”?"
+  },
+  {
+    "id": "album-1316058",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Achtung Baby",
+    "explanation": "U2",
+    "sourceUrl": "https://www.deezer.com/album/1316058",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/27b6065c2842403f90a83d096805d4ce/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "U2 · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/1316058"
+    },
+    "prompt": "Which album by U2 features “One”?"
+  },
+  {
+    "id": "album-153450592",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Definitely Maybe",
+    "explanation": "Oasis",
+    "sourceUrl": "https://www.deezer.com/album/153450592",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Oasis · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/153450592"
+    },
+    "prompt": "Which album by Oasis features “Live Forever”?"
+  },
+  {
+    "id": "album-14879823",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "A Moon Shaped Pool",
+    "explanation": "Radiohead",
+    "sourceUrl": "https://www.deezer.com/album/14879823",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/e9232e4391ed1206cc0bd6ab17822177/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Radiohead · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/14879823"
+    },
+    "prompt": "Which album by Radiohead features “Burn the Witch”?"
+  },
+  {
+    "id": "album-14590596",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Metallica (The Black Album)",
+    "explanation": "Metallica",
+    "sourceUrl": "https://www.deezer.com/album/14590596",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/c67cda92f863a089d7dfeedf48be191e/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Metallica · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/14590596"
+    },
+    "prompt": "Which album features “Enter Sandman”?",
+    "acceptedAnswers": [
+      "The Black Album",
+      "Black Album",
+      "Metallica"
+    ]
+  },
+  {
+    "id": "album-339063",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Black Holes and Revelations",
+    "explanation": "Muse",
+    "sourceUrl": "https://www.deezer.com/album/339063",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/fc457d27a8c0b7fc6f9b56fb94e22a0d/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Muse · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/339063"
+    },
+    "prompt": "Which album by Muse features “Starlight”?"
+  },
+  {
+    "id": "album-511257691",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Absolution",
+    "explanation": "Muse",
+    "sourceUrl": "https://www.deezer.com/album/511257691",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/a945951c77d915a810b163059e486a13/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Muse · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/511257691"
+    },
+    "prompt": "Which album by Muse features “Time Is Running Out”?"
+  },
+  {
+    "id": "album-401340",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Whatever People Say I Am, That's What I'm Not",
+    "explanation": "Arctic Monkeys",
+    "sourceUrl": "https://www.deezer.com/album/401340",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/f7a0a1ca91431861989efe5a22aad557/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Arctic Monkeys · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/401340"
+    },
+    "prompt": "Which album by Arctic Monkeys features “I Bet You Look Good on the Dancefloor”?"
+  },
+  {
+    "id": "album-8679369",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Ghost Stories",
+    "explanation": "Coldplay",
+    "sourceUrl": "https://www.deezer.com/album/8679369",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/58669ace38d333770941332f8d860dc1/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Coldplay · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/8679369"
+    },
+    "prompt": "Which album by Coldplay features “A Sky Full of Stars”?"
+  },
+  {
+    "id": "album-264785262",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Music of the Spheres",
+    "explanation": "Coldplay",
+    "sourceUrl": "https://www.deezer.com/album/264785262",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/1abb9a47ab25986493537b08f00c57d3/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Coldplay · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/264785262"
+    },
+    "prompt": "Which album by Coldplay features “My Universe”?"
+  },
+  {
+    "id": "album-650278821",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Moon Music",
+    "explanation": "Coldplay",
+    "sourceUrl": "https://www.deezer.com/album/650278821",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/8f63a01593c329798544895109f36f8c/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Coldplay · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/650278821"
+    },
+    "prompt": "Which album by Coldplay features “feelslikeimfallinginlove”?"
+  },
+  {
+    "id": "album-340077257",
+    "theme": "music",
+    "difficulty": "easy",
+    "answer": "Renaissance",
+    "explanation": "Beyoncé",
+    "sourceUrl": "https://www.deezer.com/album/340077257",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/2242a8d11b770d4d617afc02553510a8/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "pixelated": true,
+      "credit": "Beyoncé · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/340077257"
+    },
+    "prompt": "Which album by Beyoncé features “Break My Soul”?"
+  },
+  {
+    "id": "album-565889181",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Cowboy Carter",
+    "explanation": "Beyoncé",
+    "sourceUrl": "https://www.deezer.com/album/565889181",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/e4a77ce7d6781682afb716d21c0a6e3b/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Beyoncé · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/565889181"
+    },
+    "prompt": "Which album by Beyoncé features “Texas Hold 'Em”?"
+  },
+  {
+    "id": "album-221543452",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Fearless (Taylor's Version)",
+    "explanation": "Taylor Swift",
+    "sourceUrl": "https://www.deezer.com/album/221543452",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/cce4e99be496acc9dc2e4365c5b288fc/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Taylor Swift · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/221543452"
+    },
+    "prompt": "Which album by Taylor Swift features “Love Story”?",
+    "acceptedAnswers": [
+      "Fearless"
+    ]
+  },
+  {
+    "id": "album-272247412",
+    "theme": "music",
+    "difficulty": "easy",
+    "answer": "Red (Taylor's Version)",
+    "explanation": "Taylor Swift",
+    "sourceUrl": "https://www.deezer.com/album/272247412",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/a98df7a584f8a3f50d4bb312bdbc44ff/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "pixelated": true,
+      "credit": "Taylor Swift · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/272247412"
+    },
+    "prompt": "Which album by Taylor Swift features “All Too Well”?",
+    "acceptedAnswers": [
+      "Red"
+    ]
+  },
+  {
+    "id": "album-461146065",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Speak Now (Taylor's Version)",
+    "explanation": "Taylor Swift",
+    "sourceUrl": "https://www.deezer.com/album/461146065",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/c1613c3579a594bce2ebc77bccfaa4e7/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Taylor Swift · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/461146065"
+    },
+    "prompt": "Which album by Taylor Swift features “Enchanted”?",
+    "acceptedAnswers": [
+      "Speak Now"
+    ]
+  },
+  {
+    "id": "album-815311811",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Mayhem",
+    "explanation": "Lady Gaga",
+    "sourceUrl": "https://www.deezer.com/album/815311811",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/5f70ffc30c43410fc2a88ae10baa91c7/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Lady Gaga · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/815311811"
+    },
+    "prompt": "Which album by Lady Gaga features “Abracadabra”?"
+  },
+  {
+    "id": "album-556294552",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "eternal sunshine",
+    "explanation": "Ariana Grande",
+    "sourceUrl": "https://www.deezer.com/album/556294552",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/9349b2fcb4bd060060a33f054a619e83/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Ariana Grande · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/556294552"
+    },
+    "prompt": "Which album by Ariana Grande features “we can't be friends”?"
+  },
+  {
+    "id": "album-183019972",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "positions",
+    "explanation": "Ariana Grande",
+    "sourceUrl": "https://www.deezer.com/album/183019972",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/82043641a4e2852b1794110b74a302e8/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Ariana Grande · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/183019972"
+    },
+    "prompt": "Which album by Ariana Grande features “34+35”?"
+  },
+  {
+    "id": "album-53522522",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "dont smile at me",
+    "explanation": "Billie Eilish",
+    "sourceUrl": "https://www.deezer.com/album/53522522",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/c6e5ffd676146c447a4a81819c5d29ae/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Billie Eilish · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/53522522"
+    },
+    "prompt": "Which album by Billie Eilish features “Ocean Eyes”?"
+  },
+  {
+    "id": "album-11107272",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Beauty Behind The Madness",
+    "explanation": "The Weeknd",
+    "sourceUrl": "https://www.deezer.com/album/11107272",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/eea9f7fc913300e40307a0ff70dc73cf/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "The Weeknd · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/11107272"
+    },
+    "prompt": "Which album by The Weeknd features “Can't Feel My Face”?"
+  },
+  {
+    "id": "album-705649321",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Hurry Up Tomorrow",
+    "explanation": "The Weeknd",
+    "sourceUrl": "https://www.deezer.com/album/705649321",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/e4b16c1afe136140bba34368357e8f05/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "The Weeknd · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/705649321"
+    },
+    "prompt": "Which album by The Weeknd features “Timeless”?"
+  },
+  {
+    "id": "album-13082992",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Views",
+    "explanation": "Drake",
+    "sourceUrl": "https://www.deezer.com/album/13082992",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/56bdb7a86a27fadb96332c0c8f1b8e81/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Drake · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/13082992"
+    },
+    "prompt": "Which album by Drake features “One Dance”?"
+  },
+  {
+    "id": "album-256312232",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Certified Lover Boy",
+    "explanation": "Drake",
+    "sourceUrl": "https://www.deezer.com/album/256312232",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/ea8f80f2edb20885ac8aed8751716794/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Drake · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/256312232"
+    },
+    "prompt": "Which album by Drake features “Way 2 Sexy”?"
+  },
+  {
+    "id": "album-6941016",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Nothing Was The Same",
+    "explanation": "Drake",
+    "sourceUrl": "https://www.deezer.com/album/6941016",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/ce9e1271d327472a99aff7aa0bc58d5c/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Drake · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/6941016"
+    },
+    "prompt": "Which album by Drake features “Hold On, We're Going Home”?"
+  },
+  {
+    "id": "album-86994002",
+    "theme": "music",
+    "difficulty": "easy",
+    "answer": "Graduation",
+    "explanation": "Kanye West",
+    "sourceUrl": "https://www.deezer.com/album/86994002",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "pixelated": true,
+      "credit": "Kanye West · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/86994002"
+    },
+    "prompt": "Which album by Kanye West features “Stronger”?"
+  },
+  {
+    "id": "album-6694046",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Yeezus",
+    "explanation": "Kanye West",
+    "sourceUrl": "https://www.deezer.com/album/6694046",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/5a56530f7906bd9786fa47bd0be421b3/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Kanye West · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/6694046"
+    },
+    "prompt": "Which album by Kanye West features “Black Skinhead”?"
+  },
+  {
+    "id": "album-110076212",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Hollywood's Bleeding",
+    "explanation": "Post Malone",
+    "sourceUrl": "https://www.deezer.com/album/110076212",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/4642b8e3e0a89f92a6e2bfed13d8f31c/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Post Malone · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/110076212"
+    },
+    "prompt": "Which album by Post Malone features “Circles”?"
+  },
+  {
+    "id": "album-238876612",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Planet Her",
+    "explanation": "Doja Cat",
+    "sourceUrl": "https://www.deezer.com/album/238876612",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/1e012b5bba83edac911b09ca1ab29e1e/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Doja Cat · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/238876612"
+    },
+    "prompt": "Which album by Doja Cat features “Kiss Me More”?"
+  },
+  {
+    "id": "album-479385795",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Endless Summer Vacation",
+    "explanation": "Miley Cyrus",
+    "sourceUrl": "https://www.deezer.com/album/479385795",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/98610629a40996b61b3d24bd5ab8c2e1/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Miley Cyrus · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/479385795"
+    },
+    "prompt": "Which album by Miley Cyrus features “Flowers”?"
+  },
+  {
+    "id": "album-579783251",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Radical Optimism",
+    "explanation": "Dua Lipa",
+    "sourceUrl": "https://www.deezer.com/album/579783251",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Dua Lipa · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/579783251"
+    },
+    "prompt": "Which album by Dua Lipa features “Houdini”?"
+  },
+  {
+    "id": "album-631839161",
+    "theme": "music",
+    "difficulty": "easy",
+    "answer": "Short n' Sweet",
+    "explanation": "Sabrina Carpenter",
+    "sourceUrl": "https://www.deezer.com/album/631839161",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/0fd6e3b346b959a8781ccfa89b63607a/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "pixelated": true,
+      "credit": "Sabrina Carpenter · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/631839161"
+    },
+    "prompt": "Which album by Sabrina Carpenter features “Espresso”?"
+  },
+  {
+    "id": "album-133878352",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "YHLQMDLG",
+    "explanation": "Bad Bunny",
+    "sourceUrl": "https://www.deezer.com/album/133878352",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/0a6f32569d4785c5ef82f581086f4302/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Bad Bunny · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/133878352"
+    },
+    "prompt": "Which album by Bad Bunny features “Safaera”?"
+  },
+  {
+    "id": "album-269122192",
+    "theme": "music",
+    "difficulty": "medium",
+    "answer": "Voyage",
+    "explanation": "ABBA",
+    "sourceUrl": "https://www.deezer.com/album/269122192",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/68f65e4c2e52ba6ad8b3c109355efea8/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "ABBA · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/269122192"
+    },
+    "prompt": "Which album by ABBA features “Don't Shut Me Down”?"
+  },
+  {
+    "id": "album-286520082",
+    "theme": "music",
+    "difficulty": "easy",
+    "frenchTrivia": true,
+    "answer": "Racine carrée",
+    "explanation": "Stromae",
+    "sourceUrl": "https://www.deezer.com/album/286520082",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "pixelated": true,
+      "credit": "Stromae · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/286520082"
+    },
+    "prompt": "Which album by Stromae features “Papaoutai”?"
+  },
+  {
+    "id": "album-300098017",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Multitude",
+    "explanation": "Stromae",
+    "sourceUrl": "https://www.deezer.com/album/300098017",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Stromae · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/300098017"
+    },
+    "prompt": "Which album by Stromae features “L'enfer”?"
+  },
+  {
+    "id": "album-71730882",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Brol",
+    "explanation": "Angèle",
+    "sourceUrl": "https://www.deezer.com/album/71730882",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/4a2360324af313f73b56fd1f7faaac88/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Angèle · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/71730882"
+    },
+    "prompt": "Which album by Angèle features “Balance ton quoi”?"
+  },
+  {
+    "id": "album-277015082",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Nonante-Cinq",
+    "explanation": "Angèle",
+    "sourceUrl": "https://www.deezer.com/album/277015082",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/489741df6a97079ffb929c7c7cb9279a/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Angèle · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/277015082"
+    },
+    "prompt": "Which album by Angèle features “Bruxelles je t'aime”?"
+  },
+  {
+    "id": "album-270762122",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Civilisation",
+    "explanation": "Orelsan",
+    "sourceUrl": "https://www.deezer.com/album/270762122",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/974e863966461c44768f0732752695c9/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Orelsan · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/270762122"
+    },
+    "prompt": "Which album by Orelsan features “L'odeur de l'essence”?"
+  },
+  {
+    "id": "album-49458742",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "La fête est finie",
+    "explanation": "Orelsan",
+    "sourceUrl": "https://www.deezer.com/album/49458742",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/a73297e3ab7ccacfba29d7b958a28fe6/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Orelsan · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/49458742"
+    },
+    "prompt": "Which album by Orelsan features “Basique”?"
+  },
+  {
+    "id": "album-116180752",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Deux frères",
+    "explanation": "PNL",
+    "sourceUrl": "https://www.deezer.com/album/116180752",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/6e14fef7ed2c5684a36badd00b693036/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "PNL · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/116180752"
+    },
+    "prompt": "Which album by PNL features “Au DD”?"
+  },
+  {
+    "id": "album-113275592",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Dans la légende",
+    "explanation": "PNL",
+    "sourceUrl": "https://www.deezer.com/album/113275592",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/3722b6f876813ecf4bdf75443bf02da1/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "PNL · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/113275592"
+    },
+    "prompt": "Which album by PNL features “Naha”?"
+  },
+  {
+    "id": "album-100821322",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Les étoiles vagabondes",
+    "explanation": "Nekfeu",
+    "sourceUrl": "https://www.deezer.com/album/100821322",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/853d2682fcb082898db6e114baea0309/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Nekfeu · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/100821322"
+    },
+    "prompt": "Which album by Nekfeu features “Tricheur”?"
+  },
+  {
+    "id": "album-400388367",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "DNK",
+    "explanation": "Aya Nakamura",
+    "sourceUrl": "https://www.deezer.com/album/400388367",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/a5ad052309476efe0c7127aa83071bea/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Aya Nakamura · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/400388367"
+    },
+    "prompt": "Which album by Aya Nakamura features “Baby”?"
+  },
+  {
+    "id": "album-47487942",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "13",
+    "explanation": "Indochine",
+    "sourceUrl": "https://www.deezer.com/album/47487942",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/d03ca91189bf1a61c19cb01a084249f4/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Indochine · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/47487942"
+    },
+    "prompt": "Which album by Indochine features “La vie est belle”?"
+  },
+  {
+    "id": "album-940424",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Cross",
+    "explanation": "Justice",
+    "sourceUrl": "https://www.deezer.com/album/940424",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/d779ba5bc3bb32475a78909d97cf8964/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Justice · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/940424"
+    },
+    "prompt": "Which album by Justice features “D.A.N.C.E.”?",
+    "acceptedAnswers": [
+      "Justice",
+      "†"
+    ]
+  },
+  {
+    "id": "album-40687031",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Ipséité",
+    "explanation": "Damso",
+    "sourceUrl": "https://www.deezer.com/album/40687031",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/79ba3cd515942d1dc62f49f859a374fd/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Damso · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/40687031"
+    },
+    "prompt": "Which album by Damso features “Macarena”?"
+  },
+  {
+    "id": "album-78191942",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Jeannine",
+    "explanation": "Lomepal",
+    "sourceUrl": "https://www.deezer.com/album/78191942",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/a3fe9416859bed917f91aaa720aab1a5/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Lomepal · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/78191942"
+    },
+    "prompt": "Which album by Lomepal features “Trop beau”?"
+  },
+  {
+    "id": "album-53514702",
+    "theme": "music",
+    "difficulty": "medium",
+    "frenchTrivia": true,
+    "answer": "Chaleur humaine",
+    "explanation": "Christine and the Queens",
+    "sourceUrl": "https://www.deezer.com/album/53514702",
+    "clueImage": {
+      "url": "https://cdn-images.dzcdn.net/images/cover/d9fcaf9ab19436cce27af945d86eea98/500x500-000000-80-0-0.jpg",
+      "alt": "Mystery album cover",
+      "credit": "Christine and the Queens · Deezer",
+      "sourceUrl": "https://www.deezer.com/album/53514702"
+    },
+    "prompt": "Which album by Christine and the Queens features “Christine”?"
+  }
+]

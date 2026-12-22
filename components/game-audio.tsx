@@ -145,7 +145,7 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue, 
   }, [roll]);
 
   useEffect(() => {
-    if (!thinking || !musicOn) return;
+    if (!thinking || !musicOn || hasAudioClue) return;
     let beat = 0;
     const tick = () => {
       const pitch = thinkNotes[beat++ % thinkNotes.length];
@@ -155,7 +155,7 @@ export function GameAudio({ room, secondsLeft, hasAudioClue, playing, spikeCue, 
     tick();
     const timer = window.setInterval(tick, 310);
     return () => window.clearInterval(timer);
-  }, [thinking, musicOn]);
+  }, [thinking, musicOn, hasAudioClue]);
 
   useEffect(() => {
     if ((room.shopPurchases ?? 0) > (lastPurchase.current ?? 0)) play(context.current, purchase);

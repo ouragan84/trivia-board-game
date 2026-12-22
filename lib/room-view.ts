@@ -71,7 +71,7 @@ type PublicClue = {
   prompt: string;
   protectedTitles?: string[];
   partHeading?: string;
-  clueImage?: Pick<QuestionImage, "url" | "alt" | "panorama">;
+  clueImage?: Pick<QuestionImage, "url" | "alt" | "panorama" | "pixelated">;
   clueAudio?: Pick<QuestionAudio, "url" | "startSeconds" | "clipSeconds">;
   clueVideo?: QuestionVideo;
 };

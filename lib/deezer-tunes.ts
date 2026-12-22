@@ -3,15 +3,16 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { Question } from "./question-bank";
 
-type TuneSelection = { artist: string; title: string; asset: string; trackId?: string; frenchTrivia: boolean };
+type TuneSelection = { soundtrack?: boolean; year?: number; releaseSource?: string; artist: string; title: string; asset: string; trackId?: string; frenchTrivia: boolean };
 
 function readSelection(file: string, frenchTrivia = false): [string, TuneSelection][] {
   const csv = readFileSync(resolve(process.cwd(), "data", file), "utf8");
   return csv.trim().split(/\r?\n/).slice(1).map((line) => {
-    const [artist, title] = [...line.matchAll(/"((?:[^"]|"")*)"/g)].map((match) => match[1].replaceAll('""', '"'));
+    const [artist, title, genreOrYear, releaseSource] = [...line.matchAll(/"((?:[^"]|"")*)"/g)].map((match) => match[1].replaceAll('""', '"'));
     const trackId = line.match(/,(\d+)$/)?.[1];
     const asset = createHash("sha256").update(JSON.stringify(["deezer", artist, title])).digest("hex");
-    return [`deezer-tune-${asset}`, { artist, title, asset, trackId, frenchTrivia }] as const;
+    const release = file === "song-release-year-shortlist.csv" ? { year: Number(genreOrYear), releaseSource } : { soundtrack: genreOrYear === "Disney" };
+    return [`deezer-tune-${asset}`, { artist, title, asset, trackId, frenchTrivia, ...release }] as const;
   });
 }
 
@@ -19,6 +20,27 @@ const catalog = new Map([
   ...readSelection("french-tune-selection.csv", true),
   ...readSelection("local-tune-selection.csv"),
 ]);
+
+const normalize = (text: string) =>
+  text.normalize("NFKD").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+const titles = new Set([...catalog.values()].map(song => normalize(song.title)));
+for (const [id, song] of readSelection("song-release-year-shortlist.csv")) {
+  const lead = (artist: string) => normalize(artist.split(/ featuring | and | & /i)[0]);
+  const existing = [...catalog.values()].find(entry => !entry.frenchTrivia &&
+    normalize(entry.title) === normalize(song.title) && lead(entry.artist) === lead(song.artist));
+  if (existing) {
+    existing.year = song.year;
+    existing.releaseSource = song.releaseSource;
+  } else {
+    catalog.set(id, song);
+    titles.add(normalize(song.title));
+  }
+}
+for (const [id, song] of readSelection("host-song-catalog.csv")) {
+  if (titles.has(normalize(song.title))) continue;
+  titles.add(normalize(song.title));
+  catalog.set(id, song);
+}
 
 export const deezerTunes: Question[] = Array.from(catalog, ([id, { artist, title, asset, trackId, frenchTrivia }]) => ({
   id,
@@ -44,15 +66,27 @@ type DeezerTrack = {
 type DeezerPreview = { audio: Blob; sourceUrl: string } | { error: string };
 
 const maxPreviewBytes = 1_000_000;
-const normalize = (text: string) =>
-  text.normalize("NFKD").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+export const yearTunes: Question[] = deezerTunes.flatMap(card => {
+  const song = catalog.get(card.id);
+  if (!song?.year) return [];
+  return [{ ...card, id: "year-" + card.id, answer: String(song.year), target: song.year, unit: "year",
+    sourceUrl: song.releaseSource, prompt: "What year did this recording first come out?" }];
+});
+
+export function isSoundtrack(question: Question) {
+  return catalog.get(question.id)?.soundtrack === true;
+}
+
+function selection(question: Question) {
+  return catalog.get(question.id.replace(/^(year|film)-deezer-/, "deezer-"));
+}
 
 export function isDeezerTune(question: Question) {
-  return catalog.has(question.id);
+  return !!selection(question);
 }
 
 export async function fetchDeezerPreview(question: Question): Promise<DeezerPreview> {
-  const song = catalog.get(question.id);
+  const song = selection(question);
   if (!song) return { error: "Song missing from the selection" };
 
   const search = new URL(song.trackId ? `https://api.deezer.com/track/${song.trackId}` : "https://api.deezer.com/search");

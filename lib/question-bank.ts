@@ -1,5 +1,6 @@
 import original from "../data/original-questions.json";
 import reviewed from "../data/spoken-questions.json";
+import albums from "../data/album-questions.json";
 import media from "../data/media-questions.json";
 import objects from "../data/object-questions.json";
 import choices from "../data/open-trivia-db.json";
@@ -21,7 +22,11 @@ import type { RoomSettings, Theme } from "./game-options";
 import type { RoundType } from "./round-rules";
 import { questionTitleCatalog, revealedQuestionTitles, visibleQuestionTitles } from "./question-titles";
 import { loadLocalTunes, tuneClipForRoom } from "./local-tunes";
-import { deezerTunes } from "./deezer-tunes";
+import { isMediaFormat } from "./question-mix";
+import { landmarkPins } from "./landmark-pins";
+import focusCards from "../data/focus-questions.json";
+import { newPortraits } from "./portraits";
+import { deezerTunes, isSoundtrack, yearTunes } from "./deezer-tunes";
 
 type QuestionMedia = {
   url: string;
@@ -30,7 +35,7 @@ type QuestionMedia = {
   sourceUrl?: string;
 };
 
-export type QuestionImage = QuestionMedia & { alt: string; panorama?: { detailUrl?: string } };
+export type QuestionImage = QuestionMedia & { alt: string; pixelated?: boolean; panorama?: { detailUrl?: string } };
 export type QuestionAudio = QuestionMedia & { recording?: boolean; startSeconds?: number; clipSeconds?: number };
 export type QuestionVideo = { videoId: string; startSeconds: number; clipSeconds: number };
 
@@ -121,21 +126,29 @@ const tuneCards = [...localTunes, ...(media as Question[]).filter((card) =>
     explanation: undefined,
   }];
 });
+const yearCards: Question[] = [...yearTunes, ...(estimates as Question[]).filter(c => c.clueAudio).map(c => ({
+  ...c, prompt: "What year did this recording first come out?",
+}))];
 const decks: Record<RoundType, Question[]> = {
   "shout-out": [...original, ...reviewed, ...familyExpansion.filter((card) => !card.choices),
     ...frenchTrivia.filter((card) => !card.choices)],
-  "picture-this": [...(media as Question[]).filter((card) =>
+  "picture-this": [...newPortraits, ...(media as Question[]).filter((card) =>
     card.clueImage || (card.theme !== "music" && card.clueVideo)), ...objects.map((card) =>
       /^family-object-(?:food|kitchen)-/.test(card.id) || everydayObjects.has(card.id)
         ? { ...card, theme: "general" } : card), ...(maps as Question[]),
     ...cityMaps,
     ...places, ...(filmmakers as Question[]), ...(paintings as Question[])],
-  "name-that-tune": tuneCards,
+  "name-that-tune": [...tuneCards, ...tuneCards.filter(isSoundtrack).map(card => ({
+    ...card, theme: "film", id: "film-" + card.id,
+  }))],
   "quick-picks": [...choices, ...importedChoices, ...popularMusic, ...familyExpansion.filter((card) => card.choices),
     ...frenchTrivia.filter((card) => card.choices)],
-  "closest-to": estimates,
+  "song-year": yearCards,
+  "in-focus": focusCards,
+  "guess-album": albums,
+  "closest-to": (estimates as Question[]).filter(c => !c.clueAudio),
   "fill-blank": fillBlank,
-  "map-pin": mapPin,
+  "map-pin": [...mapPin, ...landmarkPins],
   "put-in-order": orderedCards,
 };
 const titles = questionTitleCatalog(Object.values(decks).flat());
@@ -153,9 +166,14 @@ function questionKeys(card: Question) {
     ? answers.filter((value) => value.length >= 3 && !/^(?:true|false|yes|no|\d+)$/.test(value))
       .map((value) => `answer|${card.theme}|${value}`)
     : [];
-  return [card.id, [normalized(card.prompt), card.clueImage?.url, card.clueAudio?.url, card.clueVideo?.videoId].join("|"), ...namedAnswers];
+  // The same recording or photo can appear in multiple themes and formats.
+  const assets = [card.clueAudio?.url, card.clueImage?.url].filter(Boolean).map(url => "asset|" + url);
+  // The same person can have a different photo in Picture This, sometimes in another theme.
+  if (card.clueImage && portraitNames.has(normalized(card.answer))) assets.push("face|" + normalized(card.answer));
+  return [card.id, ...assets, [normalized(card.prompt), card.clueImage?.url, card.clueAudio?.url, card.clueVideo?.videoId].join("|"), ...namedAnswers];
 }
 
+const portraitNames = new Set(focusCards.map(card => normalized(card.answer)));
 const keys = new Map(Object.values(decks).flat().map((card) => [card.id, questionKeys(card)]));
 
 export function markQuestionUsed(used: Set<string>, card: Question) {
@@ -164,7 +182,7 @@ export function markQuestionUsed(used: Set<string>, card: Question) {
 
 export function questionPool(type: RoundType, settings: RoomSettings, used: Set<string>) {
   const enabled = new Set<string>(settings.themes);
-  if (settings.questionSet === "media" && type !== "picture-this" && type !== "name-that-tune" && type !== "map-pin") return [];
+  if (settings.questionSet === "media" && !isMediaFormat(type)) return [];
   return decks[type].filter((card) => enabled.has(card.theme) && (!card.frenchTrivia || settings.frenchTrivia) &&
     !keys.get(card.id)?.some((key) => used.has(key)));
 }
@@ -200,7 +218,7 @@ export function getClue(question: Question, showChoices: boolean, roomCode?: str
   return {
     prompt: question.prompt,
     partHeading: answerPartHeading(question.answerParts),
-    clueImage: image && { url: image.url, alt: image.alt, panorama: image.panorama },
+    clueImage: image && { url: image.url, alt: image.alt, panorama: image.panorama, pixelated: image.pixelated },
     clueAudio: audio && { url: tuneClipForRoom(audio.url, roomCode), startSeconds: audio.startSeconds, clipSeconds: audio.clipSeconds },
     clueVideo: question.clueVideo,
     protectedTitles: visibleQuestionTitles(question, [question.prompt, ...choices], titles, choices),

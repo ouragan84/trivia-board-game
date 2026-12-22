@@ -7,6 +7,9 @@ export const roundRules = {
   "shout-out": { name: "Shout Out", instruction: "Say the answer out loud.", durationMs: 20_000 },
   "picture-this": { name: "Picture This", instruction: "Look at the TV. Shout the answer.", durationMs: 30_000 },
   "name-that-tune": { name: "Name That Tune", instruction: "Listen, then shout your guess.", durationMs: 30_000 },
+  "song-year": { name: "Drop the Year", instruction: "Listen and enter the release year on your phone. Closest wins.", durationMs: 30_000 },
+  "guess-album": { name: "Guess the Album", instruction: "Name the album from its cover.", durationMs: 30_000 },
+  "in-focus": { name: "In Focus", instruction: "Shout the name as the portrait gets clearer.", durationMs: 30_000 },
   "quick-picks": { name: "Quick Picks", instruction: "Pick one answer on your phone.", durationMs: 20_000 },
   "closest-to": { name: "Closest To", instruction: "Enter your best guess on your phone.", durationMs: 20_000 },
   "fill-blank": { name: "Fill in the Blank", instruction: "Type the missing word or phrase on your phone.", durationMs: 30_000 },
@@ -18,7 +21,7 @@ export type RoundType = keyof typeof roundRules;
 export const roundTypes = Object.keys(roundRules) as RoundType[];
 
 export function isSpokenRound(type: RoundType) {
-  return type === "shout-out" || type === "picture-this" || type === "name-that-tune";
+  return type === "guess-album" || type === "in-focus" || type === "shout-out" || type === "picture-this" || type === "name-that-tune";
 }
 
 export function formatCoinChange(delta: number) {

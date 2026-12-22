@@ -1,36 +1,41 @@
 # Question bank overview
 
-**8,187 unique playable cards** across 8 themes with default settings. The bundled question files contain 8,105 unique IDs. 175 bundled cards are outside the default and French Trivia draws. The default count includes 0 local clips from the configured pack.
+**9,074 unique playable cards** across 8 themes with default settings. The bundled question files contain 8,603 unique IDs. 175 bundled cards are outside the default and French Trivia draws. The default count includes 0 local clips from the configured pack.
 
 ## Playable questions by theme and format
 
-| Theme | Shout Out | Quick Picks | Picture This | Name That Tune | Closest To | Fill in the Blank | Map Pin | Put Three in Order | Unique cards |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Film & TV | 809 | 644 | 402 | 0 | 14 | 23 | 0 | 8 | 1,829 |
-| Video games | 269 | 427 | 164 | 0 | 16 | 19 | 0 | 8 | 848 |
-| Geography | 100 | 651 | 432 | 0 | 14 | 21 | 320 | 3 | 1,471 |
-| History | 111 | 662 | 84 | 0 | 14 | 19 | 0 | 8 | 828 |
-| Science & nature | 110 | 653 | 113 | 0 | 23 | 21 | 0 | 4 | 856 |
-| Arts & culture | 175 | 655 | 226 | 0 | 15 | 20 | 0 | 3 | 1,018 |
-| Music | 221 | 310 | 0 | 499 | 38 | 18 | 0 | 6 | 1,092 |
-| Everyday Knowledge | 15 | 50 | 133 | 0 | 6 | 25 | 0 | 16 | 245 |
-| **All themes** | 1,810 | 4,052 | 1,554 | 499 | 140 | 166 | 320 | 56 | 8,187 |
+| Theme | Shout Out | Quick Picks | Picture This | Name That Tune | Drop the Year | Guess the Album | In Focus | Closest To | Fill in the Blank | Map Pin | Put Three in Order | Unique cards |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Film & TV | 809 | 644 | 402 | 47 | 0 | 0 | 88 | 14 | 23 | 0 | 8 | 1,964 |
+| Video games | 269 | 427 | 164 | 0 | 0 | 0 | 0 | 16 | 19 | 0 | 8 | 848 |
+| Geography | 100 | 651 | 432 | 0 | 0 | 0 | 0 | 14 | 21 | 320 | 3 | 1,471 |
+| History | 111 | 662 | 92 | 0 | 0 | 0 | 56 | 14 | 19 | 4 | 8 | 896 |
+| Science & nature | 110 | 653 | 117 | 0 | 0 | 0 | 11 | 23 | 21 | 4 | 4 | 875 |
+| Arts & culture | 175 | 655 | 226 | 0 | 0 | 0 | 56 | 15 | 20 | 4 | 3 | 1,078 |
+| Music | 221 | 310 | 0 | 832 | 84 | 65 | 72 | 16 | 18 | 0 | 6 | 1,624 |
+| Everyday Knowledge | 15 | 50 | 133 | 0 | 0 | 0 | 69 | 6 | 25 | 4 | 16 | 318 |
+| **All themes** | 1,810 | 4,052 | 1,566 | 879 | 84 | 65 | 352 | 118 | 166 | 336 | 56 | 9,074 |
 
-Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching prompts or named answers.
+Counts use the same question pools as a fresh game with all themes enabled. A source ID can appear in both Shout Out and Quick Picks. Each format counts it once, and the Unique cards column counts it once across formats. In play, drawing a card can also remove alternatives with matching images, audio, prompts or named answers.
 
-Picture This includes still images and clips. Name That Tune counts 475 Deezer lookup candidates. A candidate can play when Deezer returns a matching preview.
+Picture This includes still images and clips. Name That Tune counts 808 Deezer lookup candidates. Film & TV reuses soundtrack songs from Music. A candidate can play when Deezer returns a matching preview.
 
 ## Optional French Trivia
 
 | Theme | Added cards |
 | --- | --- |
-| Film & TV | 112 |
+| Film & TV | 126 |
 | Geography | 69 |
-| Music | 140 |
-| Everyday Knowledge | 37 |
-| **All themes** | 358 |
+| History | 7 |
+| Science & nature | 3 |
+| Arts & culture | 11 |
+| Music | 168 |
+| Everyday Knowledge | 55 |
+| **All themes** | 439 |
 
 French Trivia adds English-language questions about French culture and French-language songs. Its songs require Deezer previews at play time.
+
+French Trivia also adds 66 In Focus portraits and 15 Guess the Album covers.
 
 ## Media collections
 
@@ -39,19 +44,21 @@ French Trivia adds English-language questions about French culture and French-la
 | Name the movie | 138 | TMDB backdrops and studio publicity stills with a plot or character hint. |
 | Movie & Director | 84 | Still-image clues with a plot or character hint and a verified director byline. |
 | Name the TV show | 105 | TMDB backdrops with a premise or character clue. |
+| Guess the Album | 65 | Deezer album art. Selected easy covers start pixelated. A track hint appears after ten seconds. |
+| In Focus | 352 | Distinct portraits grouped by theme. A short hint appears after ten seconds. |
 | Name the actor | 61 | Wikimedia Commons portraits paired with a role or career clue. |
 | Name the game | 145 | Publisher-supplied Steam and Nintendo screenshots. |
 | Identify the art | 202 | Museum open-access collections and Wikimedia Commons, with era, place, artist, or story hints for harder clues. |
 | Painting & Artist | 63 | Museum and Wikimedia Commons images paired with titles and artists. |
 | Guess the place | 134 | Landmark, city, and landscape photos licensed through Wikimedia Commons. Players guess the country or territory with a region hint. |
-| Map Pin | 320 | Street photographs linked to exact Panoramax camera coordinates. Players place pins on a map. |
+| Map Pin | 336 | Street photos use Panoramax camera coordinates. Landmark photos use the landmark location. |
 | Identify the object | 267 | Museum exports and open image datasets joined to a curated object list, then reviewed visually. |
 | New science pictures | 29 | NASA Image and Video Library and Wikimedia Commons, with candidate images reviewed alongside the prompts. |
 | New history pictures | 28 | NASA and Wikimedia Commons archive photos, portraits, and artifacts. |
-| Name That Tune | 499 | Recognizable song excerpts with two-part credits for the song and artist, and album artwork on the reveal where available. |
+| Name That Tune | 879 | Recognizable song excerpts with two-part credits for the song and artist, and album artwork on the reveal where available. |
 | Fill in the Blank | 166 | Short-answer statements across all seven themes. Includes selected Open Trivia Database adaptations and original clues with card-level sources. |
 | Local Name That Tune clips | 0 | A private pack built from supplied audio files. Only available clips enter the draw. |
-| Song release year | 22 | Closest To questions on the first release year of the credited recording. Each answer links to its release source. |
+| Song release year | 84 | Drop the Year questions on the first release year of the credited recording. Each answer links to its release source. |
 | Popular music Quick Picks | 310 | Curated artists and tracks with chart-matched watch pages and distractors from the catalog. |
 
 Verified title-answer coverage combines Picture This with the new title-answer Shout Out cards and collapses matching titles across both formats.
@@ -69,12 +76,14 @@ Verified title-answer coverage combines Picture This with the new title-answer S
 | Shout Out | 0 | 3 |
 | Quick Picks | 0 | 0 |
 | Picture This | 0 | 0 |
-| Name That Tune | 499 | 17 |
-| Closest To | 22 | 17 |
+| Name That Tune | 879 | 17 |
+| Drop the Year | 84 | 17 |
+| Guess the Album | 0 | 0 |
+| In Focus | 0 | 0 |
+| Closest To | 0 | 0 |
 | Fill in the Blank | 0 | 0 |
 | Map Pin | 0 | 0 |
 | Put Three in Order | 0 | 0 |
-| Song release year (Closest To) | 22 | 17 |
 
 These counts reflect media attached to playable card data. Reveal art is an image stored separately from the clue.
 
@@ -105,24 +114,24 @@ Object photos come from open collection and image datasets. The spoken questions
 
 | Theme | Painting & Artist | Movie & Director | Game & Studio | State & Capital | Country & Capital | Song & Artist |
 | --- | --- | --- | --- | --- | --- | --- |
-| Film & TV | 0 | 98 | 0 | 0 | 0 | 0 |
+| Film & TV | 0 | 98 | 0 | 0 | 0 | 47 |
 | Video games | 0 | 0 | 14 | 0 | 0 | 0 |
 | Geography | 0 | 0 | 0 | 50 | 51 | 0 |
 | Arts & culture | 63 | 0 | 0 | 0 | 0 | 0 |
-| Music | 0 | 0 | 0 | 0 | 0 | 499 |
+| Music | 0 | 0 | 0 | 0 | 0 | 832 |
 
 ## Difficulty by theme
 
 | Theme | Easy | Medium | Hard |
 | --- | --- | --- | --- |
-| Film & TV | 859 | 944 | 35 |
+| Film & TV | 947 | 991 | 35 |
 | Video games | 272 | 527 | 60 |
 | Geography | 185 | 1,211 | 86 |
-| History | 71 | 722 | 50 |
-| Science & nature | 110 | 704 | 48 |
-| Arts & culture | 126 | 807 | 97 |
-| Music | 372 | 717 | 3 |
-| Everyday Knowledge | 189 | 55 | 1 |
+| History | 130 | 731 | 50 |
+| Science & nature | 122 | 711 | 48 |
+| Arts & culture | 182 | 811 | 97 |
+| Music | 452 | 1,169 | 3 |
+| Everyday Knowledge | 258 | 59 | 1 |
 
 Difficulty labels are retained for editorial review. The game draws across the whole bank. OpenTriviaQA has no source difficulty ratings, so the importer labels those cards Medium.
 
@@ -179,20 +188,16 @@ Difficulty labels are retained for editorial review. The game draws across the w
 
 ```json
 {
-  "id": "visual-flag-dragon",
-  "theme": "geography",
-  "difficulty": "medium",
-  "prompt": "Which country flies this flag?",
-  "answer": "Bhutan",
-  "acceptedAnswers": [
-    "Kingdom of Bhutan"
-  ],
-  "explanation": "The white dragon is the Druk, or Thunder Dragon.",
+  "id": "portrait-President_Barack_Obama.jpg",
+  "theme": "history",
+  "difficulty": "easy",
+  "prompt": "Which US president is this?",
+  "answer": "Barack Obama",
   "clueImage": {
-    "url": "/clues/flag-01.png",
-    "alt": "A white dragon on a flag divided diagonally into yellow and orange.",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Barack_Obama.jpg?width=960",
+    "alt": "Mystery portrait",
     "credit": "Wikimedia Commons · Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg"
   }
 }
 ```
@@ -243,6 +248,69 @@ Difficulty labels are retained for editorial review. The game draws across the w
       ]
     }
   ]
+}
+```
+
+### Drop the Year
+
+```json
+{
+  "id": "year-deezer-tune-807c336605addba9c06b667b1d95e70212da955f7d75e77c4f20ead2971829c2",
+  "theme": "music",
+  "difficulty": "medium",
+  "prompt": "What year did this recording first come out?",
+  "answer": "1968",
+  "explanation": "Hey Jude · The Beatles",
+  "frenchTrivia": false,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hey_Jude",
+  "clueAudio": {
+    "url": "/api/tune-clips/807c336605addba9c06b667b1d95e70212da955f7d75e77c4f20ead2971829c2",
+    "recording": true,
+    "startSeconds": 0,
+    "clipSeconds": 30
+  },
+  "target": 1968,
+  "unit": "year"
+}
+```
+
+### Guess the Album
+
+```json
+{
+  "id": "album-12047952",
+  "theme": "music",
+  "difficulty": "easy",
+  "prompt": "Which album by The Beatles features “Here Comes the Sun”?",
+  "answer": "Abbey Road",
+  "explanation": "The Beatles",
+  "sourceUrl": "https://www.deezer.com/album/12047952",
+  "clueImage": {
+    "url": "https://cdn-images.dzcdn.net/images/cover/aa94ab293730bb7845d2aa8c672b2c29/500x500-000000-80-0-0.jpg",
+    "alt": "Mystery album cover",
+    "pixelated": true,
+    "credit": "The Beatles · Deezer",
+    "sourceUrl": "https://www.deezer.com/album/12047952"
+  }
+}
+```
+
+### In Focus
+
+```json
+{
+  "id": "focus-barack-obama",
+  "theme": "general",
+  "difficulty": "easy",
+  "prompt": "Who is this? First Black US president.",
+  "answer": "Barack Obama",
+  "clueImage": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/960px-President_Barack_Obama.jpg",
+    "alt": "Mystery portrait",
+    "pixelated": true,
+    "credit": "Official White House Photo by Pete Souza · Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg"
+  }
 }
 ```
 
@@ -580,11 +648,13 @@ Difficulty labels are retained for editorial review. The game draws across the w
 
 | File | Rows on disk |
 | --- | --- |
+| [album-questions.json](album-questions.json) | 80 |
 | [city-map-questions.json](city-map-questions.json) | 118 |
 | [estimate-questions.json](estimate-questions.json) | 140 |
 | [family-expansion-questions.json](family-expansion-questions.json) | 138 |
 | [fill-blank-questions.json](fill-blank-questions.json) | 166 |
 | [filmmaker-questions.json](filmmaker-questions.json) | 84 |
+| [focus-questions.json](focus-questions.json) | 418 |
 | [french-trivia-questions.json](french-trivia-questions.json) | 173 |
 | [map-pin-questions.json](map-pin-questions.json) | 320 |
 | [map-questions.json](map-questions.json) | 175 |

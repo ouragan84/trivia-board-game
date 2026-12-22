@@ -39,8 +39,9 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
   const code = normalizeCode(request.nextUrl.searchParams.get("room") ?? "");
   const room = getRoom(code);
   const stage = room?.view.turn?.stage;
-  if (!room || room.view.roundType !== "name-that-tune" ||
-      (stage !== "shout" && stage !== "award" && stage !== "reveal") ||
+  if (!room || !(stage === "reveal" ||
+      (room.view.roundType === "name-that-tune" && (stage === "shout" || stage === "award")) ||
+      (room.view.roundType === "song-year" && stage === "estimate")) ||
       room.question?.clueAudio?.url !== `/api/tune-clips/${asset}`) return new Response(null, { status: 404 });
 
   if (room.tunePreview) return streamPreview(room.tunePreview, request.headers.get("range"));
