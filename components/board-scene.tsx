@@ -5,7 +5,7 @@ import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 import {
   boardCameraOffset, boardCoinPiles, boardDepthScale, boardExits, boardScale, boardTiles, chestTiles, duelTiles,
-  finishShopTile, isShopTile, riverFootbridge, roadColor, shopTiles, stealTiles, swapTiles, trapTiles,
+  shops as boardShops, isShopTile, riverFootbridge, roadColor, stealTiles, swapTiles, trapTiles,
 } from "@/lib/board";
 import { boardStepMs, dieFlightMs, rollDuration } from "@/lib/game-options";
 import { makeItemModel } from "@/lib/item-models";
@@ -272,7 +272,11 @@ function addLandmarks(scene: THREE.Scene) {
     makePine(11.73, 5.57, .83), makePine(12.57, 3.93, 1.01), makePine(12.59, 4.61, .91),
     makePine(.4, -3.53, .96), makePine(1.15, -3.82, .74), makePine(1.9, -3.58, .94),
     makePine(2.55, -3.29, .81), makePine(2, -2.54, .72), makePine(2.9, -2.56, 1.02),
-  ].filter(({ tree }) => routeDistance(tree.position.x, tree.position.z) >= 1.25);
+  ].filter(({ tree }) => routeDistance(tree.position.x, tree.position.z) >= 1.25 &&
+    boardShops.every(({ tile, offset: [dx, dz] }) => {
+      const [x, z] = boardTiles[tile];
+      return Math.hypot(tree.position.x - x - dx, tree.position.z - z - dz) >= 1.45;
+    }));
   const stems: THREE.Group[] = [];
   for (const [x, z, height] of [
     [-2.17, -.8, .33], [-2.04, -.75, .29], [-1.88, -.70, .40], [-1.76, -.66, .24],
@@ -295,7 +299,7 @@ function addLandmarks(scene: THREE.Scene) {
   return { trees, stems };
 }
 
-function makeShop(tile: number) {
+function makeShop({ tile, offset: [offsetX, offsetZ], awning: awningColor }: typeof boardShops[number]) {
   const shop = new THREE.Group();
   const building = box(1.42, 0.88, 1.15, 0.06, 0xf3d5a4);
   building.position.y = 0.44;
@@ -310,7 +314,6 @@ function makeShop(tile: number) {
   const trim = box(1.42, .09, .12, .018, 0x9d734d);
   trim.position.set(0, .06, .59);
   shop.add(trim);
-  const awningColor = tile === shopTiles[0] ? 0xac5140 : tile === shopTiles[1] ? 0x487d87 : 0x7b6745;
   for (let stripe = 0; stripe < 7; stripe++) {
     const awning = box(.186, .052, .4, .014, stripe % 2 ? 0xf7e6be : awningColor);
     awning.rotation.x = .21;
@@ -318,8 +321,6 @@ function makeShop(tile: number) {
     shop.add(awning);
   }
   const [x, z] = boardTiles[tile];
-  const [offsetX, offsetZ] = tile === shopTiles[1] ? [-.48, -1.52]
-    : tile === finishShopTile ? [1.55, -.60] : [1.48, .10];
   const shopX = x + offsetX;
   const shopZ = z + offsetZ;
   shop.position.set(shopX, groundHeight(shopX, shopZ) + .06, shopZ);
@@ -678,7 +679,7 @@ export function BoardScene(props: BoardProps) {
     scene.add(...coinPiles.map(({ model }) => model));
     const chests = chestTiles.map(makeChest);
     scene.add(...chests.map(({ chest }) => chest));
-    const shops = shopTiles.map(makeShop);
+    const shops = boardShops.map(makeShop);
     scene.add(...shops);
     for (const model of [...trees.map(({ tree }) => tree), ...shops]) {
       model.traverse((part) => {

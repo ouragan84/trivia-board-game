@@ -43,7 +43,7 @@ export const luckyBootsDecisionMs = 5000;
 export const boardStepMs = 225;
 export const maxCoins = 20;
 export const trophyPrice = 10;
-export const trophyGoal = 5;
+export const trophyGoal = 3;
 export const roundCountdownMs = 3000;
 
 export function rollDuration(steps: number, flightMs = dieFlightMs) {

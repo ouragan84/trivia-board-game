@@ -77,7 +77,16 @@ export const boardCameraOffset = [4.7, 16.4, 14.5] as const;
 const lastMainTile = loop.length - 1;
 export const finishShopTile = lastMainTile - 4;
 export const lakesideShopTile = lakeEntrance + 10;
-export const shopTiles = [orchardEntrance + 15, lakesideShopTile, finishShopTile];
+export const shops = [
+  { tile: 10, offset: [-.55, -1.55], awning: 0x347761 },
+  { tile: 20, offset: [-1.62, -.28], awning: 0x46689a },
+  { tile: 34, offset: [.36, -1.65], awning: 0x9d4b62 },
+  { tile: orchardEntrance + 8, offset: [-1.58, -.40], awning: 0x347761 },
+  { tile: orchardEntrance + 15, offset: [1.48, .10], awning: 0xac5140 },
+  { tile: lakesideShopTile, offset: [-.48, -1.52], awning: 0x487d87 },
+  { tile: finishShopTile, offset: [1.55, -.60], awning: 0x7b6745 },
+] as const;
+export const shopTiles: number[] = shops.map(shop => shop.tile);
 export const isShopTile = (tile: number) => shopTiles.includes(tile);
 export const trapTiles: readonly number[] = [15, 35, orchardEntrance + 7, orchardEntrance + 12,
   lakeEntrance + 4, lakeEntrance + 15];
@@ -117,9 +126,9 @@ export function roadName(tile: number) {
 }
 
 export function roadPerks(tile: number) {
-  if (tile === orchardEntrance) return "Shop · Chest · Duel · Trap";
+  if (tile === orchardEntrance) return "2 shops · Chest · Duel · Trap";
   if (tile === lakeEntrance) return "Shop · Chest · Duel · Trap";
-  if (tile === orchardFork + 1) return "Chests and coins · Fork ahead";
+  if (tile === orchardFork + 1) return "Shop · Coins · Fork ahead";
   return "Shorter · Chests and coins";
 }
 

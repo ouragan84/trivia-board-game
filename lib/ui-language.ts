@@ -3,7 +3,7 @@ export type Language = "en" | "fr";
 const french: Record<string, string> = {
   "Everyday Knowledge": "Culture générale",
   "Town Gate": "Porte du village",
-  "Chests and coins · Fork ahead": "Coffres et pièces · Bifurcation",
+  "Shop · Coins · Fork ahead": "Boutique · Pièces · Bifurcation",
   "Shorter · Chests and coins": "Plus court · Coffres et pièces",
   "Lakeside or Shortcut ahead": "Bord du lac ou raccourci plus loin",
   "Shop · Chest · Duel · Swap": "Boutique · Coffre · Duel · Échange",
@@ -375,6 +375,7 @@ const french: Record<string, string> = {
   "Orchard": "Verger",
   "Lakeside": "Bord du lac",
   "Shortcut": "Raccourci",
+  "2 shops · Chest · Duel · Trap": "2 boutiques · Coffre · Duel · Piège",
   "Shop · Chest · Duel · Trap": "Boutique · Coffre · Duel · Piège",
   "Chest · Swap · Duel · Trap": "Coffre · Échange · Duel · Piège",
   "Shorter · Duel · Trap": "Plus court · Duel · Piège",
