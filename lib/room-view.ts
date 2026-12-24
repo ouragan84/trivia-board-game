@@ -83,12 +83,7 @@ export type Buzzer = {
   queue: string[];
   done: string[];
   remainingMs: number;
-  phase: "answer" | "reminder" | "review";
-  labels: string[];
-  winners: (string | null)[];
 };
-
-export type PrivateAnswer = Pick<AnswerKey, "answer" | "answerParts" | "acceptedAnswers">;
 
 export type TriviaTurn =
   | AuctionTurn
@@ -107,7 +102,7 @@ export type TriviaTurn =
   | (PhoneClue & { stage: "fill-blank" })
   | (PhoneClue & { stage: "map-pin" })
   | (PhoneClue & { stage: "put-in-order"; options: string[] })
-  | { stage: "award"; buzzWinners?: string[]; prompt: string; key: AnswerKey; guesses?: GuessResult[] }
+  | { stage: "award"; buzzOrder?: string[]; prompt: string; key: AnswerKey; guesses?: GuessResult[] }
   | { stage: "reveal"; prompt: string; key: AnswerKey; coinChanges: CoinChange[]; awards: RoundAward[]; guesses?: GuessResult[]; resumed?: true }
   | { stage: "finished" };
 

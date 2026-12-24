@@ -146,12 +146,9 @@ export async function POST(request: NextRequest) {
   const player = findSeat(room, token);
   if (!player) return error("Join this room on your phone first.", 403);
   if (action === "buzzer") {
-    const result = playBuzzer(room, player, "roundId" in body && body.roundId, "move" in body && body.move);
-    if (!result) return error("That buzzer turn has closed.", 409);
-    room.view.revision++;
-    return NextResponse.json({ room: room.view, ...result }, { headers: { "Cache-Control": "no-store" } });
-  }
-  if (action === "roll") {
+    if (!playBuzzer(room, player, "roundId" in body && body.roundId, "move" in body && body.move,
+      "speakerId" in body && body.speakerId)) return error("The queue changed. Check who’s next.", 409);
+  } else if (action === "roll") {
     if (room.view.activePlayerId !== player.id || (room.view.roll?.endsAt ?? 0) > Date.now()) {
       return error("Wait for your turn to roll.", 409);
     }

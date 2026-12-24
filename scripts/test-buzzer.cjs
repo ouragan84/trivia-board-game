@@ -25,100 +25,79 @@ function round(type = 'shout-out', buzzer = true) {
   }
   tick(2999);
   assert.equal(view.turn.stage, 'countdown');
-  assert.equal(playBuzzer(room,a,0,'join'), undefined);
+  assert.equal(playBuzzer(room,a,0,'join'), false);
   tick(1);
   const id = view.turn.buzzer?.id;
-  const act = (player, move) => playBuzzer(room,player,id,move);
+  const act = (player, move, speaker) => playBuzzer(room,player,id,move,speaker?.id);
   const left = () => view.turn.endsAt - now;
   return { room, view, a,b,c,d, tick, act, left };
 }
 {
-  const {room,view,a,b,act,tick,left} = round();
+  const {room,view,a,b,c,d,act,tick,left} = round();
   assert.equal(left(),30000);
   tick(5000);
-  assert.ok(act(a,'join'));
+  assert.ok(act(c,'join'));
+  assert.equal(view.turn.buzzer.remainingMs,25000);
+  assert.equal(act(c,'join'),false);
+  assert.equal(act(c,'check'),false);
+  assert.equal(act(a,'check'),false);
   assert.equal(revealShout(room,a),false);
-  assert.equal(act(a,'join'),undefined);
-  assert.equal(act(b,'check'),undefined);
-  assert.equal(act(a,'first'),undefined);
-  assert.equal(act(a,'check').privateAnswer.answer,'Secret');
-  assert.ok(!JSON.stringify(view).includes('Secret'));
-  tick(9900);
-  act(a,'pass');
-  assert.equal(left(),25000);
-  assert.equal(act(a,'join'),undefined);
-  tick(24999);
-  assert.equal(left(),1);
-  tick(1);
-  assert.equal(view.turn.stage,'award');
-  assert.deepEqual(view.turn.buzzWinners,[]);
-}
-{
-  const {view,a,b,c,d,act,tick,left} = round('picture-this');
-  tick(20000);
-  act(a,'join');
-  tick(9000);
-  for (const p of [b,c,d]) assert.ok(act(p,'join'));
-  assert.equal(left(),1000);
-  for (const p of [b,c,d]) {
-    tick(left());
-    assert.equal(view.turn.buzzer.phase,'reminder');
-    assert.equal(left(),6000);
-    tick(left());
-    assert.equal(view.turn.buzzer.phase,'answer');
-    assert.equal(view.turn.buzzer.queue[0],p.id);
-    assert.equal(left(),10000);
-  }
-  act(d,'pass');
-  assert.equal(view.turn.stage,'award');
-}
-{
-  const {room,view,a,b,act,left} = round('name-that-tune');
-  act(a,'join');
-  act(b,'join');
-  act(a,'check');
-  act(a,'first');
+  assert.equal(act(c,'reveal',c),false);
+  tick(45000);
+  assert.equal(view.turn.buzzer.queue[0],c.id);
+  // A late buzz beats a moderator's stale last-speaker button.
+  assert.ok(act(b,'join'));
+  assert.equal(act(a,'reveal',c),false);
+  assert.equal(act(b,'next',c),false);
+  assert.ok(act(a,'next',c));
   assert.equal(left(),10000);
-  assert.equal(act(a,'check'),undefined);
-  act(b,'check');
-  assert.equal(act(b,'both'),undefined);
-  assert.equal(act(b,'first'),undefined);
-  act(b,'second');
-  assert.deepEqual(view.turn.buzzWinners,[a.id,b.id]);
+  assert.equal(act(c,'join'),false);
+  assert.ok(act(a,'join'));
+  assert.equal(act(a,'next',c),false);
+  assert.deepEqual(view.turn.buzzer.queue,[b.id,a.id]);
+  assert.ok(act(a,'next',b));
+  tick(20000);
+  assert.ok(!JSON.stringify(view).includes('Secret'));
+  assert.equal(act(a,'next',a),false);
+  assert.ok(act(a,'reveal',a));
+  assert.equal(view.turn.key.answer,'Secret');
+  assert.deepEqual(view.turn.buzzOrder,[c.id,b.id,a.id]);
+  assert.equal(act(d,'join'),false);
+  assert.equal(awardShout(room,a,[d.id]),false);
+  assert.equal(awardShout(room,b,[b.id]),false);
+  assert.ok(awardShout(room,a,[c.id,b.id]));
+  assert.deepEqual([c.coins,b.coins],[2,2]);
+}
+{
+  const {room,view,a,b,c,act} = round('name-that-tune');
+  act(b,'join');
+  act(a,'join');
+  assert.ok(act(a,'next',b));
+  assert.ok(act(a,'reveal',a));
+  assert.deepEqual(view.turn.buzzOrder,[b.id,a.id]);
+  assert.equal(awardParts(room,a,[{playerId:c.id,parts:2}]),false);
   assert.ok(awardParts(room,a,[{playerId:a.id,parts:1},{playerId:b.id,parts:1}]));
   assert.deepEqual([a.coins,b.coins],[2,2]);
 }
 {
-  const {room,view,a,b,act} = round();
+  const {room,view,a,b,act} = round('picture-this');
   act(b,'join');
-  act(b,'check');
-  act(b,'first');
-  assert.deepEqual(view.turn.buzzWinners,[b.id]);
+  assert.ok(act(a,'reveal',b));
+  assert.deepEqual(view.turn.buzzOrder,[b.id]);
   assert.ok(awardShout(room,a,[b.id]));
   assert.equal(b.coins,3);
 }
 {
-  const {room,a,act,left} = round('shout-out',false);
-  assert.equal(left(),20000);
-  assert.equal(act(a,'join'),undefined);
-  assert.ok(revealShout(room,a));
+  const {room,view,a,tick} = round();
+  tick(30000);
+  assert.deepEqual(view.turn.buzzOrder,[]);
+  assert.equal(awardShout(room,a,[a.id]),false);
+  assert.ok(awardShout(room,a,[]));
 }
 {
-  const {view,a,b,act,tick,left} = round();
-  act(a,'join');
-  tick(15000);
-  assert.equal(view.turn.buzzer.phase,'reminder');
-  act(b,'join');
-  assert.equal(left(),1000);
-  assert.equal(act(a,'check').privateAnswer.answer,'Secret');
-  assert.equal(left(),10000);
-  tick(9500);
-  act(a,'check');
-  assert.equal(left(),500);
-  tick(500);
-  assert.equal(view.turn.buzzer.queue[0],b.id);
-  assert.equal(left(),10000);
-  act(b,'pass');
-  assert.equal(left(),30000);
+  const {room,a,act,left} = round('shout-out',false);
+  assert.equal(left(),20000);
+  assert.equal(act(a,'join'),false);
+  assert.ok(revealShout(room,a));
 }
-console.log('Buzzer timing, privacy, split credit and classic mode passed.');
+console.log('Moderator queue, late buzzes, public reveal, scoring and classic mode passed.');

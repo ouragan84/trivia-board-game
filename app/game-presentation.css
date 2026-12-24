@@ -583,36 +583,77 @@
   transform: translateY(8px); box-shadow: inset 0 5px 18px #790d25aa, 0 0 0 15px #111a18;
 }
 .playtest-phones .buzz-button { font-size: clamp(21px, 3vw, 38px); max-width: 164px; }
-.buzz-check > strong, .buzz-target { color: var(--peach); }
-.buzz-check .award-part-key { margin: 8px 0; }
-.buzz-line {
-  position: absolute; z-index: 5; left: 50%; top: .45em; transform: translateX(-50%);
-  display: flex; gap: .85em; align-items: center; width: max-content; max-width: 72%;
-  background: #14221ef7; border: 1px solid #b8d8b858; border-radius: .9em;
-  padding: .5em .95em .5em .55em; color: var(--ink); box-shadow: 0 4px 16px #09170f60;
-  font-size: clamp(13px, min(1.22vw, 1.95svh), 36px); line-height: 1.18; pointer-events: none;
-}
-.buzz-seconds {
-  display: grid; place-items: center; width: 2em; height: 2em; flex: none; border-radius: 50%;
-  background: #263c32; color: var(--mint); font-size: 1.35em; font-variant-numeric: tabular-nums;
-}
-.buzz-line[data-phase=reminder] .buzz-seconds { background: var(--peach); color: #302115; }
-.buzz-now, .buzz-queue { min-width: 0; }
-.buzz-now strong { display: block; font-size: 1.23em; overflow-wrap: anywhere; }
-.buzz-queue { padding-left: .9em; border-left: 1px solid #ffffff35; }
-.buzz-queue b { display: block; font-size: .8em; color: var(--muted); }
-.buzz-queue div { display: flex; gap: .7em; font-weight: 750; margin-top: .14em; }
-.buzz-queue span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.playtest-tv .buzz-line { max-width: 96%; font-size: 12px; }
-@media (max-width: 740px) {
-  .buzz-line { top: 3px; max-width: 96%; font-size: 11px; gap: .45em; }
-}
-.buzz-check .award-part-key {
-  display: grid; gap: 3px; border: 1px solid var(--edge); border-radius: 12px;
-  padding: 12px; background: #101d18;
-}
-.buzz-check .award-part-key span { color: var(--muted); font-size: .9em; }
-.buzz-check .award-part-key strong { font-size: 1.4em; line-height: 1.15; }
 .playtest-tv .question-overlay[data-buzzer=true] { padding: 15px; gap: 12px; }
 .playtest-tv .question-overlay[data-buzzer=true] h2 { font-size: clamp(18px, 1.65vw, 26px); }
 .playtest-tv .question-overlay[data-buzzer=true] .tv-clue-image img { max-height: 32svh; }
+
+/* Reserve the same strip from the first frame, including before anyone buzzes. */
+.tv-stage:has(.buzz-line) {
+  --queue-width: 21%;
+  --queue-top: clamp(136px, 18.5%, 245px);
+}
+.tv-stage:has(.tv-question-card[data-photo-clue=true]) { --queue-top: clamp(58px, 7svh, 148px); }
+.tv-stage .question-overlay.tv-question-card[data-buzzer=true] {
+  left: calc((100% - var(--queue-width) - 1%) / 2);
+  max-width: calc(94% - var(--queue-width));
+}
+.buzz-line {
+  position: absolute; z-index: 4; right: 2.4%; top: var(--queue-top); width: var(--queue-width);
+  max-height: calc(100% - var(--queue-top) - var(--tv-score-space, 100px) - 24px);
+  overflow: auto; color: var(--ink); font-size: clamp(13px, min(1.44vw, 2.52svh), 36px);
+  background: #14231ff7; border: 1px solid #b8d8b858; border-radius: 13px;
+  box-shadow: 0 8px 24px #09170f60; padding: .55em;
+}
+.buzz-ready { display: block; text-align: center; color: var(--mint); padding: .6em; }
+.buzz-announcement { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.buzz-queue {
+  --row: 3.65em; --slide: 380ms cubic-bezier(.22,.8,.25,1);
+  text-align: left; font-weight: 750; line-height: 1.15;
+}
+.buzz-label {
+  padding: .35em .55em .7em; color: var(--muted); font-size: .76em;
+  text-transform: uppercase; letter-spacing: .1em;
+}
+.buzz-window { overflow: hidden; height: calc(var(--waiting) * var(--row)); transition: height var(--slide); }
+.buzz-queue ol {
+  list-style: none; padding: 0; margin: 0; display: grid;
+  transform: translateY(calc(-1 * var(--answered) * var(--row))); transition: transform var(--slide);
+}
+.buzz-queue li {
+  height: var(--row); min-width: 0; display: flex; align-items: center; gap: .6em;
+  padding: 0 .6em; border-radius: .6em; transition: background-color var(--slide), color var(--slide), opacity var(--slide);
+}
+.buzz-queue li[aria-hidden=true] { opacity: 0; }
+.buzz-queue li[aria-current=step] { background: var(--pawn); color: #101e19; }
+.buzz-rank {
+  display: grid; place-items: center; width: 1.85em; aspect-ratio: 1; flex: none; border-radius: 50%;
+  background: color-mix(in srgb, var(--pawn) 15%, transparent); color: var(--pawn); font-size: .86em;
+}
+.buzz-queue li[aria-current=step] .buzz-rank { background: #12231e; color: var(--pawn); }
+.buzz-name { min-width: 0; }
+.buzz-name strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.buzz-name small { display: block; margin-top: .1em; font-weight: 650; font-size: .78em; }
+.buzz-seconds { margin-left: auto; font-variant-numeric: tabular-nums; font-size: .92em; }
+.buzz-host .buzz-queue { font-size: 1.08rem; }
+.buzz-host .primary-button, .buzz-host .buzz-join { white-space: normal; overflow-wrap: anywhere; margin-top: 14px; }
+.buzz-host .buzz-join {
+  width: 100%; min-height: 54px; background: #c62f36; color: white; border: 1px solid #ff9680;
+  border-radius: 13px; font-weight: 800; box-shadow: 0 4px #771e21;
+}
+.playtest-tv .tv-stage:has(.buzz-line) { --queue-top: 23%; --queue-width: 27%; }
+.playtest-tv .buzz-line { font-size: clamp(10px, .96vw, 15px); max-height: 73%; }
+.playtest-phones .buzz-host .buzz-queue { font-size: .9rem; }
+@media (max-width: 800px) {
+  .tv-stage:has(.buzz-line) { --queue-width: 29%; }
+  .buzz-line { font-size: clamp(10px, 1.8vw, 14px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .buzz-window, .buzz-queue ol, .buzz-queue li { transition: none; }
+}
+.controller-page[data-playing=true] .controller-body:has(.buzz-host) {
+  display: flex; flex-direction: column; flex: 1; margin: 0;
+}
+.controller-page .buzz-host { display: flex; flex-direction: column; flex: 1; }
+.controller-page .buzz-host .phone-question { margin: 0 0 1.25em; text-align: left; font-weight: 700; }
+.controller-page .buzz-host .buzz-queue { margin-bottom: auto; max-height: 47svh; overflow-y: auto; }
+.controller-page .buzz-host .primary-button { flex: none; }

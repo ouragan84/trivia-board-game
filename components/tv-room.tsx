@@ -392,8 +392,7 @@ export function TvDisplay({
                     {largePhoto && format && <p className="photo-round-label">{format}</p>}
                     <p className="question-state" role="status">
                       {turn.stage === "award" ? t("Moderator is awarding coins") : turn.stage === "reveal" ? partHeading ? t("Answers") : t("Answer")
-                        : buzz ? buzz.winners.some(Boolean) ? t("{0} still open", t(buzz.labels[buzz.winners.indexOf(null)]))
-                          : t("Buzz in on your phone") : instruction}
+                        : buzz ? t(buzz.queue.length ? "Timer paused" : "Buzzer") : instruction}
                     </p>
                     {largePhoto && readyCount !== undefined &&
                       <p className="lock-count">{t("{0} / {1} ready", readyCount, room.players.length)}</p>}

@@ -9,7 +9,7 @@ import {
 } from "./question-bank";
 import { canSkipTurn, isPhoneQuestion, type GuessResult, type PlayerStat, type PlayerView, type RoomView, type Seat, type TriviaTurn } from "./room-view";
 import { defaultPlayerPawn, type PlayerPawn } from "./player-pawns";
-import { buzzReminderMs, buzzReviewMs, buzzTurnMs, buzzWindowMs, isSpokenRound, pickCoins, roundRules, roundTypes, shoutCoins, splitCoins, type PartCredit } from "./round-rules";
+import { buzzTurnMs, buzzWindowMs, isSpokenRound, pickCoins, roundRules, roundTypes, shoutCoins, splitCoins, type PartCredit } from "./round-rules";
 import { addHeldItem, auctionItems, coinCapacity, duelPrizes, hasCatchUpDiscount, itemLimit, openingBid, priceForItem, priceForTrophy, shopItemKinds, type ItemKind, type ShopItemKind } from "./board-items";
 import { acceptBid, auctionOpeningMs, closeBidding, dropAuctionItem, finishPurchase } from "./auction";
 import { fetchDeezerPreview, isDeezerTune } from "./deezer-tunes";
@@ -110,12 +110,9 @@ export function getRoom(code: string, tokens: string[] = []) {
     room.view.revision++;
   }
   if (isPhoneQuestion(turn) && (now >= turn.endsAt || allGuessesLocked(room, turn.skipped))) finishPhoneQuestion(room);
-  if (turn?.stage === "shout" && now >= turn.endsAt) {
-    if (!turn.buzzer?.queue.length) showAward(room);
-    else if (turn.buzzer.phase === "answer" && now < turn.endsAt + buzzReminderMs) {
-      turn.buzzer.phase = "reminder";
-      turn.endsAt += buzzReminderMs;
-    } else finishBuzz(room, turn, now);
+  // Once someone buzzes, the speaking timer is advisory. Only the moderator advances.
+  if (turn?.stage === "shout" && !turn.buzzer?.queue.length && now >= turn.endsAt) {
+    showAward(room);
     room.view.revision++;
   }
   return room;
@@ -692,11 +689,9 @@ function showQuestion(room: Room) {
   const endsAt = Date.now() + roundRules[roundType].durationMs;
   if (isSpokenRound(roundType)) {
     if (room.view.settings.buzzer) {
-      const labels = question.answerParts?.map(part => part.label) ?? [];
       room.view.turn = {
         stage: "shout", ...clue, endsAt: Date.now() + buzzWindowMs,
-        buzzer: { id: room.view.revision, queue: [], done: [], remainingMs: buzzWindowMs,
-          phase: "answer", labels, winners: labels.length ? [null, null] : [null] },
+        buzzer: { id: room.view.revision, queue: [], done: [], remainingMs: buzzWindowMs },
       };
     } else room.view.turn = { stage: "shout", ...clue, endsAt };
   } else if (roundType === "closest-to" || roundType === "song-year") {
@@ -715,57 +710,36 @@ function showQuestion(room: Room) {
   }
 }
 
-type SpokenTurn = Extract<TriviaTurn, { stage: "shout" }>;
-
-// endsAt tracks the active clock. Store the exact question time only on the first buzz.
-function finishBuzz(room: Room, turn: SpokenTurn, now: number) {
-  const buzz = turn.buzzer;
-  if (!buzz) return;
-  const id = buzz.queue.shift();
-  if (id) buzz.done.push(id);
-  buzz.phase = "answer";
-  if (buzz.winners.every(Boolean) || room.view.players.every(p => buzz.done.includes(p.id))) {
-    showAward(room);
-  } else {
-    turn.endsAt = now + (buzz.queue.length ? buzzTurnMs : buzz.remainingMs);
-  }
-}
-
-export function playBuzzer(room: Room, player: PlayerView, roundId: unknown, move: unknown) {
-  const { turn } = room.view;
+export function playBuzzer(room: Room, player: PlayerView, roundId: unknown, move: unknown, speakerId?: unknown) {
+  const { turn, moderatorId } = room.view;
   const now = Date.now();
-  if (turn?.stage !== "shout" || !turn.buzzer || turn.buzzer.id !== roundId ||
-      now >= turn.endsAt || !room.question) return;
+  if (turn?.stage !== "shout" || !turn.buzzer || turn.buzzer.id !== roundId || !room.question) return false;
   const buzz = turn.buzzer;
-  const id = player.id;
   if (move === "join") {
-    if (buzz.queue.includes(id) || buzz.done.includes(id)) return;
+    if (buzz.queue.includes(player.id) || buzz.done.includes(player.id)) return false;
     if (!buzz.queue.length) {
+      if (now >= turn.endsAt) return false;
       buzz.remainingMs = turn.endsAt - now;
       turn.endsAt = now + buzzTurnMs;
     }
-    buzz.queue.push(id);
-    return {};
+    buzz.queue.push(player.id);
+    return true;
   }
-  if (buzz.queue[0] !== id) return;
-  if (move === "check") {
-    // Reopening the key after a refresh must not restart the review clock.
-    if (buzz.phase !== "review") {
-      buzz.phase = "review";
-      turn.endsAt = now + buzzReviewMs;
-    }
-    const { answer, answerParts, acceptedAnswers } = room.question;
-    // This goes only to the authenticated caller, never into the shared room snapshot.
-    return { privateAnswer: { answer, answerParts, acceptedAnswers } };
+
+  // Bind each tap to the displayed speaker. A late buzz invalidates a pending reveal.
+  const [current, next] = buzz.queue;
+  if (player.id !== moderatorId || !current || speakerId !== current) return false;
+  if (move === "next" && next) {
+    buzz.done.push(current);
+    buzz.queue.shift();
+    turn.endsAt = now + buzzTurnMs;
+    return true;
   }
-  if (move !== "pass") {
-    if (buzz.phase !== "review") return;
-    const parts = move === "both" ? [0, 1] : move === "first" ? [0] : move === "second" ? [1] : [];
-    if (!parts.length || parts.some(index => buzz.winners[index] !== null)) return;
-    for (const index of parts) buzz.winners[index] = id;
+  if (move === "reveal" && !next) {
+    showAward(room);
+    return true;
   }
-  finishBuzz(room, turn, now);
-  return {};
+  return false;
 }
 
 export function revealShout(room: Room, player: PlayerView) {
@@ -778,8 +752,9 @@ export function revealShout(room: Room, player: PlayerView) {
 function showAward(room: Room, guesses?: GuessResult[]) {
   if (room.question) {
     const turn = room.view.turn;
-    const buzzWinners = turn?.stage === "shout" ? turn.buzzer?.winners.filter((id): id is string => !!id) : undefined;
-    room.view.turn = { stage: "award", buzzWinners, prompt: room.question.prompt, key: getAnswer(room.question, room.view.code), guesses };
+    const buzz = turn?.stage === "shout" ? turn.buzzer : undefined;
+    const buzzOrder = buzz ? [...buzz.done, ...buzz.queue] : undefined;
+    room.view.turn = { stage: "award", buzzOrder, prompt: room.question.prompt, key: getAnswer(room.question, room.view.code), guesses };
   }
 }
 
@@ -787,7 +762,7 @@ export function awardShout(room: Room, player: PlayerView, ids: string[]) {
   const { turn, moderatorId } = room.view;
   if (moderatorId !== player.id || turn?.stage !== "award" || turn.key.answerParts) return false;
   const selected = new Set(ids);
-  const eligible = turn.guesses?.map(({ playerId }) => playerId) ?? room.view.players.map(({ id }) => id);
+  const eligible = turn.buzzOrder ?? turn.guesses?.map(({ playerId }) => playerId) ?? room.view.players.map(({ id }) => id);
   if (selected.size !== ids.length || ids.some((id) => !eligible.includes(id))) return false;
   const coins = (turn.guesses ? pickCoins : shoutCoins)(ids.length);
   settle(room, new Map(ids.map((id) => [id, coins])), turn.guesses);
@@ -798,7 +773,7 @@ export function awardParts(room: Room, player: PlayerView, credits: PartCredit[]
   const { turn, moderatorId, players } = room.view;
   if (moderatorId !== player.id || turn?.stage !== "award" || !turn.key.answerParts) return false;
   if (new Set(credits.map(({ playerId }) => playerId)).size !== credits.length ||
-      credits.some(({ playerId }) => !players.some((seat) => seat.id === playerId))) return false;
+      credits.some(({ playerId }) => turn.buzzOrder ? !turn.buzzOrder.includes(playerId) : !players.some((seat) => seat.id === playerId))) return false;
   const total = credits.reduce((sum, credit) => sum + credit.parts, 0);
   settle(room, new Map(credits.map(({ playerId, parts }) => [playerId, splitCoins(parts, total)])));
   return true;

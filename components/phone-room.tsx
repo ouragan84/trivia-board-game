@@ -11,7 +11,7 @@ import type { AnswerPart } from "@/lib/question-bank";
 import { BuzzPhone } from "./buzzer";
 import { isSpokenRound, matchesBlankAnswer, pickCoins, roundRules, shoutCoins, splitCoins, type PartCredit } from "@/lib/round-rules";
 import { useRoom, useSeat, roomAction } from "@/lib/room-client";
-import { canSkipTurn, isPhoneQuestion, rankedPlayers, type PrivateAnswer, type GuessResult, type PlayerView, type Seat } from "@/lib/room-view";
+import { canSkipTurn, isPhoneQuestion, rankedPlayers, type GuessResult, type PlayerView, type Seat } from "@/lib/room-view";
 import { defaultPlayerPawn, playerPawns } from "@/lib/player-pawns";
 import { Brand } from "./brand";
 import { QuestionTimer } from "./question-timer";
@@ -44,7 +44,6 @@ export function PhoneController({
   const t = uiCopy(language);
   const languageSelect = <LanguageSelect label={t("Language")} language={language} onChange={selectLanguage} />;
   const frenchLine = (original: string) => <FrenchLine original={original} translated={frenchQuestionText(room, original)} />;
-  const [checked, setChecked] = useState<{ id: number; answer: PrivateAnswer }>();
   const [actionError, setActionError] = useState("");
   const [previewToast, setPreviewToast] = useState<{ errors: string[]; pickTheme: boolean }>();
   const [busy, setBusy] = useState(false);
@@ -74,9 +73,6 @@ export function PhoneController({
     setActionError("");
     try {
       const next = await roomAction({ code, action, token: seat.token, ...fields });
-      if (next.privateAnswer && typeof fields.roundId === "number") {
-        setChecked({ id: fields.roundId, answer: next.privateAnswer });
-      }
       setRoom((previous) => previous?.code === next.room.code && previous.revision > next.room.revision ? previous : next.room);
       if (next.previewErrors?.length) {
         setPreviewToast({ errors: [...new Set(next.previewErrors)], pickTheme: next.room.turn?.stage === "theme" });
@@ -258,8 +254,8 @@ export function PhoneController({
     if (turn.stage === "shout" && turn.buzzer) {
       const buzz = turn.buzzer;
       return <BuzzPhone buzz={buzz} player={player} players={room.players} timer={timer} busy={busy}
-        answer={checked?.id === buzz.id ? checked.answer : undefined}
-        move={move => perform("buzzer", { roundId: buzz.id, move })}>
+        moderating={moderating} seconds={secondsLeft ?? 0}
+        move={move => perform("buzzer", { roundId: buzz.id, move, speakerId: buzz.queue[0] })}>
         {!turn.clueImage && !turn.clueAudio && !turn.clueVideo && <p className="phone-question">
           <span lang="en">{turn.prompt}</span>{frenchLine(turn.prompt)}</p>}
       </BuzzPhone>;
@@ -279,10 +275,11 @@ export function PhoneController({
     }
     if (turn.stage === "award") {
       if (!moderating) return <h1><span lang="en">{turn.key.answer}</span>{frenchLine(turn.key.answer)}</h1>;
+      const players = turn.buzzOrder?.flatMap(id => room.players.filter(p => p.id === id)) ?? room.players;
       return turn.key.answerParts
-        ? <AwardAnswerParts winners={turn.buzzWinners} parts={turn.key.answerParts} players={room.players} busy={busy} frenchLine={frenchLine}
+        ? <AwardAnswerParts buzzed={!!turn.buzzOrder} parts={turn.key.answerParts} players={players} busy={busy} frenchLine={frenchLine}
           onSubmit={(credits) => perform("award-parts", { credits })} />
-        : <AwardCoins winners={turn.buzzWinners} answer={turn.key.answer} variants={turn.key.acceptedAnswers} players={room.players} frenchLine={frenchLine}
+        : <AwardCoins buzzed={!!turn.buzzOrder} answer={turn.key.answer} variants={turn.key.acceptedAnswers} players={players} frenchLine={frenchLine}
           guesses={turn.guesses} busy={busy} onSubmit={(ids) => perform("award", { ids })} />;
     }
     if (isPhoneQuestion(turn)) {
@@ -516,8 +513,8 @@ function PickInput({ choices, frenchLine, busy, onSubmit }: {
   </div>;
 }
 
-function AwardAnswerParts({ winners = [], parts, players, busy, onSubmit, frenchLine }: {
-  winners?: string[];
+function AwardAnswerParts({ buzzed, parts, players, busy, onSubmit, frenchLine }: {
+  buzzed: boolean;
   parts: [AnswerPart, AnswerPart];
   players: PlayerView[];
   busy: boolean;
@@ -525,9 +522,7 @@ function AwardAnswerParts({ winners = [], parts, players, busy, onSubmit, french
   frenchLine: (original: string) => ReactNode;
 }) {
   const t = useCopy();
-  const [credits, setCredits] = useState<PartCredit[]>(() => [...new Set(winners)].map(playerId => ({
-    playerId, parts: winners.length === 2 && winners[0] === winners[1] ? 2 : 1,
-  })));
+  const [credits, setCredits] = useState<PartCredit[]>([]);
   const total = credits.reduce((sum, credit) => sum + credit.parts, 0);
   return (
     <form className="part-awards" onSubmit={(event) => {
@@ -542,8 +537,9 @@ function AwardAnswerParts({ winners = [], parts, players, busy, onSubmit, french
           {!!part.acceptedAnswers?.length && <small>{t("Also accept {0}", part.acceptedAnswers.join(", "))}</small>}
         </div>
       ))}
+      {buzzed && <BuzzScoring count={players.length} />}
       <p className="muted">{t("Tap for one part, again for both, again to clear.")}</p>
-      <div className="award-options">{players.map(({ id, name, color }) => {
+      <div className="award-options">{players.map(({ id, name, color }, index) => {
         const count = credits.find(({ playerId }) => playerId === id)?.parts;
         return <button type="button" className="secondary-button" disabled={busy} aria-pressed={!!count} key={id}
           onClick={() => setCredits((current) => {
@@ -551,7 +547,7 @@ function AwardAnswerParts({ winners = [], parts, players, busy, onSubmit, french
             const rest = current.filter(({ playerId }) => playerId !== id);
             return previous === 2 ? rest : [...rest, { playerId: id, parts: previous === 1 ? 2 : 1 }];
           })}>
-          <i style={{ background: color }} aria-hidden="true" />{name}
+          <i style={{ background: color }} aria-hidden="true" />{buzzed && `#${index + 1} · `}{name}
           {count && <strong>{count}/2 · +{splitCoins(count, total)}</strong>}
         </button>;
       })}</div>
@@ -622,9 +618,14 @@ function OrderInput({ options, frenchLine, busy, onSubmit }: {
   </div>;
 }
 
-function AwardCoins({ winners = [], answer, variants, players, guesses, busy, onSubmit, frenchLine }: {
+function BuzzScoring({ count }: { count: number }) {
+  const t = useCopy();
+  return <p className="round-phone-label">{t(count ? "Who got it first? Select more than one to split points." : "Nobody buzzed in.")}</p>;
+}
+
+function AwardCoins({ buzzed, answer, variants, players, guesses, busy, onSubmit, frenchLine }: {
   answer: string;
-  winners?: string[];
+  buzzed: boolean;
   variants?: string[];
   players: PlayerView[];
   guesses?: GuessResult[];
@@ -633,21 +634,21 @@ function AwardCoins({ winners = [], answer, variants, players, guesses, busy, on
   frenchLine: (original: string) => ReactNode;
 }) {
   const t = useCopy();
-  const [ids, setIds] = useState<string[]>(winners);
+  const [ids, setIds] = useState<string[]>([]);
   const entries = guesses ? new Map(guesses.map(({ playerId, answer: guess }) => [playerId, guess])) : undefined;
   const eligible = entries ? players.filter(({ id }) => entries.has(id)) : players;
   return (
     <><h1><span lang="en">{answer}</span>{frenchLine(answer)}</h1>
       {!!variants?.length && <p className="muted">{variants.join(" · ")}</p>}
-      <p className="round-phone-label">{t("Who got it?")}</p>
+      {buzzed ? <BuzzScoring count={players.length} /> : <p className="round-phone-label">{t("Who got it?")}</p>}
       {entries && !eligible.length && <p className="muted">{t("No answers submitted")}</p>}
       <div className={entries ? "award-options written-awards" : "award-options"} role="group" aria-label={t("Who got it?")}>
-        {eligible.map(({ id, name, color }) => (
+        {eligible.map(({ id, name, color }, index) => (
           <button className="secondary-button" aria-pressed={ids.includes(id)} disabled={busy}
             key={id} onClick={() => setIds((selected) => selected.includes(id)
               ? selected.filter((item) => item !== id) : [...selected, id])}>
             <i style={{ background: color }} aria-hidden="true" />
-            <span>{name}{entries && <small>{entries.get(id)}{matchesBlankAnswer(entries.get(id) ?? "", [answer, ...variants ?? []])
+            <span>{buzzed && `#${index + 1} · `}{name}{entries && <small>{entries.get(id)}{matchesBlankAnswer(entries.get(id) ?? "", [answer, ...variants ?? []])
               && <span className="answer-match"> · {t("Likely match")}</span>}</small>}</span>
             {ids.includes(id) && <strong>+{(entries ? pickCoins : shoutCoins)(ids.length)}</strong>}
           </button>
